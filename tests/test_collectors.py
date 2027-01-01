@@ -127,6 +127,7 @@ class ArchiveTests(unittest.TestCase):
             {"lt": True},
             {"finality": "pending"},
             {"hash": "bad"},
+            {"hash": "я" * 44},
             {"account_state_after": None},
         ):
             with self.subTest(kwargs=kwargs), self.assertRaises(plan.ArchiveError):
@@ -310,7 +311,40 @@ class ArchiveTests(unittest.TestCase):
         self.assertNotIn(API, str(err.exception))
         response.read.return_value = b'{"code":401,"error":"denied"}'
         self.assertEqual(transport.fetch(work, API).status, 401)
+        response.read.return_value = b'{"ok":false,"code":503}'
+        self.assertEqual(transport.fetch(work, API).status, 503)
+        response.read.return_value = b'{"error":"forbidden","code":"403"}'
+        self.assertEqual(transport.fetch(work, API).status, 403)
         response.read.return_value = b'{"transactions":[]}'
         self.assertEqual(transport.fetch(work, API).data.count, 0)
         connect.return_value.getresponse.side_effect = TimeoutError
         self.assertEqual(transport.fetch(work, API).status, 0)
+
+    def test_initialization_rolls_back(self):
+        with closing(sqlite3.connect(self.out)) as con:
+            with self.assertRaises(plan.ArchiveError):
+                store.init(con, self.plan, 1, "unsupported")
+            self.assertEqual(con.execute("select count(*) from sqlite_master").fetchone()[0], 0)
+        self.assertEqual(self.collect(), 0)
+
+    def test_no_new_work_on_unclosed_intervals(self):
+        with self.assertRaises(plan.ArchiveError):
+            self.collect(now=lambda: T + 14)
+        self.assertFalse(self.out.exists())
+
+    def test_archived_gzip_through_https_parser(self):
+        with patch.object(transport.http.client, "HTTPSConnection") as connect:
+            reply = connect.return_value.getresponse.return_value
+            reply.status = 200
+            reply.length = 0
+            reply.headers.get_content_type.return_value = "application/json"
+            reply.getheader.side_effect = lambda name: (
+                "gzip" if name == "Content-Encoding" else None
+            )
+            raw = (demo.SAMPLE / "factory.bin").read_bytes()
+            reply.read.return_value = raw
+            job = next(j for j in plan.load(demo.CONFIG).jobs if j.account.startswith("0:2691"))
+            response = transport.fetch(pages.Work(job), API)
+            self.assertEqual(response.status, 200)
+            self.assertEqual(response.wire, len(raw))
+            self.assertEqual(pages.unpack(response.data.payload), gzip.decompress(raw))

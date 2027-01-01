@@ -16,6 +16,14 @@ MAX_WIRE = 4_000_000
 MAX_RAW = 20_000_000
 
 
+class ApiError(ArchiveError):
+    """Treat errors in a JSON envelope like the corresponding HTTP status."""
+
+    def __init__(self, value):
+        self.status = int(value) if re.fullmatch(r"[45][0-9]{2}", str(value)) else 400
+        super().__init__(f"Ошибка API {self.status}.")
+
+
 class Work(NamedTuple):
     job: Job
     offset: int = 0
@@ -64,6 +72,7 @@ def decode(raw: bytes) -> dict:
 def _hash(value: str) -> str:
     require(
         type(value) is str
+        and value.isascii()
         and len(value) == 44
         and len(base64.b64decode(value, validate=True)) == 32,
         "Неверный хеш TON.",
@@ -121,7 +130,10 @@ def validate(work: Work, doc: dict) -> tuple[int, tuple | None]:
 
 def page(work: Work, raw: bytes) -> Page:
     require(0 < len(raw) <= MAX_RAW, "Неверный размер JSON.")
-    count, last = validate(work, decode(raw))
+    doc = decode(raw)
+    if doc.get("error") or doc.get("ok") is False or "transactions" not in doc:
+        raise ApiError(doc.get("code"))
+    count, last = validate(work, doc)
     packed = gzip.compress(raw, 5, mtime=0)
     require(len(packed) <= MAX_WIRE, "Сжатая страница превысила допустимый размер.")
     return Page(packed, digest(raw), count, last)

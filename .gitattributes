@@ -3,3 +3,6 @@
 *.npz -diff
 *.bin -diff
 *.gz -diff
+# Keep large generated evidence out of code-oriented GitHub diffs.
+model/data/** linguist-generated=true
+SHA256SUMS linguist-generated=true

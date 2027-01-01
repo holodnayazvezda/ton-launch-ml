@@ -59,13 +59,14 @@ def init(con, plan: Plan, shard: int, source: str):
     if shard:
         size = con.execute("PRAGMA page_size").fetchone()[0]
         con.execute(f"PRAGMA max_page_count={(plan.limit_mib * 2**20 - GUARD) // size}")
-    con.executescript(SCHEMA)
+    # Do not leave a half-created database if power is lost during setup.
     with con:
+        con.executescript("BEGIN IMMEDIATE;\n" + SCHEMA)
         con.execute(
             "INSERT OR IGNORE INTO meta(id,plan,shard,source) VALUES(1,?,?,?)",
             (plan.fingerprint, shard, source),
         )
-    require(identity(con, plan)[:2] == (shard, source), "Часть или режим архива не совпадает.")
+        require(identity(con, plan)[:2] == (shard, source), "Часть или режим архива не совпадает.")
 
 
 def identity(con, plan: Plan):

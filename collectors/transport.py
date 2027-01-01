@@ -10,9 +10,10 @@ import re
 import ssl
 import sys
 import time
+import warnings
 from dataclasses import dataclass
 
-from .pages import MAX_WIRE, Page, Work, decode, page, unpack
+from .pages import MAX_WIRE, ApiError, Page, Work, page, unpack
 from .plan import ArchiveError
 
 HOST = "toncenter.com"
@@ -29,7 +30,14 @@ class Response:
 def read_key() -> str:
     value = os.getenv("TONCENTER_API_KEY", "").strip()
     if not value and sys.stdin.isatty():
-        value = getpass.getpass("TONCENTER_API_KEY (ввод скрыт) > ").strip()
+        with warnings.catch_warnings():
+            warnings.simplefilter("error", getpass.GetPassWarning)
+            try:
+                value = getpass.getpass("TONCENTER_API_KEY (ввод скрыт) > ").strip()
+            except getpass.GetPassWarning:
+                raise ArchiveError(
+                    "Скрытый ввод недоступен. Используйте окружение процесса."
+                ) from None
     if not re.fullmatch(r"[a-zA-Z0-9._-]{16,256}", value):
         raise ArchiveError("Нужен корректный TONCENTER_API_KEY в окружении или скрытом вводе.")
     return value
@@ -77,11 +85,10 @@ def fetch(work: Work, key: str) -> Response:
         raw = unpack(body) if encoding == "gzip" else body
         if key.encode() in raw:
             raise ArchiveError("Ответ содержит учётные данные. Запись запрещена.")
-        doc = decode(raw)
-        if doc.get("error") or doc.get("ok") is False or "transactions" not in doc:
-            code = str(doc.get("code"))
-            return Response(int(code) if code in {"401", "403", "429"} else 400, size, wait=wait)
-        return Response(200, size, page(work, raw))
+        try:
+            return Response(200, size, page(work, raw))
+        except ApiError as exc:
+            return Response(exc.status, size, wait=wait)
     except (OSError, EOFError, http.client.HTTPException):
         return Response(0, size)
     finally:

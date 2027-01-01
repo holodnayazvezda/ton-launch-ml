@@ -62,9 +62,6 @@ def log(message):
 def main(argv=None):
     args = parse(argv)
     stop = threading.Event()
-    if args.action in ("start", "demo"):
-        for sig in (signal.SIGINT, signal.SIGTERM):
-            signal.signal(sig, lambda *_: stop.set())
     if args.action == "demo":
         report = demo.run(args.directory, stop, log)
     else:
@@ -85,6 +82,10 @@ def main(argv=None):
             plan.part(args.shard)
             path = args.directory / f"part-{args.shard:03}.sqlite3"
             key = transport.read_key()
+            # Preserve normal Ctrl+C behavior at the hidden prompt. Once pages
+            # are in flight, finish the active writes and keep resumable state.
+            for sig in (signal.SIGINT, signal.SIGTERM):
+                signal.signal(sig, lambda *_: stop.set())
             return worker.run(
                 plan, args.shard, path, partial(transport.fetch, key=key), stop, log=log
             )
