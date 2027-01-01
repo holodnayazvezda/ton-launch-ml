@@ -1,0 +1,12 @@
+# Один и тот же файл и CSV на всех машинах. Пути заданы от этого TOML.
+[dataset]
+accounts = "accounts.example.csv"
+start_utc = 2027-01-01T05:28:44Z
+end_utc = 2027-01-01T05:28:59Z
+shards = 2
+
+# Эти настройки можно менять на каждой машине без переразбиения адресов.
+[worker]
+threads = 4
+requests_per_second = 1.0
+limit_mib = 512

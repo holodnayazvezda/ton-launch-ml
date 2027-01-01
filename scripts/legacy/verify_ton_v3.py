@@ -39,11 +39,11 @@ def verify(root):
             "model/ton_v3/api.py",
             "model/ton_v3/runtime.py",
             "model/data/ton_fleet/model_v3/runtime/bundle.json",
-            "TON-V3.command",
-            "ton_v3_start.py",
-            "verify_ton_v3.py",
-            "ton_v2_start.py",
-            "verify_ton_v2.py",
+            "scripts/legacy/TON-V3.command",
+            "model/ton_v3_start.py",
+            "scripts/legacy/verify_ton_v3.py",
+            "model/ton_v2_start.py",
+            "scripts/legacy/verify_ton_v2.py",
             "model/data/ton_fleet/model_v2/runtime/bundle.json",
         }
         <= seen
@@ -54,7 +54,7 @@ def verify(root):
 
 if __name__ == "__main__":
     try:
-        count = verify(Path(__file__).resolve().parent)
+        count = verify(Path(__file__).resolve().parents[2])
         print("Контрольные суммы совпадают. Файлов", count)
     except (OSError, ValueError, RuntimeError):
         print("Комплект изменился или распакован не полностью.", file=sys.stderr)

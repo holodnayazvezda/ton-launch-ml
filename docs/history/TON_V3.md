@@ -1,17 +1,19 @@
 # TON V3 · оценка запуска за первые 15 секунд
 
+> Архивная версия. Команды указаны от корня репозитория. [Актуальная модель и результаты](../../README.md).
+
 Локальная модель для токенов Uranus v3.1 в сети TON. Она сравнивает четыре размера позиции и отмечает запуски для наблюдения. Команды V3 работают без сети, кошелька и отправки заявок. [Методика и ограничения](TON_V3_REPORT.md).
 
 ## Демонстрация за минуту
 
-Распакуйте архив целиком. В терминале перейдите в каталог с файлом `TON-V3.command`. Для встроенных примеров достаточно Python 3.11 или новее. На Mac можно открыть этот файл двойным щелчком. На остальных системах замените `./TON-V3.command` на `python3 -B ton_v3_start.py`.
+Распакуйте архив целиком. Откройте корень репозитория в терминале. Для встроенных примеров достаточно Python 3.11 или новее. На Mac можно открыть этот файл двойным щелчком. На остальных системах замените `./scripts/legacy/TON-V3.command` на `python3 -B model/ton_v3_start.py`.
 
 ```sh
-python3 verify_ton_v3.py
-./TON-V3.command
-./TON-V3.command --case 1 --profit
-./TON-V3.command --case 26
-./TON-V3.command --report
+python3 scripts/legacy/verify_ton_v3.py
+./scripts/legacy/TON-V3.command
+./scripts/legacy/TON-V3.command --case 1 --profit
+./scripts/legacy/TON-V3.command --case 26
+./scripts/legacy/TON-V3.command --report
 ```
 
 Первая попытка показывает прогноз до сделки и её исход в симуляции. Попытка 26 показывает, почему портфель остановился. Все попытки доступны через `--paper`. Флаг `--profit` добавляет исследовательскую оценку шанса любого плюса после расходов. Её устойчивость пока не подтверждена. Она не участвует в отборе.
@@ -27,17 +29,17 @@ python3 verify_ton_v3.py
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-./TON-V3.command --check-raw
-./TON-V3.command --validate
-./TON-V3.command --bench --profit --repeat 10
+./scripts/legacy/TON-V3.command --check-raw
+./scripts/legacy/TON-V3.command --validate
+./scripts/legacy/TON-V3.command --bench --profit --repeat 10
 ```
 
 Проверка `--validate` заново вычисляет 91 прогноз по ранним транзакциям и сопоставляет с сохранёнными исходами. Здесь не требуется доступ к TON Center. Замер `--bench` включает чтение файлов, проверку, декодирование и модель на все суммы. Для проверки одного запуска и обработки нескольких используйте следующие команды из папки распакованного архива.
 
 ```sh
 d=model/data/ton_fleet/model_v3/validation/archival
-./TON-V3.command --files "$d/001-factory.bin" "$d/001-prefix.bin" --profit
-./TON-V3.command --batch "$d/jobs.jsonl" --log forecasts.jsonl
+./scripts/legacy/TON-V3.command --files "$d/001-factory.bin" "$d/001-prefix.bin" --profit
+./scripts/legacy/TON-V3.command --batch "$d/jobs.jsonl" --log forecasts.jsonl
 ```
 
 В исходном проекте путь к данным начинается с `data/`, без каталога `model/`. Журнал создаётся только под новым именем. Для постоянного процесса используйте `--stdin` и передавайте по одному JSON-объекту на строку. Пример для файлов в текущей папке приведён ниже.
@@ -67,11 +69,11 @@ print(row["v3"]["by_nanoton"])
 
 ```sh
 .venv/bin/python -m pip install -r requirements-refit.txt
-./TON-V3.command --backtest
-./TON-V3.command --refit
-./TON-V3.command --rebuild-profit
-./TON-V3.command --walk
+./scripts/legacy/TON-V3.command --backtest
+./scripts/legacy/TON-V3.command --refit
+./scripts/legacy/TON-V3.command --rebuild-profit
+./scripts/legacy/TON-V3.command --walk
 (cd model && ../.venv/bin/python -B -m unittest -q test_ton_v2 test_ton_v3)
 ```
 
-`--backtest` проверяет метрики и политику на сохранённых прогнозах. `--refit` обучает оба конечных леса заново и сравнивает с переносимыми весами. `--walk` повторяет также все 154 временных среза для обоих лесов. На тестовой машине это заняло около восьми минут. Используются подготовленные матрицы и замороженные прогнозы V2. Первичная база блокчейна в архив не входит. Веса на диске не перезаписываются. Для сравнения сохранены `TON-V2.command` и [описание V2](TON_V2.md).
+`--backtest` проверяет метрики и политику на сохранённых прогнозах. `--refit` обучает оба конечных леса заново и сравнивает с переносимыми весами. `--walk` повторяет также все 154 временных среза для обоих лесов. На тестовой машине это заняло около восьми минут. Используются подготовленные матрицы и замороженные прогнозы V2. Первичная база блокчейна в архив не входит. Веса на диске не перезаписываются. Для сравнения сохранены `scripts/legacy/TON-V2.command` и [описание V2](TON_V2.md).

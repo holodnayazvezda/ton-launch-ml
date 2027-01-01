@@ -8,9 +8,10 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 SIZES = {"100000000", "500000000", "1000000000", "2000000000"}
 TESTS = (
     "dual_bench",
@@ -136,9 +137,7 @@ def require(ok, label):
 
 
 def run(args, folder=HERE, *, portable=True):
-    env = {
-        key: value for key, value in os.environ.items() if not key.startswith("PYTHON")
-    }
+    env = {key: value for key, value in os.environ.items() if not key.startswith("PYTHON")}
     env.update(
         PYTHONUTF8="1",
         PYTHONNOUSERSITE="1",
@@ -219,8 +218,7 @@ def verify_followups():
             observed["state"] == window["state"]
             and observed["unknown_by_index"] == window["unknown"]
             and observed["excluded_by_index"] == window["excluded"]
-            and observed["n"]
-            == (window["prefixes"] if window["state"] == "sealed" else 0),
+            and observed["n"] == (window["prefixes"] if window["state"] == "sealed" else 0),
             "indexed launch coverage",
         )
     require(
@@ -245,10 +243,11 @@ def verify_followups():
 
 
 def quick(*, strict=False):
-    verification = ["verify_ton_v3_plus.py"]
+    verification = ["scripts/verify.py"]
     if strict:
         verification.append("--strict")
     print(run(verification).strip(), flush=True)
+    run(["-m", "unittest", "discover", "-s", "tests", "-t", ".", "-q"])
     build = read(HERE / "BUILD.json")
     is_final = build["stage"] == "final"
     require(
@@ -283,8 +282,7 @@ def quick(*, strict=False):
     )
     mvp = predict("--mvp")
     require(
-        joint["token_sha256"] == mvp["token_sha256"]
-        and joint["original_policy"] == mvp["policy"],
+        joint["token_sha256"] == mvp["token_sha256"] and joint["original_policy"] == mvp["policy"],
         "joint15/mvp",
     )
     require(
@@ -332,8 +330,7 @@ def quick(*, strict=False):
                     and not scene["execution_allowed"]
                     and scene["p_reach_net"] == d["p_reach_net"]
                     and all(
-                        v >= scene["lower_nt"]
-                        or v == -item["stake_nanoton"] - 16_967_256
+                        v >= scene["lower_nt"] or v == -item["stake_nanoton"] - 16_967_256
                         for v in scene["quantiles_nanoton"]
                     ),
                     "ordinary exit",
@@ -354,9 +351,7 @@ def quick(*, strict=False):
             q = g["demand"]
             via = g["route"]
             require(
-                0
-                <= via["p_sufficient_1ton"]
-                <= via["external"] + via["creator_only"] + 1e-12
+                0 <= via["p_sufficient_1ton"] <= via["external"] + via["creator_only"] + 1e-12
                 and abs(via["external"] - q["process_probability"]) < 1e-12
                 and not (via["used_in_policy"] or via["execution_allowed"])
                 and set(via["by_nanoton"]) == SIZES,
@@ -375,18 +370,14 @@ def quick(*, strict=False):
                 ),
                 "stake transfer",
             )
-            p = [q["process_probability"]] + [
-                q[f"process_at_least_{v}"] for v in (2, 3, 5, 10)
-            ]
+            p = [q["process_probability"]] + [q[f"process_at_least_{v}"] for v in (2, 3, 5, 10)]
             require(
                 1 >= p[0] >= p[1] >= p[2] >= p[3] >= p[4] >= 0
                 and q["blended_probability"] == (q["probability"] + p[0]) / 2,
                 "demand curve",
             )
             require(set(g["by_nanoton"]) == set(d["by_nanoton"]) == SIZES, "stakes")
-            require(
-                g["payoff"] and g["demand"] and d["net_threshold_bps"] == 1000, "payoff"
-            )
+            require(g["payoff"] and g["demand"] and d["net_threshold_bps"] == 1000, "payoff")
     require(usable > 0, "usable")
     report = predict("--report", "--explain")
     reliability = report["reliability"]
@@ -400,9 +391,7 @@ def quick(*, strict=False):
         "probability versus frequency",
     )
     field = predict("--field")
-    if (
-        HERE / "model/data/ton_fleet/model_v3_plus/extension_hour/delivery.json"
-    ).exists():
+    if (HERE / "model/data/ton_fleet/model_v3_plus/extension_hour/delivery.json").exists():
         require(field["ready"] and field["version"] == report["stamp"], "field")
         detailed = predict("--field", "--explain")
         rows = detailed.pop("launches")
@@ -413,8 +402,7 @@ def quick(*, strict=False):
             and len({r["token_sha256"] for cohort in rows.values() for r in cohort})
             == sum(field[k]["n"] for k in rows)
             and all(
-                sum(r["age15"]["policy"]["state"] == "watch" for r in rows[k])
-                == field[k]["watch"]
+                sum(r["age15"]["policy"]["state"] == "watch" for r in rows[k]) == field[k]["watch"]
                 for k in rows
             )
             and sum(r["age15"]["confirmed"] for r in rows["original"])
@@ -435,12 +423,37 @@ def quick(*, strict=False):
 
 
 def full():
+    with tempfile.TemporaryDirectory() as tmp:
+        base = Path(tmp) / "demo"
+        offline = json.loads(run(["scripts/collect.py", "demo", "--directory", str(base)]))
+        require(offline["complete"] and offline["network_requests"] == 0, "offline archive")
+        out = base / "tokens.csv"
+        run(
+            ["scripts/discover.py", "--db", str(base / "demo.sqlite3"), "--output", str(out)],
+            portable=False,
+        )
+        require(len(out.read_text("utf-8").splitlines()) == 2, "Factory deployment")
+        prediction = json.loads(
+            run(
+                [
+                    "ton_v3_plus_start.py",
+                    "--files",
+                    str(base / "factory.json"),
+                    str(base / "first.json"),
+                    "--json",
+                ],
+                portable=False,
+            )
+        )
+        require(
+            prediction["v3_plus"]["policy"]["state"] == "skip"
+            and not prediction["execution_allowed"],
+            "collector to model",
+        )
     folder = HERE / "model"
     run(["-m", "ton_v3_plus.local_demo"], folder, portable=False)
     performance = json.loads(
-        run(
-            ["ton_v3_plus_start.py", "--bench", "2", "--dual", "--json"], portable=False
-        )
+        run(["ton_v3_plus_start.py", "--bench", "2", "--dual", "--json"], portable=False)
     )
     require(
         not performance["execution_allowed"]
@@ -450,9 +463,7 @@ def full():
         and len(performance["warmup"]) == 4
         and set(performance["groups"]) == {"15", "80"}
         and all(
-            r["valid_in_budget"] + r["timeouts"] + r["available_after_budget"]
-            == r["n"]
-            == 4
+            r["valid_in_budget"] + r["timeouts"] + r["available_after_budget"] == r["n"] == 4
             for r in performance["groups"].values()
         ),
         "dual benchmark coverage",
@@ -487,9 +498,7 @@ def full():
         folder,
         portable=False,
     )
-    finished = (
-        folder / "data/ton_fleet/model_v3_plus/extension_hour/delivery.json"
-    ).is_file()
+    finished = (folder / "data/ton_fleet/model_v3_plus/extension_hour/delivery.json").is_file()
     for spec in REPLAY + (FUTURE if finished else ()):
         run(["-m", *("ton_v3_plus." + spec).split()], folder, portable=False)
     run(["-m", "ton_v3_plus.parent_fee", "--verify"], folder, portable=False)
@@ -518,7 +527,7 @@ def main():
     if args.refit:
         full()
         if args.strict:
-            run(["verify_ton_v3_plus.py", "--strict"])
+            run(["scripts/verify.py", "--strict"])
     print("Проверка пройдена. Торговля отключена.")
 
 

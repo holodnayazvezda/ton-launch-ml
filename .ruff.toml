@@ -1,0 +1,11 @@
+target-version = "py311"
+line-length = 100
+# The model contains frozen source files covered by runtime checksums.
+extend-exclude = ["model", "scripts/legacy"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[lint.per-file-ignores]
+# CLI entry points add the checkout to sys.path in isolated Python mode (-I).
+"scripts/{collect,discover,metrics}.py" = ["E402"]

@@ -1,6 +1,6 @@
 #!/bin/zsh
 set -eu
-root="${0:A:h}"
+root="${0:A:h:h:h}"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 if [[ -n "${TON_PYTHON:-}" ]]; then
     py="$TON_PYTHON"
@@ -17,4 +17,4 @@ if [[ ! -x "$py" ]]; then
     print -u2 "Укажите путь к Python 3.11 или новее в TON_PYTHON."
     exit 2
 fi
-exec "$py" -E -s -B "$root/ton_v3_start.py" "$@"
+exec "$py" -E -s -B "$root/model/ton_v3_start.py" "$@"

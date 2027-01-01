@@ -36,8 +36,8 @@ def verify(root):
         not {
             "README.md",
             "model/ton_v2/kernel.py",
-            "ton_v2_start.py",
-            "verify_ton_v2.py",
+            "model/ton_v2_start.py",
+            "scripts/legacy/verify_ton_v2.py",
             "model/data/ton_fleet/model_v2/runtime/bundle.json",
         }
         <= seen
@@ -48,7 +48,7 @@ def verify(root):
 
 if __name__ == "__main__":
     try:
-        count = verify(Path(__file__).resolve().parent)
+        count = verify(Path(__file__).resolve().parents[2])
         print("Контрольные суммы совпадают. Файлов", count)
     except (OSError, ValueError, RuntimeError):
         print("Комплект изменился или распакован не полностью.", file=sys.stderr)

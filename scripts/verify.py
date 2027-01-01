@@ -13,10 +13,7 @@ from pathlib import Path
 def _inventory(home, expected):
     """Check a freshly extracted directory or clean clone, including hidden files."""
     directories = {
-        parent.as_posix()
-        for rel in expected
-        for parent in Path(rel).parents
-        if parent != Path(".")
+        parent.as_posix() for rel in expected for parent in Path(rel).parents if parent != Path(".")
     }
     pending = [home]
     while pending:
@@ -70,14 +67,30 @@ def verify(home, *, strict=False):
     required = {
         "README.md",
         "BUILD.json",
-        "GUIDE.md",
-        "API.md",
+        "docs/GUIDE.md",
+        "docs/API.md",
         ".gitattributes",
         ".gitignore",
-        "check_release.py",
+        "docs/DATA.md",
+        "docs/RESULTS.md",
+        "docs/RESEARCH.md",
+        "docs/COLLECTION.md",
+        "configs/collector.example.toml",
+        "configs/accounts.example.csv",
+        "collectors/plan.py",
+        "collectors/pages.py",
+        "collectors/store.py",
+        "collectors/worker.py",
+        "collectors/transport.py",
+        "collectors/demo.py",
+        "scripts/collect.py",
+        "scripts/discover.py",
+        "scripts/metrics.py",
+        "scripts/package.py",
+        "scripts/check_release.py",
         "TON-V3-Plus.command",
         "ton_v3_plus_start.py",
-        "verify_ton_v3_plus.py",
+        "scripts/verify.py",
         "model/ton_v3_plus/portable.py",
         "model/ton_v3_plus/cli.py",
         "model/ton_v3_plus/review.py",
@@ -131,7 +144,7 @@ if __name__ == "__main__":
     if sys.version_info < (3, 11):  # noqa: UP036
         parser.error("Нужен Python 3.11 или новее")
     try:
-        n = verify(Path(__file__).parent, strict=args.strict)
+        n = verify(Path(__file__).resolve().parents[1], strict=args.strict)
         print(f"Контрольные суммы совпадают для {n} файлов.")
     except (OSError, ValueError, RuntimeError):
         msg = "Комплект повреждён или неполон."
