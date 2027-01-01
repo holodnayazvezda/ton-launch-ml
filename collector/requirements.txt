@@ -1,0 +1,3 @@
+# Collection and SQLite operations need only Python 3.11+.
+# Only "discover" needs this package to decode Uranus Factory messages.
+pytoniq-core==0.2.1

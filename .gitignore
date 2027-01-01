@@ -27,11 +27,11 @@ venv/
 *.tgz
 
 # Keep recordings outside the repository. Only the reference trace ships.
-/model/data/ton_ml_latency/.lock
+/module/src/data/ton_ml_latency/.lock
 outcomes-*/
 check-demand-*/
-/model/data/ton_fleet/model_v3_plus/onair/*
-!/model/data/ton_fleet/model_v3_plus/onair/trial01/
+/module/src/data/ton_fleet/model_v3_plus/onair/*
+!/module/src/data/ton_fleet/model_v3_plus/onair/trial01/
 session-*/
 session_*/
 recordings/
@@ -39,12 +39,13 @@ private/
 logs/
 
 # Local archives, private rosters, settings and generated packages
-/local/
+local/
 /dist/
 /build/
-/configs/*
-!/configs/*.example.toml
-!/configs/*.example.csv
+configs/*
+/collector/configs/*
+!/collector/configs/collector.example.toml
+!/collector/configs/accounts.example.csv
 *.local.toml
 *.local.csv
 *.sqlite3-*

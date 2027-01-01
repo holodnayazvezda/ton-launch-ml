@@ -1,0 +1,9 @@
+# The offline example needs only Python 3.11+.
+# Raw TON pages, observation and archive replay.
+pytoniq-core==0.2.1
+
+# Pipeline audit and offline training (tested with Python 3.13.5).
+numpy==2.3.5
+scipy==1.16.2
+threadpoolctl==3.6.0
+scikit-learn==1.7.2

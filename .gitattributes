@@ -1,8 +1,9 @@
-# The manifest and signed-off model use raw file digests across platforms.
-* -text
+# Keep the frozen model byte-for-byte identical across platforms.
+module/src/** -text
+*.command text eol=lf
+*.sh text eol=lf
 *.npz -diff
 *.bin -diff
 *.gz -diff
 # Keep large generated evidence out of code-oriented GitHub diffs.
-model/data/** linguist-generated=true
-SHA256SUMS linguist-generated=true
+module/src/data/** linguist-generated=true

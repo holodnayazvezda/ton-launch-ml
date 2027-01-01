@@ -1,3 +1,0 @@
-# Raw TON Center pages, local replay and the optional input collector.
-# A self-contained numerical demo runs on Python 3.11+ without these packages.
-pytoniq-core==0.2.1
