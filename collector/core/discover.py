@@ -10,9 +10,11 @@ from .plan import load, require, utc
 
 
 def roster(config, db, output, seconds):
-    from ton_v3_plus.factory_cells import FACTORY, decode
+    from model.engine.chain.factory import FACTORY, decode
 
-    require(0 < seconds <= 2**32 - 1, "Интервал должен быть положительным числом секунд.")
+    require(
+        0 < seconds <= 2**32 - 1, "Интервал должен быть положительным числом секунд."
+    )
     plan = load(config)
     with store.reader(db) as con:
         shard, _, _ = store.identity(con, plan)

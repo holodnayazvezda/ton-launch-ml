@@ -11,73 +11,28 @@ from pathlib import Path
 if sys.version_info < (3, 11):
     sys.exit("Нужен Python 3.11 или новее.")
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE / "src"))
+# Directory execution (python3 model) does not add the repository to sys.path.
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.dont_write_bytecode = True
 
 
-def example(age):
-    """Use only the prepared prefix. No precomputed predictions or outcomes."""
-    import ton_final_core
-    from ton_v3_plus import (
-        arrivals_view,
-        cash_view,
-        demand_view,
-        local_api,
-        payoff_view,
-        route_view,
-    )
+def predict(args: argparse.Namespace):
+    from model.forecast import Session, forecast_archive, forecast_example
 
-    inputs = json.loads((HERE / "example.json").read_bytes())
-    if age == 15:
-        view = inputs["first"]
-        engine = cash_view.Predictor(preload=False)
-        score = ton_final_core._score(engine._model, view)
-        return local_api._early(engine._finish([score], [view], "archived_example"))
-    prefix = inputs["second"]
-    row = route_view.evaluate(
-        payoff_view.load(),
-        demand_view.params(),
-        arrivals_view.load(),
-        route_view.load(),
-        prefix["launch"],
-        prefix["events"],
-    )
-    return local_api._late(row)
-
-
-def archive(args, session):
-    sys.path.insert(0, str(HERE.parent))
-    from collector.core import demo, store
-    from collector.core.plan import address, load
-    from ton_v2.market import token
-    from ton_v3_plus.factory_cells import FACTORY
-
-    plan = load(args.config or demo.CONFIG)
-    factory_plan = load(args.factory_config) if args.factory_config else plan
-    factory = store.read_page(factory_plan, args.factory_db or args.db, FACTORY)
-    master = store.read_page(plan, args.db, address(args.account))
-    store.check_forecast_window(factory, master, args.age)
-    return session.forecast(
-        factory.raw,
-        master.raw,
-        age=args.age,
-        covered_until_utc_exclusive=master.job.end,
-        expected_pages=(factory.checksum, master.checksum),
-        expected_token_sha256=token(master.job.account),
-    )
-
-
-def predict(args):
-    if not (args.files or args.db):
-        return example(args.age)
-    from ton_v3_plus.local_api import Session
-
-    session = Session()
     if args.db:
-        return archive(args, session)
+        return forecast_archive(
+            args.db,
+            args.account,
+            age=args.age,
+            config=args.config,
+            factory_db=args.factory_db,
+            factory_config=args.factory_config,
+        )
+    if not args.files:
+        return forecast_example(args.age)
     factory, master = args.files
-    return session.forecast(
+    return Session().forecast(
         factory.read_bytes(),
         master.read_bytes(),
         age=args.age,
@@ -103,14 +58,18 @@ def display(result):
     else:
         print("Отдельная оценка на +80 с. Решение о входе не принимается.")
     print("  TON     P(плюс)   P(потеря ≥20%)")
-    for p in result.profiles:
-        size = p.stake_nanoton / 1e9
-        if not p.available:
-            print(f"{size:5g}     {p.reason}")
+    for profile in result.profiles:
+        size = profile.stake_nanoton / 1e9
+        if not profile.available:
+            print(f"{size:5g}     {profile.reason}")
         else:
-            positive = None if p.marginals_consistent is False else p.p_positive
-            print(f"{size:5g}   {percent(positive):>9}   {percent(p.p_loss20):>14}")
-    if any(p.marginals_consistent is False for p in result.profiles):
+            positive = (
+                None if profile.marginals_consistent is False else profile.p_positive
+            )
+            print(
+                f"{size:5g}   {percent(positive):>9}   {percent(profile.p_loss20):>14}"
+            )
+    if any(profile.marginals_consistent is False for profile in result.profiles):
         print("Прочерк означает, что оценки для этой суммы не согласуются.")
     if result.demand:
         print(

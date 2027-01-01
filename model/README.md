@@ -12,7 +12,7 @@ python3 model --age 80
 python3 model --json
 ```
 
-На macOS можно открыть [TON-V3-Plus.command](../launch/TON-V3-Plus.command) двойным щелчком. На Linux выполните `./launch/ton-v3-plus.sh`. Оба скрипта принимают те же аргументы. Для выбора интерпретатора задайте `TON_PYTHON` с путём к Python.
+На macOS можно открыть [forecast.command](../launch/forecast.command) двойным щелчком. На Linux выполните `./launch/forecast.sh`. Оба скрипта принимают те же аргументы. Для выбора интерпретатора задайте `TON_PYTHON` с путём к Python.
 
 В [примере](example.json) сохранены входные данные одного запуска. Модель вычисляет прогноз при каждом вызове. Вот результат для первых 15 секунд.
 
@@ -60,4 +60,32 @@ model/.venv/bin/python model --db local/demo/demo.sqlite3 \
 
 Для своего архива укажите `--config` с исходным TOML и замените адрес. Если данные Factory собраны отдельно, передайте `--factory-db` и `--factory-config`. Для каждого адреса требуется одна полная страница. [Инструкция сборщика](../collector/README.md) описывает подготовку базы.
 
-Веса лежат в [weights/](weights/), код вычисления прогноза — в [src/](src/ton_v3_plus/local_api.py). Время доставки и полнота данных в сети не подтверждаются локальным расчётом. Прогноз не гарантирует прибыль.
+## Вызов из Python
+
+После создания `local/demo` запустите этот код из корня проекта в окружении модели. Для серии токенов создайте одну сессию и вызывайте её последовательно. Веса загружаются при создании сессии.
+
+```python
+from pathlib import Path
+from model.forecast import Session
+
+session = Session()
+demo = Path("local/demo")
+result = session.forecast(
+    (demo / "factory.json").read_bytes(),
+    (demo / "first.json").read_bytes(),
+    age=15,
+    covered_until_utc_exclusive=1798781339,
+)
+print(result.policy_state if result.available else result.reason)
+```
+
+## Как устроен прогноз
+
+Внешний код использует только [model.forecast](forecast/__init__.py). Командная строка в [__main__.py](__main__.py) обращается к тому же интерфейсу. Для SQLite [forecast_archive](forecast/archive.py) проверяет страницы сборщика и передаёт их в [Session](forecast/session.py).
+
+1. [chain](engine/chain/) разбирает сообщения Factory и операции контракта. [features](engine/features/) вычисляет признаки по видимой части истории.
+2. [pricing](engine/pricing/) описывает расчёт цены и расходов. Для окна в 15 секунд [baseline](engine/baseline/) даёт исходные оценки, [policy](engine/policy/) задаёт правило выбора суммы, а [early](engine/early/) уточняет прогноз. Базовые оценки нужны при каждом раннем прогнозе.
+3. Для окна в 80 секунд [late](engine/late/) проверяет условия применимости и оценивает спрос. Ему не нужен результат вызова на 15 секундах.
+4. [response](forecast/response.py) приводит результат выбранного режима к типу [Forecast](forecast/types.py). Каждый [Profile](forecast/types.py) описывает одну сумму входа.
+
+Общие функции [common](engine/common/) загружают и проверяют [веса](weights/). Проверка локальных данных не подтверждает полноту истории в сети. Прогноз не гарантирует прибыль.

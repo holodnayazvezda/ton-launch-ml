@@ -8,17 +8,16 @@ from threading import Event
 
 from . import store, worker
 from .pages import decode, page, unpack
-from .plan import load, require
+from .plan import DEFAULT_CONFIG, load, require
 from .transport import Response
 
 ROOT = Path(__file__).resolve().parents[1]
-CONFIG = ROOT / "configs/collector.example.toml"
 SAMPLE = ROOT / "example"
 
 
 def run(directory: Path, stop: Event, log=print):
     require(SAMPLE.is_dir(), "Для demo нужны файлы из collector/example.")
-    plan = replace(load(CONFIG), requests_per_second=100)
+    plan = replace(load(DEFAULT_CONFIG), requests_per_second=100)
     output = directory / "demo.sqlite3"
     require(not directory.exists(), "Для примера нужен новый каталог.")
     fixture = {}

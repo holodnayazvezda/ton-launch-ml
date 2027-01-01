@@ -13,6 +13,8 @@ from pathlib import Path
 from typing import NamedTuple
 from urllib.parse import urlencode
 
+DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs/collector.example.toml"
+
 PAGE_SIZE = 128
 FORMAT = "toncenter-v3-pages-1"
 
@@ -32,7 +34,8 @@ def digest(data: bytes) -> str:
 
 def address(text: str) -> str:
     require(
-        isinstance(text, str) and re.fullmatch(r"(?:0|-1):[0-9A-Fa-f]{64}", text.strip()),
+        isinstance(text, str)
+        and re.fullmatch(r"(?:0|-1):[0-9A-Fa-f]{64}", text.strip()),
         "Нужен raw-адрес TON вида 0:… или -1:… (64 шестнадцатеричные цифры).",
     )
     return text.strip().upper()
@@ -113,31 +116,44 @@ def _jobs(roster: Path, dataset: dict) -> tuple[Job, ...]:
             common or header == ["account", "start_utc", "end_utc"],
             "Заголовок CSV должен быть account или account,start_utc,end_utc.",
         )
-        expected = {"accounts", "shards"} | ({"start_utc", "end_utc"} if common else set())
-        require(set(dataset) == expected, "Задайте период либо в TOML, либо по строкам CSV.")
+        expected = {"accounts", "shards"} | (
+            {"start_utc", "end_utc"} if common else set()
+        )
+        require(
+            set(dataset) == expected, "Задайте период либо в TOML, либо по строкам CSV."
+        )
         for line in reader:
             if not line:
                 continue
             require(
-                len(line) == len(header), f"Неверное число полей CSV в строке {reader.line_num}."
+                len(line) == len(header),
+                f"Неверное число полей CSV в строке {reader.line_num}.",
             )
             account = address(line[0])
             require(account not in jobs, f"Повтор адреса в строке {reader.line_num}.")
-            start, end = (dataset["start_utc"], dataset["end_utc"]) if common else line[1:]
+            start, end = (
+                (dataset["start_utc"], dataset["end_utc"]) if common else line[1:]
+            )
             job = Job(account, timestamp(start), timestamp(end))
             require(
-                job.start < job.end, f"Пустой или обратный интервал в строке {reader.line_num}."
+                job.start < job.end,
+                f"Пустой или обратный интервал в строке {reader.line_num}.",
             )
             jobs[account] = job
     require(jobs, "В плане нет адресов.")
     # Equal-sized partitions, stable under CSV reordering or a change of CPU count.
-    return tuple(sorted(jobs.values(), key=lambda j: (digest(j.account.encode()), j.account)))
+    return tuple(
+        sorted(jobs.values(), key=lambda j: (digest(j.account.encode()), j.account))
+    )
 
 
 def load(path: Path) -> Plan:
     with path.open("rb") as stream:
         config = tomllib.load(stream)
-    require(set(config) == {"dataset", "worker"}, "В TOML нужны только секции dataset и worker.")
+    require(
+        set(config) == {"dataset", "worker"},
+        "В TOML нужны только секции dataset и worker.",
+    )
     dataset, worker = config["dataset"], config["worker"]
     require(
         type(dataset) is dict
@@ -148,15 +164,24 @@ def load(path: Path) -> Plan:
     )
     jobs = _jobs(path.parent / dataset["accounts"], dataset)
     shards = dataset["shards"]
-    threads, rate, limit = worker["threads"], worker["requests_per_second"], worker["limit_mib"]
+    threads, rate, limit = (
+        worker["threads"],
+        worker["requests_per_second"],
+        worker["limit_mib"],
+    )
     require(
         type(shards) is int and 1 <= shards <= len(jobs),
         "Частей должно быть от одной до числа адресов.",
     )
-    require(type(threads) is int and 1 <= threads <= 64, "threads должен быть от 1 до 64.")
+    require(
+        type(threads) is int and 1 <= threads <= 64, "threads должен быть от 1 до 64."
+    )
     require(
         type(rate) in (float, int) and 0.01 <= rate <= 100,
         "requests_per_second должен быть от 0.01 до 100.",
     )
-    require(type(limit) is int and 32 <= limit <= 2**23, "Недопустимый limit_mib (минимум 32).")
+    require(
+        type(limit) is int and 32 <= limit <= 2**23,
+        "Недопустимый limit_mib (минимум 32).",
+    )
     return Plan(jobs, shards, threads, float(rate), limit)

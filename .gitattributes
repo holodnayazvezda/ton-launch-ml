@@ -1,4 +1,4 @@
-model/src/** -text
+model/engine/** -text
 model/weights/** -text linguist-generated=true
 *.command text eol=lf
 *.sh text eol=lf

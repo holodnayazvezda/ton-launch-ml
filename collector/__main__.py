@@ -20,44 +20,62 @@ sys.path.insert(0, str(ROOT))
 sys.dont_write_bytecode = True
 
 from collector.core import demo, store, transport, worker
-from collector.core.plan import ArchiveError, address, load, utc
+from collector.core.plan import DEFAULT_CONFIG, ArchiveError, address, load, utc
 
 
-def parse(argv):
+def parse_args(argv):
     cli = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     commands = cli.add_subparsers(dest="action", required=True)
     for name, help_text in (
-        ("plan", "Validate the roster and show the partition without contacting TON Center"),
+        (
+            "plan",
+            "Validate the roster and show the partition without contacting TON Center",
+        ),
         ("demo", "Collect, merge and export two recorded pages offline"),
         ("start", "Download or resume one shard, Ctrl+C to stop"),
         ("status", "Read progress without validating payloads"),
         ("check", "Validate the whole archive offline"),
         ("merge", "Check and merge shards into a new archive"),
         ("export", "Export one complete response for the --files interface"),
-        ("discover", "Decode Uranus Factory deployments from an archive into a new CSV"),
+        (
+            "discover",
+            "Decode Uranus Factory deployments from an archive into a new CSV",
+        ),
     ):
-        p = commands.add_parser(name, help=help_text, allow_abbrev=False)
+        subparser = commands.add_parser(name, help=help_text, allow_abbrev=False)
         if name != "demo":
-            p.add_argument(
-                "--config", type=Path, default=demo.CONFIG, help="Dataset and worker TOML"
+            subparser.add_argument(
+                "--config",
+                type=Path,
+                default=DEFAULT_CONFIG,
+                help="Dataset and worker TOML",
             )
         if name in {"start", "demo"}:
-            p.add_argument("--directory", type=Path, required=True, help="Local output directory")
+            subparser.add_argument(
+                "--directory", type=Path, required=True, help="Local output directory"
+            )
         if name == "start":
-            p.add_argument("--shard", type=int, required=True, help="One-based shard number")
+            subparser.add_argument(
+                "--shard", type=int, required=True, help="One-based shard number"
+            )
         if name in {"status", "check", "export", "discover"}:
-            p.add_argument("--db", type=Path, required=True)
+            subparser.add_argument("--db", type=Path, required=True)
         if name in {"merge", "export", "discover"}:
-            p.add_argument(
-                "--output", type=Path, required=True, help="New file (never overwritten)"
+            subparser.add_argument(
+                "--output",
+                type=Path,
+                required=True,
+                help="New file (never overwritten)",
             )
         if name == "export":
-            p.add_argument("--account", required=True, help="TON raw address")
+            subparser.add_argument("--account", required=True, help="TON raw address")
         if name == "discover":
-            p.add_argument("--seconds", type=int, default=1800, help="Seconds after Factory launch")
+            subparser.add_argument(
+                "--seconds", type=int, default=1800, help="Seconds after Factory launch"
+            )
         if name == "merge":
-            p.add_argument("--allow-partial", action="store_true")
-            p.add_argument("parts", nargs="+", type=Path)
+            subparser.add_argument("--allow-partial", action="store_true")
+            subparser.add_argument("parts", nargs="+", type=Path)
     return cli.parse_args(argv or ["--help"])
 
 
@@ -66,20 +84,19 @@ def log(message):
 
 
 def main(argv):
-    args = parse(argv)
+    args = parse_args(argv)
     stop = threading.Event()
     if args.action == "demo":
         report = demo.run(args.directory, stop, log)
     elif args.action == "discover":
         # Only this command uses the canonical decoder from the model.
-        sys.path.insert(0, str(ROOT / "model/src"))
         from collector.core.discover import roster
 
         try:
             count = roster(args.config, args.db, args.output, args.seconds)
         except ImportError as exc:
             raise ArchiveError(
-                "Для discover нужны model/src и пакеты из collector/requirements.txt."
+                "Для discover нужны model/engine и пакеты из collector/requirements.txt."
             ) from exc
         report = {"deployments": count, "network_requests": 0}
     else:
@@ -90,7 +107,10 @@ def main(argv):
                 jobs=len(plan.jobs),
                 start_utc=utc(min(job.start for job in plan.jobs)),
                 end_utc_exclusive=utc(max(job.end for job in plan.jobs)),
-                shards={s: len(plan.part(s)) for s in range(1, plan.shards + 1)},
+                shards={
+                    shard_id: len(plan.part(shard_id))
+                    for shard_id in range(1, plan.shards + 1)
+                },
                 threads=plan.threads,
                 requests_per_second=plan.requests_per_second,
                 limit_mib=plan.limit_mib,
@@ -108,9 +128,13 @@ def main(argv):
                 plan, args.shard, path, partial(transport.fetch, key=key), stop, log=log
             )
         elif args.action == "merge":
-            report = store.merge(plan, args.parts, args.output, partial=args.allow_partial)
+            report = store.merge(
+                plan, args.parts, args.output, partial=args.allow_partial
+            )
         elif args.action == "export":
-            report = store.export_page(plan, args.db, address(args.account), args.output)
+            report = store.export_page(
+                plan, args.db, address(args.account), args.output
+            )
         else:
             report = store.inspect(args.db, plan, check=args.action == "check")
     print(json.dumps(report, ensure_ascii=False, indent=2))
@@ -135,5 +159,7 @@ if __name__ == "__main__":
         sqlite3.Error,
         csv.Error,
     ) as exc:
-        log(f"{type(exc).__name__}. Проверьте конфигурацию, имена файлов и свободное место.")
+        log(
+            f"{type(exc).__name__}. Проверьте конфигурацию, имена файлов и свободное место."
+        )
         raise SystemExit(2) from None
