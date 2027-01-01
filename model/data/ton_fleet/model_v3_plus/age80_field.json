@@ -1,0 +1,249 @@
+{
+  "after": "9a433b85a264b934acb09f1aa156b336d97ffa725fcefffaf378ccc4ba01e16c",
+  "code": "7c1b46e3c3e0cf992fc3b2632b0a4349e3ff3a1641f92f44caa62056732290fd",
+  "counts": {
+    "activated": 3,
+    "confirmed": 3,
+    "confirmed_and_prior_matched_inside": 3,
+    "confirmed_eligible_same_inside": 3,
+    "confirmed_same_inside": 3,
+    "divergence": 0,
+    "eligible": 3,
+    "eligible_inside": 3,
+    "first": 3,
+    "opportunity": 3,
+    "total": 3
+  },
+  "execution_allowed": false,
+  "intervals": {
+    "end_exclusive": "2027-01-01T07:45:00Z",
+    "gaps_ns": [
+      [
+        1798778700000000000,
+        1798780661316806000
+      ],
+      [
+        1798787101267529833,
+        1798787124091317000
+      ]
+    ],
+    "inside_seconds": 8815.859406833,
+    "seconds": 10800,
+    "start": "2027-01-01T04:45:00Z",
+    "unmonitored_seconds": 1984.140593167
+  },
+  "latency": {
+    "max_ms": 7.970833,
+    "n": 9,
+    "over_budget": 0,
+    "p50_ms": 3.175083,
+    "p95_ms": 7.970833,
+    "p99_ms": 7.970833
+  },
+  "observed_without_current_reference": [],
+  "paired": "cb84006a05ce3681370c2cf719d5d55294aae6d62e7b68b1c3fbea1d070c914f",
+  "pairs": [
+    {
+      "comparisons": [
+        {
+          "activated": true,
+          "conflict": false,
+          "cross": "matched",
+          "file": "000002.json",
+          "in_window": true,
+          "matched": true,
+          "ms_after_80": 3071.1647,
+          "one": true,
+          "parts": {
+            "chain": true,
+            "distribution": true,
+            "grid": true,
+            "t0": true,
+            "tape_sha256": true,
+            "token": true
+          },
+          "session": "trial03",
+          "two": true
+        }
+      ],
+      "factory_utc": 1798781324,
+      "reason": null,
+      "states": {
+        "activated": true,
+        "confirmed": true,
+        "confirmed_and_prior_matched_inside": true,
+        "confirmed_eligible_same_inside": true,
+        "confirmed_same_inside": true,
+        "divergence": false,
+        "eligible": true,
+        "eligible_inside": true,
+        "first": true,
+        "opportunity": true,
+        "total": true
+      },
+      "t0": 1798781324,
+      "token": "437ecc957665518209575c18385351c1c0a7f241d6a26e8a1d664b86363aa8ac",
+      "window": "20270101T044500Z_20270101T054500Z"
+    },
+    {
+      "comparisons": [
+        {
+          "activated": true,
+          "conflict": false,
+          "cross": "matched",
+          "file": "000005.json",
+          "in_window": true,
+          "matched": true,
+          "ms_after_80": 3149.318,
+          "one": true,
+          "parts": {
+            "chain": true,
+            "distribution": true,
+            "grid": true,
+            "t0": true,
+            "tape_sha256": true,
+            "token": true
+          },
+          "session": "trial03",
+          "two": true
+        }
+      ],
+      "factory_utc": 1798784102,
+      "reason": null,
+      "states": {
+        "activated": true,
+        "confirmed": true,
+        "confirmed_and_prior_matched_inside": true,
+        "confirmed_eligible_same_inside": true,
+        "confirmed_same_inside": true,
+        "divergence": false,
+        "eligible": true,
+        "eligible_inside": true,
+        "first": true,
+        "opportunity": true,
+        "total": true
+      },
+      "t0": 1798784102,
+      "token": "3a63e51b17b51391721d2050f6c1f05864d64b7ffa68c78606e0fa060b3ab65a",
+      "window": "20270101T054500Z_20270101T064500Z"
+    },
+    {
+      "comparisons": [
+        {
+          "activated": true,
+          "conflict": false,
+          "cross": "matched",
+          "file": "000002.json",
+          "in_window": true,
+          "matched": true,
+          "ms_after_80": 3104.964,
+          "one": true,
+          "parts": {
+            "chain": true,
+            "distribution": true,
+            "grid": true,
+            "t0": true,
+            "tape_sha256": true,
+            "token": true
+          },
+          "session": "trial04",
+          "two": true
+        }
+      ],
+      "factory_utc": 1798787878,
+      "reason": null,
+      "states": {
+        "activated": true,
+        "confirmed": true,
+        "confirmed_and_prior_matched_inside": true,
+        "confirmed_eligible_same_inside": true,
+        "confirmed_same_inside": true,
+        "divergence": false,
+        "eligible": true,
+        "eligible_inside": true,
+        "first": true,
+        "opportunity": true,
+        "total": true
+      },
+      "t0": 1798787878,
+      "token": "ceb3fc55b261f69ddacee15908776513b3ef33c591f9d9925285ed33b559e19d",
+      "window": "20270101T064500Z_20270101T074500Z"
+    }
+  ],
+  "partial": false,
+  "rules": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+  "scope": "Same three post-fit archival hours. A confirmed match needs two timely reads, no conflict, matching chain, decoded tape and both panels, and monitoring from deployment through t0+85. This does not certify time sync, exchange acceptance or PnL.",
+  "sessions": {
+    "trial03": {
+      "from": 1798780661316806000,
+      "hash": "26ba9c88aa6ee859880b7591881b6e9fdcde51a4dfd01993e352d41139081994",
+      "readouts": {
+        "activations": 2,
+        "bytes": 16296,
+        "changed": 0,
+        "complete_opportunities": 2,
+        "errors": {},
+        "execution_allowed": false,
+        "latency": {
+          "max_ms": 7.970833,
+          "n": 6,
+          "over_budget": 0,
+          "p50_ms": 3.175083,
+          "p95_ms": 7.970833,
+          "p99_ms": 7.970833
+        },
+        "live_validated": false,
+        "one_by_85": 2,
+        "one_by_85_complete": 2,
+        "paired_inputs_matched": 2,
+        "requests": 6,
+        "total_wire_bytes": 160852,
+        "trading_signal": false,
+        "two_by_85": 2,
+        "two_by_85_complete": 2,
+        "two_with_forecast": 2
+      },
+      "reason": "finished",
+      "until": 1798787101267529833
+    },
+    "trial04": {
+      "from": 1798787124091317000,
+      "hash": "33afd3ef46dabc05d89c40ba8d59c820c58cf6161bb090a373f86abdb472e0a0",
+      "readouts": {
+        "activations": 1,
+        "bytes": 6519,
+        "changed": 0,
+        "complete_opportunities": 1,
+        "errors": {},
+        "execution_allowed": false,
+        "latency": {
+          "max_ms": 4.33225,
+          "n": 3,
+          "over_budget": 0,
+          "p50_ms": 3.136708,
+          "p95_ms": 4.33225,
+          "p99_ms": 4.33225
+        },
+        "live_validated": false,
+        "one_by_85": 1,
+        "one_by_85_complete": 1,
+        "paired_inputs_matched": 1,
+        "requests": 3,
+        "total_wire_bytes": 72924,
+        "trading_signal": false,
+        "two_by_85": 1,
+        "two_by_85_complete": 1,
+        "two_with_forecast": 1
+      },
+      "reason": "finished",
+      "until": 1798789611964075375
+    }
+  },
+  "slots": [
+    "20270101T044500Z_20270101T054500Z",
+    "20270101T054500Z_20270101T064500Z",
+    "20270101T064500Z_20270101T074500Z"
+  ],
+  "smoke": false,
+  "training": false
+}

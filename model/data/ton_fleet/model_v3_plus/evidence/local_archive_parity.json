@@ -1,0 +1,8 @@
+{
+  "demand_predictions_matching_frozen_feature_replay": 222,
+  "forecast_count": 222,
+  "forecast_refusals_after_base_release": 26,
+  "max_absolute_grid_error": 3.3306690738754696e-16,
+  "payoff_profiles_matching_frozen_forecasts": 888,
+  "projected_grid_probabilities": 5328
+}

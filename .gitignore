@@ -1,0 +1,39 @@
+# Local runtimes and tools
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+venv/
+.ruff_cache/
+.pytest_cache/
+.coverage*
+.idea/
+.vscode/
+.DS_Store
+
+# Private configuration and local downloads
+.env*
+*.key
+*.pem
+*.p12
+*.secret
+*credentials*.json
+*secrets*.json
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.zip
+*.tgz
+
+# Keep recordings outside the repository. Only the reference trace ships.
+/model/data/ton_ml_latency/.lock
+outcomes-*/
+check-demand-*/
+/model/data/ton_fleet/model_v3_plus/onair/*
+!/model/data/ton_fleet/model_v3_plus/onair/trial01/
+session-*/
+session_*/
+recordings/
+private/
+logs/

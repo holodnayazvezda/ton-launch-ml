@@ -1,0 +1,18 @@
+{
+  "commitment_sha256": "52ea68b22fab1cf7e805a7153c845cd07335f39dbb4857a77f970d0547eb82e8",
+  "covered_seconds": 246,
+  "evidence": "toncenter_v3_index_only",
+  "files": {
+    "events.jsonl": "45bda710f7e8b5ba3566692be729a71d8e20a8a89045b551a5724a91dfcadb6d",
+    "launches.jsonl": "488530865a8178543524ddf33cf3185acdf8c0f3cee92ce4f0cdeb70e72f1470",
+    "outcome_exclusions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "first_minute_verified": 99,
+  "forecasts": 99,
+  "launches": 99,
+  "ready": true,
+  "schema": "ton-uranus-v31-window-1",
+  "unknown_inputs": 0,
+  "unknown_outcomes": 0,
+  "window": "20261230T140000Z_20261230T230000Z"
+}

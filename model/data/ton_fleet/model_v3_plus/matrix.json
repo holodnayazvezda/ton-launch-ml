@@ -1,0 +1,38 @@
+{
+  "context": "53d096e63925b42fac98360838bf2675ee922ed93f7d0e2e514b6c71b5f35f7f",
+  "data": "1400bfdce3d928a5834674967908f416debc074650e8513c3af3e65b46369c99",
+  "design": "586199435e874188707f798d10808ed2296bb31a98f40777f19c102af24d22c5",
+  "dimensions": {
+    "activity": [
+      11624,
+      50
+    ],
+    "burst": [
+      11624,
+      44
+    ],
+    "claim": [
+      11624
+    ],
+    "fee": [
+      11624
+    ],
+    "instant": [
+      11624,
+      42
+    ],
+    "wallet": [
+      11624,
+      42
+    ]
+  },
+  "eager_known": 11499,
+  "execution_allowed": false,
+  "feature_definition": "2bb635b80b6991021271dd93ca818b34d0a3834c6097448b59d9e50a776c0582",
+  "first_wallet_known": 8316,
+  "marked": 24,
+  "origins": "5cc04cff14ec382bef2cb605008d5e66e30c49be64d158653e48818e3e6eff9d",
+  "prior_owner": 8328,
+  "snapshot_wallets": 5371,
+  "transactions": "5be66a934ec3b3f69bb5063f6a719bf4467fb535011c47b1d88cebde62d43460"
+}

@@ -1,0 +1,22 @@
+{
+  "code": "345c517acfec0b1a8a5fe004d4c346c8a64a458342fdc50970be14db71097926",
+  "counts": {
+    "above_at_80": 4,
+    "external_interest": 244,
+    "graduated_by_80": 1,
+    "no_external_interest": 362,
+    "other_fee": 45,
+    "previous_peak_only": 4,
+    "raw_pairs": 248
+  },
+  "eligibility_lower_bound_ns_for_files": 1798626304149137000,
+  "examples": "db7e8d44063408d0cfcbd5603447e16780e11f7a7403cd6f1a6c5e1383b7282b",
+  "execution_allowed": false,
+  "fit": "14c47c308cf5fddf09f0ac0e3e97356d474c428a5bb1047595cdc705ab27c7ef",
+  "max_raw_difference": 1.1102230246251565e-16,
+  "max_score_difference": 1.6653345369377348e-16,
+  "max_txs": 60,
+  "pairs": 660,
+  "sources": "Historical output on all 660; compact pre-80s inputs. Raw page parity checked after the shared decoder epoch, canonical single factory tx and complete single-page account prefix.",
+  "training": false
+}

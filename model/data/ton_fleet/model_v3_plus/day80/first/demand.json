@@ -1,0 +1,21 @@
+{
+  "code": "b00a0f429397d05ac378f78c27aa381de0faea63a5f4f0f4f3a3d16989c991c1",
+  "execution_allowed": false,
+  "external": [
+    0
+  ],
+  "forecast": [
+    [
+      0.06513934319426422,
+      0.07193194679274126,
+      0.09569860463572903,
+      0.06853564499350273,
+      0.08041897391499662
+    ]
+  ],
+  "inventory": "034f23fd14d96aacef7e4938820b6e7b61f1581514fb4468731fe0f4fb52af33",
+  "method": "0f9d3e478e14337a7263e8339f0c50adaa19e5fc16bdd215c349ffec2f569e31",
+  "phase": "a0c00d6b1eadb162123dd55d1df433dae674f7b519ca5c1fc90011115e13d505",
+  "promotion": false,
+  "sample": "first"
+}

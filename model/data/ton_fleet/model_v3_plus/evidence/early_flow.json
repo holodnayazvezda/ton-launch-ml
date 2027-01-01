@@ -1,0 +1,2213 @@
+{
+  "archive": "f84adcd8b79e6943ef72d9f43a2636fa8f47c3fcacc0ed0a368fc013ccbfa7ce",
+  "bootstrap": {
+    "limits": [
+      0.025,
+      0.975
+    ],
+    "reps": 4000,
+    "seed": 424015,
+    "unit": "issuer"
+  },
+  "by_day": {
+    "2026-12-28": {
+      "biggest_issuer": 5,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.013821603256984488,
+          "issuer_equal_brier": -0.011693792614234397,
+          "relative_reduction": 0.08139633602057492
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.030751457676740597,
+          "issuer_equal_brier": -0.028424954210662712,
+          "relative_reduction": 0.16467872938760353
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": -0.006580714268633112,
+          "issuer_equal_brier": -0.005840028404315753,
+          "relative_reduction": 0.04048043126769173
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.0003131678559335788,
+          "issuer_equal_brier": 0.00027391689454793407,
+          "relative_reduction": -0.002007684374842319
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": -0.013110779965684506,
+          "issuer_equal_brier": -0.011136937996036909,
+          "relative_reduction": 0.07739148749874233
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.030369839026006856,
+          "issuer_equal_brier": -0.02777556490546975,
+          "relative_reduction": 0.16269474161731828
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": -0.005009118241257668,
+          "issuer_equal_brier": -0.004455762816236145,
+          "relative_reduction": 0.03105334297857553
+        }
+      },
+      "frequency": 0.2483221476510067,
+      "hits": 37,
+      "issuers": 121,
+      "n": 149,
+      "scores": {
+        "dec.group": {
+          "brier": 0.16980620913318184,
+          "issuer_equal_brier": 0.16372816262912968,
+          "p": 0.2052824881125525
+        },
+        "dec.rate": {
+          "brier": 0.18673606355293793,
+          "issuer_equal_brier": 0.180459324225558,
+          "p": 0.25714285714285706
+        },
+        "dec.ridge": {
+          "brier": 0.15598460587619734,
+          "issuer_equal_brier": 0.15203437001489528,
+          "p": 0.2091527009350803
+        },
+        "dec.strong": {
+          "brier": 0.1625653201448305,
+          "issuer_equal_brier": 0.15787439841921103,
+          "p": 0.20448809896532463
+        },
+        "pooled.group": {
+          "brier": 0.16940855369781546,
+          "issuer_equal_brier": 0.16344522490548016,
+          "p": 0.21264939524918453
+        },
+        "pooled.rate": {
+          "brier": 0.1866676127581378,
+          "issuer_equal_brier": 0.180083851814913,
+          "p": 0.2452636968766
+        },
+        "pooled.ridge": {
+          "brier": 0.15629777373213094,
+          "issuer_equal_brier": 0.1523082869094432,
+          "p": 0.22599887544875946
+        },
+        "pooled.strong": {
+          "brier": 0.1613068919733886,
+          "issuer_equal_brier": 0.15676404972567937,
+          "p": 0.22554074900398477
+        }
+      }
+    },
+    "2026-12-29": {
+      "biggest_issuer": 31,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.019387260283972134,
+          "issuer_equal_brier": -0.0333794511970597,
+          "relative_reduction": 0.14766745120338115
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.0464439365602863,
+          "issuer_equal_brier": -0.06514948256313377,
+          "relative_reduction": 0.2933054007192448
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": -0.0068072195794493156,
+          "issuer_equal_brier": -0.015201676582568643,
+          "relative_reduction": 0.05734328763013028
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.0055611410514547635,
+          "issuer_equal_brier": -0.00729297615332043,
+          "relative_reduction": -0.04969619920327752
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": -0.01419299968182324,
+          "issuer_equal_brier": -0.04048051475357765,
+          "relative_reduction": 0.10780294340912841
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.03942570105364827,
+          "issuer_equal_brier": -0.07243861912612234,
+          "relative_reduction": 0.25129584481391737
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": -0.00010181318732526764,
+          "issuer_equal_brier": -0.01858252990243483,
+          "relative_reduction": 0.0008660109959871224
+        }
+      },
+      "frequency": 0.189873417721519,
+      "hits": 30,
+      "issuers": 80,
+      "n": 158,
+      "scores": {
+        "dec.group": {
+          "brier": 0.13129000416801548,
+          "issuer_equal_brier": 0.1562869414230416,
+          "p": 0.1892698311255687
+        },
+        "dec.rate": {
+          "brier": 0.1583466804443296,
+          "issuer_equal_brier": 0.18805697278911565,
+          "p": 0.25714285714285706
+        },
+        "dec.ridge": {
+          "brier": 0.11190274388404334,
+          "issuer_equal_brier": 0.12290749022598187,
+          "p": 0.22728361564236185
+        },
+        "dec.strong": {
+          "brier": 0.11870996346349265,
+          "issuer_equal_brier": 0.13810916680855054,
+          "p": 0.1989744407851737
+        },
+        "pooled.group": {
+          "brier": 0.13165688461732133,
+          "issuer_equal_brier": 0.1560950288262391,
+          "p": 0.1970397923648955
+        },
+        "pooled.rate": {
+          "brier": 0.15688958598914635,
+          "issuer_equal_brier": 0.1880531331987838,
+          "p": 0.24526369687660002
+        },
+        "pooled.ridge": {
+          "brier": 0.11746388493549809,
+          "issuer_equal_brier": 0.11561451407266143,
+          "p": 0.25932335287162783
+        },
+        "pooled.strong": {
+          "brier": 0.11756569812282337,
+          "issuer_equal_brier": 0.13419704397509627,
+          "p": 0.21694692319365572
+        }
+      }
+    },
+    "2026-12-30": {
+      "biggest_issuer": 50,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.0030404101495949023,
+          "issuer_equal_brier": -0.010968456862454587,
+          "relative_reduction": 0.028983278958478707
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.016534827728481506,
+          "issuer_equal_brier": -0.036920324405776785,
+          "relative_reduction": 0.139656233643383
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": 0.001435337951261526,
+          "issuer_equal_brier": -0.006850976097544574,
+          "relative_reduction": -0.014292427096761583
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.009024478492845421,
+          "issuer_equal_brier": 0.0051922903508469015,
+          "relative_reduction": -0.08859531342554688
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": 0.00459961621666381,
+          "issuer_equal_brier": -0.006726445605557461,
+          "relative_reduction": -0.043275571222662165
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.004099130556600133,
+          "issuer_equal_brier": -0.029057188549882047,
+          "relative_reduction": 0.03564913523587015
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": 0.004523291089221006,
+          "issuer_equal_brier": -0.006191878450210386,
+          "relative_reduction": -0.04252692604513283
+        }
+      },
+      "frequency": 0.10762331838565023,
+      "hits": 24,
+      "issuers": 108,
+      "n": 223,
+      "scores": {
+        "dec.group": {
+          "brier": 0.10490221461659248,
+          "issuer_equal_brier": 0.10758092829106093,
+          "p": 0.21839244730631474
+        },
+        "dec.rate": {
+          "brier": 0.11839663219547905,
+          "issuer_equal_brier": 0.13353279583438307,
+          "p": 0.25714285714285706
+        },
+        "dec.ridge": {
+          "brier": 0.10186180446699757,
+          "issuer_equal_brier": 0.09661247142860632,
+          "p": 0.22799189733975952
+        },
+        "dec.strong": {
+          "brier": 0.10042646651573607,
+          "issuer_equal_brier": 0.10346344752615096,
+          "p": 0.21276462749449862
+        },
+        "pooled.group": {
+          "brier": 0.10628666674317921,
+          "issuer_equal_brier": 0.10853120738501074,
+          "p": 0.2254293640582465
+        },
+        "pooled.rate": {
+          "brier": 0.11498541351644313,
+          "issuer_equal_brier": 0.1308619503293353,
+          "p": 0.24526369687659996
+        },
+        "pooled.ridge": {
+          "brier": 0.11088628295984301,
+          "issuer_equal_brier": 0.10180476177945327,
+          "p": 0.24563267852868204
+        },
+        "pooled.strong": {
+          "brier": 0.106362991870622,
+          "issuer_equal_brier": 0.10799664022966364,
+          "p": 0.23182156343578522
+        }
+      }
+    },
+    "2026-12-31": {
+      "biggest_issuer": 11,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": 0.014378838467480852,
+          "issuer_equal_brier": 0.021874947607176166,
+          "relative_reduction": -0.11446219636291405
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": 0.011020097220501407,
+          "issuer_equal_brier": 0.022486726970919007,
+          "relative_reduction": -0.08544062718426726
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": 0.00856604909760093,
+          "issuer_equal_brier": 0.016630175043877194,
+          "relative_reduction": -0.06517394709780285
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.005244360895344468,
+          "issuer_equal_brier": 0.007584801036256817,
+          "relative_reduction": -0.03745980387999587
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": 0.019121760506114402,
+          "issuer_equal_brier": 0.02923763329073601,
+          "relative_reduction": -0.15161285598316715
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": 0.019158019903300294,
+          "issuer_equal_brier": 0.03264565019083173,
+          "relative_reduction": -0.15194403294173392
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": 0.014125195025101112,
+          "issuer_equal_brier": 0.02279907202161965,
+          "relative_reduction": -0.10772817557714043
+        }
+      },
+      "frequency": 0.12941176470588237,
+      "hits": 11,
+      "issuers": 56,
+      "n": 85,
+      "scores": {
+        "dec.group": {
+          "brier": 0.12562085058975525,
+          "issuer_equal_brier": 0.13612198344537552,
+          "p": 0.18911513228172627
+        },
+        "dec.rate": {
+          "brier": 0.12897959183673466,
+          "issuer_equal_brier": 0.13551020408163267,
+          "p": 0.25714285714285706
+        },
+        "dec.ridge": {
+          "brier": 0.1399996890572361,
+          "issuer_equal_brier": 0.1579969310525517,
+          "p": 0.18056015253293348
+        },
+        "dec.strong": {
+          "brier": 0.1314336399596352,
+          "issuer_equal_brier": 0.14136675600867446,
+          "p": 0.18922683652270292
+        },
+        "pooled.group": {
+          "brier": 0.1261222894464662,
+          "issuer_equal_brier": 0.13634409879807247,
+          "p": 0.19688898744095293
+        },
+        "pooled.rate": {
+          "brier": 0.12608603004928026,
+          "issuer_equal_brier": 0.13293608189797676,
+          "p": 0.24526369687659996
+        },
+        "pooled.ridge": {
+          "brier": 0.14524404995258053,
+          "issuer_equal_brier": 0.16558173208880847,
+          "p": 0.19294002770102453
+        },
+        "pooled.strong": {
+          "brier": 0.13111885492747946,
+          "issuer_equal_brier": 0.14278266006718884,
+          "p": 0.198503860385583
+        }
+      }
+    }
+  },
+  "by_split": {
+    "older": {
+      "hit": {
+        "distinct_external_buyers_sum": 1090,
+        "excluding_unknown_sum_nt": -11528886972,
+        "external_buys_n": 1219,
+        "external_buys_nt": 14355130394876,
+        "issuers": 200,
+        "known_fills_stressed_sum_nt": -11505951607,
+        "known_lower_sum_nt": -9635951607,
+        "known_upper_sum_nt": -3159367794,
+        "n": 254,
+        "n_stressed": 254,
+        "positive_with_base_cost": 26,
+        "status": {
+          "bounded": 87,
+          "miss": 59,
+          "strict": 100,
+          "unknown": 8
+        },
+        "stressed_ge20": 2,
+        "stressed_positive": 20,
+        "stressed_sum_nt": -19664625020
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -60690650810,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 288,
+        "known_fills_stressed_sum_nt": -60685985990,
+        "known_lower_sum_nt": -52905985990,
+        "known_upper_sum_nt": -52744449180,
+        "n": 824,
+        "n_stressed": 822,
+        "positive_with_base_cost": 2,
+        "status": {
+          "bounded": 7,
+          "miss": 12,
+          "strict": 771,
+          "unavailable": 2,
+          "unknown": 32
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 1,
+        "stressed_sum_nt": -93233603002
+      },
+      "total": {
+        "distinct_external_buyers_sum": 1090,
+        "excluding_unknown_sum_nt": -72219537782,
+        "external_buys_n": 1219,
+        "external_buys_nt": 14355130394876,
+        "issuers": 427,
+        "known_fills_stressed_sum_nt": -72191937597,
+        "known_lower_sum_nt": -62541937597,
+        "known_upper_sum_nt": -55903816974,
+        "n": 1078,
+        "n_stressed": 1076,
+        "positive_with_base_cost": 28,
+        "status": {
+          "bounded": 94,
+          "miss": 71,
+          "strict": 871,
+          "unavailable": 2,
+          "unknown": 40
+        },
+        "stressed_ge20": 2,
+        "stressed_positive": 21,
+        "stressed_sum_nt": -112898228022
+      }
+    },
+    "test": {
+      "hit": {
+        "distinct_external_buyers_sum": 313,
+        "excluding_unknown_sum_nt": -4293190207,
+        "external_buys_n": 373,
+        "external_buys_nt": 4373875329995,
+        "issuers": 79,
+        "known_fills_stressed_sum_nt": -4284638037,
+        "known_lower_sum_nt": -3544638037,
+        "known_upper_sum_nt": -364431269,
+        "n": 102,
+        "n_stressed": 102,
+        "positive_with_base_cost": 17,
+        "status": {
+          "bounded": 26,
+          "miss": 22,
+          "strict": 48,
+          "unknown": 6
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 16,
+        "stressed_sum_nt": -10394993743
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -43421849305,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 271,
+        "known_fills_stressed_sum_nt": -43416407015,
+        "known_lower_sum_nt": -38526407015,
+        "known_upper_sum_nt": -37196797703,
+        "n": 513,
+        "n_stressed": 512,
+        "positive_with_base_cost": 0,
+        "status": {
+          "bounded": 18,
+          "miss": 14,
+          "strict": 471,
+          "unavailable": 1,
+          "unknown": 9
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": -52574554609
+      },
+      "total": {
+        "distinct_external_buyers_sum": 313,
+        "excluding_unknown_sum_nt": -47715039512,
+        "external_buys_n": 373,
+        "external_buys_nt": 4373875329995,
+        "issuers": 321,
+        "known_fills_stressed_sum_nt": -47701045052,
+        "known_lower_sum_nt": -42071045052,
+        "known_upper_sum_nt": -37561228972,
+        "n": 615,
+        "n_stressed": 614,
+        "positive_with_base_cost": 17,
+        "status": {
+          "bounded": 44,
+          "miss": 36,
+          "strict": 519,
+          "unavailable": 1,
+          "unknown": 15
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 16,
+        "stressed_sum_nt": -62969548352
+      }
+    },
+    "train": {
+      "hit": {
+        "distinct_external_buyers_sum": 1030,
+        "excluding_unknown_sum_nt": -15906063751,
+        "external_buys_n": 1158,
+        "external_buys_nt": 14389047842742,
+        "issuers": 159,
+        "known_fills_stressed_sum_nt": -15890903086,
+        "known_lower_sum_nt": -14270903086,
+        "known_upper_sum_nt": -5608786549,
+        "n": 225,
+        "n_stressed": 225,
+        "positive_with_base_cost": 25,
+        "status": {
+          "bounded": 49,
+          "miss": 39,
+          "strict": 113,
+          "unknown": 24
+        },
+        "stressed_ge20": 3,
+        "stressed_positive": 23,
+        "stressed_sum_nt": -40313277895
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -55661103033,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 431,
+        "known_fills_stressed_sum_nt": -55654494538,
+        "known_lower_sum_nt": -49504494538,
+        "known_upper_sum_nt": -48878446429,
+        "n": 650,
+        "n_stressed": 647,
+        "positive_with_base_cost": 3,
+        "status": {
+          "bounded": 16,
+          "miss": 17,
+          "strict": 599,
+          "unavailable": 3,
+          "unknown": 15
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 3,
+        "stressed_sum_nt": -70915611873
+      },
+      "total": {
+        "distinct_external_buyers_sum": 1030,
+        "excluding_unknown_sum_nt": -71567166784,
+        "external_buys_n": 1158,
+        "external_buys_nt": 14389047842742,
+        "issuers": 539,
+        "known_fills_stressed_sum_nt": -71545397624,
+        "known_lower_sum_nt": -63775397624,
+        "known_upper_sum_nt": -54487232978,
+        "n": 875,
+        "n_stressed": 872,
+        "positive_with_base_cost": 28,
+        "status": {
+          "bounded": 65,
+          "miss": 56,
+          "strict": 712,
+          "unavailable": 3,
+          "unknown": 39
+        },
+        "stressed_ge20": 4,
+        "stressed_positive": 26,
+        "stressed_sum_nt": -111228889768
+      }
+    }
+  },
+  "cash_by_policy": {
+    "abstain": {
+      "hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": 0,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 0,
+        "known_fills_stressed_sum_nt": 0,
+        "known_lower_sum_nt": 0,
+        "known_upper_sum_nt": 0,
+        "n": 0,
+        "n_stressed": 0,
+        "positive_with_base_cost": 0,
+        "status": {},
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": 0
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": 0,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 1,
+        "known_fills_stressed_sum_nt": 0,
+        "known_lower_sum_nt": 0,
+        "known_upper_sum_nt": 0,
+        "n": 1,
+        "n_stressed": 0,
+        "positive_with_base_cost": 0,
+        "status": {
+          "unavailable": 1
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": 0
+      },
+      "total": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": 0,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 1,
+        "known_fills_stressed_sum_nt": 0,
+        "known_lower_sum_nt": 0,
+        "known_upper_sum_nt": 0,
+        "n": 1,
+        "n_stressed": 0,
+        "positive_with_base_cost": 0,
+        "status": {
+          "unavailable": 1
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": 0
+      }
+    },
+    "pre_cutoff": {
+      "hit": {
+        "distinct_external_buyers_sum": 85,
+        "excluding_unknown_sum_nt": -1272477218,
+        "external_buys_n": 98,
+        "external_buys_nt": 1197162232755,
+        "issuers": 33,
+        "known_fills_stressed_sum_nt": -1270144808,
+        "known_lower_sum_nt": -980144808,
+        "known_upper_sum_nt": -373973711,
+        "n": 37,
+        "n_stressed": 37,
+        "positive_with_base_cost": 6,
+        "status": {
+          "bounded": 10,
+          "miss": 6,
+          "strict": 19,
+          "unknown": 2
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 6,
+        "stressed_sum_nt": -3306411730
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -8432493911,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 97,
+        "known_fills_stressed_sum_nt": -8431716441,
+        "known_lower_sum_nt": -7331716441,
+        "known_upper_sum_nt": -7173042546,
+        "n": 112,
+        "n_stressed": 112,
+        "positive_with_base_cost": 0,
+        "status": {
+          "bounded": 3,
+          "miss": 2,
+          "strict": 107
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": -8432493911
+      },
+      "total": {
+        "distinct_external_buyers_sum": 85,
+        "excluding_unknown_sum_nt": -9704971129,
+        "external_buys_n": 98,
+        "external_buys_nt": 1197162232755,
+        "issuers": 121,
+        "known_fills_stressed_sum_nt": -9701861249,
+        "known_lower_sum_nt": -8311861249,
+        "known_upper_sum_nt": -7547016257,
+        "n": 149,
+        "n_stressed": 149,
+        "positive_with_base_cost": 6,
+        "status": {
+          "bounded": 13,
+          "miss": 8,
+          "strict": 126,
+          "unknown": 2
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 6,
+        "stressed_sum_nt": -11738905641
+      }
+    },
+    "skip": {
+      "hit": {
+        "distinct_external_buyers_sum": 228,
+        "excluding_unknown_sum_nt": -3020712989,
+        "external_buys_n": 275,
+        "external_buys_nt": 3176713097240,
+        "issuers": 52,
+        "known_fills_stressed_sum_nt": -3014493229,
+        "known_lower_sum_nt": -2564493229,
+        "known_upper_sum_nt": 9542442,
+        "n": 65,
+        "n_stressed": 65,
+        "positive_with_base_cost": 11,
+        "status": {
+          "bounded": 16,
+          "miss": 16,
+          "strict": 29,
+          "unknown": 4
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 10,
+        "stressed_sum_nt": -7088582013
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -34989355394,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 191,
+        "known_fills_stressed_sum_nt": -34984690574,
+        "known_lower_sum_nt": -31194690574,
+        "known_upper_sum_nt": -30023755157,
+        "n": 400,
+        "n_stressed": 400,
+        "positive_with_base_cost": 0,
+        "status": {
+          "bounded": 15,
+          "miss": 12,
+          "strict": 364,
+          "unknown": 9
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": -44142060698
+      },
+      "total": {
+        "distinct_external_buyers_sum": 228,
+        "excluding_unknown_sum_nt": -38010068383,
+        "external_buys_n": 275,
+        "external_buys_nt": 3176713097240,
+        "issuers": 223,
+        "known_fills_stressed_sum_nt": -37999183803,
+        "known_lower_sum_nt": -33759183803,
+        "known_upper_sum_nt": -30014212715,
+        "n": 465,
+        "n_stressed": 465,
+        "positive_with_base_cost": 11,
+        "status": {
+          "bounded": 31,
+          "miss": 28,
+          "strict": 393,
+          "unknown": 13
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 10,
+        "stressed_sum_nt": -51230642711
+      }
+    },
+    "skip_top10pct": {
+      "hit": {
+        "distinct_external_buyers_sum": 161,
+        "excluding_unknown_sum_nt": -1173116014,
+        "external_buys_n": 203,
+        "external_buys_nt": 2208671124675,
+        "issuers": 22,
+        "known_fills_stressed_sum_nt": -1169228664,
+        "known_lower_sum_nt": -1069228664,
+        "known_upper_sum_nt": 1198760143,
+        "n": 24,
+        "n_stressed": 24,
+        "positive_with_base_cost": 1,
+        "status": {
+          "bounded": 8,
+          "miss": 10,
+          "strict": 2,
+          "unknown": 4
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 1,
+        "stressed_sum_nt": -5240985038
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -1876089364,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 19,
+        "known_fills_stressed_sum_nt": -1874534424,
+        "known_lower_sum_nt": -1704534424,
+        "known_upper_sum_nt": -1704534424,
+        "n": 23,
+        "n_stressed": 23,
+        "positive_with_base_cost": 0,
+        "status": {
+          "miss": 4,
+          "strict": 17,
+          "unknown": 2
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": -3910023876
+      },
+      "total": {
+        "distinct_external_buyers_sum": 161,
+        "excluding_unknown_sum_nt": -3049205378,
+        "external_buys_n": 203,
+        "external_buys_nt": 2208671124675,
+        "issuers": 38,
+        "known_fills_stressed_sum_nt": -3043763088,
+        "known_lower_sum_nt": -2773763088,
+        "known_upper_sum_nt": -505774281,
+        "n": 47,
+        "n_stressed": 47,
+        "positive_with_base_cost": 1,
+        "status": {
+          "bounded": 8,
+          "miss": 14,
+          "strict": 19,
+          "unknown": 6
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 1,
+        "stressed_sum_nt": -9151008914
+      }
+    },
+    "skip_weights_precede": {
+      "hit": {
+        "distinct_external_buyers_sum": 4,
+        "excluding_unknown_sum_nt": -119665631,
+        "external_buys_n": 4,
+        "external_buys_nt": 33395809122,
+        "issuers": 3,
+        "known_fills_stressed_sum_nt": -119665631,
+        "known_lower_sum_nt": -89665631,
+        "known_upper_sum_nt": -89665631,
+        "n": 3,
+        "n_stressed": 3,
+        "positive_with_base_cost": 1,
+        "status": {
+          "strict": 3
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 1,
+        "stressed_sum_nt": -119665631
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -223114047,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 3,
+        "known_fills_stressed_sum_nt": -223114047,
+        "known_lower_sum_nt": -193114047,
+        "known_upper_sum_nt": -193114047,
+        "n": 3,
+        "n_stressed": 3,
+        "positive_with_base_cost": 0,
+        "status": {
+          "strict": 3
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": -223114047
+      },
+      "total": {
+        "distinct_external_buyers_sum": 4,
+        "excluding_unknown_sum_nt": -342779678,
+        "external_buys_n": 4,
+        "external_buys_nt": 33395809122,
+        "issuers": 6,
+        "known_fills_stressed_sum_nt": -342779678,
+        "known_lower_sum_nt": -282779678,
+        "known_upper_sum_nt": -282779678,
+        "n": 6,
+        "n_stressed": 6,
+        "positive_with_base_cost": 1,
+        "status": {
+          "strict": 6
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 1,
+        "stressed_sum_nt": -342779678
+      }
+    },
+    "test": {
+      "hit": {
+        "distinct_external_buyers_sum": 313,
+        "excluding_unknown_sum_nt": -4293190207,
+        "external_buys_n": 373,
+        "external_buys_nt": 4373875329995,
+        "issuers": 79,
+        "known_fills_stressed_sum_nt": -4284638037,
+        "known_lower_sum_nt": -3544638037,
+        "known_upper_sum_nt": -364431269,
+        "n": 102,
+        "n_stressed": 102,
+        "positive_with_base_cost": 17,
+        "status": {
+          "bounded": 26,
+          "miss": 22,
+          "strict": 48,
+          "unknown": 6
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 16,
+        "stressed_sum_nt": -10394993743
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": -43421849305,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 271,
+        "known_fills_stressed_sum_nt": -43416407015,
+        "known_lower_sum_nt": -38526407015,
+        "known_upper_sum_nt": -37196797703,
+        "n": 513,
+        "n_stressed": 512,
+        "positive_with_base_cost": 0,
+        "status": {
+          "bounded": 18,
+          "miss": 14,
+          "strict": 471,
+          "unavailable": 1,
+          "unknown": 9
+        },
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": -52574554609
+      },
+      "total": {
+        "distinct_external_buyers_sum": 313,
+        "excluding_unknown_sum_nt": -47715039512,
+        "external_buys_n": 373,
+        "external_buys_nt": 4373875329995,
+        "issuers": 321,
+        "known_fills_stressed_sum_nt": -47701045052,
+        "known_lower_sum_nt": -42071045052,
+        "known_upper_sum_nt": -37561228972,
+        "n": 615,
+        "n_stressed": 614,
+        "positive_with_base_cost": 17,
+        "status": {
+          "bounded": 44,
+          "miss": 36,
+          "strict": 519,
+          "unavailable": 1,
+          "unknown": 15
+        },
+        "stressed_ge20": 1,
+        "stressed_positive": 16,
+        "stressed_sum_nt": -62969548352
+      }
+    },
+    "watch": {
+      "hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": 0,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 0,
+        "known_fills_stressed_sum_nt": 0,
+        "known_lower_sum_nt": 0,
+        "known_upper_sum_nt": 0,
+        "n": 0,
+        "n_stressed": 0,
+        "positive_with_base_cost": 0,
+        "status": {},
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": 0
+      },
+      "no_hit": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": 0,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 0,
+        "known_fills_stressed_sum_nt": 0,
+        "known_lower_sum_nt": 0,
+        "known_upper_sum_nt": 0,
+        "n": 0,
+        "n_stressed": 0,
+        "positive_with_base_cost": 0,
+        "status": {},
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": 0
+      },
+      "total": {
+        "distinct_external_buyers_sum": 0,
+        "excluding_unknown_sum_nt": 0,
+        "external_buys_n": 0,
+        "external_buys_nt": 0,
+        "issuers": 0,
+        "known_fills_stressed_sum_nt": 0,
+        "known_lower_sum_nt": 0,
+        "known_upper_sum_nt": 0,
+        "n": 0,
+        "n_stressed": 0,
+        "positive_with_base_cost": 0,
+        "status": {},
+        "stressed_ge20": 0,
+        "stressed_positive": 0,
+        "stressed_sum_nt": 0
+      }
+    }
+  },
+  "differences": "Model minus control. Negative is lower Brier error. Exploratory.",
+  "execution_allowed": false,
+  "exploratory_issuer_shift": {
+    "all": {
+      "False": {
+        "biggest_issuer": 53,
+        "delta": {
+          "dec.ridge minus dec.group": {
+            "brier": -0.007840028701142265,
+            "issuer_equal_brier": -0.013607846244790923,
+            "relative_reduction": 0.060961702619335034
+          },
+          "dec.ridge minus dec.rate": {
+            "brier": -0.024121153715292623,
+            "issuer_equal_brier": -0.03530003800683271,
+            "relative_reduction": 0.16648260882376098
+          },
+          "dec.ridge minus dec.strong": {
+            "brier": -0.0011037091764154456,
+            "issuer_equal_brier": -0.0038834533471215392,
+            "relative_reduction": 0.00905648524460479
+          },
+          "pooled.ridge minus dec.ridge": {
+            "brier": 0.005852622095489653,
+            "issuer_equal_brier": 0.00042084655970284706,
+            "relative_reduction": -0.04846258919431095
+          },
+          "pooled.ridge minus pooled.group": {
+            "brier": -0.0026243178052031703,
+            "issuer_equal_brier": -0.013351912925002967,
+            "relative_reduction": 0.020305344304633603
+          },
+          "pooled.ridge minus pooled.rate": {
+            "brier": -0.01615306427268208,
+            "issuer_equal_brier": -0.03351107608287901,
+            "relative_reduction": 0.11313930828872563
+          },
+          "pooled.ridge minus pooled.strong": {
+            "brier": 0.0036106528330702384,
+            "issuer_equal_brier": -0.0028181044587289894,
+            "relative_reduction": -0.02935305320188426
+          }
+        },
+        "frequency": 0.16216216216216217,
+        "hits": 72,
+        "issuers": 253,
+        "n": 444,
+        "scores": {
+          "dec.group": {
+            "brier": 0.12860580272992025,
+            "issuer_equal_brier": 0.13847357414906575,
+            "p": 0.20579543059278796
+          },
+          "dec.rate": {
+            "brier": 0.14488692774407058,
+            "issuer_equal_brier": 0.1601657659111075,
+            "p": 0.2571428571428571
+          },
+          "dec.ridge": {
+            "brier": 0.12076577402877796,
+            "issuer_equal_brier": 0.12486572790427482,
+            "p": 0.2173866350963523
+          },
+          "dec.strong": {
+            "brier": 0.12186948320519343,
+            "issuer_equal_brier": 0.12874918125139634,
+            "p": 0.20701321725922953
+          },
+          "pooled.group": {
+            "brier": 0.12924271392947081,
+            "issuer_equal_brier": 0.13863848738898063,
+            "p": 0.21314942646982865
+          },
+          "pooled.rate": {
+            "brier": 0.14277146039694974,
+            "issuer_equal_brier": 0.15879765054685666,
+            "p": 0.2452636968766
+          },
+          "pooled.ridge": {
+            "brier": 0.12661839612426762,
+            "issuer_equal_brier": 0.12528657446397767,
+            "p": 0.23404921717085042
+          },
+          "pooled.strong": {
+            "brier": 0.12300774329119739,
+            "issuer_equal_brier": 0.12810467892270663,
+            "p": 0.22529385619391692
+          }
+        }
+      },
+      "True": {
+        "biggest_issuer": 33,
+        "delta": {
+          "dec.ridge minus dec.group": {
+            "brier": -0.006417798014473163,
+            "issuer_equal_brier": -0.007476126488554946,
+            "relative_reduction": 0.04768396840752265
+          },
+          "dec.ridge minus dec.rate": {
+            "brier": -0.02316301310221297,
+            "issuer_equal_brier": -0.021198973434597618,
+            "relative_reduction": 0.15305738524292808
+          },
+          "dec.ridge minus dec.strong": {
+            "brier": -0.003028220519435489,
+            "issuer_equal_brier": -0.00619606019477516,
+            "relative_reduction": 0.023080827875355755
+          },
+          "pooled.ridge minus dec.ridge": {
+            "brier": 0.004590569978218468,
+            "issuer_equal_brier": 0.0024129801330779682,
+            "relative_reduction": -0.0358155697039798
+          },
+          "pooled.ridge minus pooled.group": {
+            "brier": -0.002220695905082469,
+            "issuer_equal_brier": -0.005545736502863844,
+            "relative_reduction": 0.01645158148798753
+          },
+          "pooled.ridge minus pooled.rate": {
+            "brier": -0.016772401559192435,
+            "issuer_equal_brier": -0.016928593562244992,
+            "relative_reduction": 0.11216338788727132
+          },
+          "pooled.ridge minus pooled.strong": {
+            "brier": -0.0009136811075911818,
+            "issuer_equal_brier": -0.007338111501554893,
+            "relative_reduction": 0.006835005457222135
+          }
+        },
+        "frequency": 0.17543859649122806,
+        "hits": 30,
+        "issuers": 68,
+        "n": 171,
+        "scores": {
+          "dec.group": {
+            "brier": 0.1345902664733057,
+            "issuer_equal_brier": 0.13644000607395323,
+            "p": 0.19821552547758622
+          },
+          "dec.rate": {
+            "brier": 0.15133548156104543,
+            "issuer_equal_brier": 0.15016285301999585,
+            "p": 0.25714285714285706
+          },
+          "dec.ridge": {
+            "brier": 0.1281724684588325,
+            "issuer_equal_brier": 0.12896387958539823,
+            "p": 0.21488130877254652
+          },
+          "dec.strong": {
+            "brier": 0.131200688978268,
+            "issuer_equal_brier": 0.13515993978017346,
+            "p": 0.19604452024851363
+          },
+          "pooled.group": {
+            "brier": 0.13498373434213345,
+            "issuer_equal_brier": 0.1369225962213401,
+            "p": 0.20576031491607036
+          },
+          "pooled.rate": {
+            "brier": 0.1495354399962434,
+            "issuer_equal_brier": 0.14830545328072123,
+            "p": 0.24526369687660002
+          },
+          "pooled.ridge": {
+            "brier": 0.13276303843705098,
+            "issuer_equal_brier": 0.13137685971847626,
+            "p": 0.24505882712402313
+          },
+          "pooled.strong": {
+            "brier": 0.13367671954464214,
+            "issuer_equal_brier": 0.1387149712200311,
+            "p": 0.21299269061430917
+          }
+        }
+      }
+    },
+    "train": {
+      "False": {
+        "biggest_issuer": 53,
+        "delta": {
+          "dec.ridge minus dec.group": {
+            "brier": -0.007726598584154641,
+            "issuer_equal_brier": -0.013386412309345487,
+            "relative_reduction": 0.05978643946065153
+          },
+          "dec.ridge minus dec.rate": {
+            "brier": -0.02429137976298913,
+            "issuer_equal_brier": -0.035554257325468165,
+            "relative_reduction": 0.1666059183857505
+          },
+          "dec.ridge minus dec.strong": {
+            "brier": -0.0011346927850626382,
+            "issuer_equal_brier": -0.003926791778921913,
+            "relative_reduction": 0.0092518670916079
+          },
+          "pooled.ridge minus dec.ridge": {
+            "brier": 0.005658296573807094,
+            "issuer_equal_brier": 0.0001017793092581565,
+            "relative_reduction": -0.04656649346808821
+          },
+          "pooled.ridge minus pooled.group": {
+            "brier": -0.0026938392559918735,
+            "issuer_equal_brier": -0.01343147769067688,
+            "relative_reduction": 0.020743832442032747
+          },
+          "pooled.ridge minus pooled.rate": {
+            "brier": -0.016562347572186137,
+            "issuer_equal_brier": -0.03415978890362352,
+            "relative_reduction": 0.11523181322262586
+          },
+          "pooled.ridge minus pooled.strong": {
+            "brier": 0.003493870700839401,
+            "issuer_equal_brier": -0.002997393008142075,
+            "relative_reduction": -0.028250541626958267
+          }
+        },
+        "frequency": 0.16404494382022472,
+        "hits": 73,
+        "issuers": 254,
+        "n": 445,
+        "scores": {
+          "dec.group": {
+            "brier": 0.12923664051343792,
+            "issuer_equal_brier": 0.13953993258310599,
+            "p": 0.20614243423993095
+          },
+          "dec.rate": {
+            "brier": 0.1458014216922724,
+            "issuer_equal_brier": 0.16170777759922864,
+            "p": 0.2571428571428571
+          },
+          "dec.ridge": {
+            "brier": 0.12151004192928327,
+            "issuer_equal_brier": 0.1261535202737605,
+            "p": 0.21763456756859814
+          },
+          "dec.strong": {
+            "brier": 0.12264473471434593,
+            "issuer_equal_brier": 0.13008031205268242,
+            "p": 0.20725977427431333
+          },
+          "pooled.group": {
+            "brier": 0.12986217775908224,
+            "issuer_equal_brier": 0.13968677727369555,
+            "p": 0.21348769569870837
+          },
+          "pooled.rate": {
+            "brier": 0.14373068607527653,
+            "issuer_equal_brier": 0.16041508848664218,
+            "p": 0.24526369687660002
+          },
+          "pooled.ridge": {
+            "brier": 0.1271683385030904,
+            "issuer_equal_brier": 0.12625529958301865,
+            "p": 0.23440106389400997
+          },
+          "pooled.strong": {
+            "brier": 0.12367446780225097,
+            "issuer_equal_brier": 0.12925269259116073,
+            "p": 0.22557894260744368
+          }
+        }
+      },
+      "True": {
+        "biggest_issuer": 33,
+        "delta": {
+          "dec.ridge minus dec.group": {
+            "brier": -0.006706351963725067,
+            "issuer_equal_brier": -0.008224074247463983,
+            "relative_reduction": 0.05043349804000853
+          },
+          "dec.ridge minus dec.rate": {
+            "brier": -0.022711785267871643,
+            "issuer_equal_brier": -0.020024752964364168,
+            "relative_reduction": 0.15244896960626172
+          },
+          "dec.ridge minus dec.strong": {
+            "brier": -0.002958437022347367,
+            "issuer_equal_brier": -0.0060662787794073855,
+            "relative_reduction": 0.02289346916022707
+          },
+          "pooled.ridge minus dec.ridge": {
+            "brier": 0.005091821772521215,
+            "issuer_equal_brier": 0.0036523117030231407,
+            "relative_reduction": -0.04032557395969552
+          },
+          "pooled.ridge minus pooled.group": {
+            "brier": -0.002036339037428975,
+            "issuer_equal_brier": -0.005127592817739777,
+            "relative_reduction": 0.015265371790784724
+          },
+          "pooled.ridge minus pooled.rate": {
+            "brier": -0.015704685494528945,
+            "issuer_equal_brier": -0.01422179447284587,
+            "relative_reduction": 0.10678787453529634
+          },
+          "pooled.ridge minus pooled.strong": {
+            "brier": -0.0006346004316967021,
+            "issuer_equal_brier": -0.006725883374568356,
+            "relative_reduction": 0.0048077892313586
+          }
+        },
+        "frequency": 0.17058823529411765,
+        "hits": 29,
+        "issuers": 67,
+        "n": 170,
+        "scores": {
+          "dec.group": {
+            "brier": 0.13297415853258812,
+            "issuer_equal_brier": 0.13236704174079897,
+            "p": 0.19726260472409307
+          },
+          "dec.rate": {
+            "brier": 0.14897959183673468,
+            "issuer_equal_brier": 0.14416772045769913,
+            "p": 0.2571428571428571
+          },
+          "dec.ridge": {
+            "brier": 0.12626780656886305,
+            "issuer_equal_brier": 0.12414296749333495,
+            "p": 0.2142175718521159
+          },
+          "dec.strong": {
+            "brier": 0.12922624359121043,
+            "issuer_equal_brier": 0.13020924627274236,
+            "p": 0.1953345992560254
+          },
+          "pooled.group": {
+            "brier": 0.13339596737881326,
+            "issuer_equal_brier": 0.1329228720140979,
+            "p": 0.20483138010192192
+          },
+          "pooled.rate": {
+            "brier": 0.1470643138359132,
+            "issuer_equal_brier": 0.14201707366920396,
+            "p": 0.2452636968766
+          },
+          "pooled.ridge": {
+            "brier": 0.13135962834138426,
+            "issuer_equal_brier": 0.1277952791963581,
+            "p": 0.2442025789954771
+          },
+          "pooled.strong": {
+            "brier": 0.13199422877308095,
+            "issuer_equal_brier": 0.13452116257092647,
+            "p": 0.21217407520490322
+          }
+        }
+      }
+    }
+  },
+  "leave_day_out": {
+    "2026-12-28": {
+      "biggest_issuer": 53,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.005405573644831304,
+          "issuer_equal_brier": -0.01167434552020055,
+          "relative_reduction": 0.04595470428165792
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.02164957145114591,
+          "issuer_equal_brier": -0.033720067867376004,
+          "relative_reduction": 0.16171808616593145
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": -5.8682740612858765e-05,
+          "issuer_equal_brier": -0.004137482687320023,
+          "relative_reduction": 0.0005226398758850575
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.007160707438065795,
+          "issuer_equal_brier": 0.0011257280980151209,
+          "relative_reduction": -0.06380799865654194
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": 0.0008767598918619789,
+          "issuer_equal_brier": -0.010979820275705123,
+          "relative_reduction": -0.00739840110759919
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.011834624868707577,
+          "issuer_equal_brier": -0.03078549707179536,
+          "relative_reduction": 0.09019052087351266
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": 0.004706542932258554,
+          "issuer_equal_brier": -0.004521830022690417,
+          "relative_reduction": -0.04104177383424217
+        }
+      },
+      "frequency": 0.13948497854077252,
+      "hits": 65,
+      "issuers": 224,
+      "n": 466,
+      "scores": {
+        "dec.group": {
+          "brier": 0.11762829789308103,
+          "issuer_equal_brier": 0.12910982915914135,
+          "p": 0.20317797277058963
+        },
+        "dec.rate": {
+          "brier": 0.1338722956993956,
+          "issuer_equal_brier": 0.1511555515063168,
+          "p": 0.2571428571428571
+        },
+        "dec.ridge": {
+          "brier": 0.11222272424824974,
+          "issuer_equal_brier": 0.11743548363894081,
+          "p": 0.2191000372179376
+        },
+        "dec.strong": {
+          "brier": 0.11228140698886259,
+          "issuer_equal_brier": 0.12157296632626083,
+          "p": 0.2037956109007734
+        },
+        "pooled.group": {
+          "brier": 0.11850667179445355,
+          "issuer_equal_brier": 0.12954103201266107,
+          "p": 0.21059785259897737
+        },
+        "pooled.rate": {
+          "brier": 0.1312180565550231,
+          "issuer_equal_brier": 0.14934670880875128,
+          "p": 0.2452636968766
+        },
+        "pooled.ridge": {
+          "brier": 0.11938343168631553,
+          "issuer_equal_brier": 0.11856121173695593,
+          "p": 0.24066326055836992
+        },
+        "pooled.strong": {
+          "brier": 0.11467688875405695,
+          "issuer_equal_brier": 0.12308304175964634,
+          "p": 0.2207009670462495
+        }
+      }
+    },
+    "2026-12-29": {
+      "biggest_issuer": 50,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.0033155997350426242,
+          "issuer_equal_brier": -0.005736652234785741,
+          "relative_reduction": 0.025520897869938754
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.016044913596374413,
+          "issuer_equal_brier": -0.02213764257420771,
+          "relative_reduction": 0.11248035556169537
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": 0.00014807026345966208,
+          "issuer_equal_brier": -0.0026305063195133983,
+          "relative_reduction": -0.0011709474654982485
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.005481162780181425,
+          "issuer_equal_brier": 0.0032333937179749653,
+          "relative_reduction": -0.043294629081070915
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": 0.0015263847799754102,
+          "issuer_equal_brier": -0.0027955699058401975,
+          "relative_reduction": -0.011691397751029689
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.008338688046425222,
+          "issuer_equal_brier": -0.01713233844626659,
+          "relative_reduction": 0.05938335601801201
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": 0.0032012623021498614,
+          "issuer_equal_brier": -0.0005532040776711891,
+          "relative_reduction": -0.024838832868182063
+        }
+      },
+      "frequency": 0.1575492341356674,
+      "hits": 72,
+      "issuers": 266,
+      "n": 457,
+      "scores": {
+        "dec.group": {
+          "brier": 0.1299170488412985,
+          "issuer_equal_brier": 0.13550960358104913,
+          "p": 0.20867263177686043
+        },
+        "dec.rate": {
+          "brier": 0.14264636270263026,
+          "issuer_equal_brier": 0.15191059392047104,
+          "p": 0.2571428571428571
+        },
+        "dec.ridge": {
+          "brier": 0.12660144910625587,
+          "issuer_equal_brier": 0.12977295134626338,
+          "p": 0.21302748033127503
+        },
+        "dec.strong": {
+          "brier": 0.12645337884279623,
+          "issuer_equal_brier": 0.1324034576657768,
+          "p": 0.2056882270930772
+        },
+        "pooled.group": {
+          "brier": 0.13055622710646192,
+          "issuer_equal_brier": 0.13580191497007857,
+          "p": 0.21595420571028112
+        },
+        "pooled.rate": {
+          "brier": 0.14042129993286254,
+          "issuer_equal_brier": 0.1501386835105049,
+          "p": 0.24526369687660005
+        },
+        "pooled.ridge": {
+          "brier": 0.1320826118864373,
+          "issuer_equal_brier": 0.13300634506423836,
+          "p": 0.22943068295043403
+        },
+        "pooled.strong": {
+          "brier": 0.12888134958428743,
+          "issuer_equal_brier": 0.13355954914190954,
+          "p": 0.22357682358982142
+        }
+      }
+    },
+    "2026-12-30": {
+      "biggest_issuer": 31,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.009950012092914321,
+          "issuer_equal_brier": -0.010992137077388787,
+          "relative_reduction": 0.06876265577054892
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.02801887986381879,
+          "issuer_equal_brier": -0.0284721722959596,
+          "relative_reduction": 0.17213820156349355
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": -0.003387635067049099,
+          "issuer_equal_brier": -0.002416157537602645,
+          "relative_reduction": 0.024523479502460487
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.0034976861550210093,
+          "issuer_equal_brier": -0.0006100226551808794,
+          "relative_reduction": -0.025956700588407024
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": -0.006557781942845252,
+          "issuer_equal_brier": -0.011501557015376212,
+          "relative_reduction": 0.045286589140833666
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.023280446657068677,
+          "issuer_equal_brier": -0.028228625134904997,
+          "relative_reduction": 0.14412555282198283
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": 0.0011178481520122696,
+          "issuer_equal_brier": -0.001999016415050837,
+          "relative_reduction": -0.008151702441444557
+        }
+      },
+      "frequency": 0.1989795918367347,
+      "hits": 78,
+      "issuers": 234,
+      "n": 392,
+      "scores": {
+        "dec.group": {
+          "brier": 0.1447008115293871,
+          "issuer_equal_brier": 0.1532050821332132,
+          "p": 0.1953227303330533
+        },
+        "dec.rate": {
+          "brier": 0.16276967930029154,
+          "issuer_equal_brier": 0.170685117351784,
+          "p": 0.2571428571428571
+        },
+        "dec.ridge": {
+          "brier": 0.13475079943647275,
+          "issuer_equal_brier": 0.1422129450558244,
+          "p": 0.2102606547860191
+        },
+        "dec.strong": {
+          "brier": 0.13813843450352187,
+          "issuer_equal_brier": 0.1446291025934271,
+          "p": 0.19895655483245042
+        },
+        "pooled.group": {
+          "brier": 0.144806267534339,
+          "issuer_equal_brier": 0.15310447941601976,
+          "p": 0.2029403342302627
+        },
+        "pooled.rate": {
+          "brier": 0.16152893224856246,
+          "issuer_equal_brier": 0.16983154753554855,
+          "p": 0.24526369687660005
+        },
+        "pooled.ridge": {
+          "brier": 0.13824848559149377,
+          "issuer_equal_brier": 0.14160292240064354,
+          "p": 0.23226230752594246
+        },
+        "pooled.strong": {
+          "brier": 0.13713063743948148,
+          "issuer_equal_brier": 0.14360193881569436,
+          "p": 0.21621432040552524
+        }
+      }
+    },
+    "2026-12-31": {
+      "biggest_issuer": 53,
+      "delta": {
+        "dec.ridge minus dec.group": {
+          "brier": -0.010944561270788584,
+          "issuer_equal_brier": -0.019079469817232284,
+          "relative_reduction": 0.08353647578034624
+        },
+        "dec.ridge minus dec.rate": {
+          "brier": -0.029447878780775406,
+          "issuer_equal_brier": -0.04279339155522536,
+          "relative_reduction": 0.19695117484850302
+        },
+        "dec.ridge minus dec.strong": {
+          "brier": -0.003275446710279256,
+          "issuer_equal_brier": -0.008716651011277823,
+          "relative_reduction": 0.026554896379538884
+        },
+        "pooled.ridge minus dec.ridge": {
+          "brier": 0.005542983019940536,
+          "issuer_equal_brier": -0.0001943480335309252,
+          "relative_reduction": -0.046164289537980414
+        },
+        "pooled.ridge minus pooled.group": {
+          "brier": -0.005981671223205724,
+          "issuer_equal_brier": -0.019488357424083093,
+          "relative_reduction": 0.04545500003418201
+        },
+        "pooled.ridge minus pooled.rate": {
+          "brier": -0.022015986595232594,
+          "issuer_equal_brier": -0.041769798482688476,
+          "relative_reduction": 0.14912972605449618
+        },
+        "pooled.ridge minus pooled.strong": {
+          "brier": 0.00046462039877641386,
+          "issuer_equal_brier": -0.008562026959066557,
+          "relative_reduction": -0.0037125331214066773
+        }
+      },
+      "frequency": 0.17169811320754716,
+      "hits": 91,
+      "issuers": 276,
+      "n": 530,
+      "scores": {
+        "dec.group": {
+          "brier": 0.13101535788469937,
+          "issuer_equal_brier": 0.1395220015289861,
+          "p": 0.2060249807470158
+        },
+        "dec.rate": {
+          "brier": 0.1495186753946862,
+          "issuer_equal_brier": 0.16323592326697917,
+          "p": 0.2571428571428571
+        },
+        "dec.ridge": {
+          "brier": 0.12007079661391078,
+          "issuer_equal_brier": 0.1204425317117538,
+          "p": 0.22248444682563495
+        },
+        "dec.strong": {
+          "brier": 0.12334624332419003,
+          "issuer_equal_brier": 0.12915918272303165,
+          "p": 0.2063267930588
+        },
+        "pooled.group": {
+          "brier": 0.13159545085705704,
+          "issuer_equal_brier": 0.139736541102306,
+          "p": 0.21337319862409615
+        },
+        "pooled.rate": {
+          "brier": 0.14762976622908391,
+          "issuer_equal_brier": 0.16201798216091134,
+          "p": 0.24526369687659996
+        },
+        "pooled.ridge": {
+          "brier": 0.1256137796338513,
+          "issuer_equal_brier": 0.12024818367822286,
+          "p": 0.24419435756128013
+        },
+        "pooled.strong": {
+          "brier": 0.12514915923507489,
+          "issuer_equal_brier": 0.12881021063728945,
+          "p": 0.22562149832522913
+        }
+      }
+    }
+  },
+  "plan": "1a858f825c1bb9511c36af14acd143e41866ad93ef37580d5a4f9d6d691986b5",
+  "primary": {
+    "biggest_issuer": 53,
+    "delta": {
+      "dec.ridge minus dec.group": {
+        "brier": -0.007444579193141588,
+        "ci95": [
+          -0.015748902300827896,
+          -0.0006432813309488077
+        ],
+        "issuer_equal_brier": -0.012308914956865544,
+        "issuer_equal_ci95": [
+          -0.022320203070983077,
+          -0.002002671541624408
+        ],
+        "relative_reduction": 0.0571474016919515
+      },
+      "dec.ridge minus dec.rate": {
+        "brier": -0.023854743886289994,
+        "ci95": [
+          -0.038442414896263655,
+          -0.009802481655521961
+        ],
+        "issuer_equal_brier": -0.03231289660212247,
+        "issuer_equal_ci95": [
+          -0.04820951492304783,
+          -0.01682474886438154
+        ],
+        "relative_reduction": 0.16263126261557145
+      },
+      "dec.ridge minus dec.strong": {
+        "brier": -0.0016388172083771158,
+        "ci95": [
+          -0.008238226834428609,
+          0.003706002823652314
+        ],
+        "issuer_equal_brier": -0.004373351370923553,
+        "issuer_equal_ci95": [
+          -0.011714826211929218,
+          0.002778151119485835
+        ],
+        "relative_reduction": 0.013166996315609981
+      },
+      "pooled.ridge minus dec.ridge": {
+        "brier": 0.005501710043370348,
+        "ci95": [
+          6.865300621221414e-05,
+          0.01141741956880103
+        ],
+        "issuer_equal_brier": 0.000842856164031533,
+        "issuer_equal_ci95": [
+          -0.002964872134880709,
+          0.005217706993784553
+        ],
+        "relative_reduction": -0.04479300831921328
+      },
+      "pooled.ridge minus pooled.group": {
+        "brier": -0.002512091228096438,
+        "ci95": [
+          -0.013866538008831454,
+          0.007743719028759115
+        ],
+        "issuer_equal_brier": -0.011698268075453246,
+        "issuer_equal_ci95": [
+          -0.022703221700030578,
+          -0.00042864884357595454
+        ],
+        "relative_reduction": 0.01919986604254047
+      },
+      "pooled.ridge minus pooled.rate": {
+        "brier": -0.016325270249906914,
+        "ci95": [
+          -0.03322358245949103,
+          -0.0021101792676876245
+        ],
+        "issuer_equal_brier": -0.029998276047355287,
+        "issuer_equal_ci95": [
+          -0.046890548874729356,
+          -0.01386126378559144
+        ],
+        "relative_reduction": 0.11285879428208156
+      },
+      "pooled.ridge minus pooled.strong": {
+        "brier": 0.0023526672983497456,
+        "ci95": [
+          -0.006691075790994879,
+          0.011079188738626814
+        ],
+        "issuer_equal_brier": -0.003775613738829181,
+        "issuer_equal_ci95": [
+          -0.010669096736900604,
+          0.0032861984244231
+        ],
+        "relative_reduction": -0.01867578097430055
+      }
+    },
+    "frequency": 0.16585365853658537,
+    "hits": 102,
+    "issuers": 321,
+    "n": 615,
+    "scores": {
+      "dec.group": {
+        "ap": 0.2509110714993068,
+        "brier": 0.13026977557564204,
+        "calibration": [
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.12936700103770327
+          },
+          {
+            "hit": 0.08943089430894309,
+            "hits": 11,
+            "n": 123,
+            "p": 0.12936700103770327
+          },
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.12936700103770327
+          },
+          {
+            "hit": 0.24390243902439024,
+            "hits": 30,
+            "n": 123,
+            "p": 0.270126179411926
+          },
+          {
+            "hit": 0.2845528455284553,
+            "hits": 35,
+            "n": 123,
+            "p": 0.3602120535714286
+          }
+        ],
+        "issuer_equal_brier": 0.13804278714249985,
+        "log_loss": 0.4218045255829889,
+        "p": 0.20368784721929287
+      },
+      "dec.rate": {
+        "ap": 0.16585365853658537,
+        "brier": 0.14667994026879044,
+        "calibration": [
+          {
+            "hit": 0.17886178861788618,
+            "hits": 22,
+            "n": 123,
+            "p": 0.2571428571428571
+          },
+          {
+            "hit": 0.16260162601626016,
+            "hits": 20,
+            "n": 123,
+            "p": 0.2571428571428571
+          },
+          {
+            "hit": 0.16260162601626016,
+            "hits": 20,
+            "n": 123,
+            "p": 0.2571428571428571
+          },
+          {
+            "hit": 0.17886178861788618,
+            "hits": 22,
+            "n": 123,
+            "p": 0.2571428571428571
+          },
+          {
+            "hit": 0.14634146341463414,
+            "hits": 18,
+            "n": 123,
+            "p": 0.2571428571428571
+          }
+        ],
+        "issuer_equal_brier": 0.15804676878775675,
+        "log_loss": 0.4732010193864629,
+        "p": 0.2571428571428571
+      },
+      "dec.ridge": {
+        "ap": 0.42812611559115665,
+        "brier": 0.12282519638250045,
+        "calibration": [
+          {
+            "hit": 0.11382113821138211,
+            "hits": 14,
+            "n": 123,
+            "p": 0.10681607530053576
+          },
+          {
+            "hit": 0.13008130081300814,
+            "hits": 16,
+            "n": 123,
+            "p": 0.11421238317342207
+          },
+          {
+            "hit": 0.07317073170731707,
+            "hits": 9,
+            "n": 123,
+            "p": 0.13651390503721256
+          },
+          {
+            "hit": 0.14634146341463414,
+            "hits": 18,
+            "n": 123,
+            "p": 0.23340221376509024
+          },
+          {
+            "hit": 0.36585365853658536,
+            "hits": 45,
+            "n": 123,
+            "p": 0.49250558356020996
+          }
+        ],
+        "issuer_equal_brier": 0.1257338721856343,
+        "log_loss": 0.4069099834621291,
+        "p": 0.2166900321672941
+      },
+      "dec.strong": {
+        "ap": 0.3384672999446697,
+        "brier": 0.12446401359087758,
+        "calibration": [
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.12163238505070839
+          },
+          {
+            "hit": 0.08943089430894309,
+            "hits": 11,
+            "n": 123,
+            "p": 0.12163238505070839
+          },
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.12163238505070839
+          },
+          {
+            "hit": 0.17886178861788618,
+            "hits": 22,
+            "n": 123,
+            "p": 0.22953372413658957
+          },
+          {
+            "hit": 0.34959349593495936,
+            "hits": 43,
+            "n": 123,
+            "p": 0.4253860428705838
+          }
+        ],
+        "issuer_equal_brier": 0.13010722355655788,
+        "log_loss": 0.408791097537369,
+        "p": 0.2039633844318597
+      },
+      "pooled.group": {
+        "ap": 0.2509110714993068,
+        "brier": 0.13083899765396725,
+        "calibration": [
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.13864477459384725
+          },
+          {
+            "hit": 0.08943089430894309,
+            "hits": 11,
+            "n": 123,
+            "p": 0.13864477459384725
+          },
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.13864477459384725
+          },
+          {
+            "hit": 0.24390243902439024,
+            "hits": 30,
+            "n": 123,
+            "p": 0.275860907964246
+          },
+          {
+            "hit": 0.2845528455284553,
+            "hits": 35,
+            "n": 123,
+            "p": 0.36367923332130125
+          }
+        ],
+        "issuer_equal_brier": 0.1382749964251191,
+        "log_loss": 0.42399749577996343,
+        "p": 0.21109489301341786
+      },
+      "pooled.rate": {
+        "ap": 0.16585365853658537,
+        "brier": 0.1446521766757777,
+        "calibration": [
+          {
+            "hit": 0.17886178861788618,
+            "hits": 22,
+            "n": 123,
+            "p": 0.2452636968766
+          },
+          {
+            "hit": 0.16260162601626016,
+            "hits": 20,
+            "n": 123,
+            "p": 0.2452636968766
+          },
+          {
+            "hit": 0.16260162601626016,
+            "hits": 20,
+            "n": 123,
+            "p": 0.2452636968766
+          },
+          {
+            "hit": 0.17886178861788618,
+            "hits": 22,
+            "n": 123,
+            "p": 0.2452636968766
+          },
+          {
+            "hit": 0.14634146341463414,
+            "hits": 18,
+            "n": 123,
+            "p": 0.2452636968766
+          }
+        ],
+        "issuer_equal_brier": 0.15657500439702113,
+        "log_loss": 0.4678120881835164,
+        "p": 0.24526369687660005
+      },
+      "pooled.ridge": {
+        "ap": 0.4071298317505225,
+        "brier": 0.1283269064258708,
+        "calibration": [
+          {
+            "hit": 0.11382113821138211,
+            "hits": 14,
+            "n": 123,
+            "p": 0.1159945683537518
+          },
+          {
+            "hit": 0.13008130081300814,
+            "hits": 16,
+            "n": 123,
+            "p": 0.12235438818076813
+          },
+          {
+            "hit": 0.0975609756097561,
+            "hits": 12,
+            "n": 123,
+            "p": 0.15763382300815376
+          },
+          {
+            "hit": 0.0975609756097561,
+            "hits": 12,
+            "n": 123,
+            "p": 0.27573369024504113
+          },
+          {
+            "hit": 0.3902439024390244,
+            "hits": 48,
+            "n": 123,
+            "p": 0.5138356591721677
+          }
+        ],
+        "issuer_equal_brier": 0.12657672834966582,
+        "log_loss": 0.4226948430764725,
+        "p": 0.2371104257919765
+      },
+      "pooled.strong": {
+        "ap": 0.340032477830779,
+        "brier": 0.12597423912752106,
+        "calibration": [
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.13611586277499635
+          },
+          {
+            "hit": 0.08943089430894309,
+            "hits": 11,
+            "n": 123,
+            "p": 0.13611586277499635
+          },
+          {
+            "hit": 0.10569105691056911,
+            "hits": 13,
+            "n": 123,
+            "p": 0.13611586277499635
+          },
+          {
+            "hit": 0.17886178861788618,
+            "hits": 22,
+            "n": 123,
+            "p": 0.23887621587461938
+          },
+          {
+            "hit": 0.34959349593495936,
+            "hits": 43,
+            "n": 123,
+            "p": 0.4621438563300336
+          }
+        ],
+        "issuer_equal_brier": 0.130352342088495,
+        "log_loss": 0.4130993992200965,
+        "p": 0.22187353210592842
+      }
+    }
+  },
+  "skip_subset": {
+    "biggest_issuer": 53,
+    "delta": {
+      "dec.ridge minus dec.group": {
+        "brier": -0.00625946325140263,
+        "issuer_equal_brier": -0.013482988744106542,
+        "relative_reduction": 0.05322572181019523
+      },
+      "dec.ridge minus dec.rate": {
+        "brier": -0.022675233686458893,
+        "issuer_equal_brier": -0.03591290838682338,
+        "relative_reduction": 0.1691954412974738
+      },
+      "dec.ridge minus dec.strong": {
+        "brier": -0.0009643728846311681,
+        "issuer_equal_brier": -0.0060443199829039755,
+        "relative_reduction": 0.008586924575847707
+      },
+      "pooled.ridge minus dec.ridge": {
+        "brier": 0.0069219249417748025,
+        "issuer_equal_brier": 0.0006007557208161869,
+        "relative_reduction": -0.06216771439808726
+      },
+      "pooled.ridge minus pooled.group": {
+        "brier": -0.00021240363614087542,
+        "issuer_equal_brier": -0.01330411453888402,
+        "relative_reduction": 0.001792782364930571
+      },
+      "pooled.ridge minus pooled.rate": {
+        "brier": -0.013106196328977446,
+        "issuer_equal_brier": -0.0335219616512957,
+        "relative_reduction": 0.09976485003024038
+      },
+      "pooled.ridge minus pooled.strong": {
+        "brier": 0.003607878263240445,
+        "issuer_equal_brier": -0.006854150399588936,
+        "relative_reduction": -0.031466760226657065
+      }
+    },
+    "frequency": 0.13978494623655913,
+    "hits": 65,
+    "issuers": 223,
+    "n": 465,
+    "scores": {
+      "dec.group": {
+        "brier": 0.11760222385943574,
+        "issuer_equal_brier": 0.12910694622470636,
+        "p": 0.20284026506994263
+      },
+      "dec.rate": {
+        "brier": 0.13401799429449196,
+        "issuer_equal_brier": 0.15153686586742315,
+        "p": 0.2571428571428571
+      },
+      "dec.ridge": {
+        "brier": 0.1113427606080331,
+        "issuer_equal_brier": 0.11562395748059982,
+        "p": 0.2180183505112233
+      },
+      "dec.strong": {
+        "brier": 0.11230713349266429,
+        "issuer_equal_brier": 0.12166827746350382,
+        "p": 0.20355273890492231
+      },
+      "pooled.group": {
+        "brier": 0.11847708918594878,
+        "issuer_equal_brier": 0.12952882774030006,
+        "p": 0.2102686453286068
+      },
+      "pooled.rate": {
+        "brier": 0.13137088187878537,
+        "issuer_equal_brier": 0.14974667485271173,
+        "p": 0.24526369687660002
+      },
+      "pooled.ridge": {
+        "brier": 0.11826468554980792,
+        "issuer_equal_brier": 0.11622471320141602,
+        "p": 0.23946092305048042
+      },
+      "pooled.strong": {
+        "brier": 0.11465680728656746,
+        "issuer_equal_brier": 0.12307886360100494,
+        "p": 0.220418265232987
+      }
+    }
+  },
+  "test_receipt": "851b5d3a491a77a35b22666626423fb888c462915eb499677da79ef8c8c7a8ea"
+}

@@ -1,0 +1,4944 @@
+{
+  "all_attempts_by_size": {
+    "test": {
+      "100000000": {
+        "conditional": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.5126387145268693,
+          "cash_nt": -13598096294,
+          "cash_over_attempted_notional": -0.22439102795379537,
+          "errors": 603,
+          "gain_mean_nt": 21540681.0,
+          "hits": 3,
+          "loss_mean_nt": 22657907.689883914,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.0049504950495049506,
+          "size_nt": 60600000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.5124309654215696,
+          "cash_nt": -13179236855,
+          "cash_over_attempted_notional": -0.22413668120748298,
+          "errors": 585,
+          "gain_mean_nt": 21540681.0,
+          "hits": 3,
+          "loss_mean_nt": 22639075.03931624,
+          "miss": 6,
+          "n": 588,
+          "nominal20": 3,
+          "precision": 0.00510204081632653,
+          "size_nt": 58800000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4836543419483386,
+          "cash_nt": -9464647463,
+          "cash_over_attempted_notional": -0.15618230136963696,
+          "errors": 600,
+          "gain_mean_nt": 17022371.0,
+          "hits": 6,
+          "loss_mean_nt": 15944636.148333333,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.009900990099009901,
+          "size_nt": 60600000000,
+          "unknown": 18
+        },
+        "ordinary": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.5608901453164539,
+          "cash_nt": -16526714287,
+          "cash_over_attempted_notional": -0.2727180575412541,
+          "errors": 603,
+          "gain_mean_nt": 21540681.0,
+          "hits": 3,
+          "loss_mean_nt": 27514653.946932007,
+          "miss": 5,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.0049504950495049506,
+          "size_nt": 60600000000,
+          "unknown": 31
+        },
+        "pre_entry": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.5416439738902845,
+          "cash_by_status_nt": {
+            "bounded": -311533189,
+            "miss": -2332410,
+            "strict": -12865371256,
+            "unknown": -2105410608
+          },
+          "cash_nt": -15284647463,
+          "cash_over_attempted_notional": -0.252221905330033,
+          "count_priced_errors": 579,
+          "days_above_zero": 0,
+          "days_with_attempts": 4,
+          "errors": 603,
+          "false_attempts_per_win_at_parity": 0.8462311928214312,
+          "gain_mean_nt": 21540681.0,
+          "gross_losses_nt": 15349269506,
+          "gross_winners_nt": 64622043,
+          "hindsight_max_affordable_errors": 12,
+          "hits": 3,
+          "issuers": 314,
+          "known_net_nt": -13179236855,
+          "largest_error_nt": 116967256,
+          "loss_mean_nt": 25454841.635157544,
+          "loss_median_nt": 22707667,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 2,
+          "max_winner_nt": 31403705,
+          "mean_predicted_positive": 0.004187724611881861,
+          "miss": 6,
+          "n": 606,
+          "net_without_best_day_nt": -13219305847,
+          "net_without_best_issuer_nt": -15307524475,
+          "net_without_worst_day_nt": -9175513755,
+          "net_without_worst_issuer_nt": -13456963633,
+          "nominal20": 3,
+          "precision": 0.0049504950495049506,
+          "refusal_cost_in_mean_wins": 0.01804655108164872,
+          "single_size_writeoff_in_mean_wins": 5.430063051395636,
+          "size_nt": 60600000000,
+          "status": {
+            "bounded": 13,
+            "miss": 6,
+            "strict": 569,
+            "unknown": 18
+          },
+          "unknown": 18,
+          "unknown_mean_net_for_parity_nt": 732179825.2777778,
+          "winner_median_nt": 22877012,
+          "winner_total_without_best_nt": 33218338,
+          "winners_days": 2,
+          "winners_issuers": 3,
+          "worst_order_affordable_errors": 0
+        },
+        "upper": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.40637224942092365,
+          "cash_nt": -15008444587,
+          "cash_over_attempted_notional": -0.24766410209570958,
+          "errors": 600,
+          "gain_mean_nt": 37082204.666666664,
+          "hits": 6,
+          "loss_mean_nt": 25384896.358333334,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.009900990099009901,
+          "size_nt": 60600000000,
+          "unknown": 18
+        }
+      },
+      "1000000000": {
+        "conditional": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.39775593748082866,
+          "cash_nt": -44348762969,
+          "cash_over_attempted_notional": -0.07318277717656765,
+          "errors": 593,
+          "gain_mean_nt": 117123170.0,
+          "hits": 13,
+          "loss_mean_nt": 77354745.6644182,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.02145214521452145,
+          "size_nt": 606000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.3781583014632632,
+          "cash_nt": -42908505252,
+          "cash_over_attempted_notional": -0.07297364838775511,
+          "errors": 576,
+          "gain_mean_nt": 126842878.91666667,
+          "hits": 12,
+          "loss_mean_nt": 77136492.70659722,
+          "miss": 6,
+          "n": 588,
+          "nominal20": 3,
+          "precision": 0.02040816326530612,
+          "size_nt": 588000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.43135623046482247,
+          "cash_nt": -55393915860,
+          "cash_over_attempted_notional": -0.09140910207920792,
+          "errors": 593,
+          "gain_mean_nt": 126808241.84615384,
+          "hits": 13,
+          "loss_mean_nt": 96192956.1618887,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.02145214521452145,
+          "size_nt": 606000000000,
+          "unknown": 18
+        },
+        "ordinary": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4988772592416898,
+          "cash_nt": -73484943503,
+          "cash_over_attempted_notional": -0.12126228300825083,
+          "errors": 594,
+          "gain_mean_nt": 126842878.91666667,
+          "hits": 12,
+          "loss_mean_nt": 126274508.5016835,
+          "miss": 5,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "size_nt": 606000000000,
+          "unknown": 31
+        },
+        "pre_entry": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.45434322238607605,
+          "cash_by_status_nt": {
+            "bounded": -1131848389,
+            "miss": -2332410,
+            "strict": -41774324453,
+            "unknown": -18305410608
+          },
+          "cash_nt": -61213915860,
+          "cash_over_attempted_notional": -0.10101306247524752,
+          "count_priced_errors": 570,
+          "days_above_zero": 0,
+          "days_with_attempts": 4,
+          "errors": 594,
+          "false_attempts_per_win_at_parity": 1.2009792393254952,
+          "gain_mean_nt": 126842878.91666667,
+          "gross_losses_nt": 62736030407,
+          "gross_winners_nt": 1522114547,
+          "hindsight_max_affordable_errors": 41,
+          "hits": 12,
+          "issuers": 314,
+          "known_net_nt": -42908505252,
+          "largest_error_nt": 1016967256,
+          "loss_mean_nt": 105616212.8063973,
+          "loss_median_nt": 74371349.0,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 14,
+          "max_winner_nt": 465451323,
+          "mean_predicted_positive": 0.025660268594076042,
+          "miss": 6,
+          "n": 606,
+          "net_without_best_day_nt": -53386633470,
+          "net_without_best_issuer_nt": -61594504818,
+          "net_without_worst_day_nt": -33868155149,
+          "net_without_worst_issuer_nt": -50724909364,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "refusal_cost_in_mean_wins": 0.0030646970749961563,
+          "single_size_writeoff_in_mean_wins": 8.017535274235836,
+          "size_nt": 606000000000,
+          "status": {
+            "bounded": 13,
+            "miss": 6,
+            "strict": 569,
+            "unknown": 18
+          },
+          "unknown": 18,
+          "unknown_mean_net_for_parity_nt": 2383805847.3333335,
+          "winner_median_nt": 53702002.5,
+          "winner_total_without_best_nt": 1056663224,
+          "winners_days": 4,
+          "winners_issuers": 12,
+          "worst_order_affordable_errors": 1
+        },
+        "upper": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.3070870784722231,
+          "cash_nt": -58460567104,
+          "cash_over_attempted_notional": -0.096469582679868,
+          "errors": 591,
+          "gain_mean_nt": 236758157.2,
+          "hits": 15,
+          "loss_mean_nt": 104927139.52961083,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.024752475247524754,
+          "size_nt": 606000000000,
+          "unknown": 18
+        }
+      },
+      "2000000000": {
+        "conditional": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.37227690131625824,
+          "cash_nt": -78541380933,
+          "cash_over_attempted_notional": -0.06480311958168317,
+          "errors": 592,
+          "gain_mean_nt": 232997566.64285713,
+          "hits": 14,
+          "loss_mean_nt": 138181329.16554055,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.0231023102310231,
+          "size_nt": 1212000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.35565786158807394,
+          "cash_nt": -75965480116,
+          "cash_over_attempted_notional": -0.06459649669727892,
+          "errors": 575,
+          "gain_mean_nt": 249571982.30769232,
+          "hits": 13,
+          "loss_mean_nt": 137756375.45391303,
+          "miss": 6,
+          "n": 588,
+          "nominal20": 3,
+          "precision": 0.022108843537414966,
+          "size_nt": 1176000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4348482532507406,
+          "cash_nt": -106450890724,
+          "cash_over_attempted_notional": -0.0878307679240924,
+          "errors": 592,
+          "gain_mean_nt": 241108444.42857143,
+          "hits": 14,
+          "loss_mean_nt": 185517582.67905405,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.0231023102310231,
+          "size_nt": 1212000000000,
+          "unknown": 18
+        },
+        "ordinary": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.48618863024581577,
+          "cash_nt": -136795405599,
+          "cash_over_attempted_notional": -0.11286749636881188,
+          "errors": 593,
+          "gain_mean_nt": 249571982.30769232,
+          "hits": 13,
+          "loss_mean_nt": 236154875.83305228,
+          "miss": 5,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.02145214521452145,
+          "size_nt": 1212000000000,
+          "unknown": 31
+        },
+        "pre_entry": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4383691840109093,
+          "cash_by_status_nt": {
+            "bounded": -2719288265,
+            "miss": -2332410,
+            "strict": -73243859441,
+            "unknown": -36305410608
+          },
+          "cash_nt": -112270890724,
+          "cash_over_attempted_notional": -0.09263274812211221,
+          "count_priced_errors": 569,
+          "days_above_zero": 0,
+          "days_with_attempts": 4,
+          "errors": 593,
+          "false_attempts_per_win_at_parity": 1.2811822465493239,
+          "gain_mean_nt": 249571982.30769232,
+          "gross_losses_nt": 115515326494,
+          "gross_winners_nt": 3244435770,
+          "hindsight_max_affordable_errors": 47,
+          "hits": 13,
+          "issuers": 314,
+          "known_net_nt": -75965480116,
+          "largest_error_nt": 2016967256,
+          "loss_mean_nt": 194798189.70320404,
+          "loss_median_nt": 131775440,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 16,
+          "max_winner_nt": 945014465,
+          "mean_predicted_positive": 0.025660268594076042,
+          "miss": 6,
+          "n": 606,
+          "net_without_best_day_nt": -98039108375,
+          "net_without_best_issuer_nt": -113047073462,
+          "net_without_worst_day_nt": -61324037947,
+          "net_without_worst_issuer_nt": -92157898559,
+          "nominal20": 3,
+          "precision": 0.02145214521452145,
+          "refusal_cost_in_mean_wins": 0.0015576067329574534,
+          "single_size_writeoff_in_mean_wins": 8.081705475710496,
+          "size_nt": 1212000000000,
+          "status": {
+            "bounded": 14,
+            "miss": 6,
+            "strict": 568,
+            "unknown": 18
+          },
+          "unknown": 18,
+          "unknown_mean_net_for_parity_nt": 4220304450.888889,
+          "winner_median_nt": 109039317,
+          "winner_total_without_best_nt": 2299421305,
+          "winners_days": 4,
+          "winners_issuers": 12,
+          "worst_order_affordable_errors": 1
+        },
+        "upper": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.29581461432124134,
+          "cash_nt": -106267460548,
+          "cash_over_attempted_notional": -0.08767942289438944,
+          "errors": 590,
+          "gain_mean_nt": 458350587.0,
+          "hits": 16,
+          "loss_mean_nt": 192544186.33898306,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.026402640264026403,
+          "size_nt": 1212000000000,
+          "unknown": 18
+        }
+      },
+      "500000000": {
+        "conditional": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4605065099581836,
+          "cash_nt": -27262398257,
+          "cash_over_attempted_notional": -0.08997491173927392,
+          "errors": 594,
+          "gain_mean_nt": 55071908.583333336,
+          "hits": 12,
+          "loss_mean_nt": 47008857.171717174,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "size_nt": 303000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.46026256591934483,
+          "cash_nt": -26389663779,
+          "cash_over_attempted_notional": -0.08976076115306122,
+          "errors": 576,
+          "gain_mean_nt": 55071908.583333336,
+          "hits": 12,
+          "loss_mean_nt": 46962719.934027776,
+          "miss": 6,
+          "n": 588,
+          "nominal20": 3,
+          "precision": 0.02040816326530612,
+          "size_nt": 294000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4423104021327232,
+          "cash_nt": -29875074387,
+          "cash_over_attempted_notional": -0.09859760523762376,
+          "errors": 594,
+          "gain_mean_nt": 65071908.583333336,
+          "hits": 12,
+          "loss_mean_nt": 51609322.03703704,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "size_nt": 303000000000,
+          "unknown": 18
+        },
+        "ordinary": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.5650632373341721,
+          "cash_nt": -41838997976,
+          "cash_over_attempted_notional": -0.13808250157095708,
+          "errors": 594,
+          "gain_mean_nt": 55071908.583333336,
+          "hits": 12,
+          "loss_mean_nt": 71548587.33838384,
+          "miss": 5,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "size_nt": 303000000000,
+          "unknown": 31
+        },
+        "pre_entry": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.5263739304254444,
+          "cash_by_status_nt": {
+            "bounded": -675743430,
+            "miss": -2332410,
+            "strict": -25711587939,
+            "unknown": -9305410608
+          },
+          "cash_nt": -35695074387,
+          "cash_over_attempted_notional": -0.11780552602970297,
+          "count_priced_errors": 570,
+          "days_above_zero": 0,
+          "days_with_attempts": 4,
+          "errors": 594,
+          "false_attempts_per_win_at_parity": 0.8997901343475444,
+          "gain_mean_nt": 55071908.583333336,
+          "gross_losses_nt": 36355937290,
+          "gross_winners_nt": 660862903,
+          "hindsight_max_affordable_errors": 31,
+          "hits": 12,
+          "issuers": 314,
+          "known_net_nt": -26389663779,
+          "largest_error_nt": 516967256,
+          "loss_mean_nt": 61205281.63299663,
+          "loss_median_nt": 45669303.0,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 10,
+          "max_winner_nt": 224600299,
+          "mean_predicted_positive": 0.022660841123730912,
+          "miss": 6,
+          "n": 606,
+          "net_without_best_day_nt": -31069117428,
+          "net_without_best_issuer_nt": -35877131286,
+          "net_without_worst_day_nt": -20147950448,
+          "net_without_worst_issuer_nt": -30017944801,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "refusal_cost_in_mean_wins": 0.007058680368990238,
+          "single_size_writeoff_in_mean_wins": 9.387131648392737,
+          "size_nt": 303000000000,
+          "status": {
+            "bounded": 13,
+            "miss": 6,
+            "strict": 569,
+            "unknown": 18
+          },
+          "unknown": 18,
+          "unknown_mean_net_for_parity_nt": 1466092432.1666667,
+          "winner_median_nt": 18441062.0,
+          "winner_total_without_best_nt": 436262604,
+          "winners_days": 4,
+          "winners_issuers": 12,
+          "worst_order_affordable_errors": 1
+        },
+        "upper": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.3558412714778133,
+          "cash_nt": -34315992306,
+          "cash_over_attempted_notional": -0.11325410001980198,
+          "errors": 591,
+          "gain_mean_nt": 110172282.93333334,
+          "hits": 15,
+          "loss_mean_nt": 60860535.61759729,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.024752475247524754,
+          "size_nt": 303000000000,
+          "unknown": 18
+        }
+      }
+    },
+    "train": {
+      "100000000": {
+        "conditional": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5493845061913275,
+          "cash_nt": -20230710658,
+          "cash_over_attempted_notional": -0.23885136550177097,
+          "errors": 841,
+          "gain_mean_nt": 19846946.5,
+          "hits": 6,
+          "loss_mean_nt": 24197137.142687276,
+          "miss": 11,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.0070838252656434475,
+          "size_nt": 84700000000,
+          "unknown": 3
+        },
+        "known_only": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5447451319412423,
+          "cash_nt": -19188283197,
+          "cash_over_attempted_notional": -0.23428917212454212,
+          "errors": 813,
+          "gain_mean_nt": 19846946.5,
+          "hits": 6,
+          "loss_mean_nt": 23748296.280442804,
+          "miss": 11,
+          "n": 819,
+          "nominal20": 2,
+          "precision": 0.007326007326007326,
+          "size_nt": 81900000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.6257834730638767,
+          "cash_nt": -14383366365,
+          "cash_over_attempted_notional": -0.16981542343565525,
+          "errors": 826,
+          "gain_mean_nt": 10573841.333333334,
+          "hits": 21,
+          "loss_mean_nt": 17682102.94552058,
+          "miss": 11,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.024793388429752067,
+          "size_nt": 84700000000,
+          "unknown": 28
+        },
+        "ordinary": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5957959902819263,
+          "cash_nt": -24483838265,
+          "cash_over_attempted_notional": -0.2890653868358914,
+          "errors": 841,
+          "gain_mean_nt": 19846946.5,
+          "hits": 6,
+          "loss_mean_nt": 29254363.785969086,
+          "miss": 10,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.0070838252656434475,
+          "size_nt": 84700000000,
+          "unknown": 50
+        },
+        "pre_entry": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5750013562491374,
+          "cash_by_status_nt": {
+            "bounded": -977497846,
+            "miss": -4276085,
+            "strict": -18206509266,
+            "unknown": -3275083168
+          },
+          "cash_nt": -22463366365,
+          "cash_over_attempted_notional": -0.26521093701298704,
+          "count_priced_errors": 802,
+          "days_above_zero": 0,
+          "days_with_attempts": 11,
+          "errors": 841,
+          "false_attempts_per_win_at_parity": 0.7391263327154984,
+          "gain_mean_nt": 19846946.5,
+          "gross_losses_nt": 22582448044,
+          "gross_winners_nt": 119081679,
+          "hindsight_max_affordable_errors": 26,
+          "hits": 6,
+          "issuers": 524,
+          "known_net_nt": -19188283197,
+          "largest_error_nt": 116967256,
+          "loss_mean_nt": 26851900.171224732,
+          "loss_median_nt": 22707667,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 4,
+          "max_winner_nt": 54173146,
+          "mean_predicted_positive": 0.007080673032896697,
+          "miss": 11,
+          "n": 847,
+          "net_without_best_day_nt": -22439556573,
+          "net_without_best_issuer_nt": -22517539511,
+          "net_without_worst_day_nt": -11181992155,
+          "net_without_worst_issuer_nt": -21542768779,
+          "nominal20": 2,
+          "precision": 0.0070838252656434475,
+          "refusal_cost_in_mean_wins": 0.019586640191729243,
+          "single_size_writeoff_in_mean_wins": 5.893463561258655,
+          "size_nt": 84700000000,
+          "status": {
+            "bounded": 41,
+            "miss": 11,
+            "strict": 767,
+            "unknown": 28
+          },
+          "unknown": 28,
+          "unknown_mean_net_for_parity_nt": 685295828.4642857,
+          "winner_median_nt": 3997526.5,
+          "winner_total_without_best_nt": 64908533,
+          "winners_days": 5,
+          "winners_issuers": 6,
+          "worst_order_affordable_errors": 1
+        },
+        "upper": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.48077085702655675,
+          "cash_nt": -21744390752,
+          "cash_over_attempted_notional": -0.2567224409917355,
+          "errors": 832,
+          "gain_mean_nt": 28786204.933333334,
+          "hits": 15,
+          "loss_mean_nt": 26654067.098557692,
+          "miss": 11,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.01770956316410862,
+          "size_nt": 84700000000,
+          "unknown": 28
+        }
+      },
+      "1000000000": {
+        "conditional": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.4608113352797994,
+          "cash_nt": -75351560831,
+          "cash_over_attempted_notional": -0.08896288173671783,
+          "errors": 819,
+          "gain_mean_nt": 112138835.10714285,
+          "hits": 28,
+          "loss_mean_nt": 95838154.1074481,
+          "miss": 12,
+          "n": 847,
+          "nominal20": 3,
+          "precision": 0.03305785123966942,
+          "size_nt": 847000000000,
+          "unknown": 3
+        },
+        "known_only": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.4492081084662782,
+          "cash_nt": -69202455977,
+          "cash_over_attempted_notional": -0.08449628324420025,
+          "errors": 791,
+          "gain_mean_nt": 112138835.10714285,
+          "hits": 28,
+          "loss_mean_nt": 91456818.40707965,
+          "miss": 12,
+          "n": 819,
+          "nominal20": 3,
+          "precision": 0.03418803418803419,
+          "size_nt": 819000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.49091886951534747,
+          "cash_nt": -89607539145,
+          "cash_over_attempted_notional": -0.10579402496458087,
+          "errors": 818,
+          "gain_mean_nt": 117933119.31034483,
+          "hits": 29,
+          "loss_mean_nt": 113725671.88875306,
+          "miss": 12,
+          "n": 847,
+          "nominal20": 3,
+          "precision": 0.03423848878394333,
+          "size_nt": 847000000000,
+          "unknown": 28
+        },
+        "ordinary": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5683577971313958,
+          "cash_nt": -117791173883,
+          "cash_over_attempted_notional": -0.139068682270366,
+          "errors": 819,
+          "gain_mean_nt": 112138835.10714285,
+          "hits": 28,
+          "loss_mean_nt": 147656973.46275946,
+          "miss": 10,
+          "n": 847,
+          "nominal20": 3,
+          "precision": 0.03305785123966942,
+          "size_nt": 847000000000,
+          "unknown": 50
+        },
+        "pre_entry": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5232943034147287,
+          "cash_by_status_nt": {
+            "bounded": -4281876235,
+            "miss": -4664820,
+            "strict": -64915914922,
+            "unknown": -28475083168
+          },
+          "cash_nt": -97677539145,
+          "cash_over_attempted_notional": -0.11532176994687131,
+          "count_priced_errors": 779,
+          "days_above_zero": 0,
+          "days_with_attempts": 11,
+          "errors": 819,
+          "false_attempts_per_win_at_parity": 0.9109705446334004,
+          "gain_mean_nt": 112138835.10714285,
+          "gross_losses_nt": 100817426528,
+          "gross_winners_nt": 3139887383,
+          "hindsight_max_affordable_errors": 71,
+          "hits": 28,
+          "issuers": 524,
+          "known_net_nt": -69202455977,
+          "largest_error_nt": 1016967256,
+          "loss_mean_nt": 123098200.8888889,
+          "loss_median_nt": 74371349,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 25,
+          "max_winner_nt": 691255676,
+          "mean_predicted_positive": 0.03281386556519635,
+          "miss": 12,
+          "n": 847,
+          "net_without_best_day_nt": -97592132008,
+          "net_without_best_issuer_nt": -98368794821,
+          "net_without_worst_day_nt": -47606801924,
+          "net_without_worst_issuer_nt": -92106231327,
+          "nominal20": 3,
+          "precision": 0.03305785123966942,
+          "refusal_cost_in_mean_wins": 0.0034665510804404542,
+          "single_size_writeoff_in_mean_wins": 9.068823080142936,
+          "size_nt": 847000000000,
+          "status": {
+            "bounded": 43,
+            "miss": 12,
+            "strict": 764,
+            "unknown": 28
+          },
+          "unknown": 28,
+          "unknown_mean_net_for_parity_nt": 2471516284.892857,
+          "winner_median_nt": 77722849.5,
+          "winner_total_without_best_nt": 2448631707,
+          "winners_days": 5,
+          "winners_issuers": 28,
+          "worst_order_affordable_errors": 3
+        },
+        "upper": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.34187562114787323,
+          "cash_nt": -87973308763,
+          "cash_over_attempted_notional": -0.10386459121959858,
+          "errors": 805,
+          "gain_mean_nt": 233863936.02380952,
+          "hits": 42,
+          "loss_mean_nt": 121485210.03229813,
+          "miss": 12,
+          "n": 847,
+          "nominal20": 3,
+          "precision": 0.049586776859504134,
+          "size_nt": 847000000000,
+          "unknown": 28
+        }
+      },
+      "2000000000": {
+        "conditional": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.42142289491007484,
+          "cash_nt": -136598881884,
+          "cash_over_attempted_notional": -0.08063688422904368,
+          "errors": 819,
+          "gain_mean_nt": 240261866.0,
+          "hits": 28,
+          "loss_mean_nt": 175001482.45665446,
+          "miss": 12,
+          "n": 847,
+          "nominal20": 4,
+          "precision": 0.03305785123966942,
+          "size_nt": 1694000000000,
+          "unknown": 3
+        },
+        "known_only": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.40896356970520537,
+          "cash_nt": -124774468943,
+          "cash_over_attempted_notional": -0.07617488946459096,
+          "errors": 791,
+          "gain_mean_nt": 240261866.0,
+          "hits": 28,
+          "loss_mean_nt": 166247536.27180785,
+          "miss": 12,
+          "n": 819,
+          "nominal20": 4,
+          "precision": 0.03418803418803419,
+          "size_nt": 1638000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.4766445366057071,
+          "cash_nt": -173179552111,
+          "cash_over_attempted_notional": -0.10223114056139315,
+          "errors": 818,
+          "gain_mean_nt": 241873845.10344827,
+          "hits": 29,
+          "loss_mean_nt": 220285933.5195599,
+          "miss": 12,
+          "n": 847,
+          "nominal20": 4,
+          "precision": 0.03423848878394333,
+          "size_nt": 1694000000000,
+          "unknown": 28
+        },
+        "ordinary": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5369406842146874,
+          "cash_nt": -221442610605,
+          "cash_over_attempted_notional": -0.13072172999114523,
+          "errors": 819,
+          "gain_mean_nt": 240261866.0,
+          "hits": 28,
+          "loss_mean_nt": 278595778.81929183,
+          "miss": 10,
+          "n": 847,
+          "nominal20": 4,
+          "precision": 0.03305785123966942,
+          "size_nt": 1694000000000,
+          "unknown": 50
+        },
+        "pre_entry": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.488567182629441,
+          "cash_by_status_nt": {
+            "bounded": -7853687802,
+            "miss": -4664820,
+            "strict": -116916116321,
+            "unknown": -56475083168
+          },
+          "cash_nt": -181249552111,
+          "cash_over_attempted_notional": -0.10699501305253838,
+          "count_priced_errors": 779,
+          "days_above_zero": 0,
+          "days_with_attempts": 11,
+          "errors": 819,
+          "false_attempts_per_win_at_parity": 1.0468014135088988,
+          "gain_mean_nt": 240261866.0,
+          "gross_losses_nt": 187976884359,
+          "gross_winners_nt": 6727332248,
+          "hindsight_max_affordable_errors": 83,
+          "hits": 28,
+          "issuers": 524,
+          "known_net_nt": -124774468943,
+          "largest_error_nt": 2016967256,
+          "loss_mean_nt": 229520005.32234433,
+          "loss_median_nt": 131775440,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 29,
+          "max_winner_nt": 1395415922,
+          "mean_predicted_positive": 0.032853695491580924,
+          "miss": 12,
+          "n": 847,
+          "net_without_best_day_nt": -181095672846,
+          "net_without_best_issuer_nt": -182644968033,
+          "net_without_worst_day_nt": -88059235031,
+          "net_without_worst_issuer_nt": -170377574950,
+          "nominal20": 4,
+          "precision": 0.03305785123966942,
+          "refusal_cost_in_mean_wins": 0.0016179637928892137,
+          "single_size_writeoff_in_mean_wins": 8.394870520151542,
+          "size_nt": 1694000000000,
+          "status": {
+            "bounded": 43,
+            "miss": 12,
+            "strict": 764,
+            "unknown": 28
+          },
+          "unknown": 28,
+          "unknown_mean_net_for_parity_nt": 4456231033.678572,
+          "winner_median_nt": 171660025.5,
+          "winner_total_without_best_nt": 5331916326,
+          "winners_days": 5,
+          "winners_issuers": 28,
+          "worst_order_affordable_errors": 3
+        },
+        "upper": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.319184444495363,
+          "cash_nt": -161890716224,
+          "cash_over_attempted_notional": -0.09556712882172373,
+          "errors": 805,
+          "gain_mean_nt": 482671741.6904762,
+          "hits": 42,
+          "loss_mean_nt": 226289353.26086956,
+          "miss": 12,
+          "n": 847,
+          "nominal20": 4,
+          "precision": 0.049586776859504134,
+          "size_nt": 1694000000000,
+          "unknown": 28
+        }
+      },
+      "500000000": {
+        "conditional": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.513706824853055,
+          "cash_nt": -44624362953,
+          "cash_over_attempted_notional": -0.10537039658323495,
+          "errors": 821,
+          "gain_mean_nt": 53043289.307692304,
+          "hits": 26,
+          "loss_mean_nt": 56033481.69914738,
+          "miss": 11,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.030696576151121605,
+          "size_nt": 423500000000,
+          "unknown": 3
+        },
+        "known_only": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5037061397840168,
+          "cash_nt": -41312429792,
+          "cash_over_attempted_notional": -0.10088505443711844,
+          "errors": 793,
+          "gain_mean_nt": 53043289.307692304,
+          "hits": 26,
+          "loss_mean_nt": 53835504.80958386,
+          "miss": 11,
+          "n": 819,
+          "nominal20": 2,
+          "precision": 0.031746031746031744,
+          "size_nt": 409500000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5148422360628436,
+          "cash_nt": -47707512960,
+          "cash_over_attempted_notional": -0.11265056188902008,
+          "errors": 818,
+          "gain_mean_nt": 56858997.68965517,
+          "hits": 29,
+          "loss_mean_nt": 60337926.519559905,
+          "miss": 11,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.03423848878394333,
+          "size_nt": 423500000000,
+          "unknown": 28
+        },
+        "ordinary": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.6067891264962519,
+          "cash_nt": -65823443491,
+          "cash_over_attempted_notional": -0.1554272573577332,
+          "errors": 821,
+          "gain_mean_nt": 53043289.307692304,
+          "hits": 26,
+          "loss_mean_nt": 81854529.85749087,
+          "miss": 10,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.030696576151121605,
+          "size_nt": 423500000000,
+          "unknown": 50
+        },
+        "pre_entry": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.5676069788839663,
+          "cash_by_status_nt": {
+            "bounded": -2336639462,
+            "miss": -4276085,
+            "strict": -38971514245,
+            "unknown": -14475083168
+          },
+          "cash_nt": -55787512960,
+          "cash_over_attempted_notional": -0.13172966460448643,
+          "count_priced_errors": 782,
+          "days_above_zero": 0,
+          "days_with_attempts": 11,
+          "errors": 821,
+          "false_attempts_per_win_at_parity": 0.761782425519518,
+          "gain_mean_nt": 53043289.307692304,
+          "gross_losses_nt": 57166638482,
+          "gross_winners_nt": 1379125522,
+          "hindsight_max_affordable_errors": 57,
+          "hits": 26,
+          "issuers": 524,
+          "known_net_nt": -41312429792,
+          "largest_error_nt": 516967256,
+          "loss_mean_nt": 69630497.54202193,
+          "loss_median_nt": 45669303,
+          "max_integer_false_attempts_strict_plus_at_mean_loss": 19,
+          "max_winner_nt": 337653974,
+          "mean_predicted_positive": 0.030266104670374026,
+          "miss": 11,
+          "n": 847,
+          "net_without_best_day_nt": -55736329799,
+          "net_without_best_issuer_nt": -56125166934,
+          "net_without_worst_day_nt": -27343077977,
+          "net_without_worst_issuer_nt": -52866225720,
+          "nominal20": 2,
+          "precision": 0.030696576151121605,
+          "refusal_cost_in_mean_wins": 0.007328636762042318,
+          "single_size_writeoff_in_mean_wins": 9.746138724564913,
+          "size_nt": 423500000000,
+          "status": {
+            "bounded": 43,
+            "miss": 11,
+            "strict": 765,
+            "unknown": 28
+          },
+          "unknown": 28,
+          "unknown_mean_net_for_parity_nt": 1475443921.142857,
+          "winner_median_nt": 30532693.0,
+          "winner_total_without_best_nt": 1041471548,
+          "winners_days": 6,
+          "winners_issuers": 26,
+          "worst_order_affordable_errors": 2
+        },
+        "upper": {
+          "attempts": 847,
+          "break_even_at_observed_payoffs": 0.4193068679071427,
+          "cash_nt": -52092173583,
+          "cash_over_attempted_notional": -0.12300395178984652,
+          "errors": 809,
+          "gain_mean_nt": 95378493.4736842,
+          "hits": 38,
+          "loss_mean_nt": 68870897.8182942,
+          "miss": 11,
+          "n": 847,
+          "nominal20": 2,
+          "precision": 0.0448642266824085,
+          "size_nt": 423500000000,
+          "unknown": 28
+        }
+      }
+    }
+  },
+  "frozen_selection_sha256": {
+    "above_breakeven": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "all_1": "fcf2ba7d93612c463a39599fa67ead746700c409b843b0273ef7e8cc62ae188a",
+    "liquid": "37a6da0785802cc025e7ba079df14c764d347f816ade4ce19af1c953c683cf79",
+    "liquid_menu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "liquid_q95": "1c466cde9e17b4ac7bcd6a20556cf96d0861e2d72d38deaec5abffd6b02af511",
+    "mean_menu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "positive_10": "ba50c9415eae7e9a605573c393717c25826175f135e90801951f0048e55d8478",
+    "positive_q95": "1330981f51e36df35354a5c277b68b1987db752af80346c33653060c72a8a87f",
+    "positive_q99": "c8f3b0446d762c4571e2fb2520143f0013c65c6a27454c0694974727346b87d5"
+  },
+  "liquidity": {
+    "test": {
+      "100000000": {
+        "finite_and_met_by_recent_credits": 4,
+        "max_p": 0.054743660189942873,
+        "median_external_buy_credit_20_80_nt": 0.0,
+        "median_no_flow_net_nt": -22707667.0,
+        "median_payment_nt": 73267364332.0,
+        "n_finite": 606,
+        "passes_liquidity": 4
+      },
+      "1000000000": {
+        "finite_and_met_by_recent_credits": 35,
+        "max_p": 0.20277024149851774,
+        "median_external_buy_credit_20_80_nt": 0.0,
+        "median_no_flow_net_nt": -74371349.0,
+        "median_payment_nt": 24934874965.0,
+        "n_finite": 606,
+        "passes_liquidity": 20
+      },
+      "2000000000": {
+        "finite_and_met_by_recent_credits": 42,
+        "max_p": 0.20277024149851774,
+        "median_external_buy_credit_20_80_nt": 0.0,
+        "median_no_flow_net_nt": -131775440.0,
+        "median_payment_nt": 22189765123.0,
+        "n_finite": 606,
+        "passes_liquidity": 21
+      },
+      "500000000": {
+        "finite_and_met_by_recent_credits": 28,
+        "max_p": 0.22868791308419834,
+        "median_external_buy_credit_20_80_nt": 0.0,
+        "median_no_flow_net_nt": -45669303.0,
+        "median_payment_nt": 30458636159.0,
+        "n_finite": 606,
+        "passes_liquidity": 17
+      }
+    },
+    "train": {
+      "100000000": {
+        "finite_and_met_by_recent_credits": 12,
+        "max_p": 0.10058232828716714,
+        "median_external_buy_credit_20_80_nt": 0,
+        "median_no_flow_net_nt": -22707667,
+        "median_payment_nt": 73332233287,
+        "n_finite": 847,
+        "passes_liquidity": 10
+      },
+      "1000000000": {
+        "finite_and_met_by_recent_credits": 64,
+        "max_p": 0.2810873673426468,
+        "median_external_buy_credit_20_80_nt": 0,
+        "median_no_flow_net_nt": -74371349,
+        "median_payment_nt": 24956904879,
+        "n_finite": 847,
+        "passes_liquidity": 31
+      },
+      "2000000000": {
+        "finite_and_met_by_recent_credits": 72,
+        "max_p": 0.2810873673426468,
+        "median_external_buy_credit_20_80_nt": 0,
+        "median_no_flow_net_nt": -131775440,
+        "median_payment_nt": 22209323674,
+        "n_finite": 847,
+        "passes_liquidity": 33
+      },
+      "500000000": {
+        "finite_and_met_by_recent_credits": 53,
+        "max_p": 0.32631197408706586,
+        "median_external_buy_credit_20_80_nt": 0,
+        "median_no_flow_net_nt": -45669303,
+        "median_payment_nt": 30485578008,
+        "n_finite": 847,
+        "passes_liquidity": 29
+      }
+    }
+  },
+  "plan_sha256": "02b2518c571d92ca65f24e4b0ff1d302c11c8d0bd5bbcdc17e77de5bccea76c2",
+  "test_selectors": {
+    "above_breakeven": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 0,
+        "break_even_at_observed_payoffs": null,
+        "cash_nt": 0,
+        "cash_over_attempted_notional": null,
+        "errors": 0,
+        "gain_mean_nt": null,
+        "hits": 0,
+        "loss_mean_nt": null,
+        "miss": 0,
+        "n": 0,
+        "nominal20": 0,
+        "precision": null,
+        "size_nt": 0,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 0,
+        "break_even_at_observed_payoffs": null,
+        "cash_by_status_nt": {},
+        "cash_nt": 0,
+        "cash_over_attempted_notional": null,
+        "count_priced_errors": 0,
+        "days_above_zero": 0,
+        "days_with_attempts": 0,
+        "errors": 0,
+        "false_attempts_per_win_at_parity": null,
+        "gain_mean_nt": null,
+        "gross_losses_nt": 0,
+        "gross_winners_nt": 0,
+        "hindsight_max_affordable_errors": null,
+        "hits": 0,
+        "issuers": 0,
+        "known_net_nt": 0,
+        "largest_error_nt": null,
+        "loss_mean_nt": null,
+        "loss_median_nt": null,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": null,
+        "max_winner_nt": null,
+        "mean_predicted_positive": null,
+        "miss": 0,
+        "n": 0,
+        "net_without_best_day_nt": null,
+        "net_without_best_issuer_nt": null,
+        "net_without_worst_day_nt": null,
+        "net_without_worst_issuer_nt": null,
+        "nominal20": 0,
+        "precision": null,
+        "refusal_cost_in_mean_wins": null,
+        "single_size_writeoff_in_mean_wins": null,
+        "size_nt": 0,
+        "status": {},
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": null,
+        "winner_total_without_best_nt": null,
+        "winners_days": 0,
+        "winners_issuers": 0,
+        "worst_order_affordable_errors": null
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "upper": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        }
+      },
+      "sizes": {}
+    },
+    "all_1": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": -11420886525,
+          "hits": 8,
+          "miss": 2,
+          "n": 147,
+          "unknown": 2
+        },
+        "2026-12-29": {
+          "cash_nt": -14619986234,
+          "hits": 2,
+          "miss": 4,
+          "n": 154,
+          "unknown": 4
+        },
+        "2026-12-30": {
+          "cash_nt": -27345760711,
+          "hits": 1,
+          "miss": 0,
+          "n": 221,
+          "unknown": 11
+        },
+        "2026-12-31": {
+          "cash_nt": -7827282390,
+          "hits": 1,
+          "miss": 0,
+          "n": 84,
+          "unknown": 1
+        }
+      },
+      "one_slot": {
+        "attempts": 410,
+        "break_even_at_observed_payoffs": 0.4467437618331285,
+        "cash_nt": -41675022232,
+        "cash_over_attempted_notional": -0.10164639568780488,
+        "errors": 403,
+        "gain_mean_nt": 130882829.0,
+        "hits": 7,
+        "loss_mean_nt": 105685364.85111663,
+        "miss": 3,
+        "n": 410,
+        "nominal20": 2,
+        "precision": 0.01707317073170732,
+        "size_nt": 410000000000,
+        "unknown": 12
+      },
+      "pre_entry": {
+        "attempts": 606,
+        "break_even_at_observed_payoffs": 0.45434322238607605,
+        "cash_by_status_nt": {
+          "bounded": -1131848389,
+          "miss": -2332410,
+          "strict": -41774324453,
+          "unknown": -18305410608
+        },
+        "cash_nt": -61213915860,
+        "cash_over_attempted_notional": -0.10101306247524752,
+        "count_priced_errors": 570,
+        "days_above_zero": 0,
+        "days_with_attempts": 4,
+        "errors": 594,
+        "false_attempts_per_win_at_parity": 1.2009792393254952,
+        "gain_mean_nt": 126842878.91666667,
+        "gross_losses_nt": 62736030407,
+        "gross_winners_nt": 1522114547,
+        "hindsight_max_affordable_errors": 41,
+        "hits": 12,
+        "issuers": 314,
+        "known_net_nt": -42908505252,
+        "largest_error_nt": 1016967256,
+        "loss_mean_nt": 105616212.8063973,
+        "loss_median_nt": 74371349.0,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": 14,
+        "max_winner_nt": 465451323,
+        "mean_predicted_positive": 0.025660268594076042,
+        "miss": 6,
+        "n": 606,
+        "net_without_best_day_nt": -53386633470,
+        "net_without_best_issuer_nt": -61594504818,
+        "net_without_worst_day_nt": -33868155149,
+        "net_without_worst_issuer_nt": -50724909364,
+        "nominal20": 3,
+        "precision": 0.019801980198019802,
+        "refusal_cost_in_mean_wins": 0.0030646970749961563,
+        "single_size_writeoff_in_mean_wins": 8.017535274235836,
+        "size_nt": 606000000000,
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "unknown": 18,
+        "unknown_mean_net_for_parity_nt": 2383805847.3333335,
+        "winner_median_nt": 53702002.5,
+        "winner_total_without_best_nt": 1056663224,
+        "winners_days": 4,
+        "winners_issuers": 12,
+        "worst_order_affordable_errors": 1
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.39775593748082866,
+          "cash_nt": -44348762969,
+          "cash_over_attempted_notional": -0.07318277717656765,
+          "errors": 593,
+          "gain_mean_nt": 117123170.0,
+          "hits": 13,
+          "loss_mean_nt": 77354745.6644182,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.02145214521452145,
+          "size_nt": 606000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.3781583014632632,
+          "cash_nt": -42908505252,
+          "cash_over_attempted_notional": -0.07297364838775511,
+          "errors": 576,
+          "gain_mean_nt": 126842878.91666667,
+          "hits": 12,
+          "loss_mean_nt": 77136492.70659722,
+          "miss": 6,
+          "n": 588,
+          "nominal20": 3,
+          "precision": 0.02040816326530612,
+          "size_nt": 588000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.43135623046482247,
+          "cash_nt": -55393915860,
+          "cash_over_attempted_notional": -0.09140910207920792,
+          "errors": 593,
+          "gain_mean_nt": 126808241.84615384,
+          "hits": 13,
+          "loss_mean_nt": 96192956.1618887,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.02145214521452145,
+          "size_nt": 606000000000,
+          "unknown": 18
+        },
+        "ordinary": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.4988772592416898,
+          "cash_nt": -73484943503,
+          "cash_over_attempted_notional": -0.12126228300825083,
+          "errors": 594,
+          "gain_mean_nt": 126842878.91666667,
+          "hits": 12,
+          "loss_mean_nt": 126274508.5016835,
+          "miss": 5,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.019801980198019802,
+          "size_nt": 606000000000,
+          "unknown": 31
+        },
+        "upper": {
+          "attempts": 606,
+          "break_even_at_observed_payoffs": 0.3070870784722231,
+          "cash_nt": -58460567104,
+          "cash_over_attempted_notional": -0.096469582679868,
+          "errors": 591,
+          "gain_mean_nt": 236758157.2,
+          "hits": 15,
+          "loss_mean_nt": 104927139.52961083,
+          "miss": 6,
+          "n": 606,
+          "nominal20": 3,
+          "precision": 0.024752475247524754,
+          "size_nt": 606000000000,
+          "unknown": 18
+        }
+      },
+      "sizes": {
+        "1000000000": 606
+      }
+    },
+    "liquid": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": -427483526,
+          "hits": 2,
+          "miss": 0,
+          "n": 7,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": -271171185,
+          "hits": 0,
+          "miss": 3,
+          "n": 6,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": -1575448121,
+          "hits": 1,
+          "miss": 0,
+          "n": 5,
+          "unknown": 1
+        },
+        "2026-12-31": {
+          "cash_nt": -40467175,
+          "hits": 1,
+          "miss": 0,
+          "n": 2,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 19,
+        "break_even_at_observed_payoffs": 0.6143885924206253,
+        "cash_nt": -2314181272,
+        "cash_over_attempted_notional": -0.12179901431578948,
+        "errors": 15,
+        "gain_mean_nt": 116294816.5,
+        "hits": 4,
+        "loss_mean_nt": 185290702.53333333,
+        "miss": 2,
+        "n": 19,
+        "nominal20": 1,
+        "precision": 0.21052631578947367,
+        "size_nt": 19000000000,
+        "unknown": 1
+      },
+      "pre_entry": {
+        "attempts": 20,
+        "break_even_at_observed_payoffs": 0.5990236909674623,
+        "cash_by_status_nt": {
+          "bounded": -327403047,
+          "miss": -1166205,
+          "strict": -969033499,
+          "unknown": -1016967256
+        },
+        "cash_nt": -2314570007,
+        "cash_over_attempted_notional": -0.11572850035,
+        "count_priced_errors": 12,
+        "days_above_zero": 0,
+        "days_with_attempts": 4,
+        "errors": 16,
+        "false_attempts_per_win_at_parity": 0.6693830562609882,
+        "gain_mean_nt": 116294816.5,
+        "gross_losses_nt": 2779749273,
+        "gross_winners_nt": 465179266,
+        "hindsight_max_affordable_errors": 9,
+        "hits": 4,
+        "issuers": 20,
+        "known_net_nt": -1297602751,
+        "largest_error_nt": 1016967256,
+        "loss_mean_nt": 173734329.5625,
+        "loss_median_nt": 97816815.5,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": 2,
+        "max_winner_nt": 380588958,
+        "mean_predicted_positive": 0.1032560188391451,
+        "miss": 3,
+        "n": 20,
+        "net_without_best_day_nt": -2274102832,
+        "net_without_best_issuer_nt": -2695158965,
+        "net_without_worst_day_nt": -739121886,
+        "net_without_worst_issuer_nt": -1297602751,
+        "nominal20": 1,
+        "precision": 0.2,
+        "refusal_cost_in_mean_wins": 0.003342668329503749,
+        "single_size_writeoff_in_mean_wins": 8.744734173083286,
+        "size_nt": 20000000000,
+        "status": {
+          "bounded": 4,
+          "miss": 3,
+          "strict": 12,
+          "unknown": 1
+        },
+        "unknown": 1,
+        "unknown_mean_net_for_parity_nt": 1297602751.0,
+        "winner_median_nt": 31430267.5,
+        "winner_total_without_best_nt": 84590308,
+        "winners_days": 3,
+        "winners_issuers": 4,
+        "worst_order_affordable_errors": 0
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.5578812848820905,
+          "cash_nt": -1297116088,
+          "cash_over_attempted_notional": -0.0648558044,
+          "errors": 15,
+          "gain_mean_nt": 93133185.8,
+          "hits": 5,
+          "loss_mean_nt": 117518801.13333334,
+          "miss": 3,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 20000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.5026174365841531,
+          "cash_nt": -1297602751,
+          "cash_over_attempted_notional": -0.06829488163157894,
+          "errors": 15,
+          "gain_mean_nt": 116294816.5,
+          "hits": 4,
+          "loss_mean_nt": 117518801.13333334,
+          "miss": 3,
+          "n": 19,
+          "nominal20": 1,
+          "precision": 0.21052631578947367,
+          "size_nt": 19000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.5682658695724746,
+          "cash_nt": -2154570007,
+          "cash_over_attempted_notional": -0.10772850035,
+          "errors": 16,
+          "gain_mean_nt": 126294816.5,
+          "hits": 4,
+          "loss_mean_nt": 166234329.5625,
+          "miss": 3,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.2,
+          "size_nt": 20000000000,
+          "unknown": 1
+        },
+        "ordinary": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.6710796695612838,
+          "cash_nt": -3331148528,
+          "cash_over_attempted_notional": -0.1665574264,
+          "errors": 16,
+          "gain_mean_nt": 116294816.5,
+          "hits": 4,
+          "loss_mean_nt": 237270487.125,
+          "miss": 2,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.2,
+          "size_nt": 20000000000,
+          "unknown": 2
+        },
+        "upper": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.3243530380272477,
+          "cash_nt": -761220878,
+          "cash_over_attempted_notional": -0.0380610439,
+          "errors": 15,
+          "gain_mean_nt": 345861169.4,
+          "hits": 5,
+          "loss_mean_nt": 166035115.0,
+          "miss": 3,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 20000000000,
+          "unknown": 1
+        }
+      },
+      "sizes": {
+        "1000000000": 20
+      }
+    },
+    "liquid_menu": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 0,
+        "break_even_at_observed_payoffs": null,
+        "cash_nt": 0,
+        "cash_over_attempted_notional": null,
+        "errors": 0,
+        "gain_mean_nt": null,
+        "hits": 0,
+        "loss_mean_nt": null,
+        "miss": 0,
+        "n": 0,
+        "nominal20": 0,
+        "precision": null,
+        "size_nt": 0,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 0,
+        "break_even_at_observed_payoffs": null,
+        "cash_by_status_nt": {},
+        "cash_nt": 0,
+        "cash_over_attempted_notional": null,
+        "count_priced_errors": 0,
+        "days_above_zero": 0,
+        "days_with_attempts": 0,
+        "errors": 0,
+        "false_attempts_per_win_at_parity": null,
+        "gain_mean_nt": null,
+        "gross_losses_nt": 0,
+        "gross_winners_nt": 0,
+        "hindsight_max_affordable_errors": null,
+        "hits": 0,
+        "issuers": 0,
+        "known_net_nt": 0,
+        "largest_error_nt": null,
+        "loss_mean_nt": null,
+        "loss_median_nt": null,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": null,
+        "max_winner_nt": null,
+        "mean_predicted_positive": null,
+        "miss": 0,
+        "n": 0,
+        "net_without_best_day_nt": null,
+        "net_without_best_issuer_nt": null,
+        "net_without_worst_day_nt": null,
+        "net_without_worst_issuer_nt": null,
+        "nominal20": 0,
+        "precision": null,
+        "refusal_cost_in_mean_wins": null,
+        "single_size_writeoff_in_mean_wins": null,
+        "size_nt": 0,
+        "status": {},
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": null,
+        "winner_total_without_best_nt": null,
+        "winners_days": 0,
+        "winners_issuers": 0,
+        "worst_order_affordable_errors": null
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "upper": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        }
+      },
+      "sizes": {}
+    },
+    "liquid_q95": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": -277356006,
+          "hits": 2,
+          "miss": 0,
+          "n": 5,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": -98617152,
+          "hits": 0,
+          "miss": 2,
+          "n": 3,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": -360611308,
+          "hits": 1,
+          "miss": 0,
+          "n": 3,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": -66017312,
+          "hits": 0,
+          "miss": 0,
+          "n": 1,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 11,
+        "break_even_at_observed_payoffs": 0.49396713216345495,
+        "cash_nt": -704762096,
+        "cash_over_attempted_notional": -0.06406928145454545,
+        "errors": 8,
+        "gain_mean_nt": 146543043.0,
+        "hits": 3,
+        "loss_mean_nt": 143048903.125,
+        "miss": 2,
+        "n": 11,
+        "nominal20": 1,
+        "precision": 0.2727272727272727,
+        "size_nt": 11000000000,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 12,
+        "break_even_at_observed_payoffs": 0.48503456865315725,
+        "cash_by_status_nt": {
+          "bounded": -229609098,
+          "miss": -777470,
+          "strict": -572215210
+        },
+        "cash_nt": -802601778,
+        "cash_over_attempted_notional": -0.0668834815,
+        "count_priced_errors": 7,
+        "days_above_zero": 0,
+        "days_with_attempts": 4,
+        "errors": 9,
+        "false_attempts_per_win_at_parity": 1.0617087206315983,
+        "gain_mean_nt": 146543043.0,
+        "gross_losses_nt": 1242230907,
+        "gross_winners_nt": 439629129,
+        "hindsight_max_affordable_errors": 6,
+        "hits": 3,
+        "issuers": 12,
+        "known_net_nt": -802601778,
+        "largest_error_nt": 344561905,
+        "loss_mean_nt": 138025656.33333334,
+        "loss_median_nt": 97839682,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": 3,
+        "max_winner_nt": 380588958,
+        "mean_predicted_positive": 0.12365245431886647,
+        "miss": 2,
+        "n": 12,
+        "net_without_best_day_nt": -736584466,
+        "net_without_best_issuer_nt": -1183190736,
+        "net_without_worst_day_nt": -441990470,
+        "net_without_worst_issuer_nt": -458039873,
+        "nominal20": 1,
+        "precision": 0.25,
+        "refusal_cost_in_mean_wins": 0.002652701841328626,
+        "single_size_writeoff_in_mean_wins": 6.939717063197603,
+        "size_nt": 12000000000,
+        "status": {
+          "bounded": 3,
+          "miss": 2,
+          "strict": 7
+        },
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": 37310398,
+        "winner_total_without_best_nt": 59040171,
+        "winners_days": 2,
+        "winners_issuers": 3,
+        "worst_order_affordable_errors": 1
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 12,
+          "break_even_at_observed_payoffs": 0.48503456865315725,
+          "cash_nt": -802601778,
+          "cash_over_attempted_notional": -0.0668834815,
+          "errors": 9,
+          "gain_mean_nt": 146543043.0,
+          "hits": 3,
+          "loss_mean_nt": 138025656.33333334,
+          "miss": 2,
+          "n": 12,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 12000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 12,
+          "break_even_at_observed_payoffs": 0.48503456865315725,
+          "cash_nt": -802601778,
+          "cash_over_attempted_notional": -0.0668834815,
+          "errors": 9,
+          "gain_mean_nt": 146543043.0,
+          "hits": 3,
+          "loss_mean_nt": 138025656.33333334,
+          "miss": 2,
+          "n": 12,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 12000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 12,
+          "break_even_at_observed_payoffs": 0.4541562119508188,
+          "cash_nt": -702601778,
+          "cash_over_attempted_notional": -0.05855014816666667,
+          "errors": 9,
+          "gain_mean_nt": 156543043.0,
+          "hits": 3,
+          "loss_mean_nt": 130247878.55555555,
+          "miss": 2,
+          "n": 12,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 12000000000,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 12,
+          "break_even_at_observed_payoffs": 0.6313585372940551,
+          "cash_nt": -1819180299,
+          "cash_over_attempted_notional": -0.15159835825,
+          "errors": 9,
+          "gain_mean_nt": 146543043.0,
+          "hits": 3,
+          "loss_mean_nt": 250978825.33333334,
+          "miss": 1,
+          "n": 12,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 12000000000,
+          "unknown": 1
+        },
+        "upper": {
+          "attempts": 12,
+          "break_even_at_observed_payoffs": 0.23088445647061503,
+          "cash_nt": 680838635,
+          "cash_over_attempted_notional": 0.05673655291666667,
+          "errors": 8,
+          "gain_mean_nt": 425938927.5,
+          "hits": 4,
+          "loss_mean_nt": 127864634.375,
+          "miss": 2,
+          "n": 12,
+          "nominal20": 1,
+          "precision": 0.3333333333333333,
+          "size_nt": 12000000000,
+          "unknown": 0
+        }
+      },
+      "sizes": {
+        "1000000000": 12
+      }
+    },
+    "mean_menu": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 0,
+        "break_even_at_observed_payoffs": null,
+        "cash_nt": 0,
+        "cash_over_attempted_notional": null,
+        "errors": 0,
+        "gain_mean_nt": null,
+        "hits": 0,
+        "loss_mean_nt": null,
+        "miss": 0,
+        "n": 0,
+        "nominal20": 0,
+        "precision": null,
+        "size_nt": 0,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 0,
+        "break_even_at_observed_payoffs": null,
+        "cash_by_status_nt": {},
+        "cash_nt": 0,
+        "cash_over_attempted_notional": null,
+        "count_priced_errors": 0,
+        "days_above_zero": 0,
+        "days_with_attempts": 0,
+        "errors": 0,
+        "false_attempts_per_win_at_parity": null,
+        "gain_mean_nt": null,
+        "gross_losses_nt": 0,
+        "gross_winners_nt": 0,
+        "hindsight_max_affordable_errors": null,
+        "hits": 0,
+        "issuers": 0,
+        "known_net_nt": 0,
+        "largest_error_nt": null,
+        "loss_mean_nt": null,
+        "loss_median_nt": null,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": null,
+        "max_winner_nt": null,
+        "mean_predicted_positive": null,
+        "miss": 0,
+        "n": 0,
+        "net_without_best_day_nt": null,
+        "net_without_best_issuer_nt": null,
+        "net_without_worst_day_nt": null,
+        "net_without_worst_issuer_nt": null,
+        "nominal20": 0,
+        "precision": null,
+        "refusal_cost_in_mean_wins": null,
+        "single_size_writeoff_in_mean_wins": null,
+        "size_nt": 0,
+        "status": {},
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": null,
+        "winner_total_without_best_nt": null,
+        "winners_days": 0,
+        "winners_issuers": 0,
+        "worst_order_affordable_errors": null
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        },
+        "upper": {
+          "attempts": 0,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": 0,
+          "cash_over_attempted_notional": null,
+          "errors": 0,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": null,
+          "miss": 0,
+          "n": 0,
+          "nominal20": 0,
+          "precision": null,
+          "size_nt": 0,
+          "unknown": 0
+        }
+      },
+      "sizes": {}
+    },
+    "positive_10": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": 312339609,
+          "hits": 2,
+          "miss": 0,
+          "n": 3,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": -98228417,
+          "hits": 0,
+          "miss": 1,
+          "n": 2,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": -418789856,
+          "hits": 1,
+          "miss": 0,
+          "n": 4,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": -66017312,
+          "hits": 0,
+          "miss": 0,
+          "n": 1,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 10,
+        "break_even_at_observed_payoffs": 0.40147817516892487,
+        "cash_nt": -270695976,
+        "cash_over_attempted_notional": -0.0270695976,
+        "errors": 7,
+        "gain_mean_nt": 159657433.0,
+        "hits": 3,
+        "loss_mean_nt": 107095467.85714285,
+        "miss": 1,
+        "n": 10,
+        "nominal20": 1,
+        "precision": 0.3,
+        "size_nt": 10000000000,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 10,
+        "break_even_at_observed_payoffs": 0.40147817516892487,
+        "cash_by_status_nt": {
+          "bounded": -23818558,
+          "miss": -388735,
+          "strict": -246488683
+        },
+        "cash_nt": -270695976,
+        "cash_over_attempted_notional": -0.0270695976,
+        "count_priced_errors": 6,
+        "days_above_zero": 1,
+        "days_with_attempts": 4,
+        "errors": 7,
+        "false_attempts_per_win_at_parity": 1.4907954201476648,
+        "gain_mean_nt": 159657433.0,
+        "gross_losses_nt": 749668275,
+        "gross_winners_nt": 478972299,
+        "hindsight_max_affordable_errors": 6,
+        "hits": 3,
+        "issuers": 10,
+        "known_net_nt": -270695976,
+        "largest_error_nt": 336792750,
+        "loss_mean_nt": 107095467.85714285,
+        "loss_median_nt": 66017312,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": 4,
+        "max_winner_nt": 380588958,
+        "mean_predicted_positive": 0.13846118987844733,
+        "miss": 1,
+        "n": 10,
+        "net_without_best_day_nt": -583035585,
+        "net_without_best_issuer_nt": -651284934,
+        "net_without_worst_day_nt": 148093880,
+        "net_without_worst_issuer_nt": 66096774,
+        "nominal20": 1,
+        "precision": 0.3,
+        "refusal_cost_in_mean_wins": 0.0024348067778341394,
+        "single_size_writeoff_in_mean_wins": 6.369683120234058,
+        "size_nt": 10000000000,
+        "status": {
+          "bounded": 2,
+          "miss": 1,
+          "strict": 7
+        },
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": 61072943,
+        "winner_total_without_best_nt": 98383341,
+        "winners_days": 2,
+        "winners_issuers": 3,
+        "worst_order_affordable_errors": 2
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 10,
+          "break_even_at_observed_payoffs": 0.40147817516892487,
+          "cash_nt": -270695976,
+          "cash_over_attempted_notional": -0.0270695976,
+          "errors": 7,
+          "gain_mean_nt": 159657433.0,
+          "hits": 3,
+          "loss_mean_nt": 107095467.85714285,
+          "miss": 1,
+          "n": 10,
+          "nominal20": 1,
+          "precision": 0.3,
+          "size_nt": 10000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 10,
+          "break_even_at_observed_payoffs": 0.40147817516892487,
+          "cash_nt": -270695976,
+          "cash_over_attempted_notional": -0.0270695976,
+          "errors": 7,
+          "gain_mean_nt": 159657433.0,
+          "hits": 3,
+          "loss_mean_nt": 107095467.85714285,
+          "miss": 1,
+          "n": 10,
+          "nominal20": 1,
+          "precision": 0.3,
+          "size_nt": 10000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 10,
+          "break_even_at_observed_payoffs": 0.3673782474456292,
+          "cash_nt": -180695976,
+          "cash_over_attempted_notional": -0.0180695976,
+          "errors": 7,
+          "gain_mean_nt": 169657433.0,
+          "hits": 3,
+          "loss_mean_nt": 98524039.28571428,
+          "miss": 1,
+          "n": 10,
+          "nominal20": 1,
+          "precision": 0.3,
+          "size_nt": 10000000000,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 10,
+          "break_even_at_observed_payoffs": 0.40147817516892487,
+          "cash_nt": -270695976,
+          "cash_over_attempted_notional": -0.0270695976,
+          "errors": 7,
+          "gain_mean_nt": 159657433.0,
+          "hits": 3,
+          "loss_mean_nt": 107095467.85714285,
+          "miss": 1,
+          "n": 10,
+          "nominal20": 1,
+          "precision": 0.3,
+          "size_nt": 10000000000,
+          "unknown": 0
+        },
+        "upper": {
+          "attempts": 10,
+          "break_even_at_observed_payoffs": 0.3213191936121761,
+          "cash_nt": -69774932,
+          "cash_over_attempted_notional": -0.0069774932,
+          "errors": 7,
+          "gain_mean_nt": 222123350.33333334,
+          "hits": 3,
+          "loss_mean_nt": 105163569.0,
+          "miss": 1,
+          "n": 10,
+          "nominal20": 1,
+          "precision": 0.3,
+          "size_nt": 10000000000,
+          "unknown": 0
+        }
+      },
+      "sizes": {
+        "1000000000": 10
+      }
+    },
+    "positive_q95": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": -386642487,
+          "hits": 3,
+          "miss": 0,
+          "n": 8,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": -172988501,
+          "hits": 0,
+          "miss": 2,
+          "n": 4,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": -493927688,
+          "hits": 1,
+          "miss": 0,
+          "n": 5,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": -214760010,
+          "hits": 0,
+          "miss": 0,
+          "n": 3,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 19,
+        "break_even_at_observed_payoffs": 0.47091257770075773,
+        "cash_nt": -1170479004,
+        "cash_over_attempted_notional": -0.06160415810526316,
+        "errors": 15,
+        "gain_mean_nt": 125175518.0,
+        "hits": 4,
+        "loss_mean_nt": 111412071.73333333,
+        "miss": 2,
+        "n": 19,
+        "nominal20": 1,
+        "precision": 0.21052631578947367,
+        "size_nt": 19000000000,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 20,
+        "break_even_at_observed_payoffs": 0.46900873195089127,
+        "cash_by_status_nt": {
+          "bounded": -229609098,
+          "miss": -777470,
+          "strict": -1037932118
+        },
+        "cash_nt": -1268318686,
+        "cash_over_attempted_notional": -0.0634159343,
+        "count_priced_errors": 14,
+        "days_above_zero": 0,
+        "days_with_attempts": 4,
+        "errors": 16,
+        "false_attempts_per_win_at_parity": 1.1321564650628029,
+        "gain_mean_nt": 125175518.0,
+        "gross_losses_nt": 1769020758,
+        "gross_winners_nt": 500702072,
+        "hindsight_max_affordable_errors": 9,
+        "hits": 4,
+        "issuers": 20,
+        "known_net_nt": -1268318686,
+        "largest_error_nt": 344561905,
+        "loss_mean_nt": 110563797.375,
+        "loss_median_nt": 74371349.0,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": 4,
+        "max_winner_nt": 380588958,
+        "mean_predicted_positive": 0.11521034926717474,
+        "miss": 2,
+        "n": 20,
+        "net_without_best_day_nt": -1095330185,
+        "net_without_best_issuer_nt": -1648907644,
+        "net_without_worst_day_nt": -774390998,
+        "net_without_worst_issuer_nt": -923756781,
+        "nominal20": 1,
+        "precision": 0.2,
+        "refusal_cost_in_mean_wins": 0.003105519403562604,
+        "single_size_writeoff_in_mean_wins": 8.1243303183295,
+        "size_nt": 20000000000,
+        "status": {
+          "bounded": 3,
+          "miss": 2,
+          "strict": 15
+        },
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": 49191670.5,
+        "winner_total_without_best_nt": 120113114,
+        "winners_days": 2,
+        "winners_issuers": 4,
+        "worst_order_affordable_errors": 1
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.46900873195089127,
+          "cash_nt": -1268318686,
+          "cash_over_attempted_notional": -0.0634159343,
+          "errors": 16,
+          "gain_mean_nt": 125175518.0,
+          "hits": 4,
+          "loss_mean_nt": 110563797.375,
+          "miss": 2,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.2,
+          "size_nt": 20000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.46900873195089127,
+          "cash_nt": -1268318686,
+          "cash_over_attempted_notional": -0.0634159343,
+          "errors": 16,
+          "gain_mean_nt": 125175518.0,
+          "hits": 4,
+          "loss_mean_nt": 110563797.375,
+          "miss": 2,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.2,
+          "size_nt": 20000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.42961344993083317,
+          "cash_nt": -1088318686,
+          "cash_over_attempted_notional": -0.0544159343,
+          "errors": 16,
+          "gain_mean_nt": 135175518.0,
+          "hits": 4,
+          "loss_mean_nt": 101813797.375,
+          "miss": 2,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.2,
+          "size_nt": 20000000000,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.5817381331942917,
+          "cash_nt": -2284897207,
+          "cash_over_attempted_notional": -0.11424486035,
+          "errors": 16,
+          "gain_mean_nt": 125175518.0,
+          "hits": 4,
+          "loss_mean_nt": 174099954.9375,
+          "miss": 1,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.2,
+          "size_nt": 20000000000,
+          "unknown": 1
+        },
+        "upper": {
+          "attempts": 20,
+          "break_even_at_observed_payoffs": 0.22642654174700394,
+          "cash_nt": 215121727,
+          "cash_over_attempted_notional": 0.01075608635,
+          "errors": 15,
+          "gain_mean_nt": 352965730.6,
+          "hits": 5,
+          "loss_mean_nt": 103313795.06666666,
+          "miss": 2,
+          "n": 20,
+          "nominal20": 1,
+          "precision": 0.25,
+          "size_nt": 20000000000,
+          "unknown": 0
+        }
+      },
+      "sizes": {
+        "1000000000": 20
+      }
+    },
+    "positive_q99": {
+      "days": {
+        "2026-12-28": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-29": {
+          "cash_nt": -388735,
+          "hits": 0,
+          "miss": 1,
+          "n": 1,
+          "unknown": 0
+        },
+        "2026-12-30": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        },
+        "2026-12-31": {
+          "cash_nt": 0,
+          "hits": 0,
+          "miss": 0,
+          "n": 0,
+          "unknown": 0
+        }
+      },
+      "one_slot": {
+        "attempts": 1,
+        "break_even_at_observed_payoffs": null,
+        "cash_nt": -388735,
+        "cash_over_attempted_notional": -0.000388735,
+        "errors": 1,
+        "gain_mean_nt": null,
+        "hits": 0,
+        "loss_mean_nt": 388735.0,
+        "miss": 1,
+        "n": 1,
+        "nominal20": 0,
+        "precision": 0.0,
+        "size_nt": 1000000000,
+        "unknown": 0
+      },
+      "pre_entry": {
+        "attempts": 1,
+        "break_even_at_observed_payoffs": null,
+        "cash_by_status_nt": {
+          "miss": -388735
+        },
+        "cash_nt": -388735,
+        "cash_over_attempted_notional": -0.000388735,
+        "count_priced_errors": 0,
+        "days_above_zero": 0,
+        "days_with_attempts": 1,
+        "errors": 1,
+        "false_attempts_per_win_at_parity": null,
+        "gain_mean_nt": null,
+        "gross_losses_nt": 388735,
+        "gross_winners_nt": 0,
+        "hindsight_max_affordable_errors": null,
+        "hits": 0,
+        "issuers": 1,
+        "known_net_nt": -388735,
+        "largest_error_nt": 388735,
+        "loss_mean_nt": 388735.0,
+        "loss_median_nt": 388735,
+        "max_integer_false_attempts_strict_plus_at_mean_loss": null,
+        "max_winner_nt": null,
+        "mean_predicted_positive": 0.20277024149851774,
+        "miss": 1,
+        "n": 1,
+        "net_without_best_day_nt": 0,
+        "net_without_best_issuer_nt": 0,
+        "net_without_worst_day_nt": 0,
+        "net_without_worst_issuer_nt": 0,
+        "nominal20": 0,
+        "precision": 0.0,
+        "refusal_cost_in_mean_wins": null,
+        "single_size_writeoff_in_mean_wins": null,
+        "size_nt": 1000000000,
+        "status": {
+          "miss": 1
+        },
+        "unknown": 0,
+        "unknown_mean_net_for_parity_nt": null,
+        "winner_median_nt": null,
+        "winner_total_without_best_nt": null,
+        "winners_days": 0,
+        "winners_issuers": 0,
+        "worst_order_affordable_errors": null
+      },
+      "sensitivity": {
+        "conditional": {
+          "attempts": 1,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": -388735,
+          "cash_over_attempted_notional": -0.000388735,
+          "errors": 1,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": 388735.0,
+          "miss": 1,
+          "n": 1,
+          "nominal20": 0,
+          "precision": 0.0,
+          "size_nt": 1000000000,
+          "unknown": 0
+        },
+        "known_only": {
+          "attempts": 1,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": -388735,
+          "cash_over_attempted_notional": -0.000388735,
+          "errors": 1,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": 388735.0,
+          "miss": 1,
+          "n": 1,
+          "nominal20": 0,
+          "precision": 0.0,
+          "size_nt": 1000000000,
+          "unknown": 0
+        },
+        "no_surcharge": {
+          "attempts": 1,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": -388735,
+          "cash_over_attempted_notional": -0.000388735,
+          "errors": 1,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": 388735.0,
+          "miss": 1,
+          "n": 1,
+          "nominal20": 0,
+          "precision": 0.0,
+          "size_nt": 1000000000,
+          "unknown": 0
+        },
+        "ordinary": {
+          "attempts": 1,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": -388735,
+          "cash_over_attempted_notional": -0.000388735,
+          "errors": 1,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": 388735.0,
+          "miss": 1,
+          "n": 1,
+          "nominal20": 0,
+          "precision": 0.0,
+          "size_nt": 1000000000,
+          "unknown": 0
+        },
+        "upper": {
+          "attempts": 1,
+          "break_even_at_observed_payoffs": null,
+          "cash_nt": -388735,
+          "cash_over_attempted_notional": -0.000388735,
+          "errors": 1,
+          "gain_mean_nt": null,
+          "hits": 0,
+          "loss_mean_nt": 388735.0,
+          "miss": 1,
+          "n": 1,
+          "nominal20": 0,
+          "precision": 0.0,
+          "size_nt": 1000000000,
+          "unknown": 0
+        }
+      },
+      "sizes": {
+        "1000000000": 1
+      }
+    }
+  },
+  "train_params": {
+    "100000000": {
+      "breakeven": 0.5750013562491374,
+      "loss_nt": 26851900.171224732,
+      "q95": 0.027177666487531275,
+      "q99": 0.0526565343575618,
+      "win_nt": 19846946.5
+    },
+    "500000000": {
+      "breakeven": 0.5676069788839663,
+      "loss_nt": 69630497.54202193,
+      "q95": 0.08602598641792325,
+      "q99": 0.22328001646005735,
+      "win_nt": 53043289.307692304
+    },
+    "1000000000": {
+      "breakeven": 0.5232943034147287,
+      "loss_nt": 123098200.8888889,
+      "q95": 0.08559545897787807,
+      "q99": 0.20221026615272986,
+      "win_nt": 112138835.10714285
+    },
+    "2000000000": {
+      "breakeven": 0.488567182629441,
+      "loss_nt": 229520005.32234433,
+      "q95": 0.08559545897787807,
+      "q99": 0.20221026615272986,
+      "win_nt": 240261866.0
+    }
+  },
+  "unattainable_hindsight": {
+    "fixed_1": {
+      "conditional": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 783528402,
+            "feasible_days": 4,
+            "up_to_nt": 783528402,
+            "up_to_slot_nt": 783528402
+          },
+          "10": {
+            "exactly_nt": 515186431,
+            "feasible_days": 4,
+            "up_to_nt": 1522601210,
+            "up_to_slot_nt": 1522601210
+          },
+          "20": {
+            "exactly_nt": -1861881959,
+            "feasible_days": 4,
+            "up_to_nt": 1522601210,
+            "up_to_slot_nt": 1522601210
+          },
+          "3": {
+            "exactly_nt": 1212224012,
+            "feasible_days": 4,
+            "up_to_nt": 1288921237,
+            "up_to_slot_nt": 1288921237
+          },
+          "5": {
+            "exactly_nt": 1155059312,
+            "feasible_days": 4,
+            "up_to_nt": 1427595047,
+            "up_to_slot_nt": 1427595047
+          }
+        },
+        "excluding_best_winner_nt": 1057149887,
+        "hits": 13,
+        "n": 606,
+        "one_slot_full_period_nt": 1522601210,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 465451323,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 465451323,
+              "up_to_slot_nt": 465451323
+            },
+            "10": {
+              "exactly_nt": 1172524621,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "20": {
+              "exactly_nt": 875808665,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "3": {
+              "exactly_nt": 939622118,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 939622118,
+              "up_to_slot_nt": 939622118
+            },
+            "5": {
+              "exactly_nt": 1078295928,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1078295928,
+              "up_to_slot_nt": 1078295928
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 255216544,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 255216544,
+              "up_to_slot_nt": 255216544
+            },
+            "10": {
+              "exactly_nt": 139112052,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "20": {
+              "exactly_nt": -517253586,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "3": {
+              "exactly_nt": 285563186,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "5": {
+              "exactly_nt": 284785716,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 37310398,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "10": {
+              "exactly_nt": -315730808,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37797061,
+              "up_to_slot_nt": 37797061
+            },
+            "20": {
+              "exactly_nt": -1002091176,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37797061,
+              "up_to_slot_nt": 37797061
+            },
+            "3": {
+              "exactly_nt": 23882154,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 37797061,
+              "up_to_slot_nt": 37797061
+            },
+            "5": {
+              "exactly_nt": -61710576,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37797061,
+              "up_to_slot_nt": 37797061
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 25550137,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "10": {
+              "exactly_nt": -480719434,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "20": {
+              "exactly_nt": -1218345862,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "3": {
+              "exactly_nt": -36843446,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "5": {
+              "exactly_nt": -146311756,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            }
+          }
+        },
+        "positive_sizes": {
+          "1000000000": 13
+        },
+        "skip_nonpositive_nt": 1522601210
+      },
+      "known_only": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 783528402,
+            "feasible_days": 4,
+            "up_to_nt": 783528402,
+            "up_to_slot_nt": 783528402
+          },
+          "10": {
+            "exactly_nt": 453687428,
+            "feasible_days": 4,
+            "up_to_nt": 1522114547,
+            "up_to_slot_nt": 1522114547
+          },
+          "20": {
+            "exactly_nt": -1948287851,
+            "feasible_days": 4,
+            "up_to_nt": 1522114547,
+            "up_to_slot_nt": 1522114547
+          },
+          "3": {
+            "exactly_nt": 1170982133,
+            "feasible_days": 4,
+            "up_to_nt": 1288434574,
+            "up_to_slot_nt": 1288434574
+          },
+          "5": {
+            "exactly_nt": 1109735135,
+            "feasible_days": 4,
+            "up_to_nt": 1427108384,
+            "up_to_slot_nt": 1427108384
+          }
+        },
+        "excluding_best_winner_nt": 1056663224,
+        "hits": 12,
+        "n": 588,
+        "one_slot_full_period_nt": 1522114547,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 465451323,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 465451323,
+              "up_to_slot_nt": 465451323
+            },
+            "10": {
+              "exactly_nt": 1172524621,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "20": {
+              "exactly_nt": 875808665,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "3": {
+              "exactly_nt": 939622118,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 939622118,
+              "up_to_slot_nt": 939622118
+            },
+            "5": {
+              "exactly_nt": 1078295928,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1078295928,
+              "up_to_slot_nt": 1078295928
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 255216544,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 255216544,
+              "up_to_slot_nt": 255216544
+            },
+            "10": {
+              "exactly_nt": 139112052,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "20": {
+              "exactly_nt": -517253586,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "3": {
+              "exactly_nt": 285563186,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "5": {
+              "exactly_nt": 284785716,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 37310398,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "10": {
+              "exactly_nt": -377229811,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "20": {
+              "exactly_nt": -1088497068,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "3": {
+              "exactly_nt": -17359725,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "5": {
+              "exactly_nt": -107034753,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 25550137,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "10": {
+              "exactly_nt": -480719434,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "20": {
+              "exactly_nt": -1218345862,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "3": {
+              "exactly_nt": -36843446,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "5": {
+              "exactly_nt": -146311756,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            }
+          }
+        },
+        "positive_sizes": {
+          "1000000000": 12
+        },
+        "skip_nonpositive_nt": 1522114547
+      },
+      "no_surcharge": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 823528402,
+            "feasible_days": 4,
+            "up_to_nt": 823528402,
+            "up_to_slot_nt": 823528402
+          },
+          "10": {
+            "exactly_nt": 800468760,
+            "feasible_days": 4,
+            "up_to_nt": 1648507144,
+            "up_to_slot_nt": 1648507144
+          },
+          "20": {
+            "exactly_nt": -1208287851,
+            "feasible_days": 4,
+            "up_to_nt": 1648507144,
+            "up_to_slot_nt": 1648507144
+          },
+          "3": {
+            "exactly_nt": 1280982133,
+            "feasible_days": 4,
+            "up_to_nt": 1358434574,
+            "up_to_slot_nt": 1358434574
+          },
+          "5": {
+            "exactly_nt": 1279735135,
+            "feasible_days": 4,
+            "up_to_nt": 1517108384,
+            "up_to_slot_nt": 1517108384
+          }
+        },
+        "excluding_best_winner_nt": 1173055821,
+        "hits": 13,
+        "n": 606,
+        "one_slot_full_period_nt": 1648507144,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 475451323,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 475451323,
+              "up_to_slot_nt": 475451323
+            },
+            "10": {
+              "exactly_nt": 1259305953,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1259694688,
+              "up_to_slot_nt": 1259694688
+            },
+            "20": {
+              "exactly_nt": 1055808665,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 1259694688,
+              "up_to_slot_nt": 1259694688
+            },
+            "3": {
+              "exactly_nt": 969622118,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 969622118,
+              "up_to_slot_nt": 969622118
+            },
+            "5": {
+              "exactly_nt": 1128295928,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1128295928,
+              "up_to_slot_nt": 1128295928
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 265216544,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 265216544,
+              "up_to_slot_nt": 265216544
+            },
+            "10": {
+              "exactly_nt": 199112052,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 305951921,
+              "up_to_slot_nt": 305951921
+            },
+            "20": {
+              "exactly_nt": -357253586,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 305951921,
+              "up_to_slot_nt": 305951921
+            },
+            "3": {
+              "exactly_nt": 305563186,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 305951921,
+              "up_to_slot_nt": 305951921
+            },
+            "5": {
+              "exactly_nt": 304785716,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 305951921,
+              "up_to_slot_nt": 305951921
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 47310398,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 47310398,
+              "up_to_slot_nt": 47310398
+            },
+            "10": {
+              "exactly_nt": -277229811,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 47310398,
+              "up_to_slot_nt": 47310398
+            },
+            "20": {
+              "exactly_nt": -888497068,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 47310398,
+              "up_to_slot_nt": 47310398
+            },
+            "3": {
+              "exactly_nt": 12640275,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 47310398,
+              "up_to_slot_nt": 47310398
+            },
+            "5": {
+              "exactly_nt": -57034753,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 47310398,
+              "up_to_slot_nt": 47310398
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 35550137,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 35550137,
+              "up_to_slot_nt": 35550137
+            },
+            "10": {
+              "exactly_nt": -380719434,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 35550137,
+              "up_to_slot_nt": 35550137
+            },
+            "20": {
+              "exactly_nt": -1018345862,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 35550137,
+              "up_to_slot_nt": 35550137
+            },
+            "3": {
+              "exactly_nt": -6843446,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 35550137,
+              "up_to_slot_nt": 35550137
+            },
+            "5": {
+              "exactly_nt": -96311756,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 35550137,
+              "up_to_slot_nt": 35550137
+            }
+          }
+        },
+        "positive_sizes": {
+          "1000000000": 13
+        },
+        "skip_nonpositive_nt": 1648507144
+      },
+      "ordinary": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 783528402,
+            "feasible_days": 4,
+            "up_to_nt": 783528402,
+            "up_to_slot_nt": 783528402
+          },
+          "10": {
+            "exactly_nt": 338122958,
+            "feasible_days": 4,
+            "up_to_nt": 1522114547,
+            "up_to_slot_nt": 1522114547
+          },
+          "20": {
+            "exactly_nt": -2111048403,
+            "feasible_days": 4,
+            "up_to_nt": 1522114547,
+            "up_to_slot_nt": 1522114547
+          },
+          "3": {
+            "exactly_nt": 1140059526,
+            "feasible_days": 4,
+            "up_to_nt": 1288434574,
+            "up_to_slot_nt": 1288434574
+          },
+          "5": {
+            "exactly_nt": 1078357014,
+            "feasible_days": 4,
+            "up_to_nt": 1427108384,
+            "up_to_slot_nt": 1427108384
+          }
+        },
+        "excluding_best_winner_nt": 1056663224,
+        "hits": 12,
+        "n": 606,
+        "one_slot_full_period_nt": 1522114547,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 465451323,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 465451323,
+              "up_to_slot_nt": 465451323
+            },
+            "10": {
+              "exactly_nt": 1172524621,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "20": {
+              "exactly_nt": 875808665,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "3": {
+              "exactly_nt": 939622118,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 939622118,
+              "up_to_slot_nt": 939622118
+            },
+            "5": {
+              "exactly_nt": 1078295928,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1078295928,
+              "up_to_slot_nt": 1078295928
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 255216544,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 255216544,
+              "up_to_slot_nt": 255216544
+            },
+            "10": {
+              "exactly_nt": 90270736,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "20": {
+              "exactly_nt": -591236200,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "3": {
+              "exactly_nt": 285563186,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "5": {
+              "exactly_nt": 284785716,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 37310398,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "10": {
+              "exactly_nt": -443952965,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "20": {
+              "exactly_nt": -1177275006,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "3": {
+              "exactly_nt": -48282332,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "5": {
+              "exactly_nt": -138412874,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 25550137,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "10": {
+              "exactly_nt": -480719434,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "20": {
+              "exactly_nt": -1218345862,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "3": {
+              "exactly_nt": -36843446,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "5": {
+              "exactly_nt": -146311756,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            }
+          }
+        },
+        "positive_sizes": {
+          "1000000000": 12
+        },
+        "skip_nonpositive_nt": 1522114547
+      },
+      "pre_entry": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 783528402,
+            "feasible_days": 4,
+            "up_to_nt": 783528402,
+            "up_to_slot_nt": 783528402
+          },
+          "10": {
+            "exactly_nt": 453687428,
+            "feasible_days": 4,
+            "up_to_nt": 1522114547,
+            "up_to_slot_nt": 1522114547
+          },
+          "20": {
+            "exactly_nt": -1948287851,
+            "feasible_days": 4,
+            "up_to_nt": 1522114547,
+            "up_to_slot_nt": 1522114547
+          },
+          "3": {
+            "exactly_nt": 1170982133,
+            "feasible_days": 4,
+            "up_to_nt": 1288434574,
+            "up_to_slot_nt": 1288434574
+          },
+          "5": {
+            "exactly_nt": 1109735135,
+            "feasible_days": 4,
+            "up_to_nt": 1427108384,
+            "up_to_slot_nt": 1427108384
+          }
+        },
+        "excluding_best_winner_nt": 1056663224,
+        "hits": 12,
+        "n": 606,
+        "one_slot_full_period_nt": 1522114547,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 465451323,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 465451323,
+              "up_to_slot_nt": 465451323
+            },
+            "10": {
+              "exactly_nt": 1172524621,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "20": {
+              "exactly_nt": 875808665,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 1173302091,
+              "up_to_slot_nt": 1173302091
+            },
+            "3": {
+              "exactly_nt": 939622118,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 939622118,
+              "up_to_slot_nt": 939622118
+            },
+            "5": {
+              "exactly_nt": 1078295928,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1078295928,
+              "up_to_slot_nt": 1078295928
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 255216544,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 255216544,
+              "up_to_slot_nt": 255216544
+            },
+            "10": {
+              "exactly_nt": 139112052,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "20": {
+              "exactly_nt": -517253586,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "3": {
+              "exactly_nt": 285563186,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            },
+            "5": {
+              "exactly_nt": 284785716,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 285951921,
+              "up_to_slot_nt": 285951921
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 37310398,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "10": {
+              "exactly_nt": -377229811,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "20": {
+              "exactly_nt": -1088497068,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "3": {
+              "exactly_nt": -17359725,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            },
+            "5": {
+              "exactly_nt": -107034753,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 37310398,
+              "up_to_slot_nt": 37310398
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 25550137,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "10": {
+              "exactly_nt": -480719434,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "20": {
+              "exactly_nt": -1218345862,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "3": {
+              "exactly_nt": -36843446,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "5": {
+              "exactly_nt": -146311756,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            }
+          }
+        },
+        "positive_sizes": {
+          "1000000000": 12
+        },
+        "skip_nonpositive_nt": 1522114547
+      },
+      "train_pre_entry": {
+        "excluding_best_winner_nt": 2448631707,
+        "hits": 28,
+        "n": 847,
+        "one_slot_full_period_nt": 2500291171,
+        "positive_sizes": {
+          "1000000000": 28
+        },
+        "skip_nonpositive_nt": 3139887383
+      },
+      "upper": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 2052815927,
+            "feasible_days": 4,
+            "up_to_nt": 2052815927,
+            "up_to_slot_nt": 2052815927
+          },
+          "10": {
+            "exactly_nt": 2609280982,
+            "feasible_days": 4,
+            "up_to_nt": 3551372358,
+            "up_to_slot_nt": 3551372358
+          },
+          "20": {
+            "exactly_nt": 397762350,
+            "feasible_days": 4,
+            "up_to_nt": 3551372358,
+            "up_to_slot_nt": 3551372358
+          },
+          "3": {
+            "exactly_nt": 3076311465,
+            "feasible_days": 4,
+            "up_to_nt": 3193375171,
+            "up_to_slot_nt": 3193375171
+          },
+          "5": {
+            "exactly_nt": 3078697473,
+            "feasible_days": 4,
+            "up_to_nt": 3395293252,
+            "up_to_slot_nt": 3395293252
+          }
+        },
+        "excluding_best_winner_nt": 2474643529,
+        "hits": 15,
+        "n": 606,
+        "one_slot_full_period_nt": 3551372358,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 1076728829,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1076728829,
+              "up_to_slot_nt": 1076728829
+            },
+            "10": {
+              "exactly_nt": 2249642185,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2250030920,
+              "up_to_slot_nt": 2250030920
+            },
+            "20": {
+              "exactly_nt": 2016873777,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2250030920,
+              "up_to_slot_nt": 2250030920
+            },
+            "3": {
+              "exactly_nt": 1922769110,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1922769110,
+              "up_to_slot_nt": 1922769110
+            },
+            "5": {
+              "exactly_nt": 2093951814,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2093951814,
+              "up_to_slot_nt": 2093951814
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 725828811,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 725828811,
+              "up_to_slot_nt": 725828811
+            },
+            "10": {
+              "exactly_nt": 1002569264,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1051083151,
+              "up_to_slot_nt": 1051083151
+            },
+            "20": {
+              "exactly_nt": 457886049,
+              "min_wins_for_positive_exact_k_or_null": 2,
+              "up_to_nt": 1051083151,
+              "up_to_slot_nt": 1051083151
+            },
+            "3": {
+              "exactly_nt": 1020347774,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1020347774,
+              "up_to_slot_nt": 1020347774
+            },
+            "5": {
+              "exactly_nt": 1050694416,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1051083151,
+              "up_to_slot_nt": 1051083151
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 224708150,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 224708150,
+              "up_to_slot_nt": 224708150
+            },
+            "10": {
+              "exactly_nt": -162211033,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 224708150,
+              "up_to_slot_nt": 224708150
+            },
+            "20": {
+              "exactly_nt": -858651614,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 224708150,
+              "up_to_slot_nt": 224708150
+            },
+            "3": {
+              "exactly_nt": 170038027,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 224708150,
+              "up_to_slot_nt": 224708150
+            },
+            "5": {
+              "exactly_nt": 80362999,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 224708150,
+              "up_to_slot_nt": 224708150
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 25550137,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "10": {
+              "exactly_nt": -480719434,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "20": {
+              "exactly_nt": -1218345862,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "3": {
+              "exactly_nt": -36843446,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            },
+            "5": {
+              "exactly_nt": -146311756,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 25550137,
+              "up_to_slot_nt": 25550137
+            }
+          }
+        },
+        "positive_sizes": {
+          "1000000000": 15
+        },
+        "skip_nonpositive_nt": 3551372358
+      }
+    },
+    "menu": {
+      "conditional": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 1628207967,
+            "feasible_days": 4,
+            "up_to_nt": 1628207967,
+            "up_to_slot_nt": 1628207967
+          },
+          "10": {
+            "exactly_nt": 2846113022,
+            "feasible_days": 4,
+            "up_to_nt": 3261965933,
+            "up_to_slot_nt": 3261965933
+          },
+          "20": {
+            "exactly_nt": 2020880413,
+            "feasible_days": 4,
+            "up_to_nt": 3261965933,
+            "up_to_slot_nt": 3261965933
+          },
+          "3": {
+            "exactly_nt": 2656480131,
+            "feasible_days": 4,
+            "up_to_nt": 2703143122,
+            "up_to_slot_nt": 2703143122
+          },
+          "5": {
+            "exactly_nt": 2885081004,
+            "feasible_days": 4,
+            "up_to_nt": 3013088270,
+            "up_to_slot_nt": 3013088270
+          }
+        },
+        "excluding_best_winner_nt": 2316951468,
+        "hits": 14,
+        "n": 606,
+        "one_slot_full_period_nt": 3261965933,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 945014465,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 945014465,
+              "up_to_slot_nt": 945014465
+            },
+            "10": {
+              "exactly_nt": 2482925686,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "20": {
+              "exactly_nt": 2323775619,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "3": {
+              "exactly_nt": 1924491610,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1924491610,
+              "up_to_slot_nt": 1924491610
+            },
+            "5": {
+              "exactly_nt": 2234436758,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2234436758,
+              "up_to_slot_nt": 2234436758
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 525404477,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 525404477,
+              "up_to_slot_nt": 525404477
+            },
+            "10": {
+              "exactly_nt": 526198300,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "20": {
+              "exactly_nt": 307898044,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "3": {
+              "exactly_nt": 602943589,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "5": {
+              "exactly_nt": 602166119,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 90182240,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "10": {
+              "exactly_nt": -44581399,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 107712403,
+              "up_to_slot_nt": 107712403
+            },
+            "20": {
+              "exactly_nt": -265903838,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 107712403,
+              "up_to_slot_nt": 107712403
+            },
+            "3": {
+              "exactly_nt": 96220697,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 107712403,
+              "up_to_slot_nt": 107712403
+            },
+            "5": {
+              "exactly_nt": 57133451,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 107712403,
+              "up_to_slot_nt": 107712403
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 67606785,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "10": {
+              "exactly_nt": -118429565,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "20": {
+              "exactly_nt": -344889412,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "3": {
+              "exactly_nt": 32824235,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "5": {
+              "exactly_nt": -8655324,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            }
+          }
+        },
+        "positive_sizes": {
+          "2000000000": 14
+        },
+        "skip_nonpositive_nt": 3261965933
+      },
+      "known_only": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 1628207967,
+            "feasible_days": 4,
+            "up_to_nt": 1628207967,
+            "up_to_slot_nt": 1628207967
+          },
+          "10": {
+            "exactly_nt": 2807213661,
+            "feasible_days": 4,
+            "up_to_nt": 3244435770,
+            "up_to_slot_nt": 3244435770
+          },
+          "20": {
+            "exactly_nt": 1979485361,
+            "feasible_days": 4,
+            "up_to_nt": 3244435770,
+            "up_to_slot_nt": 3244435770
+          },
+          "3": {
+            "exactly_nt": 2619610712,
+            "feasible_days": 4,
+            "up_to_nt": 2685612959,
+            "up_to_slot_nt": 2685612959
+          },
+          "5": {
+            "exactly_nt": 2847802851,
+            "feasible_days": 4,
+            "up_to_nt": 2995558107,
+            "up_to_slot_nt": 2995558107
+          }
+        },
+        "excluding_best_winner_nt": 2299421305,
+        "hits": 13,
+        "n": 588,
+        "one_slot_full_period_nt": 3244435770,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 945014465,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 945014465,
+              "up_to_slot_nt": 945014465
+            },
+            "10": {
+              "exactly_nt": 2482925686,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "20": {
+              "exactly_nt": 2323775619,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "3": {
+              "exactly_nt": 1924491610,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1924491610,
+              "up_to_slot_nt": 1924491610
+            },
+            "5": {
+              "exactly_nt": 2234436758,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2234436758,
+              "up_to_slot_nt": 2234436758
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 525404477,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 525404477,
+              "up_to_slot_nt": 525404477
+            },
+            "10": {
+              "exactly_nt": 526198300,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "20": {
+              "exactly_nt": 307898044,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "3": {
+              "exactly_nt": 602943589,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "5": {
+              "exactly_nt": 602166119,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 90182240,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "10": {
+              "exactly_nt": -83480760,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "20": {
+              "exactly_nt": -307298890,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "3": {
+              "exactly_nt": 59351278,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "5": {
+              "exactly_nt": 19855298,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 67606785,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "10": {
+              "exactly_nt": -118429565,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "20": {
+              "exactly_nt": -344889412,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "3": {
+              "exactly_nt": 32824235,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "5": {
+              "exactly_nt": -8655324,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            }
+          }
+        },
+        "positive_sizes": {
+          "2000000000": 13
+        },
+        "skip_nonpositive_nt": 3244435770
+      },
+      "no_surcharge": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 1668207967,
+            "feasible_days": 4,
+            "up_to_nt": 1668207967,
+            "up_to_slot_nt": 1668207967
+          },
+          "10": {
+            "exactly_nt": 3158684848,
+            "feasible_days": 4,
+            "up_to_nt": 3375518222,
+            "up_to_slot_nt": 3375518222
+          },
+          "20": {
+            "exactly_nt": 2719485361,
+            "feasible_days": 4,
+            "up_to_nt": 3375518222,
+            "up_to_slot_nt": 3375518222
+          },
+          "3": {
+            "exactly_nt": 2729610712,
+            "feasible_days": 4,
+            "up_to_nt": 2755612959,
+            "up_to_slot_nt": 2755612959
+          },
+          "5": {
+            "exactly_nt": 3017802851,
+            "feasible_days": 4,
+            "up_to_nt": 3085558107,
+            "up_to_slot_nt": 3085558107
+          }
+        },
+        "excluding_best_winner_nt": 2420503757,
+        "hits": 14,
+        "n": 606,
+        "one_slot_full_period_nt": 3375518222,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 955014465,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 955014465,
+              "up_to_slot_nt": 955014465
+            },
+            "10": {
+              "exactly_nt": 2574396873,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2574396873,
+              "up_to_slot_nt": 2574396873
+            },
+            "20": {
+              "exactly_nt": 2503775619,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2574396873,
+              "up_to_slot_nt": 2574396873
+            },
+            "3": {
+              "exactly_nt": 1954491610,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1954491610,
+              "up_to_slot_nt": 1954491610
+            },
+            "5": {
+              "exactly_nt": 2284436758,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2284436758,
+              "up_to_slot_nt": 2284436758
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 535404477,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 535404477,
+              "up_to_slot_nt": 535404477
+            },
+            "10": {
+              "exactly_nt": 586198300,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 623332324,
+              "up_to_slot_nt": 623332324
+            },
+            "20": {
+              "exactly_nt": 467898044,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 623332324,
+              "up_to_slot_nt": 623332324
+            },
+            "3": {
+              "exactly_nt": 622943589,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 623332324,
+              "up_to_slot_nt": 623332324
+            },
+            "5": {
+              "exactly_nt": 622166119,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 623332324,
+              "up_to_slot_nt": 623332324
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 100182240,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 100182240,
+              "up_to_slot_nt": 100182240
+            },
+            "10": {
+              "exactly_nt": 16519240,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 100182240,
+              "up_to_slot_nt": 100182240
+            },
+            "20": {
+              "exactly_nt": -107298890,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 100182240,
+              "up_to_slot_nt": 100182240
+            },
+            "3": {
+              "exactly_nt": 89351278,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 100182240,
+              "up_to_slot_nt": 100182240
+            },
+            "5": {
+              "exactly_nt": 69855298,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 100182240,
+              "up_to_slot_nt": 100182240
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 77606785,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 77606785,
+              "up_to_slot_nt": 77606785
+            },
+            "10": {
+              "exactly_nt": -18429565,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 77606785,
+              "up_to_slot_nt": 77606785
+            },
+            "20": {
+              "exactly_nt": -144889412,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 77606785,
+              "up_to_slot_nt": 77606785
+            },
+            "3": {
+              "exactly_nt": 62824235,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 77606785,
+              "up_to_slot_nt": 77606785
+            },
+            "5": {
+              "exactly_nt": 41344676,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 77606785,
+              "up_to_slot_nt": 77606785
+            }
+          }
+        },
+        "positive_sizes": {
+          "2000000000": 14
+        },
+        "skip_nonpositive_nt": 3375518222
+      },
+      "ordinary": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 1628207967,
+            "feasible_days": 4,
+            "up_to_nt": 1628207967,
+            "up_to_slot_nt": 1628207967
+          },
+          "10": {
+            "exactly_nt": 2775569585,
+            "feasible_days": 4,
+            "up_to_nt": 3244435770,
+            "up_to_slot_nt": 3244435770
+          },
+          "20": {
+            "exactly_nt": 1943112532,
+            "feasible_days": 4,
+            "up_to_nt": 3244435770,
+            "up_to_slot_nt": 3244435770
+          },
+          "3": {
+            "exactly_nt": 2611354428,
+            "feasible_days": 4,
+            "up_to_nt": 2685612959,
+            "up_to_slot_nt": 2685612959
+          },
+          "5": {
+            "exactly_nt": 2839500822,
+            "feasible_days": 4,
+            "up_to_nt": 2995558107,
+            "up_to_slot_nt": 2995558107
+          }
+        },
+        "excluding_best_winner_nt": 2299421305,
+        "hits": 13,
+        "n": 606,
+        "one_slot_full_period_nt": 3244435770,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 945014465,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 945014465,
+              "up_to_slot_nt": 945014465
+            },
+            "10": {
+              "exactly_nt": 2482925686,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "20": {
+              "exactly_nt": 2323775619,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "3": {
+              "exactly_nt": 1924491610,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1924491610,
+              "up_to_slot_nt": 1924491610
+            },
+            "5": {
+              "exactly_nt": 2234436758,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2234436758,
+              "up_to_slot_nt": 2234436758
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 525404477,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 525404477,
+              "up_to_slot_nt": 525404477
+            },
+            "10": {
+              "exactly_nt": 506398258,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "20": {
+              "exactly_nt": 285579112,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "3": {
+              "exactly_nt": 602943589,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "5": {
+              "exactly_nt": 602166119,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 90182240,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "10": {
+              "exactly_nt": -95324794,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "20": {
+              "exactly_nt": -321352787,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "3": {
+              "exactly_nt": 51094994,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "5": {
+              "exactly_nt": 11553269,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 67606785,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "10": {
+              "exactly_nt": -118429565,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "20": {
+              "exactly_nt": -344889412,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "3": {
+              "exactly_nt": 32824235,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "5": {
+              "exactly_nt": -8655324,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            }
+          }
+        },
+        "positive_sizes": {
+          "2000000000": 13
+        },
+        "skip_nonpositive_nt": 3244435770
+      },
+      "pre_entry": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 1628207967,
+            "feasible_days": 4,
+            "up_to_nt": 1628207967,
+            "up_to_slot_nt": 1628207967
+          },
+          "10": {
+            "exactly_nt": 2807213661,
+            "feasible_days": 4,
+            "up_to_nt": 3244435770,
+            "up_to_slot_nt": 3244435770
+          },
+          "20": {
+            "exactly_nt": 1979485361,
+            "feasible_days": 4,
+            "up_to_nt": 3244435770,
+            "up_to_slot_nt": 3244435770
+          },
+          "3": {
+            "exactly_nt": 2619610712,
+            "feasible_days": 4,
+            "up_to_nt": 2685612959,
+            "up_to_slot_nt": 2685612959
+          },
+          "5": {
+            "exactly_nt": 2847802851,
+            "feasible_days": 4,
+            "up_to_nt": 2995558107,
+            "up_to_slot_nt": 2995558107
+          }
+        },
+        "excluding_best_winner_nt": 2299421305,
+        "hits": 13,
+        "n": 606,
+        "one_slot_full_period_nt": 3244435770,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 945014465,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 945014465,
+              "up_to_slot_nt": 945014465
+            },
+            "10": {
+              "exactly_nt": 2482925686,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "20": {
+              "exactly_nt": 2323775619,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2483314421,
+              "up_to_slot_nt": 2483314421
+            },
+            "3": {
+              "exactly_nt": 1924491610,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1924491610,
+              "up_to_slot_nt": 1924491610
+            },
+            "5": {
+              "exactly_nt": 2234436758,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2234436758,
+              "up_to_slot_nt": 2234436758
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 525404477,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 525404477,
+              "up_to_slot_nt": 525404477
+            },
+            "10": {
+              "exactly_nt": 526198300,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "20": {
+              "exactly_nt": 307898044,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "3": {
+              "exactly_nt": 602943589,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            },
+            "5": {
+              "exactly_nt": 602166119,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 603332324,
+              "up_to_slot_nt": 603332324
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 90182240,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "10": {
+              "exactly_nt": -83480760,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "20": {
+              "exactly_nt": -307298890,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "3": {
+              "exactly_nt": 59351278,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            },
+            "5": {
+              "exactly_nt": 19855298,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 90182240,
+              "up_to_slot_nt": 90182240
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 67606785,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "10": {
+              "exactly_nt": -118429565,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "20": {
+              "exactly_nt": -344889412,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "3": {
+              "exactly_nt": 32824235,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "5": {
+              "exactly_nt": -8655324,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            }
+          }
+        },
+        "positive_sizes": {
+          "2000000000": 13
+        },
+        "skip_nonpositive_nt": 3244435770
+      },
+      "train_pre_entry": {
+        "excluding_best_winner_nt": 5354973203,
+        "hits": 29,
+        "n": 847,
+        "one_slot_full_period_nt": 5325642266,
+        "positive_sizes": {
+          "2000000000": 28,
+          "500000000": 1
+        },
+        "skip_nonpositive_nt": 6750389125
+      },
+      "upper": {
+        "daily_total": {
+          "1": {
+            "exactly_nt": 4151924764,
+            "feasible_days": 4,
+            "up_to_nt": 4151924764,
+            "up_to_slot_nt": 4151924764
+          },
+          "10": {
+            "exactly_nt": 6939917281,
+            "feasible_days": 4,
+            "up_to_nt": 7333609392,
+            "up_to_slot_nt": 7333609392
+          },
+          "20": {
+            "exactly_nt": 6146155702,
+            "feasible_days": 4,
+            "up_to_nt": 7333609392,
+            "up_to_slot_nt": 7333609392
+          },
+          "3": {
+            "exactly_nt": 6427950815,
+            "feasible_days": 4,
+            "up_to_nt": 6493564327,
+            "up_to_slot_nt": 6493564327
+          },
+          "5": {
+            "exactly_nt": 6799226074,
+            "feasible_days": 4,
+            "up_to_nt": 6946203860,
+            "up_to_slot_nt": 6946203860
+          }
+        },
+        "excluding_best_winner_nt": 5178167342,
+        "hits": 16,
+        "n": 606,
+        "one_slot_full_period_nt": 7333609392,
+        "oracle_daily": {
+          "2026-12-28": {
+            "1": {
+              "exactly_nt": 2155442050,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2155442050,
+              "up_to_slot_nt": 2155442050
+            },
+            "10": {
+              "exactly_nt": 4638756471,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 4638756471,
+              "up_to_slot_nt": 4638756471
+            },
+            "20": {
+              "exactly_nt": 4500920030,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 4638756471,
+              "up_to_slot_nt": 4638756471
+            },
+            "3": {
+              "exactly_nt": 3876639253,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 3876639253,
+              "up_to_slot_nt": 3876639253
+            },
+            "5": {
+              "exactly_nt": 4251350939,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 4251350939,
+              "up_to_slot_nt": 4251350939
+            }
+          },
+          "2026-12-29": {
+            "1": {
+              "exactly_nt": 1463976133,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 1463976133,
+              "up_to_slot_nt": 1463976133
+            },
+            "10": {
+              "exactly_nt": 2125585958,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2162346340,
+              "up_to_slot_nt": 2162346340
+            },
+            "20": {
+              "exactly_nt": 1918452969,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2162346340,
+              "up_to_slot_nt": 2162346340
+            },
+            "3": {
+              "exactly_nt": 2084418493,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2084418493,
+              "up_to_slot_nt": 2084418493
+            },
+            "5": {
+              "exactly_nt": 2161957605,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 2162346340,
+              "up_to_slot_nt": 2162346340
+            }
+          },
+          "2026-12-30": {
+            "1": {
+              "exactly_nt": 464899796,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 464899796,
+              "up_to_slot_nt": 464899796
+            },
+            "10": {
+              "exactly_nt": 294004417,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 464899796,
+              "up_to_slot_nt": 464899796
+            },
+            "20": {
+              "exactly_nt": 71672115,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 464899796,
+              "up_to_slot_nt": 464899796
+            },
+            "3": {
+              "exactly_nt": 434068834,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 464899796,
+              "up_to_slot_nt": 464899796
+            },
+            "5": {
+              "exactly_nt": 394572854,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 464899796,
+              "up_to_slot_nt": 464899796
+            }
+          },
+          "2026-12-31": {
+            "1": {
+              "exactly_nt": 67606785,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "10": {
+              "exactly_nt": -118429565,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "20": {
+              "exactly_nt": -344889412,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "3": {
+              "exactly_nt": 32824235,
+              "min_wins_for_positive_exact_k_or_null": 1,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            },
+            "5": {
+              "exactly_nt": -8655324,
+              "min_wins_for_positive_exact_k_or_null": null,
+              "up_to_nt": 67606785,
+              "up_to_slot_nt": 67606785
+            }
+          }
+        },
+        "positive_sizes": {
+          "2000000000": 16
+        },
+        "skip_nonpositive_nt": 7333609392
+      }
+    }
+  }
+}

@@ -1,0 +1,2243 @@
+{
+  "cuts": 154,
+  "eligible": 7072,
+  "enabled": [
+    "failed"
+  ],
+  "execution_allowed": false,
+  "fold_evidence": {
+    "peer_et": "4046981208fd14358c6bd863deef6470b09b83f34d8f1b572fa9f60f59be912b",
+    "template_et": "d3b8f6c046ac7a63016da45c9ee6dcddcef82cfb589e5c47b4eef60831fdae5c"
+  },
+  "n": 7735,
+  "plan": "a99917517e1424bc462434f0746c92c1a328473d489919bb9b89e56e9155b466",
+  "policies": {
+    "candidate": {
+      "avg_capped_roi": 0.12076050310365855,
+      "avg_forecast_risk": 0.10262573709556727,
+      "avg_forecast_roi": 0.09146841937699968,
+      "december_reset": {
+        "attempts": 4,
+        "end_ton": 9.451033921,
+        "halted": false,
+        "ledger": [
+          {
+            "after": 9931377789,
+            "before": 10000000000,
+            "issuer": 1467,
+            "matured": 1797281856,
+            "outcome": "known",
+            "pnl": -68622211,
+            "score": 0.2558738894593959,
+            "stake": 2000000000,
+            "t0": 1797280831,
+            "token": "a7bd516e97d4cb1425593fc51019a2dbe32e6249244b746fa8cf80bfb5ce0c53"
+          },
+          {
+            "after": 9904447906,
+            "before": 9931377789,
+            "issuer": 1342,
+            "matured": 1797368192,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.0066931762700013385,
+            "stake": 2000000000,
+            "t0": 1797367167,
+            "token": "79301b74d1b3f58c24df859f37cb3711eb99e38c6bc0a1b017143ea0d5568802"
+          },
+          {
+            "after": 9877518023,
+            "before": 9904447906,
+            "issuer": 1468,
+            "matured": 1797429674,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.19340538184289005,
+            "stake": 2000000000,
+            "t0": 1797428649,
+            "token": "d5e486872f07013dbb65c9bb841d63e1301227a7ab7109b6477d23a915bf9e0a"
+          },
+          {
+            "after": 9451033921,
+            "before": 9877518023,
+            "issuer": 1468,
+            "matured": 1798106972,
+            "outcome": "known",
+            "pnl": -426484102,
+            "score": 0.05578433370525067,
+            "stake": 2000000000,
+            "t0": 1798105947,
+            "token": "de98f4da0b53527861c2f0f6a4b1e493612da73b3e5dc751035c8d994d7ba217"
+          }
+        ],
+        "max_drawdown_ton": 0.548966079,
+        "positive": 0,
+        "skips": {
+          "issuer_limit": 5,
+          "reserved": 6
+        },
+        "start_ton": 10
+      },
+      "eligible": 7072,
+      "incoherent": 0,
+      "issuers": 48,
+      "loss20": 39,
+      "months": {
+        "2026-07": {
+          "avg_capped_roi": 0.16665684409374998,
+          "avg_forecast_risk": 0.04918460710778419,
+          "avg_forecast_roi": 0.02351924470984211,
+          "issuers": 3,
+          "loss20": 0,
+          "nominal20": 5,
+          "positive": 10,
+          "refused": 0,
+          "robust20": 2,
+          "selected": 16,
+          "stakes": [
+            0,
+            0,
+            0,
+            16
+          ],
+          "two_largest": 14,
+          "unknown": 0
+        },
+        "2026-08": {
+          "avg_capped_roi": 0.09706040847948717,
+          "avg_forecast_risk": 0.12918321371215594,
+          "avg_forecast_roi": 0.08051259804014638,
+          "issuers": 19,
+          "loss20": 32,
+          "nominal20": 51,
+          "positive": 67,
+          "refused": 12,
+          "robust20": 39,
+          "selected": 195,
+          "stakes": [
+            0,
+            0,
+            7,
+            188
+          ],
+          "two_largest": 91,
+          "unknown": 1
+        },
+        "2026-09": {
+          "avg_capped_roi": 0.3279688770227273,
+          "avg_forecast_risk": 0.09106382513017222,
+          "avg_forecast_roi": 0.1409055154082961,
+          "issuers": 4,
+          "loss20": 0,
+          "nominal20": 9,
+          "positive": 14,
+          "refused": 7,
+          "robust20": 8,
+          "selected": 22,
+          "stakes": [
+            0,
+            0,
+            1,
+            21
+          ],
+          "two_largest": 18,
+          "unknown": 0
+        },
+        "2026-10": {
+          "avg_capped_roi": 0.0695237829390244,
+          "avg_forecast_risk": 0.04035138847813476,
+          "avg_forecast_roi": 0.08885287628604274,
+          "issuers": 17,
+          "loss20": 5,
+          "nominal20": 8,
+          "positive": 12,
+          "refused": 8,
+          "robust20": 3,
+          "selected": 41,
+          "stakes": [
+            0,
+            0,
+            0,
+            41
+          ],
+          "two_largest": 16,
+          "unknown": 0
+        },
+        "2026-11": {
+          "avg_capped_roi": 0.16894188955128206,
+          "avg_forecast_risk": 0.06318889900561864,
+          "avg_forecast_roi": 0.14599177329593732,
+          "issuers": 6,
+          "loss20": 0,
+          "nominal20": 11,
+          "positive": 18,
+          "refused": 6,
+          "robust20": 8,
+          "selected": 39,
+          "stakes": [
+            0,
+            0,
+            0,
+            39
+          ],
+          "two_largest": 22,
+          "unknown": 0
+        },
+        "2026-12": {
+          "avg_capped_roi": 0.09077545143333335,
+          "avg_forecast_risk": 0.10409221587097785,
+          "avg_forecast_roi": 0.09925390648120339,
+          "issuers": 3,
+          "loss20": 2,
+          "nominal20": 2,
+          "positive": 3,
+          "refused": 2,
+          "robust20": 2,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            0,
+            15
+          ],
+          "two_largest": 14,
+          "unknown": 0
+        }
+      },
+      "nominal20": 86,
+      "positive": 124,
+      "refused": 35,
+      "robust20": 62,
+      "selected": 328,
+      "simulation": {
+        "attempts": 30,
+        "end_ton": 18.572508907,
+        "halted": true,
+        "ledger": [
+          {
+            "after": 10008960787,
+            "before": 10000000000,
+            "issuer": 283,
+            "matured": 1785226348,
+            "outcome": "known",
+            "pnl": 8960787,
+            "score": 0.0234181831176673,
+            "stake": 2000000000,
+            "t0": 1785225323,
+            "token": "09c40cbd5ffb48a06fc92f5ad1781d1ad53163c9d41dd9c6a8e06f677f573710"
+          },
+          {
+            "after": 9982030904,
+            "before": 10008960787,
+            "issuer": 275,
+            "matured": 1785313744,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.008156812591768573,
+            "stake": 2000000000,
+            "t0": 1785312719,
+            "token": "ce16eebdda01e5a5a187093b049b2b0d2a68e427d046b6e49413d9769891010b"
+          },
+          {
+            "after": 10141425104,
+            "before": 9982030904,
+            "issuer": 283,
+            "matured": 1785332869,
+            "outcome": "known",
+            "pnl": 159394200,
+            "score": 0.049972590048845175,
+            "stake": 2000000000,
+            "t0": 1785331844,
+            "token": "ef6d58a241df3172be7b5c7eb15cfaeafdec9392e7cbaa0c64aa53847d98e19f"
+          },
+          {
+            "after": 11250530076,
+            "before": 10141425104,
+            "issuer": 558,
+            "matured": 1785403276,
+            "outcome": "known",
+            "pnl": 1109104972,
+            "score": 0.03730966764494987,
+            "stake": 2000000000,
+            "t0": 1785402251,
+            "token": "7b8d0915f3e1fd7b143966518e7788f2b6914ec51fb13e825adf4af53fd4b4c1"
+          },
+          {
+            "after": 11223600193,
+            "before": 11250530076,
+            "issuer": 275,
+            "matured": 1785512564,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.013553412080761756,
+            "stake": 2000000000,
+            "t0": 1785511539,
+            "token": "376e57c910e274a4f2d4d8f49a8e693b9e4d4c776cec3ce8b752323598dbb96b"
+          },
+          {
+            "after": 12743990362,
+            "before": 11223600193,
+            "issuer": 558,
+            "matured": 1785522310,
+            "outcome": "known",
+            "pnl": 1520390169,
+            "score": 0.035331116119542386,
+            "stake": 2000000000,
+            "t0": 1785521285,
+            "token": "cad68ed32bbfa8048cb8b42e889f0484941dabbed0c249d0c277f1a0cde72b79"
+          },
+          {
+            "after": 12716106240,
+            "before": 12743990362,
+            "issuer": 558,
+            "matured": 1785581789,
+            "outcome": "known",
+            "pnl": -27884122,
+            "score": 0.07117935134868161,
+            "stake": 2000000000,
+            "t0": 1785580764,
+            "token": "c4cf905691e8f33e0c3dd2bfb16afb629b877b77339e961beae03e2891a5fb00"
+          },
+          {
+            "after": 11751200702,
+            "before": 12716106240,
+            "issuer": 671,
+            "matured": 1785750529,
+            "outcome": "known",
+            "pnl": -964905538,
+            "score": 0.0008647236920173058,
+            "stake": 2000000000,
+            "t0": 1785749504,
+            "token": "7eb7510a8917233161ff868766c8079c60f5613c00245621446acfce34e51d58"
+          },
+          {
+            "after": 15067120065,
+            "before": 11751200702,
+            "issuer": 558,
+            "matured": 1785759605,
+            "outcome": "known",
+            "pnl": 3315919363,
+            "score": 0.053144339314386134,
+            "stake": 2000000000,
+            "t0": 1785758580,
+            "token": "eddf39bbe5aada441ec1f79184d82ef28f6aa67572e11fd4ceea18ce9a6c274f"
+          },
+          {
+            "after": 15085405477,
+            "before": 15067120065,
+            "issuer": 275,
+            "matured": 1785774031,
+            "outcome": "known",
+            "pnl": 18285412,
+            "score": 0.012993430285653397,
+            "stake": 2000000000,
+            "t0": 1785773006,
+            "token": "1eaff0cfd4cf43395a6431f67bd72ee65dd5e28fceec7496c92365fa246c3be1"
+          },
+          {
+            "after": 14840710705,
+            "before": 15085405477,
+            "issuer": 703,
+            "matured": 1785806782,
+            "outcome": "known",
+            "pnl": -244694772,
+            "score": 0.021507017700993548,
+            "stake": 2000000000,
+            "t0": 1785805757,
+            "token": "a5df06017450cc274fa24281a5b89f60f0df5d58c62140aaedea30962dd801bb"
+          },
+          {
+            "after": 14813780822,
+            "before": 14840710705,
+            "issuer": 558,
+            "matured": 1785835839,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.04111310446730304,
+            "stake": 2000000000,
+            "t0": 1785834814,
+            "token": "adb3d261ac91caa5993eef6571b090b240362698a0a61850d26b1563585815ef"
+          },
+          {
+            "after": 14786850939,
+            "before": 14813780822,
+            "issuer": 275,
+            "matured": 1785862547,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.005170531874142027,
+            "stake": 2000000000,
+            "t0": 1785861522,
+            "token": "edd1683eb485947ee0a0a6dc93ebe72f93e2e37f84017168f71284499d06e446"
+          },
+          {
+            "after": 15471368529,
+            "before": 14786850939,
+            "issuer": 558,
+            "matured": 1785929396,
+            "outcome": "known",
+            "pnl": 684517590,
+            "score": 0.042462580602660685,
+            "stake": 2000000000,
+            "t0": 1785928371,
+            "token": "55eacfeb0d6914ac68be993d653e088565dfd618f3546f568d53006e3f974b4b"
+          },
+          {
+            "after": 15449419959,
+            "before": 15471368529,
+            "issuer": 826,
+            "matured": 1786085723,
+            "outcome": "known",
+            "pnl": -21948570,
+            "score": 0.05041288456979534,
+            "stake": 1000000000,
+            "t0": 1786084698,
+            "token": "36257cd9c7c872fd7c6b46105b76b9cc984dbe010646532dd0f4f572b9e1e228"
+          },
+          {
+            "after": 15148719614,
+            "before": 15449419959,
+            "issuer": 796,
+            "matured": 1786110272,
+            "outcome": "known",
+            "pnl": -300700345,
+            "score": 0.022307938174171656,
+            "stake": 1000000000,
+            "t0": 1786109247,
+            "token": "1bbf9371c32be722d8b7b8eb523df317808afa09a6e9c3f157a4137165b17d55"
+          },
+          {
+            "after": 15121789731,
+            "before": 15148719614,
+            "issuer": 796,
+            "matured": 1786151847,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.20371825226481133,
+            "stake": 2000000000,
+            "t0": 1786150822,
+            "token": "c3c12ed061ca5ac35db6b9193e422f529641227237c7b5a6d2da6d24ae6d93ae"
+          },
+          {
+            "after": 15937166664,
+            "before": 15121789731,
+            "issuer": 860,
+            "matured": 1786197297,
+            "outcome": "known",
+            "pnl": 815376933,
+            "score": 0.06872502764158021,
+            "stake": 2000000000,
+            "t0": 1786196272,
+            "token": "44263647a5d21d7330465e15a195aee8bd6e7919e4c46d1d5021987733db0682"
+          },
+          {
+            "after": 15915218094,
+            "before": 15937166664,
+            "issuer": 861,
+            "matured": 1786201744,
+            "outcome": "known",
+            "pnl": -21948570,
+            "score": 0.12061351148511264,
+            "stake": 1000000000,
+            "t0": 1786200719,
+            "token": "314f268fb665836011657a4dfe6a3342490b8368574c5f024f3608990e8c9462"
+          },
+          {
+            "after": 15914829359,
+            "before": 15915218094,
+            "issuer": 397,
+            "matured": 1786204903,
+            "outcome": "refused",
+            "pnl": -388735,
+            "score": 0.1277269714298905,
+            "stake": 1000000000,
+            "t0": 1786203878,
+            "token": "57b682aad4f3facfc1ea203d1fd17a745c473b2ccf23c4ebe31b6acb19f01362"
+          },
+          {
+            "after": 16502211534,
+            "before": 15914829359,
+            "issuer": 860,
+            "matured": 1786293306,
+            "outcome": "known",
+            "pnl": 587382175,
+            "score": 0.20146101998036373,
+            "stake": 2000000000,
+            "t0": 1786292281,
+            "token": "caae624c0f3994151d67be8e1979de735b163aa75e52a45e91c760ffdb7fb637"
+          },
+          {
+            "after": 18851340332,
+            "before": 16502211534,
+            "issuer": 860,
+            "matured": 1786361209,
+            "outcome": "known",
+            "pnl": 2349128798,
+            "score": 0.2366998561406043,
+            "stake": 2000000000,
+            "t0": 1786360184,
+            "token": "3d2a8c8ac504654040be13bb943683e564d73b9ca35f0019d7c28dec47a85a7a"
+          },
+          {
+            "after": 20539721564,
+            "before": 18851340332,
+            "issuer": 860,
+            "matured": 1786489439,
+            "outcome": "known",
+            "pnl": 1688381232,
+            "score": 0.2814047771526957,
+            "stake": 2000000000,
+            "t0": 1786488414,
+            "token": "8e52eb09109f2b078516a3f22f79b70ea73a73562c7baebd1d7749e307ffe0f4"
+          },
+          {
+            "after": 21686782146,
+            "before": 20539721564,
+            "issuer": 860,
+            "matured": 1786548494,
+            "outcome": "known",
+            "pnl": 1147060582,
+            "score": 0.271343485189337,
+            "stake": 2000000000,
+            "t0": 1786547469,
+            "token": "3f511a50e1e2a258d6765ef7ad8a44eaf4dae06f2fb66b540b9ddd2b822e6a13"
+          },
+          {
+            "after": 20898778391,
+            "before": 21686782146,
+            "issuer": 860,
+            "matured": 1786630269,
+            "outcome": "known",
+            "pnl": -788003755,
+            "score": 0.277569019462648,
+            "stake": 2000000000,
+            "t0": 1786629244,
+            "token": "bb08d48b50579f49ddda53a1790c58e8ce374b6ecc1acdf9a125f47a0658e304"
+          },
+          {
+            "after": 20948642600,
+            "before": 20898778391,
+            "issuer": 860,
+            "matured": 1786714091,
+            "outcome": "known",
+            "pnl": 49864209,
+            "score": 0.31971097579211927,
+            "stake": 2000000000,
+            "t0": 1786713066,
+            "token": "453e29ae6dcb118517eabe1f3caac68d294cc332dfbc5d2d67fcaf997c06f568"
+          },
+          {
+            "after": 20893065048,
+            "before": 20948642600,
+            "issuer": 975,
+            "matured": 1786717066,
+            "outcome": "known",
+            "pnl": -55577552,
+            "score": 0.0016964990445517275,
+            "stake": 2000000000,
+            "t0": 1786716041,
+            "token": "b1a825043910dbe92b29775a2c3c040fc9ed7118308e40ea075cbcf8c40d418d"
+          },
+          {
+            "after": 19616406046,
+            "before": 20893065048,
+            "issuer": 860,
+            "matured": 1786822526,
+            "outcome": "known",
+            "pnl": -1276659002,
+            "score": 0.15583430912812088,
+            "stake": 2000000000,
+            "t0": 1786821501,
+            "token": "d927abf1a198a3c70446e37e239a204c5cef559f24bb0ae640cca6092f9e9446"
+          },
+          {
+            "after": 19589476163,
+            "before": 19616406046,
+            "issuer": 1002,
+            "matured": 1786915610,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.00959581498998841,
+            "stake": 2000000000,
+            "t0": 1786914585,
+            "token": "00ee61da9b310ebf6b0d6fa966585ed87493bb5bfdac7d7a76a7a47f5ff01111"
+          },
+          {
+            "after": 18572508907,
+            "before": 19589476163,
+            "issuer": 1010,
+            "matured": 1786961953,
+            "outcome": "unknown",
+            "pnl": -1016967256,
+            "score": 0.023533432463339617,
+            "stake": 1000000000,
+            "t0": 1786960928,
+            "token": "602a98c07590c7237d18b11aa3dc1e69c32c98ae0677108635ffc6ba7236a736"
+          }
+        ],
+        "max_drawdown_ton": 3.114273239,
+        "positive": 13,
+        "skips": {
+          "issuer_limit": 44,
+          "reserved": 13,
+          "unknown_halt": 241
+        },
+        "start_ton": 10
+      },
+      "stakes": [
+        0,
+        0,
+        8,
+        320
+      ],
+      "two_largest": 91,
+      "unknown": 1
+    },
+    "selected": {
+      "avg_capped_roi": 0.10447610360681114,
+      "avg_forecast_risk": 0.14470205797501318,
+      "avg_forecast_roi": 0.11666517541341753,
+      "december_reset": {
+        "attempts": 4,
+        "end_ton": 9.48203653,
+        "halted": false,
+        "ledger": [
+          {
+            "after": 9973070117,
+            "before": 10000000000,
+            "issuer": 1342,
+            "matured": 1797267396,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.006589876822731572,
+            "stake": 2000000000,
+            "t0": 1797266371,
+            "token": "80f16762fb45c3ba8a32267ab2a5ccc345b252ac7b9475457228d5e312525591"
+          },
+          {
+            "after": 9930469202,
+            "before": 9973070117,
+            "issuer": 1467,
+            "matured": 1797281856,
+            "outcome": "known",
+            "pnl": -42600915,
+            "score": 0.2417751502837687,
+            "stake": 1000000000,
+            "t0": 1797280831,
+            "token": "a7bd516e97d4cb1425593fc51019a2dbe32e6249244b746fa8cf80bfb5ce0c53"
+          },
+          {
+            "after": 9908520632,
+            "before": 9930469202,
+            "issuer": 1468,
+            "matured": 1797429674,
+            "outcome": "known",
+            "pnl": -21948570,
+            "score": 0.2122337490035224,
+            "stake": 1000000000,
+            "t0": 1797428649,
+            "token": "d5e486872f07013dbb65c9bb841d63e1301227a7ab7109b6477d23a915bf9e0a"
+          },
+          {
+            "after": 9482036530,
+            "before": 9908520632,
+            "issuer": 1468,
+            "matured": 1798106972,
+            "outcome": "known",
+            "pnl": -426484102,
+            "score": 0.0598212325909578,
+            "stake": 2000000000,
+            "t0": 1798105947,
+            "token": "de98f4da0b53527861c2f0f6a4b1e493612da73b3e5dc751035c8d994d7ba217"
+          }
+        ],
+        "max_drawdown_ton": 0.51796347,
+        "positive": 0,
+        "skips": {
+          "issuer_limit": 5,
+          "reserved": 4
+        },
+        "start_ton": 10
+      },
+      "eligible": 7072,
+      "incoherent": 1,
+      "issuers": 57,
+      "loss20": 53,
+      "months": {
+        "2026-07": {
+          "avg_capped_roi": 0.26649991373333337,
+          "avg_forecast_risk": 0.13491085547665785,
+          "avg_forecast_roi": 0.03472006713145108,
+          "issuers": 2,
+          "loss20": 1,
+          "nominal20": 7,
+          "positive": 10,
+          "refused": 3,
+          "robust20": 3,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            2,
+            13
+          ],
+          "two_largest": 15,
+          "unknown": 0
+        },
+        "2026-08": {
+          "avg_capped_roi": 0.07119840064492752,
+          "avg_forecast_risk": 0.1822041884903747,
+          "avg_forecast_roi": 0.11985975598332302,
+          "issuers": 27,
+          "loss20": 45,
+          "nominal20": 59,
+          "positive": 76,
+          "refused": 12,
+          "robust20": 46,
+          "selected": 207,
+          "stakes": [
+            0,
+            0,
+            3,
+            204
+          ],
+          "two_largest": 112,
+          "unknown": 2
+        },
+        "2026-09": {
+          "avg_capped_roi": 0.27463249930000005,
+          "avg_forecast_risk": 0.11679934170901313,
+          "avg_forecast_roi": 0.12673436390868395,
+          "issuers": 5,
+          "loss20": 0,
+          "nominal20": 6,
+          "positive": 8,
+          "refused": 4,
+          "robust20": 5,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            4,
+            11
+          ],
+          "two_largest": 9,
+          "unknown": 0
+        },
+        "2026-10": {
+          "avg_capped_roi": 0.08347154802702704,
+          "avg_forecast_risk": 0.04661897979987933,
+          "avg_forecast_roi": 0.10227056894437579,
+          "issuers": 18,
+          "loss20": 5,
+          "nominal20": 9,
+          "positive": 13,
+          "refused": 6,
+          "robust20": 3,
+          "selected": 37,
+          "stakes": [
+            0,
+            1,
+            25,
+            11
+          ],
+          "two_largest": 14,
+          "unknown": 0
+        },
+        "2026-11": {
+          "avg_capped_roi": 0.1789987717777778,
+          "avg_forecast_risk": 0.05403640537897501,
+          "avg_forecast_roi": 0.13861903756210364,
+          "issuers": 6,
+          "loss20": 0,
+          "nominal20": 11,
+          "positive": 17,
+          "refused": 5,
+          "robust20": 8,
+          "selected": 36,
+          "stakes": [
+            0,
+            0,
+            23,
+            13
+          ],
+          "two_largest": 21,
+          "unknown": 0
+        },
+        "2026-12": {
+          "avg_capped_roi": 0.10448640576923077,
+          "avg_forecast_risk": 0.12127937726138421,
+          "avg_forecast_roi": 0.1289053308620255,
+          "issuers": 3,
+          "loss20": 2,
+          "nominal20": 2,
+          "positive": 3,
+          "refused": 1,
+          "robust20": 2,
+          "selected": 13,
+          "stakes": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "two_largest": 12,
+          "unknown": 0
+        }
+      },
+      "nominal20": 94,
+      "positive": 127,
+      "refused": 31,
+      "robust20": 67,
+      "selected": 323,
+      "simulation": {
+        "attempts": 26,
+        "end_ton": 24.170768723,
+        "halted": true,
+        "ledger": [
+          {
+            "after": 10159394200,
+            "before": 10000000000,
+            "issuer": 283,
+            "matured": 1785332869,
+            "outcome": "known",
+            "pnl": 159394200,
+            "score": 0.01577734039281596,
+            "stake": 2000000000,
+            "t0": 1785331844,
+            "token": "ef6d58a241df3172be7b5c7eb15cfaeafdec9392e7cbaa0c64aa53847d98e19f"
+          },
+          {
+            "after": 11322552296,
+            "before": 10159394200,
+            "issuer": 558,
+            "matured": 1785400405,
+            "outcome": "known",
+            "pnl": 1163158096,
+            "score": 0.03899634344669606,
+            "stake": 2000000000,
+            "t0": 1785399380,
+            "token": "3f3568437c28463328db04cbdebb5411c09cf0389ed1263fc6f01b24a52ca375"
+          },
+          {
+            "after": 11322163561,
+            "before": 11322552296,
+            "issuer": 558,
+            "matured": 1785508301,
+            "outcome": "refused",
+            "pnl": -388735,
+            "score": 0.004267195550409346,
+            "stake": 1000000000,
+            "t0": 1785507276,
+            "token": "ea67ef14169701a6dc36a0fd635f162bc7efd2c117da79af180162efcc88fff2"
+          },
+          {
+            "after": 11294279439,
+            "before": 11322163561,
+            "issuer": 558,
+            "matured": 1785581789,
+            "outcome": "known",
+            "pnl": -27884122,
+            "score": 0.030462581760216885,
+            "stake": 2000000000,
+            "t0": 1785580764,
+            "token": "c4cf905691e8f33e0c3dd2bfb16afb629b877b77339e961beae03e2891a5fb00"
+          },
+          {
+            "after": 11267349556,
+            "before": 11294279439,
+            "issuer": 558,
+            "matured": 1785663857,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.015175425545173656,
+            "stake": 2000000000,
+            "t0": 1785662832,
+            "token": "34c02eaa7d1ff038db9e1e238c3926a3c19b0bf85f9b47ef6570dddab45ab21e"
+          },
+          {
+            "after": 11035739383,
+            "before": 11267349556,
+            "issuer": 671,
+            "matured": 1785749271,
+            "outcome": "known",
+            "pnl": -231610173,
+            "score": 0.01661224533817126,
+            "stake": 2000000000,
+            "t0": 1785748246,
+            "token": "e16eaeb97f2f02f0688301d012fc679bc1b22c2be93677e6aa4af074be61ca09"
+          },
+          {
+            "after": 14351658746,
+            "before": 11035739383,
+            "issuer": 558,
+            "matured": 1785759605,
+            "outcome": "known",
+            "pnl": 3315919363,
+            "score": 0.11857944656760691,
+            "stake": 2000000000,
+            "t0": 1785758580,
+            "token": "eddf39bbe5aada441ec1f79184d82ef28f6aa67572e11fd4ceea18ce9a6c274f"
+          },
+          {
+            "after": 14106963974,
+            "before": 14351658746,
+            "issuer": 703,
+            "matured": 1785806782,
+            "outcome": "known",
+            "pnl": -244694772,
+            "score": 0.08444524012807357,
+            "stake": 2000000000,
+            "t0": 1785805757,
+            "token": "a5df06017450cc274fa24281a5b89f60f0df5d58c62140aaedea30962dd801bb"
+          },
+          {
+            "after": 14080034091,
+            "before": 14106963974,
+            "issuer": 558,
+            "matured": 1785835839,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.06898564765457149,
+            "stake": 2000000000,
+            "t0": 1785834814,
+            "token": "adb3d261ac91caa5993eef6571b090b240362698a0a61850d26b1563585815ef"
+          },
+          {
+            "after": 14023658932,
+            "before": 14080034091,
+            "issuer": 723,
+            "matured": 1785858086,
+            "outcome": "known",
+            "pnl": -56375159,
+            "score": 0.049916484179951454,
+            "stake": 2000000000,
+            "t0": 1785857061,
+            "token": "f623b664c0f46dffc6950247bfcb9fa9bb0b5824ddd97e5b7cded47bb1d551fb"
+          },
+          {
+            "after": 14708176522,
+            "before": 14023658932,
+            "issuer": 558,
+            "matured": 1785929396,
+            "outcome": "known",
+            "pnl": 684517590,
+            "score": 0.12399869273683048,
+            "stake": 2000000000,
+            "t0": 1785928371,
+            "token": "55eacfeb0d6914ac68be993d653e088565dfd618f3546f568d53006e3f974b4b"
+          },
+          {
+            "after": 19298211568,
+            "before": 14708176522,
+            "issuer": 796,
+            "matured": 1786009187,
+            "outcome": "known",
+            "pnl": 4590035046,
+            "score": 0.01642320988106239,
+            "stake": 2000000000,
+            "t0": 1786008162,
+            "token": "35dbae884d75de2e70cbb52110622c54939412d21a72b4742953c6f10beebd32"
+          },
+          {
+            "after": 19271281685,
+            "before": 19298211568,
+            "issuer": 826,
+            "matured": 1786085723,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.15832126665401713,
+            "stake": 2000000000,
+            "t0": 1786084698,
+            "token": "36257cd9c7c872fd7c6b46105b76b9cc984dbe010646532dd0f4f572b9e1e228"
+          },
+          {
+            "after": 22012841600,
+            "before": 19271281685,
+            "issuer": 796,
+            "matured": 1786100397,
+            "outcome": "known",
+            "pnl": 2741559915,
+            "score": 0.07588889479626275,
+            "stake": 2000000000,
+            "t0": 1786099372,
+            "token": "23c07d537254f7960b924b428bd4a80e7921fe486df1bcceb7d32774c9c791ee"
+          },
+          {
+            "after": 21985911717,
+            "before": 22012841600,
+            "issuer": 796,
+            "matured": 1786151847,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.2234588543037172,
+            "stake": 2000000000,
+            "t0": 1786150822,
+            "token": "c3c12ed061ca5ac35db6b9193e422f529641227237c7b5a6d2da6d24ae6d93ae"
+          },
+          {
+            "after": 22801288650,
+            "before": 21985911717,
+            "issuer": 860,
+            "matured": 1786197297,
+            "outcome": "known",
+            "pnl": 815376933,
+            "score": 0.11382416281594485,
+            "stake": 2000000000,
+            "t0": 1786196272,
+            "token": "44263647a5d21d7330465e15a195aee8bd6e7919e4c46d1d5021987733db0682"
+          },
+          {
+            "after": 22774358767,
+            "before": 22801288650,
+            "issuer": 861,
+            "matured": 1786201744,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.12639151395646653,
+            "stake": 2000000000,
+            "t0": 1786200719,
+            "token": "314f268fb665836011657a4dfe6a3342490b8368574c5f024f3608990e8c9462"
+          },
+          {
+            "after": 22773970032,
+            "before": 22774358767,
+            "issuer": 397,
+            "matured": 1786204903,
+            "outcome": "refused",
+            "pnl": -388735,
+            "score": 0.25341726587635505,
+            "stake": 2000000000,
+            "t0": 1786203878,
+            "token": "57b682aad4f3facfc1ea203d1fd17a745c473b2ccf23c4ebe31b6acb19f01362"
+          },
+          {
+            "after": 22734909495,
+            "before": 22773970032,
+            "issuer": 860,
+            "matured": 1786292870,
+            "outcome": "known",
+            "pnl": -39060537,
+            "score": 0.048896595972359284,
+            "stake": 2000000000,
+            "t0": 1786291845,
+            "token": "3215523f33b5b9c8023be151e62664f2d7878573194b35cef317b79bd74be835"
+          },
+          {
+            "after": 25084038293,
+            "before": 22734909495,
+            "issuer": 860,
+            "matured": 1786361209,
+            "outcome": "known",
+            "pnl": 2349128798,
+            "score": 0.2849963479316119,
+            "stake": 2000000000,
+            "t0": 1786360184,
+            "token": "3d2a8c8ac504654040be13bb943683e564d73b9ca35f0019d7c28dec47a85a7a"
+          },
+          {
+            "after": 25922334888,
+            "before": 25084038293,
+            "issuer": 860,
+            "matured": 1786489439,
+            "outcome": "known",
+            "pnl": 838296595,
+            "score": 0.21877644627983944,
+            "stake": 1000000000,
+            "t0": 1786488414,
+            "token": "8e52eb09109f2b078516a3f22f79b70ea73a73562c7baebd1d7749e307ffe0f4"
+          },
+          {
+            "after": 25865959729,
+            "before": 25922334888,
+            "issuer": 610,
+            "matured": 1786524779,
+            "outcome": "known",
+            "pnl": -56375159,
+            "score": 0.09578029022242132,
+            "stake": 2000000000,
+            "t0": 1786523754,
+            "token": "0dbb0f3fb66fc36293a91e58829196560750cf5562798eddb9b6dc51a4fa0708"
+          },
+          {
+            "after": 27013020311,
+            "before": 25865959729,
+            "issuer": 860,
+            "matured": 1786548494,
+            "outcome": "known",
+            "pnl": 1147060582,
+            "score": 0.3236964074801244,
+            "stake": 2000000000,
+            "t0": 1786547469,
+            "token": "3f511a50e1e2a258d6765ef7ad8a44eaf4dae06f2fb66b540b9ddd2b822e6a13"
+          },
+          {
+            "after": 26975739734,
+            "before": 27013020311,
+            "issuer": 927,
+            "matured": 1786557282,
+            "outcome": "known",
+            "pnl": -37280577,
+            "score": 0.018269028954562946,
+            "stake": 1000000000,
+            "t0": 1786556257,
+            "token": "f7a48f68159dfe88c011c04c944d340f1c6805eee7f6d597a0debf27fca2d5a9"
+          },
+          {
+            "after": 26187735979,
+            "before": 26975739734,
+            "issuer": 860,
+            "matured": 1786630269,
+            "outcome": "known",
+            "pnl": -788003755,
+            "score": 0.3886384240383097,
+            "stake": 2000000000,
+            "t0": 1786629244,
+            "token": "bb08d48b50579f49ddda53a1790c58e8ce374b6ecc1acdf9a125f47a0658e304"
+          },
+          {
+            "after": 24170768723,
+            "before": 26187735979,
+            "issuer": 959,
+            "matured": 1786674035,
+            "outcome": "unknown",
+            "pnl": -2016967256,
+            "score": 0.128144557714311,
+            "stake": 2000000000,
+            "t0": 1786673010,
+            "token": "3bf1a15b5c5ee3021063d920d52ae50c16493a998e7ef97ec113222ed7692f2c"
+          }
+        ],
+        "max_drawdown_ton": 2.842251588,
+        "positive": 10,
+        "skips": {
+          "issuer_limit": 58,
+          "reserved": 9,
+          "unknown_halt": 230
+        },
+        "start_ton": 10
+      },
+      "stakes": [
+        0,
+        1,
+        60,
+        262
+      ],
+      "two_largest": 112,
+      "unknown": 2
+    },
+    "v2": {
+      "avg_capped_roi": 0.10447610360681114,
+      "avg_forecast_risk": 0.14470205797501318,
+      "avg_forecast_roi": 0.11666517541341753,
+      "december_reset": {
+        "attempts": 4,
+        "end_ton": 9.48203653,
+        "halted": false,
+        "ledger": [
+          {
+            "after": 9973070117,
+            "before": 10000000000,
+            "issuer": 1342,
+            "matured": 1797267396,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.006589876822731572,
+            "stake": 2000000000,
+            "t0": 1797266371,
+            "token": "80f16762fb45c3ba8a32267ab2a5ccc345b252ac7b9475457228d5e312525591"
+          },
+          {
+            "after": 9930469202,
+            "before": 9973070117,
+            "issuer": 1467,
+            "matured": 1797281856,
+            "outcome": "known",
+            "pnl": -42600915,
+            "score": 0.2417751502837687,
+            "stake": 1000000000,
+            "t0": 1797280831,
+            "token": "a7bd516e97d4cb1425593fc51019a2dbe32e6249244b746fa8cf80bfb5ce0c53"
+          },
+          {
+            "after": 9908520632,
+            "before": 9930469202,
+            "issuer": 1468,
+            "matured": 1797429674,
+            "outcome": "known",
+            "pnl": -21948570,
+            "score": 0.2122337490035224,
+            "stake": 1000000000,
+            "t0": 1797428649,
+            "token": "d5e486872f07013dbb65c9bb841d63e1301227a7ab7109b6477d23a915bf9e0a"
+          },
+          {
+            "after": 9482036530,
+            "before": 9908520632,
+            "issuer": 1468,
+            "matured": 1798106972,
+            "outcome": "known",
+            "pnl": -426484102,
+            "score": 0.0598212325909578,
+            "stake": 2000000000,
+            "t0": 1798105947,
+            "token": "de98f4da0b53527861c2f0f6a4b1e493612da73b3e5dc751035c8d994d7ba217"
+          }
+        ],
+        "max_drawdown_ton": 0.51796347,
+        "positive": 0,
+        "skips": {
+          "issuer_limit": 5,
+          "reserved": 4
+        },
+        "start_ton": 10
+      },
+      "eligible": 7072,
+      "incoherent": 1,
+      "issuers": 57,
+      "loss20": 53,
+      "months": {
+        "2026-07": {
+          "avg_capped_roi": 0.26649991373333337,
+          "avg_forecast_risk": 0.13491085547665785,
+          "avg_forecast_roi": 0.03472006713145108,
+          "issuers": 2,
+          "loss20": 1,
+          "nominal20": 7,
+          "positive": 10,
+          "refused": 3,
+          "robust20": 3,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            2,
+            13
+          ],
+          "two_largest": 15,
+          "unknown": 0
+        },
+        "2026-08": {
+          "avg_capped_roi": 0.07119840064492752,
+          "avg_forecast_risk": 0.1822041884903747,
+          "avg_forecast_roi": 0.11985975598332302,
+          "issuers": 27,
+          "loss20": 45,
+          "nominal20": 59,
+          "positive": 76,
+          "refused": 12,
+          "robust20": 46,
+          "selected": 207,
+          "stakes": [
+            0,
+            0,
+            3,
+            204
+          ],
+          "two_largest": 112,
+          "unknown": 2
+        },
+        "2026-09": {
+          "avg_capped_roi": 0.27463249930000005,
+          "avg_forecast_risk": 0.11679934170901313,
+          "avg_forecast_roi": 0.12673436390868395,
+          "issuers": 5,
+          "loss20": 0,
+          "nominal20": 6,
+          "positive": 8,
+          "refused": 4,
+          "robust20": 5,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            4,
+            11
+          ],
+          "two_largest": 9,
+          "unknown": 0
+        },
+        "2026-10": {
+          "avg_capped_roi": 0.08347154802702704,
+          "avg_forecast_risk": 0.04661897979987933,
+          "avg_forecast_roi": 0.10227056894437579,
+          "issuers": 18,
+          "loss20": 5,
+          "nominal20": 9,
+          "positive": 13,
+          "refused": 6,
+          "robust20": 3,
+          "selected": 37,
+          "stakes": [
+            0,
+            1,
+            25,
+            11
+          ],
+          "two_largest": 14,
+          "unknown": 0
+        },
+        "2026-11": {
+          "avg_capped_roi": 0.1789987717777778,
+          "avg_forecast_risk": 0.05403640537897501,
+          "avg_forecast_roi": 0.13861903756210364,
+          "issuers": 6,
+          "loss20": 0,
+          "nominal20": 11,
+          "positive": 17,
+          "refused": 5,
+          "robust20": 8,
+          "selected": 36,
+          "stakes": [
+            0,
+            0,
+            23,
+            13
+          ],
+          "two_largest": 21,
+          "unknown": 0
+        },
+        "2026-12": {
+          "avg_capped_roi": 0.10448640576923077,
+          "avg_forecast_risk": 0.12127937726138421,
+          "avg_forecast_roi": 0.1289053308620255,
+          "issuers": 3,
+          "loss20": 2,
+          "nominal20": 2,
+          "positive": 3,
+          "refused": 1,
+          "robust20": 2,
+          "selected": 13,
+          "stakes": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "two_largest": 12,
+          "unknown": 0
+        }
+      },
+      "nominal20": 94,
+      "positive": 127,
+      "refused": 31,
+      "robust20": 67,
+      "selected": 323,
+      "simulation": {
+        "attempts": 26,
+        "end_ton": 24.170768723,
+        "halted": true,
+        "ledger": [
+          {
+            "after": 10159394200,
+            "before": 10000000000,
+            "issuer": 283,
+            "matured": 1785332869,
+            "outcome": "known",
+            "pnl": 159394200,
+            "score": 0.01577734039281596,
+            "stake": 2000000000,
+            "t0": 1785331844,
+            "token": "ef6d58a241df3172be7b5c7eb15cfaeafdec9392e7cbaa0c64aa53847d98e19f"
+          },
+          {
+            "after": 11322552296,
+            "before": 10159394200,
+            "issuer": 558,
+            "matured": 1785400405,
+            "outcome": "known",
+            "pnl": 1163158096,
+            "score": 0.03899634344669606,
+            "stake": 2000000000,
+            "t0": 1785399380,
+            "token": "3f3568437c28463328db04cbdebb5411c09cf0389ed1263fc6f01b24a52ca375"
+          },
+          {
+            "after": 11322163561,
+            "before": 11322552296,
+            "issuer": 558,
+            "matured": 1785508301,
+            "outcome": "refused",
+            "pnl": -388735,
+            "score": 0.004267195550409346,
+            "stake": 1000000000,
+            "t0": 1785507276,
+            "token": "ea67ef14169701a6dc36a0fd635f162bc7efd2c117da79af180162efcc88fff2"
+          },
+          {
+            "after": 11294279439,
+            "before": 11322163561,
+            "issuer": 558,
+            "matured": 1785581789,
+            "outcome": "known",
+            "pnl": -27884122,
+            "score": 0.030462581760216885,
+            "stake": 2000000000,
+            "t0": 1785580764,
+            "token": "c4cf905691e8f33e0c3dd2bfb16afb629b877b77339e961beae03e2891a5fb00"
+          },
+          {
+            "after": 11267349556,
+            "before": 11294279439,
+            "issuer": 558,
+            "matured": 1785663857,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.015175425545173656,
+            "stake": 2000000000,
+            "t0": 1785662832,
+            "token": "34c02eaa7d1ff038db9e1e238c3926a3c19b0bf85f9b47ef6570dddab45ab21e"
+          },
+          {
+            "after": 11035739383,
+            "before": 11267349556,
+            "issuer": 671,
+            "matured": 1785749271,
+            "outcome": "known",
+            "pnl": -231610173,
+            "score": 0.01661224533817126,
+            "stake": 2000000000,
+            "t0": 1785748246,
+            "token": "e16eaeb97f2f02f0688301d012fc679bc1b22c2be93677e6aa4af074be61ca09"
+          },
+          {
+            "after": 14351658746,
+            "before": 11035739383,
+            "issuer": 558,
+            "matured": 1785759605,
+            "outcome": "known",
+            "pnl": 3315919363,
+            "score": 0.11857944656760691,
+            "stake": 2000000000,
+            "t0": 1785758580,
+            "token": "eddf39bbe5aada441ec1f79184d82ef28f6aa67572e11fd4ceea18ce9a6c274f"
+          },
+          {
+            "after": 14106963974,
+            "before": 14351658746,
+            "issuer": 703,
+            "matured": 1785806782,
+            "outcome": "known",
+            "pnl": -244694772,
+            "score": 0.08444524012807357,
+            "stake": 2000000000,
+            "t0": 1785805757,
+            "token": "a5df06017450cc274fa24281a5b89f60f0df5d58c62140aaedea30962dd801bb"
+          },
+          {
+            "after": 14080034091,
+            "before": 14106963974,
+            "issuer": 558,
+            "matured": 1785835839,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.06898564765457149,
+            "stake": 2000000000,
+            "t0": 1785834814,
+            "token": "adb3d261ac91caa5993eef6571b090b240362698a0a61850d26b1563585815ef"
+          },
+          {
+            "after": 14023658932,
+            "before": 14080034091,
+            "issuer": 723,
+            "matured": 1785858086,
+            "outcome": "known",
+            "pnl": -56375159,
+            "score": 0.049916484179951454,
+            "stake": 2000000000,
+            "t0": 1785857061,
+            "token": "f623b664c0f46dffc6950247bfcb9fa9bb0b5824ddd97e5b7cded47bb1d551fb"
+          },
+          {
+            "after": 14708176522,
+            "before": 14023658932,
+            "issuer": 558,
+            "matured": 1785929396,
+            "outcome": "known",
+            "pnl": 684517590,
+            "score": 0.12399869273683048,
+            "stake": 2000000000,
+            "t0": 1785928371,
+            "token": "55eacfeb0d6914ac68be993d653e088565dfd618f3546f568d53006e3f974b4b"
+          },
+          {
+            "after": 19298211568,
+            "before": 14708176522,
+            "issuer": 796,
+            "matured": 1786009187,
+            "outcome": "known",
+            "pnl": 4590035046,
+            "score": 0.01642320988106239,
+            "stake": 2000000000,
+            "t0": 1786008162,
+            "token": "35dbae884d75de2e70cbb52110622c54939412d21a72b4742953c6f10beebd32"
+          },
+          {
+            "after": 19271281685,
+            "before": 19298211568,
+            "issuer": 826,
+            "matured": 1786085723,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.15832126665401713,
+            "stake": 2000000000,
+            "t0": 1786084698,
+            "token": "36257cd9c7c872fd7c6b46105b76b9cc984dbe010646532dd0f4f572b9e1e228"
+          },
+          {
+            "after": 22012841600,
+            "before": 19271281685,
+            "issuer": 796,
+            "matured": 1786100397,
+            "outcome": "known",
+            "pnl": 2741559915,
+            "score": 0.07588889479626275,
+            "stake": 2000000000,
+            "t0": 1786099372,
+            "token": "23c07d537254f7960b924b428bd4a80e7921fe486df1bcceb7d32774c9c791ee"
+          },
+          {
+            "after": 21985911717,
+            "before": 22012841600,
+            "issuer": 796,
+            "matured": 1786151847,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.2234588543037172,
+            "stake": 2000000000,
+            "t0": 1786150822,
+            "token": "c3c12ed061ca5ac35db6b9193e422f529641227237c7b5a6d2da6d24ae6d93ae"
+          },
+          {
+            "after": 22801288650,
+            "before": 21985911717,
+            "issuer": 860,
+            "matured": 1786197297,
+            "outcome": "known",
+            "pnl": 815376933,
+            "score": 0.11382416281594485,
+            "stake": 2000000000,
+            "t0": 1786196272,
+            "token": "44263647a5d21d7330465e15a195aee8bd6e7919e4c46d1d5021987733db0682"
+          },
+          {
+            "after": 22774358767,
+            "before": 22801288650,
+            "issuer": 861,
+            "matured": 1786201744,
+            "outcome": "known",
+            "pnl": -26929883,
+            "score": 0.12639151395646653,
+            "stake": 2000000000,
+            "t0": 1786200719,
+            "token": "314f268fb665836011657a4dfe6a3342490b8368574c5f024f3608990e8c9462"
+          },
+          {
+            "after": 22773970032,
+            "before": 22774358767,
+            "issuer": 397,
+            "matured": 1786204903,
+            "outcome": "refused",
+            "pnl": -388735,
+            "score": 0.25341726587635505,
+            "stake": 2000000000,
+            "t0": 1786203878,
+            "token": "57b682aad4f3facfc1ea203d1fd17a745c473b2ccf23c4ebe31b6acb19f01362"
+          },
+          {
+            "after": 22734909495,
+            "before": 22773970032,
+            "issuer": 860,
+            "matured": 1786292870,
+            "outcome": "known",
+            "pnl": -39060537,
+            "score": 0.048896595972359284,
+            "stake": 2000000000,
+            "t0": 1786291845,
+            "token": "3215523f33b5b9c8023be151e62664f2d7878573194b35cef317b79bd74be835"
+          },
+          {
+            "after": 25084038293,
+            "before": 22734909495,
+            "issuer": 860,
+            "matured": 1786361209,
+            "outcome": "known",
+            "pnl": 2349128798,
+            "score": 0.2849963479316119,
+            "stake": 2000000000,
+            "t0": 1786360184,
+            "token": "3d2a8c8ac504654040be13bb943683e564d73b9ca35f0019d7c28dec47a85a7a"
+          },
+          {
+            "after": 25922334888,
+            "before": 25084038293,
+            "issuer": 860,
+            "matured": 1786489439,
+            "outcome": "known",
+            "pnl": 838296595,
+            "score": 0.21877644627983944,
+            "stake": 1000000000,
+            "t0": 1786488414,
+            "token": "8e52eb09109f2b078516a3f22f79b70ea73a73562c7baebd1d7749e307ffe0f4"
+          },
+          {
+            "after": 25865959729,
+            "before": 25922334888,
+            "issuer": 610,
+            "matured": 1786524779,
+            "outcome": "known",
+            "pnl": -56375159,
+            "score": 0.09578029022242132,
+            "stake": 2000000000,
+            "t0": 1786523754,
+            "token": "0dbb0f3fb66fc36293a91e58829196560750cf5562798eddb9b6dc51a4fa0708"
+          },
+          {
+            "after": 27013020311,
+            "before": 25865959729,
+            "issuer": 860,
+            "matured": 1786548494,
+            "outcome": "known",
+            "pnl": 1147060582,
+            "score": 0.3236964074801244,
+            "stake": 2000000000,
+            "t0": 1786547469,
+            "token": "3f511a50e1e2a258d6765ef7ad8a44eaf4dae06f2fb66b540b9ddd2b822e6a13"
+          },
+          {
+            "after": 26975739734,
+            "before": 27013020311,
+            "issuer": 927,
+            "matured": 1786557282,
+            "outcome": "known",
+            "pnl": -37280577,
+            "score": 0.018269028954562946,
+            "stake": 1000000000,
+            "t0": 1786556257,
+            "token": "f7a48f68159dfe88c011c04c944d340f1c6805eee7f6d597a0debf27fca2d5a9"
+          },
+          {
+            "after": 26187735979,
+            "before": 26975739734,
+            "issuer": 860,
+            "matured": 1786630269,
+            "outcome": "known",
+            "pnl": -788003755,
+            "score": 0.3886384240383097,
+            "stake": 2000000000,
+            "t0": 1786629244,
+            "token": "bb08d48b50579f49ddda53a1790c58e8ce374b6ecc1acdf9a125f47a0658e304"
+          },
+          {
+            "after": 24170768723,
+            "before": 26187735979,
+            "issuer": 959,
+            "matured": 1786674035,
+            "outcome": "unknown",
+            "pnl": -2016967256,
+            "score": 0.128144557714311,
+            "stake": 2000000000,
+            "t0": 1786673010,
+            "token": "3bf1a15b5c5ee3021063d920d52ae50c16493a998e7ef97ec113222ed7692f2c"
+          }
+        ],
+        "max_drawdown_ton": 2.842251588,
+        "positive": 10,
+        "skips": {
+          "issuer_limit": 58,
+          "reserved": 9,
+          "unknown_halt": 230
+        },
+        "start_ton": 10
+      },
+      "stakes": [
+        0,
+        1,
+        60,
+        262
+      ],
+      "two_largest": 112,
+      "unknown": 2
+    }
+  },
+  "profiles": 30937,
+  "schema": "ton-v3-audit-1",
+  "scores": {
+    "failed": {
+      "average_precision": {
+        "new": 0.27666020987278495,
+        "old": 0.27226880905073253
+      },
+      "ci95": {
+        "issuer": [
+          -0.0005907631173546142,
+          -0.00010427996458327565
+        ],
+        "week": [
+          -0.0005477594144439348,
+          -0.00014479680469606324
+        ]
+      },
+      "failed_checks": [],
+      "groups": {
+        "all": {
+          "delta": -0.00034087293392997636,
+          "mean": 0.07244604119863912,
+          "n": 7735,
+          "old": 0.0727869141325691,
+          "reduction_pct": 0.4683162323781742
+        },
+        "december": {
+          "delta": -0.0006456499428920297,
+          "mean": 0.056436475828705424,
+          "n": 1024,
+          "old": 0.05708212577159745,
+          "reduction_pct": 1.1310895208693994
+        },
+        "drop10": {
+          "delta": -0.00014350574514541758,
+          "mean": 0.06925083544124822,
+          "n": 7438,
+          "old": 0.06939434118639362,
+          "reduction_pct": 0.20679747468161924
+        },
+        "omit_august": {
+          "delta": -0.00036493387661960336,
+          "mean": 0.07381200549285603,
+          "n": 4763,
+          "old": 0.07417693936947563,
+          "reduction_pct": 0.491977533343424
+        }
+      },
+      "log_loss": {
+        "new": 0.2575563791831963,
+        "old": 0.2598719484965617
+      },
+      "monthly_delta": {
+        "2026-07": -0.000294147310360659,
+        "2026-08": -0.00030231227779582633,
+        "2026-09": -0.0003095650304687952,
+        "2026-10": -0.00029281639556610553,
+        "2026-11": -0.00021775458299916434,
+        "2026-12": -0.0006456499428920297
+      },
+      "passed": true,
+      "per_size": {
+        "100000000": {
+          "n": 7735,
+          "new": 0.07156935251530493,
+          "old": 0.07193884958547082
+        },
+        "1000000000": {
+          "n": 7734,
+          "new": 0.07275420573999358,
+          "old": 0.07308445667878632
+        },
+        "2000000000": {
+          "n": 7734,
+          "new": 0.0734588617583826,
+          "old": 0.07378860692490213
+        },
+        "500000000": {
+          "n": 7734,
+          "new": 0.07199938463271914,
+          "old": 0.07233217523412905
+        }
+      },
+      "reliability": [
+        {
+          "expected": 0.0024265467273259455,
+          "hits": 12,
+          "max": 0.005,
+          "min": 0.0,
+          "n": 1883,
+          "observed": 0.006372809346787042
+        },
+        {
+          "expected": 0.007192999998872664,
+          "hits": 20,
+          "max": 0.01,
+          "min": 0.005,
+          "n": 1163,
+          "observed": 0.017196904557179708
+        },
+        {
+          "expected": 0.01720468200503485,
+          "hits": 57,
+          "max": 0.025,
+          "min": 0.01,
+          "n": 4170,
+          "observed": 0.013669064748201438
+        },
+        {
+          "expected": 0.03736907912848451,
+          "hits": 195,
+          "max": 0.05,
+          "min": 0.025,
+          "n": 5070,
+          "observed": 0.038461538461538464
+        },
+        {
+          "expected": 0.07224179756447821,
+          "hits": 506,
+          "max": 0.1,
+          "min": 0.05,
+          "n": 8479,
+          "observed": 0.05967684868498644
+        },
+        {
+          "expected": 0.1413307564100722,
+          "hits": 1034,
+          "max": 0.2,
+          "min": 0.1,
+          "n": 6840,
+          "observed": 0.15116959064327484
+        },
+        {
+          "expected": 0.23895869287827973,
+          "hits": 537,
+          "max": 0.3,
+          "min": 0.2,
+          "n": 2431,
+          "observed": 0.22089675030851502
+        },
+        {
+          "expected": 0.3624294579292532,
+          "hits": 275,
+          "max": 0.5,
+          "min": 0.3,
+          "n": 756,
+          "observed": 0.3637566137566138
+        },
+        {
+          "expected": 0.597719562944408,
+          "hits": 56,
+          "max": 0.75,
+          "min": 0.5,
+          "n": 103,
+          "observed": 0.5436893203883495
+        },
+        {
+          "expected": 0.8517180380104338,
+          "hits": 41,
+          "max": 1.0,
+          "min": 0.75,
+          "n": 42,
+          "observed": 0.9761904761904762
+        }
+      ]
+    },
+    "gain": {
+      "average_precision": {
+        "new": 0.25831559895614253,
+        "old": 0.24740204806609778
+      },
+      "ci95": {
+        "issuer": [
+          -0.0005671803846052161,
+          1.916668809031318e-05
+        ],
+        "week": [
+          -0.0006468133507115011,
+          7.173297152479549e-05
+        ]
+      },
+      "failed_checks": [
+        "drop10",
+        "ci_week",
+        "ci_issuer"
+      ],
+      "groups": {
+        "all": {
+          "delta": -0.0002369493654596598,
+          "mean": 0.015052891044879094,
+          "n": 7735,
+          "old": 0.015289840410338757,
+          "reduction_pct": 1.5497177151662211
+        },
+        "december": {
+          "delta": -5.7643739245548636e-05,
+          "mean": 0.006894539131285774,
+          "n": 1024,
+          "old": 0.006952182870531321,
+          "reduction_pct": 0.8291459002018664
+        },
+        "drop10": {
+          "delta": 5.972304901242068e-05,
+          "mean": 0.010502146813627343,
+          "n": 7346,
+          "old": 0.010442423764614923,
+          "reduction_pct": -0.5719270770718765
+        },
+        "omit_august": {
+          "delta": -1.4777084975753689e-05,
+          "mean": 0.013319352292866654,
+          "n": 4763,
+          "old": 0.013334129377842409,
+          "reduction_pct": 0.11082152090341468
+        }
+      },
+      "log_loss": {
+        "new": 0.06088331383574675,
+        "old": 0.06198835772263651
+      },
+      "monthly_delta": {
+        "2026-07": 9.833412401357636e-05,
+        "2026-08": -0.0005930081043374675,
+        "2026-09": -0.0005335463904597692,
+        "2026-10": -7.641363463653693e-05,
+        "2026-11": 0.0002268787527286633,
+        "2026-12": -5.7643739245548636e-05
+      },
+      "passed": false,
+      "per_size": {
+        "100000000": {
+          "n": 7735,
+          "new": 0.014454234011180003,
+          "old": 0.014645804610324492
+        },
+        "1000000000": {
+          "n": 7734,
+          "new": 0.015169812727701706,
+          "old": 0.01542075253428118
+        },
+        "2000000000": {
+          "n": 7734,
+          "new": 0.014816318664222292,
+          "old": 0.015077786392096228
+        },
+        "500000000": {
+          "n": 7734,
+          "new": 0.01577711501576761,
+          "old": 0.016021032240097217
+        }
+      },
+      "reliability": [
+        {
+          "expected": 0.0022761855456320678,
+          "hits": 63,
+          "max": 0.005,
+          "min": 0.0,
+          "n": 18933,
+          "observed": 0.0033275233718903503
+        },
+        {
+          "expected": 0.00706839835616339,
+          "hits": 28,
+          "max": 0.01,
+          "min": 0.005,
+          "n": 6122,
+          "observed": 0.004573668735707285
+        },
+        {
+          "expected": 0.014702340311121418,
+          "hits": 26,
+          "max": 0.025,
+          "min": 0.01,
+          "n": 3286,
+          "observed": 0.007912355447352405
+        },
+        {
+          "expected": 0.03414499747937769,
+          "hits": 37,
+          "max": 0.05,
+          "min": 0.025,
+          "n": 856,
+          "observed": 0.04322429906542056
+        },
+        {
+          "expected": 0.0709817661822106,
+          "hits": 48,
+          "max": 0.1,
+          "min": 0.05,
+          "n": 314,
+          "observed": 0.15286624203821655
+        },
+        {
+          "expected": 0.14411204645154546,
+          "hits": 85,
+          "max": 0.2,
+          "min": 0.1,
+          "n": 539,
+          "observed": 0.15769944341372913
+        },
+        {
+          "expected": 0.24897744015806617,
+          "hits": 114,
+          "max": 0.3,
+          "min": 0.2,
+          "n": 383,
+          "observed": 0.29765013054830286
+        },
+        {
+          "expected": 0.39233271738839776,
+          "hits": 155,
+          "max": 0.5,
+          "min": 0.3,
+          "n": 444,
+          "observed": 0.3490990990990991
+        },
+        {
+          "expected": 0.541492457779133,
+          "hits": 17,
+          "max": 0.75,
+          "min": 0.5,
+          "n": 60,
+          "observed": 0.2833333333333333
+        }
+      ]
+    },
+    "risk": {
+      "average_precision": {
+        "new": 0.38415292275984647,
+        "old": 0.41639912054620515
+      },
+      "ci95": {
+        "issuer": [
+          0.00011091831707182562,
+          0.0022420187189558156
+        ],
+        "week": [
+          -0.002691447886391473,
+          0.008040086386381116
+        ]
+      },
+      "failed_checks": [
+        "all",
+        "december",
+        "drop10",
+        "ci_week",
+        "ci_issuer",
+        "log_loss"
+      ],
+      "groups": {
+        "all": {
+          "delta": 0.0011160990828102803,
+          "mean": 0.07758407179411217,
+          "n": 7735,
+          "old": 0.0764679727113019,
+          "reduction_pct": -1.4595641066934117
+        },
+        "december": {
+          "delta": 0.022633889108069388,
+          "mean": 0.1265879417998133,
+          "n": 1024,
+          "old": 0.10395405269174395,
+          "reduction_pct": -21.772974234285858
+        },
+        "drop10": {
+          "delta": 0.002044409873620094,
+          "mean": 0.07913431106344936,
+          "n": 7032,
+          "old": 0.07708990118982927,
+          "reduction_pct": -2.651981442531426
+        },
+        "omit_august": {
+          "delta": 0.0030069200208654055,
+          "mean": 0.08364079519594107,
+          "n": 4763,
+          "old": 0.08063387517507567,
+          "reduction_pct": -3.729102705701104
+        }
+      },
+      "log_loss": {
+        "new": 0.2530660229326328,
+        "old": 0.2527088955615698
+      },
+      "monthly_delta": {
+        "2026-07": -0.0019884953089408723,
+        "2026-08": -0.001914176868722882,
+        "2026-09": -0.002864272568594236,
+        "2026-10": -0.0025019571559078088,
+        "2026-11": -0.003652639318954723,
+        "2026-12": 0.022633889108069388
+      },
+      "passed": false,
+      "per_size": {
+        "100000000": {
+          "n": 7735,
+          "new": 0.14926529914507947,
+          "old": 0.15621228242155655
+        },
+        "1000000000": {
+          "n": 7734,
+          "new": 0.052775560241582795,
+          "old": 0.0489114315591965
+        },
+        "2000000000": {
+          "n": 7734,
+          "new": 0.05009789259043724,
+          "old": 0.04633767403691675
+        },
+        "500000000": {
+          "n": 7734,
+          "new": 0.05814541680500501,
+          "old": 0.05420442761338968
+        }
+      },
+      "reliability": [
+        {
+          "expected": 0.0034277824456715768,
+          "hits": 40,
+          "max": 0.005,
+          "min": 0.0,
+          "n": 5497,
+          "observed": 0.007276696379843551
+        },
+        {
+          "expected": 0.007487567993747677,
+          "hits": 52,
+          "max": 0.01,
+          "min": 0.005,
+          "n": 4645,
+          "observed": 0.011194833153928956
+        },
+        {
+          "expected": 0.015548247222877383,
+          "hits": 80,
+          "max": 0.025,
+          "min": 0.01,
+          "n": 5938,
+          "observed": 0.013472549680026945
+        },
+        {
+          "expected": 0.035144561271103526,
+          "hits": 106,
+          "max": 0.05,
+          "min": 0.025,
+          "n": 2332,
+          "observed": 0.045454545454545456
+        },
+        {
+          "expected": 0.06940533481376493,
+          "hits": 118,
+          "max": 0.1,
+          "min": 0.05,
+          "n": 1344,
+          "observed": 0.08779761904761904
+        },
+        {
+          "expected": 0.15305484489623972,
+          "hits": 270,
+          "max": 0.2,
+          "min": 0.1,
+          "n": 1969,
+          "observed": 0.13712544438801422
+        },
+        {
+          "expected": 0.24341434995743746,
+          "hits": 455,
+          "max": 0.3,
+          "min": 0.2,
+          "n": 2405,
+          "observed": 0.1891891891891892
+        },
+        {
+          "expected": 0.38929898091127635,
+          "hits": 1029,
+          "max": 0.5,
+          "min": 0.3,
+          "n": 3028,
+          "observed": 0.33982826948480843
+        },
+        {
+          "expected": 0.594866577467729,
+          "hits": 1431,
+          "max": 0.75,
+          "min": 0.5,
+          "n": 2486,
+          "observed": 0.5756234915526951
+        },
+        {
+          "expected": 0.8824233945241728,
+          "hits": 1146,
+          "max": 1.0,
+          "min": 0.75,
+          "n": 1293,
+          "observed": 0.8863109048723898
+        }
+      ]
+    },
+    "roi": {
+      "ci95": {
+        "issuer": [
+          0.0006449721592143074,
+          0.0035230862669999143
+        ],
+        "week": [
+          -0.002878984032643504,
+          0.010221094738777097
+        ]
+      },
+      "failed_checks": [
+        "all",
+        "december",
+        "drop10",
+        "ci_week",
+        "ci_issuer"
+      ],
+      "groups": {
+        "all": {
+          "delta": 0.0021481092996336417,
+          "mean": 0.034361253992486546,
+          "n": 7735,
+          "old": 0.0322131446928529,
+          "reduction_pct": -6.66842470710487
+        },
+        "december": {
+          "delta": 0.02564599200193142,
+          "mean": 0.0878103074828554,
+          "n": 1024,
+          "old": 0.06216431548092401,
+          "reduction_pct": -41.25516673597287
+        },
+        "drop10": {
+          "delta": 0.003380040947864775,
+          "mean": 0.03018860664394961,
+          "n": 7498,
+          "old": 0.026808565696084835,
+          "reduction_pct": -12.608063356251842
+        },
+        "omit_august": {
+          "delta": 0.004877515771603581,
+          "mean": 0.036239488891195666,
+          "n": 4763,
+          "old": 0.03136197311959209,
+          "reduction_pct": -15.55232431647151
+        }
+      },
+      "monthly_delta": {
+        "2026-07": -0.0004890675518540694,
+        "2026-08": -0.002226104369946717,
+        "2026-09": -0.0020388991065880655,
+        "2026-10": -0.0016208592272711124,
+        "2026-11": 0.0003700195203605828,
+        "2026-12": 0.02564599200193142
+      },
+      "passed": false,
+      "per_size": {
+        "100000000": {
+          "n": 7735,
+          "new": 0.038252151213802536,
+          "old": 0.03613443108815508
+        },
+        "1000000000": {
+          "n": 7734,
+          "new": 0.03298347674702951,
+          "old": 0.0308393829284253
+        },
+        "2000000000": {
+          "n": 7734,
+          "new": 0.03259286852757602,
+          "old": 0.030465847068037177
+        },
+        "500000000": {
+          "n": 7734,
+          "new": 0.033627436545982284,
+          "old": 0.03142123653898998
+        }
+      }
+    }
+  },
+  "selection": "64a6c8b2dd06c9c5b3e15cc1c647d0e04d6fa77916663a735ac569bc8f2b0e88"
+}

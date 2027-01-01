@@ -1,0 +1,1045 @@
+{
+  "complete": {
+    "deltas": {
+      "geometry_vs_base": {
+        "equal_day": -0.004456057161817682,
+        "equal_issuer": -0.00041356434161597146,
+        "equal_launch": -0.007311849160765285,
+        "equal_vector": -0.011794811988726756,
+        "issuer_adverse": {
+          "groups": 251,
+          "largest_shares": {
+            "1": 0.30661320310847917,
+            "10": 0.7441471925599837,
+            "3": 0.5246321084116637
+          },
+          "total": 3.0543680772919046
+        },
+        "issuer_favorable": {
+          "groups": 69,
+          "largest_shares": {
+            "1": 0.6740380982524004,
+            "10": 0.8698530965227721,
+            "3": 0.7425083303631294
+          },
+          "total": 7.54384346200179
+        },
+        "seller": -0.10923800746857963,
+        "seller_absent": 0.002119040931772698
+      },
+      "stress_vs_geometry": {
+        "equal_day": 0.011028150887551668,
+        "equal_issuer": 0.0004626950665501682,
+        "equal_launch": 0.015391553340379815,
+        "equal_vector": 0.02597891558639435,
+        "issuer_adverse": {
+          "groups": 53,
+          "largest_shares": {
+            "1": 0.8270957536761788,
+            "10": 0.9671542012473474,
+            "3": 0.9064292587796244
+          },
+          "total": 10.880181916205304
+        },
+        "issuer_favorable": {
+          "groups": 267,
+          "largest_shares": {
+            "1": 0.19316119914896912,
+            "10": 0.8966154332687357,
+            "3": 0.4601660436956702
+          },
+          "total": 1.4297681652120973
+        },
+        "seller": 0.17897775451393821,
+        "seller_absent": 0.00025546355207903607
+      }
+    },
+    "support": {
+      "conservative_loss": {
+        "days": {
+          "count": 4,
+          "kish_count": 1.7600886917960088,
+          "max_n": 46
+        },
+        "features": {
+          "count": 48,
+          "kish_count": 35.75675675675676,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 12,
+          "kish_count": 2.5589941972920696,
+          "max_n": 38
+        },
+        "n": 63
+      },
+      "eligible": {
+        "days": {
+          "count": 4,
+          "kish_count": 3.6267051467051465,
+          "max_n": 223
+        },
+        "days_n": {
+          "2026-12-28": 149,
+          "2026-12-29": 158,
+          "2026-12-30": 223,
+          "2026-12-31": 84
+        },
+        "features": {
+          "count": 231,
+          "kish_count": 6.193054506028846,
+          "max_n": 239
+        },
+        "issuers": {
+          "count": 320,
+          "kish_count": 47.57647652700656,
+          "max_n": 53
+        },
+        "n": 614
+      },
+      "known_low_loss": {
+        "days": {
+          "count": 4,
+          "kish_count": 1.465648854961832,
+          "max_n": 39
+        },
+        "days_n": {
+          "2026-12-28": 1,
+          "2026-12-29": 7,
+          "2026-12-30": 39,
+          "2026-12-31": 1
+        },
+        "features": {
+          "count": 35,
+          "kish_count": 25.043478260869566,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 8,
+          "kish_count": 1.6457142857142857,
+          "max_n": 37
+        },
+        "n": 48
+      },
+      "known_upper_loss": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.4425711275026343,
+          "max_n": 30
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 30
+        },
+        "features": {
+          "count": 28,
+          "kish_count": 20.432835820895523,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 6,
+          "kish_count": 1.6838868388683887,
+          "max_n": 28
+        },
+        "n": 37
+      },
+      "largest_external": {
+        "days": {
+          "count": 4,
+          "kish_count": 1.711088504577823,
+          "max_n": 43
+        },
+        "features": {
+          "count": 42,
+          "kish_count": 29.0,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 11,
+          "kish_count": 1.8463227222832053,
+          "max_n": 42
+        },
+        "n": 58
+      },
+      "permit": {
+        "days": {
+          "count": 4,
+          "kish_count": 2.7108689875099654,
+          "max_n": 53
+        },
+        "features": {
+          "count": 83,
+          "kish_count": 61.82424242424243,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 48,
+          "kish_count": 4.963990267639903,
+          "max_n": 44
+        },
+        "n": 101
+      },
+      "seller": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.4840834248079033,
+          "max_n": 42
+        },
+        "days_n": {
+          "2026-12-28": 3,
+          "2026-12-29": 7,
+          "2026-12-30": 42
+        },
+        "features": {
+          "count": 36,
+          "kish_count": 24.581818181818182,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 5,
+          "kish_count": 1.4889867841409692,
+          "max_n": 42
+        },
+        "n": 52
+      },
+      "seller_and_known_low_loss": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.325448028673835,
+          "max_n": 37
+        },
+        "features": {
+          "count": 30,
+          "kish_count": 21.25287356321839,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 3,
+          "kish_count": 1.325448028673835,
+          "max_n": 37
+        },
+        "n": 43
+      },
+      "static": {
+        "days": {
+          "count": 4,
+          "kish_count": 2.682919874536641,
+          "max_n": 51
+        },
+        "features": {
+          "count": 79,
+          "kish_count": 58.440993788819874,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 45,
+          "kish_count": 4.788295165394402,
+          "max_n": 43
+        },
+        "n": 97
+      },
+      "unknown": {
+        "days": {
+          "count": 4,
+          "kish_count": 3.0821917808219177,
+          "max_n": 7
+        },
+        "features": {
+          "count": 14,
+          "kish_count": 13.235294117647058,
+          "max_n": 2
+        },
+        "issuers": {
+          "count": 5,
+          "kish_count": 2.9220779220779223,
+          "max_n": 7
+        },
+        "n": 15
+      }
+    }
+  },
+  "corrected": {
+    "deltas": {
+      "geometry_vs_base": {
+        "equal_day": -0.010810125242120843,
+        "equal_issuer": -0.0015258067861489012,
+        "equal_launch": -0.013643552383318195,
+        "equal_vector": -0.025012549680503926,
+        "issuer_adverse": {
+          "groups": 174,
+          "largest_shares": {
+            "1": 0.15242672414844707,
+            "10": 0.7546123014144933,
+            "3": 0.3816008851406295
+          },
+          "total": 1.1923668363309088
+        },
+        "issuer_favorable": {
+          "groups": 49,
+          "largest_shares": {
+            "1": 0.6746842459075733,
+            "10": 0.9207197202912629,
+            "3": 0.7983838550363643
+          },
+          "total": 7.536618694573869
+        },
+        "seller": -0.11917755935579358,
+        "seller_absent": -0.0012128640620410439
+      },
+      "geometry_vs_v3": {
+        "equal_day": -0.010013519114223554,
+        "equal_issuer": 0.004874146149254345,
+        "equal_launch": -0.015324152994356783,
+        "equal_vector": -0.024054341062390863,
+        "issuer_adverse": {
+          "groups": 43,
+          "largest_shares": {
+            "1": 0.1552475408552909,
+            "10": 0.7688838907684022,
+            "3": 0.415595387797999
+          },
+          "total": 2.1831262548843977
+        },
+        "issuer_favorable": {
+          "groups": 180,
+          "largest_shares": {
+            "1": 0.745369021886915,
+            "10": 0.9702451854896289,
+            "3": 0.8697650271692337
+          },
+          "total": 9.308857397260303
+        },
+        "seller": -0.1579930991857404,
+        "seller_absent": 0.0014806026868398416
+      },
+      "stress_vs_geometry": {
+        "equal_day": 0.015127323610170057,
+        "equal_issuer": -0.00033267164192757944,
+        "equal_launch": 0.020669456954336966,
+        "equal_vector": 0.03519858282142519,
+        "issuer_adverse": {
+          "groups": 34,
+          "largest_shares": {
+            "1": 0.8472233338751743,
+            "10": 0.9920668920195538,
+            "3": 0.9527245566677517
+          },
+          "total": 10.621700208558725
+        },
+        "issuer_favorable": {
+          "groups": 189,
+          "largest_shares": {
+            "1": 0.2455628196613026,
+            "10": 0.9145658327787592,
+            "3": 0.47822607722651994
+          },
+          "total": 1.0104027247920353
+        },
+        "seller": 0.1969513502745096,
+        "seller_absent": -9.451605693337033e-05
+      }
+    },
+    "support": {
+      "conservative_loss": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.4449950445986124,
+          "max_n": 44
+        },
+        "features": {
+          "count": 40,
+          "kish_count": 29.16,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 9,
+          "kish_count": 1.9518072289156627,
+          "max_n": 38
+        },
+        "n": 54
+      },
+      "eligible": {
+        "days": {
+          "count": 3,
+          "kish_count": 2.644986483015083,
+          "max_n": 223
+        },
+        "days_n": {
+          "2026-12-29": 158,
+          "2026-12-30": 223,
+          "2026-12-31": 84
+        },
+        "features": {
+          "count": 176,
+          "kish_count": 6.801881153858253,
+          "max_n": 169
+        },
+        "issuers": {
+          "count": 223,
+          "kish_count": 29.952209447291867,
+          "max_n": 53
+        },
+        "n": 465
+      },
+      "known_low_loss": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.4061107574793126,
+          "max_n": 39
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 39,
+          "2026-12-31": 1
+        },
+        "features": {
+          "count": 34,
+          "kish_count": 24.274725274725274,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 7,
+          "kish_count": 1.5789849892780559,
+          "max_n": 37
+        },
+        "n": 47
+      },
+      "known_upper_loss": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.4425711275026343,
+          "max_n": 30
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 30
+        },
+        "features": {
+          "count": 28,
+          "kish_count": 20.432835820895523,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 6,
+          "kish_count": 1.6838868388683887,
+          "max_n": 28
+        },
+        "n": 37
+      },
+      "largest_external": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.4953846153846153,
+          "max_n": 43
+        },
+        "features": {
+          "count": 38,
+          "kish_count": 26.035714285714285,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 8,
+          "kish_count": 1.6146179401993355,
+          "max_n": 42
+        },
+        "n": 54
+      },
+      "permit": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.9509366636931311,
+          "max_n": 53
+        },
+        "features": {
+          "count": 65,
+          "kish_count": 47.201438848920866,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 33,
+          "kish_count": 3.275586620069895,
+          "max_n": 44
+        },
+        "n": 81
+      },
+      "seller": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.3243243243243243,
+          "max_n": 42
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 42
+        },
+        "features": {
+          "count": 33,
+          "kish_count": 22.439252336448597,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 3,
+          "kish_count": 1.3331482509716823,
+          "max_n": 42
+        },
+        "n": 49
+      },
+      "seller_and_known_low_loss": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.2654232424677188,
+          "max_n": 37
+        },
+        "features": {
+          "count": 29,
+          "kish_count": 20.511627906976745,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 2,
+          "kish_count": 1.2654232424677188,
+          "max_n": 37
+        },
+        "n": 42
+      },
+      "static": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.9338842975206612,
+          "max_n": 51
+        },
+        "features": {
+          "count": 62,
+          "kish_count": 44.73529411764706,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 31,
+          "kish_count": 3.1786833855799372,
+          "max_n": 43
+        },
+        "n": 78
+      },
+      "unknown": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.6896551724137931,
+          "max_n": 5
+        },
+        "features": {
+          "count": 7,
+          "kish_count": 7.0,
+          "max_n": 1
+        },
+        "issuers": {
+          "count": 3,
+          "kish_count": 2.3333333333333335,
+          "max_n": 4
+        },
+        "n": 7
+      }
+    }
+  },
+  "current": {
+    "deltas": {
+      "geometry_vs_base": {
+        "equal_day": -0.007452220780891445,
+        "equal_issuer": -0.0009013900104432545,
+        "equal_launch": -0.011107113989946286,
+        "equal_vector": -0.01919326850564899,
+        "issuer_adverse": {
+          "groups": 174,
+          "largest_shares": {
+            "1": 0.39480295799587795,
+            "10": 0.8674214807080192,
+            "3": 0.6101160954237853
+          },
+          "total": 2.372093624639296
+        },
+        "issuer_favorable": {
+          "groups": 49,
+          "largest_shares": {
+            "1": 0.6746589182517383,
+            "10": 0.9206851564603488,
+            "3": 0.798353883695508
+          },
+          "total": 7.536901629964318
+        },
+        "seller": -0.11917755935579358,
+        "seller_absent": 0.0016223375074732283
+      },
+      "geometry_vs_v3": {
+        "equal_day": -0.012242703450465471,
+        "equal_issuer": 0.004902135417495949,
+        "equal_launch": -0.016907310770299985,
+        "equal_vector": -0.027422226465007613,
+        "issuer_adverse": {
+          "groups": 45,
+          "largest_shares": {
+            "1": 0.1504562045823804,
+            "10": 0.7451541669016062,
+            "3": 0.4027690509333981
+          },
+          "total": 2.2526487584089603
+        },
+        "issuer_favorable": {
+          "groups": 178,
+          "largest_shares": {
+            "1": 0.6859954345162398,
+            "10": 0.9727323821474115,
+            "3": 0.8750035451888509
+          },
+          "total": 10.114548266598453
+        },
+        "seller": -0.1579930991857404,
+        "seller_absent": -0.0002890328079043603
+      },
+      "stress_vs_geometry": {
+        "equal_day": 0.014900888121578323,
+        "equal_issuer": -0.00034742113873153916,
+        "equal_launch": 0.02051254368249016,
+        "equal_vector": 0.0348363947298569,
+        "issuer_adverse": {
+          "groups": 36,
+          "largest_shares": {
+            "1": 0.8468775317849806,
+            "10": 0.991661970682811,
+            "3": 0.9523356932714052
+          },
+          "total": 10.626037324606413
+        },
+        "issuer_favorable": {
+          "groups": 187,
+          "largest_shares": {
+            "1": 0.22811097986574502,
+            "10": 0.9206647416220998,
+            "3": 0.46617799748311506
+          },
+          "total": 1.08770451224849
+        },
+        "seller": 0.1969513502745096,
+        "seller_absent": -0.0002699119016659838
+      }
+    },
+    "support": {
+      "conservative_loss": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.6028495102404274,
+          "max_n": 46
+        },
+        "features": {
+          "count": 45,
+          "kish_count": 33.333333333333336,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 11,
+          "kish_count": 2.346805736636245,
+          "max_n": 38
+        },
+        "n": 60
+      },
+      "eligible": {
+        "days": {
+          "count": 3,
+          "kish_count": 2.644986483015083,
+          "max_n": 223
+        },
+        "days_n": {
+          "2026-12-29": 158,
+          "2026-12-30": 223,
+          "2026-12-31": 84
+        },
+        "features": {
+          "count": 176,
+          "kish_count": 6.801881153858253,
+          "max_n": 169
+        },
+        "issuers": {
+          "count": 223,
+          "kish_count": 29.952209447291867,
+          "max_n": 53
+        },
+        "n": 465
+      },
+      "known_low_loss": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.4061107574793126,
+          "max_n": 39
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 39,
+          "2026-12-31": 1
+        },
+        "features": {
+          "count": 34,
+          "kish_count": 24.274725274725274,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 7,
+          "kish_count": 1.5789849892780559,
+          "max_n": 37
+        },
+        "n": 47
+      },
+      "known_upper_loss": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.4425711275026343,
+          "max_n": 30
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 30
+        },
+        "features": {
+          "count": 28,
+          "kish_count": 20.432835820895523,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 6,
+          "kish_count": 1.6838868388683887,
+          "max_n": 28
+        },
+        "n": 37
+      },
+      "largest_external": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.4953846153846153,
+          "max_n": 43
+        },
+        "features": {
+          "count": 38,
+          "kish_count": 26.035714285714285,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 8,
+          "kish_count": 1.6146179401993355,
+          "max_n": 42
+        },
+        "n": 54
+      },
+      "permit": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.9509366636931311,
+          "max_n": 53
+        },
+        "features": {
+          "count": 65,
+          "kish_count": 47.201438848920866,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 33,
+          "kish_count": 3.275586620069895,
+          "max_n": 44
+        },
+        "n": 81
+      },
+      "seller": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.3243243243243243,
+          "max_n": 42
+        },
+        "days_n": {
+          "2026-12-29": 7,
+          "2026-12-30": 42
+        },
+        "features": {
+          "count": 33,
+          "kish_count": 22.439252336448597,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 3,
+          "kish_count": 1.3331482509716823,
+          "max_n": 42
+        },
+        "n": 49
+      },
+      "seller_and_known_low_loss": {
+        "days": {
+          "count": 2,
+          "kish_count": 1.2654232424677188,
+          "max_n": 37
+        },
+        "features": {
+          "count": 29,
+          "kish_count": 20.511627906976745,
+          "max_n": 4
+        },
+        "issuers": {
+          "count": 2,
+          "kish_count": 1.2654232424677188,
+          "max_n": 37
+        },
+        "n": 42
+      },
+      "static": {
+        "days": {
+          "count": 3,
+          "kish_count": 1.9338842975206612,
+          "max_n": 51
+        },
+        "features": {
+          "count": 62,
+          "kish_count": 44.73529411764706,
+          "max_n": 5
+        },
+        "issuers": {
+          "count": 31,
+          "kish_count": 3.1786833855799372,
+          "max_n": 43
+        },
+        "n": 78
+      },
+      "unknown": {
+        "days": {
+          "count": 3,
+          "kish_count": 2.449275362318841,
+          "max_n": 7
+        },
+        "features": {
+          "count": 12,
+          "kish_count": 11.266666666666667,
+          "max_n": 2
+        },
+        "issuers": {
+          "count": 5,
+          "kish_count": 2.7704918032786887,
+          "max_n": 7
+        },
+        "n": 13
+      }
+    }
+  },
+  "execution_allowed": false,
+  "plan": "1d4afbbc5ba668cd440f8984ca8e0d7d70757f3b1029110ac9af8d4c08ebda04",
+  "promotion": false,
+  "train": {
+    "conservative_loss": {
+      "days": {
+        "count": 10,
+        "kish_count": 4.997609561752988,
+        "max_n": 42
+      },
+      "features": {
+        "count": 109,
+        "kish_count": 104.53333333333333,
+        "max_n": 3
+      },
+      "issuers": {
+        "count": 89,
+        "kish_count": 54.53913043478261,
+        "max_n": 9
+      },
+      "n": 112
+    },
+    "eligible": {
+      "days": {
+        "count": 11,
+        "kish_count": 3.22639556000611,
+        "max_n": 428
+      },
+      "days_n": {
+        "2026-12-17": 19,
+        "2026-12-18": 11,
+        "2026-12-19": 1,
+        "2026-12-20": 1,
+        "2026-12-21": 5,
+        "2026-12-22": 19,
+        "2026-12-23": 4,
+        "2026-12-24": 428,
+        "2026-12-25": 135,
+        "2026-12-26": 90,
+        "2026-12-27": 159
+      },
+      "features": {
+        "count": 469,
+        "kish_count": 8.787315675125965,
+        "max_n": 292
+      },
+      "issuers": {
+        "count": 537,
+        "kish_count": 203.0940170940171,
+        "max_n": 29
+      },
+      "n": 872
+    },
+    "known_low_loss": {
+      "days": {
+        "count": 7,
+        "kish_count": 3.349465744814582,
+        "max_n": 36
+      },
+      "days_n": {
+        "2026-12-17": 3,
+        "2026-12-18": 1,
+        "2026-12-22": 11,
+        "2026-12-24": 36,
+        "2026-12-25": 8,
+        "2026-12-26": 6,
+        "2026-12-27": 8
+      },
+      "features": {
+        "count": 70,
+        "kish_count": 65.79012345679013,
+        "max_n": 3
+      },
+      "issuers": {
+        "count": 54,
+        "kish_count": 32.693251533742334,
+        "max_n": 8
+      },
+      "n": 73
+    },
+    "known_upper_loss": {
+      "days": {
+        "count": 7,
+        "kish_count": 3.6914103923647934,
+        "max_n": 26
+      },
+      "days_n": {
+        "2026-12-17": 1,
+        "2026-12-18": 1,
+        "2026-12-22": 11,
+        "2026-12-24": 26,
+        "2026-12-25": 8,
+        "2026-12-26": 4,
+        "2026-12-27": 8
+      },
+      "features": {
+        "count": 56,
+        "kish_count": 51.95522388059702,
+        "max_n": 3
+      },
+      "issuers": {
+        "count": 43,
+        "kish_count": 26.572519083969464,
+        "max_n": 7
+      },
+      "n": 59
+    },
+    "largest_external": {
+      "days": {
+        "count": 9,
+        "kish_count": 3.266787658802178,
+        "max_n": 31
+      },
+      "features": {
+        "count": 58,
+        "kish_count": 54.54545454545455,
+        "max_n": 3
+      },
+      "issuers": {
+        "count": 49,
+        "kish_count": 37.5,
+        "max_n": 5
+      },
+      "n": 60
+    },
+    "permit": {
+      "days": {
+        "count": 9,
+        "kish_count": 2.908566289440156,
+        "max_n": 109
+      },
+      "features": {
+        "count": 191,
+        "kish_count": 182.2018779342723,
+        "max_n": 3
+      },
+      "issuers": {
+        "count": 134,
+        "kish_count": 67.49391304347826,
+        "max_n": 13
+      },
+      "n": 197
+    },
+    "seller": {
+      "days": {
+        "count": 2,
+        "kish_count": 2.0,
+        "max_n": 4
+      },
+      "days_n": {
+        "2026-12-17": 4,
+        "2026-12-24": 4
+      },
+      "features": {
+        "count": 8,
+        "kish_count": 8.0,
+        "max_n": 1
+      },
+      "issuers": {
+        "count": 8,
+        "kish_count": 8.0,
+        "max_n": 1
+      },
+      "n": 8
+    },
+    "seller_and_known_low_loss": {
+      "days": {
+        "count": 2,
+        "kish_count": 1.8,
+        "max_n": 2
+      },
+      "features": {
+        "count": 3,
+        "kish_count": 3.0,
+        "max_n": 1
+      },
+      "issuers": {
+        "count": 3,
+        "kish_count": 3.0,
+        "max_n": 1
+      },
+      "n": 3
+    },
+    "static": {
+      "days": {
+        "count": 9,
+        "kish_count": 2.9472981987991993,
+        "max_n": 103
+      },
+      "features": {
+        "count": 182,
+        "kish_count": 173.2549019607843,
+        "max_n": 3
+      },
+      "issuers": {
+        "count": 128,
+        "kish_count": 64.02898550724638,
+        "max_n": 13
+      },
+      "n": 188
+    },
+    "unknown": {
+      "days": {
+        "count": 9,
+        "kish_count": 5.918287937743191,
+        "max_n": 10
+      },
+      "features": {
+        "count": 39,
+        "kish_count": 39.0,
+        "max_n": 1
+      },
+      "issuers": {
+        "count": 36,
+        "kish_count": 29.823529411764707,
+        "max_n": 4
+      },
+      "n": 39
+    }
+  }
+}

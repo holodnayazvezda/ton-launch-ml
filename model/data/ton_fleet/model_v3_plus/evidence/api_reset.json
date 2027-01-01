@@ -1,0 +1,98 @@
+{
+  "activation_gap_seconds": {
+    "0": 45,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 3,
+    "8": 1,
+    "9": 3,
+    "14": 1
+  },
+  "cases": {
+    "disjoint": {
+      "after_bad_pin_pending": 40,
+      "after_mixed_pending": 40,
+      "after_swapped_pending": 40,
+      "bad_pin_rejected": 48,
+      "batches": 24,
+      "control_first_pending": 40,
+      "control_second_matched": 40,
+      "decline_preserved": 56,
+      "first_pending": 40,
+      "foreign_prefix_clipped_to_receiver_cutoff": 2,
+      "mixed_rejected": 48,
+      "reads": 480,
+      "recovery_matched": 40,
+      "swapped_rejected": 48
+    },
+    "overlapping": {
+      "after_bad_pin_pending": 21,
+      "after_mixed_pending": 21,
+      "after_swapped_pending": 21,
+      "bad_pin_rejected": 32,
+      "batches": 16,
+      "control_first_pending": 21,
+      "control_second_matched": 21,
+      "decline_preserved": 77,
+      "first_pending": 21,
+      "foreign_prefix_clipped_to_receiver_cutoff": 2,
+      "mixed_rejected": 32,
+      "reads": 320,
+      "recovery_matched": 21,
+      "swapped_rejected": 32
+    },
+    "simultaneous": {
+      "after_bad_pin_pending": 180,
+      "after_mixed_pending": 180,
+      "after_swapped_pending": 180,
+      "bad_pin_rejected": 180,
+      "batches": 90,
+      "control_first_pending": 180,
+      "control_second_matched": 180,
+      "first_pending": 180,
+      "mixed_rejected": 180,
+      "reads": 1800,
+      "recovery_matched": 180,
+      "swapped_rejected": 180
+    }
+  },
+  "code": {
+    "archive.py": "b39a86a6ce07a51b696a2ef4a20446084ca8a29e5b6f06b4ac99c80296e01285",
+    "benchmark.py": "a7e3bac9385628297ec258eda675ed6a8265f0371f99fca22d5b19fc64853320",
+    "reset.py": "95cc3f000100386b05a5199244868fa7d6fcdd6969a7e867badcf1e376fd120f"
+  },
+  "different_activation": 20,
+  "execution_allowed": false,
+  "held_past_receiver_cutoff": false,
+  "incorrect_forecasts": 0,
+  "installed": {
+    "confirm.py": "0b118c299870a38481754ad34ab600ea482a2d770227c52dd8ab175a28e0d6c5",
+    "factory_cells.py": "dc9a5ced9629fde9a35991098d96619008dade6e403948d1098314f0d5fcbadf",
+    "factory_fast.py": "ce33975851b74fc9d0466e4d8bab25471a0c57f04bb79fdb0eece25ec9ba03cc",
+    "local_api.py": "d19d6c8ad98d469725b2247cacd634e2f32f3f6f325149be609f627ddfd403fb"
+  },
+  "network": false,
+  "observations_are_synthetic": true,
+  "pairs": 65,
+  "totals": {
+    "after_bad_pin_pending": 241,
+    "after_mixed_pending": 241,
+    "after_swapped_pending": 241,
+    "bad_pin_rejected": 260,
+    "batches": 130,
+    "control_first_pending": 241,
+    "control_second_matched": 241,
+    "decline_preserved": 133,
+    "first_pending": 241,
+    "foreign_prefix_clipped_to_receiver_cutoff": 4,
+    "mixed_rejected": 260,
+    "reads": 2600,
+    "recovery_matched": 241,
+    "swapped_rejected": 260
+  },
+  "unexpected_rejections": 0
+}

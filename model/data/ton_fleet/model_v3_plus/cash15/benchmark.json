@@ -1,0 +1,52 @@
+{
+  "budget_ms": 40,
+  "execution_allowed": false,
+  "first_ms": 5.496542,
+  "groups": {
+    "archive": {
+      "distinct": 99,
+      "max_ms": 14.672291,
+      "n": 1980,
+      "over_budget": 0,
+      "p50_ms": 3.855667,
+      "p95_ms": 5.464042,
+      "p99_ms": 10.583833
+    },
+    "busiest_three": {
+      "distinct": 1,
+      "max_ms": 12.557292,
+      "n": 30,
+      "over_budget": 0,
+      "p50_ms": 11.978208,
+      "p95_ms": 12.4735,
+      "p99_ms": 12.557292
+    },
+    "dec31": {
+      "distinct": 90,
+      "max_ms": 12.163958,
+      "n": 1800,
+      "over_budget": 0,
+      "p50_ms": 3.836875,
+      "p95_ms": 5.20375,
+      "p99_ms": 11.424125
+    },
+    "three": {
+      "distinct": 4,
+      "max_ms": 7.543917,
+      "n": 80,
+      "over_budget": 0,
+      "p50_ms": 4.239333,
+      "p95_ms": 7.410541,
+      "p99_ms": 7.543917
+    }
+  },
+  "include_cash15": true,
+  "include_scenario": false,
+  "init_ms": 1099.141583,
+  "machine": "arm64",
+  "network": false,
+  "p99_ok": true,
+  "python": "3.13.5",
+  "stamp": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4",
+  "startup_collection": true
+}

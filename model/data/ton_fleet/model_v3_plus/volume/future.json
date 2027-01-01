@@ -1,0 +1,297 @@
+{
+  "code": "ed2354944a7245e5013e01c580651c1650d1862e607ccc44d279440f1b9ff15b",
+  "execution_allowed": false,
+  "external": {
+    "all": 1,
+    "arms": {
+      "pooled_buy": {
+        "actual": 0.0,
+        "ap": null,
+        "cut": 0.4830995634499357,
+        "drop_10_delta": null,
+        "ece": 0.07193194679274129,
+        "equal_issuer_delta": 0.0,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.0746502156872069,
+        "paired": {
+          "ci95": null,
+          "creators": 1,
+          "delta": 0.0,
+          "model": 0.005174204969393763,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 0.0,
+          "reference": 0.005174204969393763
+        },
+        "predicted": 0.07193194679274129
+      },
+      "volume_buy": {
+        "actual": 0.0,
+        "ap": null,
+        "cut": 0.4866997008493465,
+        "drop_10_delta": null,
+        "ece": 0.06987602025184815,
+        "equal_issuer_delta": -0.0002915467631570707,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.07243739016287888,
+        "paired": {
+          "ci95": null,
+          "creators": 1,
+          "delta": -0.0002915467631570707,
+          "model": 0.0048826582062366924,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 5.634619518971817,
+          "reference": 0.005174204969393763
+        },
+        "predicted": 0.06987602025184815
+      }
+    },
+    "hits": 0,
+    "reference": "pooled_buy",
+    "valid": 1
+  },
+  "fit": "49690be1d804af70073211b3dae7496e5e602adb8f3fd04ee4115dd29508ed50",
+  "promotion": false,
+  "sample": "future",
+  "source": "232f419b3232692dc74f359451f4197c97f153646dacff4b5dce22220fc0dc88",
+  "sufficient": {
+    "all": 1,
+    "arms": {
+      "direct": {
+        "actual": 0.0,
+        "ap": null,
+        "cut": 0.10538410932490896,
+        "drop_10_delta": null,
+        "ece": 0.021010985078571482,
+        "equal_issuer_delta": 0.00011154461577358977,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.02123485722813551,
+        "paired": {
+          "ci95": null,
+          "creators": 1,
+          "delta": 0.00011154461577358977,
+          "model": 0.0004414614939719535,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": -33.80991490423935,
+          "reference": 0.0003299168781983637
+        },
+        "predicted": 0.021010985078571482,
+        "vs_direct": {
+          "ci95": null,
+          "creators": 1,
+          "delta": 0.0,
+          "model": 0.0004414614939719535,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": 0.0,
+          "reference": 0.0004414614939719535,
+          "unseen_creator_delta": 0.0
+        }
+      },
+      "half": {
+        "actual": 0.0,
+        "ap": null,
+        "cut": 0.10030919562693444,
+        "drop_10_delta": null,
+        "ece": 0.018773197906577662,
+        "equal_issuer_delta": 2.2516081441168194e-05,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.018951651343653807,
+        "paired": {
+          "ci95": null,
+          "creators": 1,
+          "delta": 2.2516081441168194e-05,
+          "model": 0.0003524329596395319,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": -6.824774035243597,
+          "reference": 0.0003299168781983637
+        },
+        "predicted": 0.018773197906577662,
+        "vs_direct": {
+          "ci95": null,
+          "creators": 1,
+          "delta": -8.902853433242157e-05,
+          "model": 0.0003524329596395319,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": 20.1667723115343,
+          "reference": 0.0004414614939719535,
+          "unseen_creator_delta": -8.902853433242157e-05
+        }
+      },
+      "pooled": {
+        "actual": 0.0,
+        "ap": null,
+        "cut": 0.10276144441752454,
+        "drop_10_delta": null,
+        "ece": 0.018163614128205975,
+        "equal_issuer_delta": 0.0,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.018330597674365685,
+        "max_interval_width": 0.00036172442269928606,
+        "mean_interval_width": 0.00036172442269928606,
+        "paired": {
+          "ci95": null,
+          "creators": 1,
+          "delta": 0.0,
+          "model": 0.0003299168781983637,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 0.0,
+          "reference": 0.0003299168781983637
+        },
+        "predicted": 0.018163614128205975,
+        "vs_direct": {
+          "ci95": null,
+          "creators": 1,
+          "delta": -0.00011154461577358977,
+          "model": 0.0003299168781983637,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": 25.267122341745242,
+          "reference": 0.0004414614939719535,
+          "unseen_creator_delta": -0.00011154461577358977
+        }
+      },
+      "volume": {
+        "actual": 0.0,
+        "ap": null,
+        "cut": 0.10883133983404794,
+        "drop_10_delta": null,
+        "ece": 0.016535410734583842,
+        "equal_issuer_delta": -5.6497070036973154e-05,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.01667364661522726,
+        "max_interval_width": 0.0003524622338707539,
+        "mean_interval_width": 0.0003524622338707539,
+        "paired": {
+          "ci95": null,
+          "creators": 1,
+          "delta": -5.6497070036973154e-05,
+          "model": 0.00027341980816139057,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 17.124637680101984,
+          "reference": 0.0003299168781983637
+        },
+        "predicted": 0.016535410734583842,
+        "vs_direct": {
+          "ci95": null,
+          "creators": 1,
+          "delta": -0.00016804168581056292,
+          "model": 0.00027341980816139057,
+          "n": 1,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": 38.064856868635246,
+          "reference": 0.0004414614939719535,
+          "unseen_creator_delta": -0.00016804168581056292
+        }
+      }
+    },
+    "hits": 0,
+    "max_alias_bound": 4.712734681389029e-14,
+    "numerical_envelope": [
+      -6.887699410786601e-05,
+      -4.407361398572397e-05
+    ],
+    "reference": "pooled",
+    "valid": 1
+  }
+}

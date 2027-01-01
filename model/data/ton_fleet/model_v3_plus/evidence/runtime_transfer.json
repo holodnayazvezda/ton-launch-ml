@@ -1,0 +1,66 @@
+{
+  "absolute_errors": {
+    "creator": 2.7755575615628914e-16,
+    "external": 3.3306690738754696e-16,
+    "size_flow": 1.6653345369377348e-16,
+    "size_positive": 1.3877787807814457e-16
+  },
+  "all_prior_api_fields_identical": true,
+  "counts": {
+    "available": 888,
+    "both_1_2": 222,
+    "compatible": 887,
+    "distinct_size_1_2": 222,
+    "exact_1ton": 222,
+    "incompatible": 1,
+    "increased_size_from_1_to_2": 222,
+    "late_forecasts": 222,
+    "observed_events": 515,
+    "route_predates_launch": 0,
+    "same_existing_fields": 1320,
+    "same_grid_1_2": 222,
+    "size_predates_launch": 0,
+    "without_sensitivity": 1098
+  },
+  "external_access": false,
+  "old": {
+    "local_api.py.txt": "d19d6c8ad98d469725b2247cacd634e2f32f3f6f325149be609f627ddfd403fb",
+    "route_view.py.txt": "7ea56af78d68081223afc8eb4cc2582a55c1b54153ad29f7e094b72c592925f9"
+  },
+  "outcomes": {
+    "15": {
+      "available": 244,
+      "before_base_release": 415,
+      "graduated_in_prefix": 1
+    },
+    "80": {
+      "above_at_80": 1,
+      "available": 222,
+      "before_base_release": 412,
+      "graduated_by_80": 1,
+      "other_fee": 23,
+      "previous_peak_only": 1
+    }
+  },
+  "real_orders": 0,
+  "reference_rows": 847,
+  "runtime_protocol": "2dcc2e0918bec29e8b1916a0681ad87bc56644a6e2e765b1efa595de287a4665",
+  "runtime_revision": {
+    "factory_cells.py": "dc9a5ced9629fde9a35991098d96619008dade6e403948d1098314f0d5fcbadf",
+    "factory_fast.py": "ce33975851b74fc9d0466e4d8bab25471a0c57f04bb79fdb0eece25ec9ba03cc",
+    "local_api.py": "42b289b1c11ccf05bb244ec3abac1fbcb58e8199878c39954e6e8e8fd2f053a3",
+    "route_view.py": "b761bab52f468d77fa33f425d389f87e079e5f5fd1685f4f8dae198dec3b1fef",
+    "size_math.py": "ef56af6b65c0a9a678422ef13cae4fd3e4b5e9ef23cd1c5fe6c4e51836200d99",
+    "size_view.py": "40e167f50f4d4c3b4cb8fc1358290567b73d5cb32167eb5aabb217283be20ad4"
+  },
+  "runtime_runner": "69d3f8790cc882219cea08770a8ace35d6ac736e406d54d25eb8957ba4a2b2d8",
+  "runtime_size_inputs": {
+    "size80/design.json": "513e0a2cf2fc21303a0f699474d54d5810c0eeec8dc7853c3439572824c29f55",
+    "size80/operator.json": "df5d8bd6efc597c52fe53255c48361ef069bc24ce4469f26376744e69ffd9afb",
+    "size80/reference.json": "8de7adea306266f6bdf14d732c912a0a234f0496cc3650552ddbc35267fc7a0a"
+  },
+  "runtime_target": "ccbfbdb42337bf9b218743956779a78fe5d7529275ea9f32bb2f92c07424d4a0",
+  "version_replay_timeouts_untimed_only": {
+    "old": 1
+  }
+}

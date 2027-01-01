@@ -1,0 +1,240 @@
+{
+  "caution": "External address may be controlled by issuer. No entry at 20s using information at 80s. A separate +80s executable-clock study would require its own labels.",
+  "clock": "All intervals right-exclusive. Snapshot <15s. Reserve movement from 20s, aggregated including creator and sales. Landmark <80s. Drop migrations, unavailable threshold or previous pass at 80. Report all later censoring and worst-case bounds.",
+  "code": {
+    "research/ton_v3_plus_curve/hurdle.py": "ae4c14ed13650d5f2317adb480f510715f6283e65ffa96695fb2194f8d447fe4",
+    "research/ton_v3_plus_horizon/signal.py": "6dccecc39ef94467d08d058f83cbac2a552fe2ff90bbb959feb8f0e51decabe4",
+    "ton_ml_indexed.py": "f2507fbab28c2183b407698f41e97c0b7c3fbd666e8a5569a0f3363ea02fc7bf",
+    "ton_ml_window.py": "f02252cdfcee4d7c0c3723ec345fd71ac6353806bbcecd8db04bfcd330699c98",
+    "ton_v3_plus/extension.py": "ea3d89e734a01810bd5240dff281b9cdfe8b7d2a34e49cd3047d28e1bb7fd085",
+    "ton_v3_plus/landmark_design.py": "d51414690e017d958966438a06c794aedc47ef9406b873b5f2edf12a81b22e64"
+  },
+  "cohort_manifest": {
+    "20261228T000000Z_20261228T060000Z": {
+      "commitment": "621e9fbb789c9effeb313d1da328442d6586a0487cef690eaa7d016165d8909b",
+      "inputs": "1be2988bb9f5bc75db33c85b6455da2be623f2f691e5942a81d7b05debae7a60",
+      "manifest": "31cdc6e2cdaf42ca3b8ae70feda20a6e077e89c4636c386b07c02b804a0f910e"
+    },
+    "20261228T060000Z_20261228T120000Z": {
+      "commitment": "82f0ea4e479575693c04d65c04072dad3d43964a6abb20aa152acb432c3f6b96",
+      "inputs": "8a0d5fe54df3529854e25a2526e3ad95a22816ae86153d67212a02db04e0c4be",
+      "manifest": "06fd318b1d169027ecbf740fcb0b9c06c383b640931b68f633cc5e21dbef0606"
+    },
+    "20261228T120000Z_20261228T180000Z": {
+      "commitment": "a971e358725ad02dadc7f1e3e1d085d5a6550a1d59cc4b7ed0acf30de88516dd",
+      "inputs": "13f548a22c9c703794bc72258d1be6263cc4babfddcc04014721210ae7a9aa98",
+      "manifest": "018a96dcb983e16572fc5b1ef7b6f652daf13b4eba670a72111e6890d36c285c"
+    },
+    "20261228T180000Z_20261229T000000Z": {
+      "commitment": "36908290a3cee83db486a523273eca128e3b0918cb6809b8cd116b023f08d7d0",
+      "inputs": "f3dbdb181bd3c4d66518ec0c87bc727aa3ce54abc0924dce73028ab560d808f4",
+      "manifest": "3834b086416500b611aa926fa23b35b82a3c76905bcfba7ae860c3f44134f058"
+    },
+    "20261229T000000Z_20261229T020000Z": {
+      "commitment": "1cc3f4cb1fe1785880b5339c2af55169c674cf9a8364efc8fea82392ec1fce54",
+      "inputs": "0c7865fa818ba30fa78c66dec905e0c322e836463ca5547cab594b1a0fafc144",
+      "manifest": "e23db13361c81aada785782de12f2a0118c075cc3e6befbbcbbf9179b0f86952"
+    },
+    "20261229T080000Z_20261229T090000Z": {
+      "commitment": "4555810e5087c3917e7c4947674cd6adeee722f22553d22f6ce7eb5d1264e30f",
+      "inputs": "579da94470d32ddfcbfaf5245a5e865f16581c34c852499c9dc491bd8fcb188a",
+      "manifest": "e0553f6fcda977dcb790e7cee19a679757651a8bda92774587b49f7a36bed5f9"
+    },
+    "20261229T160000Z_20261229T170000Z": {
+      "commitment": "2e7f675ca6feeef09bdcdb3b3f209afebe1ba498527c699d2b9fbee799139b7e",
+      "inputs": "de3c6b773026a5a7838a37038444c2ef8884fb2cfbaee4698fa5ea856b5248a4",
+      "manifest": "29e8ec9110f6dcae0a6cf3b12ad6fac057eabbcd0c1611a49357b0f8ccc279e1"
+    },
+    "20261229T170000Z_20261229T230000Z": {
+      "commitment": "b846a142f2151358da552c8c1984fd6ba61ad31c814fd037cacc381eeb15eabd",
+      "inputs": "9c096560d12dd51c30c75aba1ce73453860ce0e178fbb22409a714266dc48159",
+      "manifest": "561ff760266e0b07b51b121240044371f07952ba3368929deb7d05769a45d390"
+    },
+    "20261229T230000Z_20261230T000000Z": {
+      "commitment": "265970b948537914dc307296aeb43f9e0319c2246e19a749ad130fd12f0c858e",
+      "inputs": "00d98f3397c9a24c083cfbc1db4663ac352dce7e875e29e66b28787432cdd37b",
+      "manifest": "1fa2277c4f908e1be3d9994c35507dafd5055d18a9da2b27203ed6618c27adc7"
+    },
+    "20261230T000000Z_20261230T060000Z": {
+      "commitment": "68c18cee7ecfcbbaa8a9573fdde455437bb607cd66f0ce77e367912d266f04af",
+      "inputs": "b9b95bec1cf7368c9e8bbbccdde74de398b3919b505cc45187b6b0bb069b6398",
+      "manifest": "24eed32f4ad13f826a939df992c60ca450c6fa52fb7d2b1159d2f20038ceecc9"
+    },
+    "20261230T060000Z_20261230T120000Z": {
+      "commitment": "0bf3722a0c68caad2f40f4c2c212367220c296b3d3ac8d156055746a3f236fb8",
+      "inputs": "0fcbfd308068683330eafe8653e2ba6cba66de53e22e12937c72c4fc8e4b4a0d",
+      "manifest": "bbfb1c5810a2fae321d97e7b11d6f7319c42665c65b67220a52a37d91131eb46"
+    },
+    "20261230T120000Z_20261230T140000Z": {
+      "commitment": "afb5bb45af214bdd3bf6b18f672be6ce881d54560c0c32d0e9df7107f081f0d0",
+      "inputs": "fbbfed6e662ba72f4e2837526b3627999a993e73982cde44c4132b11b229043d",
+      "manifest": "d820badee7d152b599df611622104f75fa877c0514fccb30d85f6f33cf8f77a1"
+    },
+    "20261230T140000Z_20261230T230000Z": {
+      "commitment": "52ea68b22fab1cf7e805a7153c845cd07335f39dbb4857a77f970d0547eb82e8",
+      "inputs": "271681044aa167d289901e76be07b2497288cbc8019f2fb402c59b2df6f3cf09",
+      "manifest": "7a20c7f94130f6e8a95046d23a3ad2ceff09160aca3a7993df15e9a810221a1d"
+    },
+    "20261230T230000Z_20261230T234500Z": {
+      "commitment": "a3193c4fb07344f1da58fb0702bd41de9d57bb8f2c29dcd5a132b966c9db11b8",
+      "inputs": "5615b48d109cedef83cf95d9bba25a66748517fa26a55c42745f6d0f05f16e21",
+      "manifest": "1fdf5c57061afe71223cc145423efc265f71f61d9af71fb096698cad66410700"
+    },
+    "20261230T234500Z_20261231T001500Z": {
+      "commitment": "7bf3ddcd978f7292f0824a895057e03359326f1928266309cf0e6f8ad69528a8",
+      "inputs": "9fe33161777b15c0b46d6ccc6be91b2c9117ef145e5bbf5ebcd7053a5533a71b",
+      "manifest": "d7d13bef955596529d2a0ea48deab05cb37b5b7443bdf44a72f2c703a5488ac9"
+    },
+    "20261231T001500Z_20261231T003000Z": {
+      "commitment": "47744634bc32fd3414749d2a2ffa53c3df4f468ffa676d346179f54fadeb3a82",
+      "inputs": "20b39453327823628392f95a8f40c3dbbe2df2f53a21b4850e49a8882c1eff6f",
+      "manifest": "7150aed59cf745e97f3fe1b9a47e1d16f08bccfa1011a3921afdd71b0d606de0"
+    },
+    "20261231T003000Z_20261231T013000Z": {
+      "commitment": "fc659f9fb05837b98b746d1d425ae190a0ad34a53618d9943d0e50e245ecda92",
+      "inputs": "fc5c72d5ed0fb1682515c4965c260153a9f1e9327190c8a8dd94cd3aba3c1629",
+      "manifest": "75fe84bca9edafee226e880e1dbe86d91541f0f5c80e10b66f2c3b62ddae0bfe"
+    },
+    "20261231T013000Z_20261231T023000Z": {
+      "commitment": "4c1a23893d1d8b99d9804185559652d4dc49fc5e2beccd4390a306f6b21f31cd",
+      "inputs": "f663b7fd60075cef8861b05f6da07f69bf7fd33bfc92fb3d688e465a4e73da9a",
+      "manifest": "efeb3ff57edfe02c8ee62c6e955ef1fa5ff6b068778cdcb025dd7378c9d6783f"
+    },
+    "20261231T023000Z_20261231T033000Z": {
+      "commitment": "9f68ce9653ecc4ea9d87b08981dfba2ac952194cf37f2a7cf98ca53796a823ae",
+      "inputs": "d5d1a515d8f6b0d74b7f2dae3ca192fd439c866f6178cfbbc65818d9f5b1c69a",
+      "manifest": "223a7189f18a1ea26ff10a21794cccf2c4db87e846f7bb15f369563e2a84d96f"
+    },
+    "20261231T033000Z_20261231T043000Z": {
+      "commitment": "53abb804d3abff0006686871718399e325fb6623c2c5087c8099a1d0ee2f4aa3",
+      "inputs": "959d68927e4b616a22b0ad37d5ea3b3da03e938e1caf44440c0d2e8ae6487749",
+      "manifest": "2b0735a068257e38b40caeed5ad8284217aa8d5c07f72dea9e9fa83077b826db"
+    },
+    "20261231T053000Z_20261231T063000Z": {
+      "commitment": "65d1171bd02fa1b79152f7b6f43e9258416a6d5b3f64bba1726bd3b4c5c95a54",
+      "inputs": "a9c9ce5acd48c82bd71c02ea67b1cc389b7a96a12bbaa6e1972dffb12021e84f",
+      "manifest": "372c0ff38a056957d9c29b06e53d2a03d0fb890fb920659ef5be0b0ffc88027f"
+    },
+    "20261231T063000Z_20261231T073000Z": {
+      "commitment": "f3298c49da30333c98050f71695e84014eb9dbc5e02c35b81ac3d03bc87bd3ea",
+      "inputs": "ad5357149df7340606d93bae5d07e47debc36301f94389b2de581339e757df89",
+      "manifest": "0308f83623ad30e309a01da9b6a40723f0600ae3a7a1d2c32e1f209d6363cde7"
+    },
+    "20261231T073000Z_20261231T083000Z": {
+      "commitment": "69e7eafd51313ce0ae0cedeed32e6ecac97b8a6ee16a76d921fb3a377d4d00e2",
+      "inputs": "835d74822219f69cf68d9c506bdb356454f3354d197ed735233520f85ae85e3e",
+      "manifest": "93459e6132018195fd19e79eb3a7a1c767110e0532715564489c5160f945bed9"
+    },
+    "20261231T083000Z_20261231T093000Z": {
+      "commitment": "595eb2e8bf17aa5b5af64080da1b79d83618d5fcf1ac7746badda21c10dd8a31",
+      "inputs": "066b7944a0782e1cea800480682b5b01fd729da57fab9dd53449835c22f8baeb",
+      "manifest": "aef6542cca4e2decf0533c3669f7d3c31560274b118f252cfe9b00a21158065e"
+    },
+    "20261231T093000Z_20261231T103000Z": {
+      "commitment": "aa7848bbed4ab2d04c8f573407e8a0188f472617d97650cd3470ceb02f929ea6",
+      "inputs": "46409637824a03394901b8fcb30c7294cb993bd1a7f96ce73d61def6b4f638b5",
+      "manifest": "7dc767d71f5e4ba23a1a3d4da5faadfd3c31fa873a140f6c0f238e16b6c5bdfd"
+    },
+    "20261231T103000Z_20261231T113000Z": {
+      "commitment": "fcae083d2e2a6a6f6ece9de0874484f063053849aa7e516b222229cf2b17c05f",
+      "inputs": "d38b4eecde7fe117aa37ce3b24ff42f842369f47882779126377556bb2293971",
+      "manifest": "a4fa366fadda5a3ce06727dddf852b65d2571fa942d4d64b1d353bd36266ff85"
+    },
+    "20261231T113000Z_20261231T123000Z": {
+      "commitment": "751b889dc4ea36aa0af9aeeaa52f59b09064b63d36d6f7ec35a34e9d66120aac",
+      "inputs": "12a80e8443ad60b1b47228475f1671f1622245051713ac016f3d8958972b8b46",
+      "manifest": "b88f9059d6b74762674e95e0d3716ab140105658aa0a6b1ab9464b229066daaa"
+    },
+    "20261231T123000Z_20261231T133000Z": {
+      "commitment": "20ba2ee17bf3589b0db0ad5b9abcc605d0634135efe55ba594a5d4c26265723e",
+      "inputs": "700f348e8ab2841b91fc73657b555fad615bb3b7a6affdb2b044e45dbac794fc",
+      "manifest": "e695b55a2a1a2f8ab9dab6b47d3703558b4a83be0b2dd0e7470e276a85cae42b"
+    },
+    "20261231T133000Z_20261231T143000Z": {
+      "commitment": "5bb48d36c0d0bb529b0b633084d3dfea092bb9a65050bd3453dbbe69dd0cab4b",
+      "inputs": "5d1351ffd17844c987c8db460bfd6977aba97a8ec969c9b31c7a248e9a0b16d4",
+      "manifest": "e449cee2327997685e750cb0a8dde239e55aa3f870869568583ec8d176df85e4"
+    },
+    "20261231T153000Z_20261231T163000Z": {
+      "commitment": "34f9ca7bc8cf97f047f2e4119c544cce30c233285aab2061d8cfa3974d43141a",
+      "inputs": "e94a9120236660e8cb3dedbecd95b1b10a56cc6e27bc474cb41668ac41c34d40",
+      "manifest": "af36316c85285e9a0a242b1082f0785aa983b36640b159a1951b9bc3b3ea0249"
+    },
+    "20261231T163000Z_20261231T173000Z": {
+      "commitment": "f83343d8482b14815a2b3ee45824a5122c57841ef745bbc40fbe21f561c69c54",
+      "inputs": "da2a12802c202b2f0d8e9569f7bd18c41e6605108b3ce816958605258a7a4c75",
+      "manifest": "4b28539fa7162b5680db92bf0b0c203e86d0fe63975616906c602b8c70ac9107"
+    },
+    "20261231T173000Z_20261231T183000Z": {
+      "commitment": "9d721a76893925dc5c1ce634790b988cefebf9f1662c5be6fce0c9534b43b86c",
+      "inputs": "fbd918a5b4e5e12acd76de9650cdff78f612b593cf415cc85bd51394798dcb13",
+      "manifest": "2df0af68af60ce64c5c3a03c30127ce451aa686d8e34f43d42d83cdf9c147402"
+    },
+    "20261231T183000Z_20261231T193000Z": {
+      "commitment": "c6473fe46ae9d316a0849ec6cc60fd84b8a9aba6a47deea3c744fc30a96cde28",
+      "inputs": "f2d37d63e3eabc66b228550382ea69aa0e0caf7f4edaa09efc27ac911b338850",
+      "manifest": "1b2c1b15cbab70305a1b39b71fd34568b2fb8ca3cfa76fe8d5c3d01802e6b42b"
+    },
+    "20261231T193000Z_20261231T200000Z": {
+      "commitment": "9da8f26ed979d64768287fdc3b6070680060fadf2f846a3e9f330350ac8ba79c",
+      "inputs": "6a9515303d8b1437897eb6b54fa99bd6f36bb4075234c870b517cd5a2b2cbcb6",
+      "manifest": "84dfd087a6934e2418bae8dab9819632f49b1e015338c40f5cf61fed0577e650"
+    },
+    "20261231T200000Z_20261231T203000Z": {
+      "commitment": "61247dcf45b2b14cd3d1777a3971e6949e9ebd114deeafef17b9b1b5701a7243",
+      "inputs": "84b131d4ea75d28460db4231216cbbf606edc2b9032b86cdb722399038914fbd",
+      "manifest": "c420cb7f1e863b8e0aac3be7a133abfad54ae42f1f4e04a478ed1ff8bf184d36"
+    },
+    "20261231T203000Z_20261231T213000Z": {
+      "commitment": "697235e8ded052ac050830f268d1f65c9cb667e0321f5b455d5602129ba410dd",
+      "inputs": "b0f38589b7da7fcb72089745bdafd453a0b6de823ae66dd8afaf70feebf11492",
+      "manifest": "6a1d7ebe039db5c4238cd2e085c26f93be36ed71b2ffeb9cea1daf4581013fa0"
+    },
+    "20261231T213000Z_20261231T223000Z": {
+      "commitment": "303c6fbe1ad30aa19eb9fd2aaa2c53943c33c5722097a09cccf35cd92fcb8c6d",
+      "inputs": "82c0d9b1a13dd685cf90d47eac3f504eeb467a6334bb308021bc7b4ff4056fe3",
+      "manifest": "8e260897a02ed4697d655b7bec1f928caeb34d345c6ebdfab4a21eef39ccd422"
+    },
+    "20261231T223000Z_20261231T233000Z": {
+      "commitment": "04e7ee8d62580f1761232f4646ebd81ab021749fc78ce437bfc80fcb56ef92b9",
+      "inputs": "ea12ee2393b989dfe72dfc4ac6329bea9b780603d1d761a4b7040174e640e2cc",
+      "manifest": "310c683226355e07d0df5508a14c896066266cfe575967a11e0544ce1c14878a"
+    }
+  },
+  "execution_allowed": false,
+  "features": [
+    "unique_external_log1p",
+    "external_0_20_ton_log1p",
+    "external_20_80_ton_log1p",
+    "sold_ton_log1p",
+    "issuer_sold",
+    "age_last_external_over_80",
+    "net_over_required",
+    "required_ton_log1p"
+  ],
+  "fixed_base_fee_bps": 300,
+  "groups": [
+    "external_interest",
+    "no_external_interest"
+  ],
+  "history": "2026-12-13 to 2026-12-28 exclusive, native 1027, censor at native state cutoff; no 27th extension for training",
+  "horizon": 1800,
+  "hypothesis_source": "Inspection of native Dec13-27. Some early <246s paths/other labels already studied. Retrospective out-of-time, no blind or prospective claim.",
+  "ledger": "d8b322638e77117934f2bea357d4c7346e9e8a5c3170397da822ef7433ce52d4",
+  "models": [
+    "constant (hits + .5)/(n+1)",
+    "per-group rate plus 25 constant pseudo-observations",
+    "logistic ridge, standardized using training population mean/std, unpenalized intercept, clipped standardized inputs [-5,5], summed loss plus 0.5 * penalty * ||coef||^2"
+  ],
+  "penalty": 10,
+  "plan": "17fb51af87d76eca240afa14f0e8120b0a16d2122c0b77ba0b90f34affec80e4",
+  "primary": "Difference in observed group proportions, external minus no external. Also show bounds under censorship, issuer resampling and leave-day-out. One-sided direction, no selection.",
+  "promotion": false,
+  "question": "Among 3% launches with no prior pass at age 80, is a first reserve crossing by 1800 more frequent after a non-creator address bought before 80?",
+  "secondary": "End net >= hurdle; crossing age <246 vs suffix 246..1799; breakdown by issuer overlap and by day. Evaluate second-look probabilistic forecasts by Brier, log loss, AP.",
+  "smoothing": 25,
+  "stake_nanoton": 1000000000,
+  "target": "First passage of a deterministic one-buy +20% reserve hurdle after 80 and before 1800. Not a payment, return, exit, profit probability or entry recommendation.",
+  "test": "2026-12-28 to 2027-01-01 exclusive, 660 candidates, quarantine all 147 reserved. No parameter tuning or threshold choice on these.",
+  "time_ns": 1798772956953348000
+}

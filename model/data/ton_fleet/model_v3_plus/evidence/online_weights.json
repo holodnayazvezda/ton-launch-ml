@@ -1,0 +1,1616 @@
+{
+  "audit": {
+    "cash_repair_excluded": 0,
+    "cutoff_utc": "2026-12-29T00:00:00+00:00",
+    "fee_fit_utc": "2027-01-01T04:23:53+00:00",
+    "fee_max_abs": 7.147060721024445e-16,
+    "folds": 154,
+    "historical_fee_cutoff_max_lag_s": 172728,
+    "historical_fee_cutoff_min_lag_s": 86499,
+    "history_fee_pool": 46491,
+    "history_weight_pool": 7735,
+    "late_active_tokens": 502,
+    "late_all_tokens": 503,
+    "late_last_utc": "2027-01-01T01:52:17+00:00",
+    "plus_audit_utc": "2027-01-01T02:41:36+00:00",
+    "precutoff_latest_maturity_utc": "2026-12-27T23:37:56+00:00",
+    "weight_max_abs": 1.1868284133242923e-13
+  },
+  "daily_maturity": "Only t0+1025 strictly before UTC midnight. Late carries all historical out-of-sample losses, not training-only outcomes.",
+  "execution_allowed": false,
+  "future_observations": false,
+  "inputs_sha256": "0ed443e835eff83e0c6ca36d75a7fa7e41d55adbf5b408f815ff178dbbdc10d0",
+  "labels": "Unchanged strict positive after stress in ordinary simulator. Miss and write-off are zero. No realized order.",
+  "late": {
+    "all": {
+      "brier": {
+        "equal": 0.015258373672745868,
+        "fee": 0.015170450380657842,
+        "plus": 0.01564997969285788,
+        "pool": 0.015271507254123502,
+        "v3": 0.015213997529574768
+      },
+      "creators": 237,
+      "days": 4,
+      "mean_prediction": {
+        "equal": 0.02323135028706154,
+        "fee": 0.020143159006755864,
+        "plus": 0.025909895514220477,
+        "pool": 0.023248524940245815,
+        "v3": 0.023640996340208244
+      },
+      "mean_target": 0.015438247011952191,
+      "miss_profiles": 116,
+      "pool_minus_reference": {
+        "equal": {
+          "creator_bootstrap95": [
+            -4.3178674307062616e-06,
+            4.785094497541505e-05
+          ],
+          "day_mean_delta": 1.020147681632787e-05,
+          "days_higher": 3,
+          "days_lower": 1,
+          "days_tied": 0,
+          "delta": 1.313358137764881e-05,
+          "omit_one_creator_range": [
+            -2.4881888954020375e-07,
+            1.4984789685845197e-05
+          ],
+          "omit_one_date_range": [
+            6.07118746248136e-06,
+            1.9743100692784576e-05
+          ],
+          "relative_pct": 0.08607458212343905
+        },
+        "fee": {
+          "creator_bootstrap95": [
+            -0.0002084502642377993,
+            0.000339168339899924
+          ],
+          "day_mean_delta": 0.0002744188858241172,
+          "days_higher": 3,
+          "days_lower": 1,
+          "days_tied": 0,
+          "delta": 0.00010105687346552895,
+          "omit_one_creator_range": [
+            5.84412948270101e-05,
+            0.00019379888637189422
+          ],
+          "omit_one_date_range": [
+            7.274912753435367e-05,
+            0.00019637825780189724
+          ],
+          "relative_pct": 0.6661428693928206
+        },
+        "plus": {
+          "creator_bootstrap95": [
+            -0.0005566589614790311,
+            -0.00023207739282075126
+          ],
+          "day_mean_delta": -0.0003745668357571221,
+          "days_higher": 0,
+          "days_lower": 4,
+          "days_tied": 0,
+          "delta": -0.00037847243873437617,
+          "omit_one_creator_range": [
+            -0.0004054018398448035,
+            -0.00033622333445151864
+          ],
+          "omit_one_date_range": [
+            -0.0004186478682309536,
+            -0.000347837027727872
+          ],
+          "relative_pct": -2.4183573791287327
+        },
+        "v3": {
+          "creator_bootstrap95": [
+            -0.00014918908125884043,
+            0.000349638163331391
+          ],
+          "day_mean_delta": -0.0002745545130022484,
+          "days_higher": 1,
+          "days_lower": 3,
+          "days_tied": 0,
+          "delta": 5.7509724548770185e-05,
+          "omit_one_creator_range": [
+            -1.3262228133444579e-05,
+            0.0001190663982833106
+          ],
+          "omit_one_date_range": [
+            -6.956760485477719e-05,
+            9.768152975784026e-05
+          ],
+          "relative_pct": 0.37800534959320325
+        }
+      },
+      "positive_creators": 11,
+      "positive_days": 3,
+      "positive_profiles": 31,
+      "positive_tokens": 11,
+      "profiles": 2008,
+      "tokens": 502,
+      "unknown_profiles": 56
+    },
+    "decomposition": {
+      "combination_error": 0.015271507254123502,
+      "expert_error_weighted": 0.015357966560338004,
+      "max_identity_gap": 2.220446049250313e-16,
+      "subtracted_disagreement": 8.645930621452492e-05
+    },
+    "fee_300": {
+      "brier": {
+        "equal": 0.014581151721988712,
+        "fee": 0.014543287473710224,
+        "plus": 0.014875631366695806,
+        "pool": 0.014577925770255558,
+        "v3": 0.014568477882632722
+      },
+      "creators": 229,
+      "days": 4,
+      "mean_prediction": {
+        "equal": 0.022574511622023983,
+        "fee": 0.019380513283482174,
+        "plus": 0.02510817518715039,
+        "pool": 0.02253767815748923,
+        "v3": 0.023234846395439306
+      },
+      "mean_target": 0.014799154334038054,
+      "miss_profiles": 116,
+      "pool_minus_reference": {
+        "equal": {
+          "creator_bootstrap95": [
+            -6.376502917266233e-06,
+            -7.670630475005232e-07
+          ],
+          "day_mean_delta": -1.8331069412262636e-06,
+          "days_higher": 1,
+          "days_lower": 3,
+          "days_tied": 0,
+          "delta": -3.225951733140863e-06,
+          "omit_one_creator_range": [
+            -3.674303356627754e-06,
+            -2.6461642498734036e-06
+          ],
+          "omit_one_date_range": [
+            -3.3441187873545455e-06,
+            -3.058165376155428e-06
+          ],
+          "relative_pct": -0.022124121569053162
+        },
+        "fee": {
+          "creator_bootstrap95": [
+            -0.0003301534456866048,
+            0.0002604494694739758
+          ],
+          "day_mean_delta": 0.00023499877656360743,
+          "days_higher": 3,
+          "days_lower": 1,
+          "days_tied": 0,
+          "delta": 3.463829654518418e-05,
+          "omit_one_creator_range": [
+            -1.9301178182132647e-05,
+            0.00013293772427647407
+          ],
+          "omit_one_date_range": [
+            -3.422635047794868e-05,
+            0.00018949219566587552
+          ],
+          "relative_pct": 0.23817377334938347
+        },
+        "plus": {
+          "creator_bootstrap95": [
+            -0.00044621692209046847,
+            -0.0001660155010152274
+          ],
+          "day_mean_delta": -0.0003191732088860632,
+          "days_higher": 0,
+          "days_lower": 4,
+          "days_tied": 0,
+          "delta": -0.00029770559644024615,
+          "omit_one_creator_range": [
+            -0.0003213079886697,
+            -0.00026886568122836714
+          ],
+          "omit_one_date_range": [
+            -0.0003948002580799801,
+            -0.0002232438391082336
+          ],
+          "relative_pct": -2.001297216242952
+        },
+        "v3": {
+          "creator_bootstrap95": [
+            -0.00020709839922600478,
+            0.00032755536152371086
+          ],
+          "day_mean_delta": -0.00031579051710238775,
+          "days_higher": 1,
+          "days_lower": 3,
+          "days_tied": 0,
+          "delta": 9.447887622872406e-06,
+          "omit_one_creator_range": [
+            -6.577416773881285e-05,
+            6.918995702700603e-05
+          ],
+          "omit_one_date_range": [
+            -0.00010866940371792827,
+            4.06397748756824e-05
+          ],
+          "relative_pct": 0.0648515768015504
+        }
+      },
+      "positive_creators": 10,
+      "positive_days": 3,
+      "positive_profiles": 28,
+      "positive_tokens": 10,
+      "profiles": 1892,
+      "tokens": 473,
+      "unknown_profiles": 52
+    },
+    "fee_300_stakes": {
+      "100000000": {
+        "average_precision": {
+          "equal": 0.047619047619047616,
+          "fee": 0.0021141649048625794,
+          "plus": 0.03125,
+          "pool": 0.047619047619047616,
+          "v3": 0.012987012987012988
+        },
+        "brier": {
+          "equal": 0.0021331235736782614,
+          "fee": 0.002119286184351316,
+          "plus": 0.0021330284875636656,
+          "pool": 0.0021337290235937363,
+          "v3": 0.002220389289430336
+        },
+        "creators": 229,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.007678841813472002,
+          "fee": 0.00521109447036583,
+          "plus": 0.00726523480431171,
+          "pool": 0.007712900481154931,
+          "v3": 0.010560196165738485
+        },
+        "mean_target": 0.0021141649048625794,
+        "miss_profiles": 29,
+        "positive_creators": 1,
+        "positive_days": 1,
+        "positive_profiles": 1,
+        "positive_tokens": 1,
+        "profiles": 473,
+        "tokens": 473,
+        "unknown_profiles": 13
+      },
+      "1000000000": {
+        "average_precision": {
+          "equal": 0.0486902372834727,
+          "fee": 0.021141649048625793,
+          "plus": 0.023855662550795326,
+          "pool": 0.048560136929776954,
+          "v3": 0.05790967581248911
+        },
+        "brier": {
+          "equal": 0.020719754167819786,
+          "fee": 0.02070448672508437,
+          "plus": 0.02114764965143119,
+          "pool": 0.020715044262654324,
+          "v3": 0.020626290515071262
+        },
+        "creators": 229,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.027828521870653874,
+          "fee": 0.024273262203837576,
+          "plus": 0.03216409063723538,
+          "pool": 0.027747111516096625,
+          "v3": 0.027048212770888765
+        },
+        "mean_target": 0.021141649048625793,
+        "miss_profiles": 29,
+        "positive_creators": 10,
+        "positive_days": 3,
+        "positive_profiles": 10,
+        "positive_tokens": 10,
+        "profiles": 473,
+        "tokens": 473,
+        "unknown_profiles": 13
+      },
+      "2000000000": {
+        "average_precision": {
+          "equal": 0.04568665585307943,
+          "fee": 0.021141649048625793,
+          "plus": 0.03414859562182267,
+          "pool": 0.04586292816790773,
+          "v3": 0.05620527646614326
+        },
+        "brier": {
+          "equal": 0.020807760760478525,
+          "fee": 0.02072187213663124,
+          "plus": 0.021262570070651066,
+          "pool": 0.020803038912314196,
+          "v3": 0.02082425693195778
+        },
+        "creators": 229,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.03252073000680471,
+          "fee": 0.026356283503764257,
+          "plus": 0.03674008717996563,
+          "pool": 0.03246648873013962,
+          "v3": 0.03446581933668416
+        },
+        "mean_target": 0.021141649048625793,
+        "miss_profiles": 29,
+        "positive_creators": 10,
+        "positive_days": 3,
+        "positive_profiles": 10,
+        "positive_tokens": 10,
+        "profiles": 473,
+        "tokens": 473,
+        "unknown_profiles": 13
+      },
+      "500000000": {
+        "average_precision": {
+          "equal": 0.033549260931131294,
+          "fee": 0.014799154334038054,
+          "plus": 0.025709140549721416,
+          "pool": 0.033278284649787035,
+          "v3": 0.0392111759346649
+        },
+        "brier": {
+          "equal": 0.014663968385978035,
+          "fee": 0.014627504848774404,
+          "plus": 0.01495927725713721,
+          "pool": 0.014659890882459876,
+          "v3": 0.014602974794071345
+        },
+        "creators": 229,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.02226995279716524,
+          "fee": 0.02168141295596125,
+          "plus": 0.02426328812708892,
+          "pool": 0.022224211902565686,
+          "v3": 0.020865157308445778
+        },
+        "mean_target": 0.014799154334038054,
+        "miss_profiles": 29,
+        "positive_creators": 7,
+        "positive_days": 3,
+        "positive_profiles": 7,
+        "positive_tokens": 7,
+        "profiles": 473,
+        "tokens": 473,
+        "unknown_profiles": 13
+      }
+    },
+    "first_day": "2026-12-29",
+    "known_only": {
+      "brier": {
+        "equal": 0.015675548909251654,
+        "fee": 0.015591592331580393,
+        "plus": 0.016076254438877353,
+        "pool": 0.015688962360651197,
+        "v3": 0.015619922508588974
+      },
+      "creators": 234,
+      "days": 4,
+      "mean_prediction": {
+        "equal": 0.023206180303040655,
+        "fee": 0.020144052545240397,
+        "plus": 0.02593786431466725,
+        "pool": 0.023222145346172517,
+        "v3": 0.023536624049214236
+      },
+      "mean_target": 0.015881147540983607,
+      "miss_profiles": 116,
+      "positive_creators": 11,
+      "positive_days": 3,
+      "positive_profiles": 31,
+      "positive_tokens": 11,
+      "profiles": 1952,
+      "tokens": 488,
+      "unknown_profiles": 0
+    },
+    "last_day": "2027-01-01",
+    "post_hoc_contribution_to_pool_minus_reference": {
+      "fee_300": {
+        "absent": {
+          "equal": 1.617317334931355e-05,
+          "fee": 6.841959405144104e-05,
+          "plus": -9.79649743594031e-05,
+          "v3": 4.860763123080483e-05
+        },
+        "present": {
+          "equal": -3.039591971664793e-06,
+          "fee": 3.263727941408756e-05,
+          "plus": -0.0002805074643749728,
+          "v3": 8.90209331796521e-06
+        }
+      },
+      "target": {
+        "absent": {
+          "equal": 1.2151176384776792e-05,
+          "fee": 0.0002270859204063678,
+          "plus": -0.00035701958164254997,
+          "v3": -8.621161930353253e-05
+        },
+        "present": {
+          "equal": 9.824049928719326e-07,
+          "fee": -0.00012602904694083872,
+          "plus": -2.145285709182579e-05,
+          "v3": 0.0001437213438523026
+        }
+      }
+    },
+    "stakes": {
+      "100000000": {
+        "average_precision": {
+          "equal": 0.04,
+          "fee": 0.00199203187250996,
+          "plus": 0.030303030303030304,
+          "pool": 0.04,
+          "v3": 0.0125
+        },
+        "brier": {
+          "equal": 0.0020201990141630473,
+          "fee": 0.002015271642623274,
+          "plus": 0.0020171377553687714,
+          "pool": 0.0020164920911431234,
+          "v3": 0.0021029501627917915
+        },
+        "creators": 237,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.00784535031610036,
+          "fee": 0.0055786418206694435,
+          "plus": 0.007358859818901898,
+          "pool": 0.007790398368260155,
+          "v3": 0.010598549308729761
+        },
+        "mean_target": 0.00199203187250996,
+        "miss_profiles": 29,
+        "positive_creators": 1,
+        "positive_days": 1,
+        "positive_profiles": 1,
+        "positive_tokens": 1,
+        "profiles": 502,
+        "tokens": 502,
+        "unknown_profiles": 14
+      },
+      "1000000000": {
+        "average_precision": {
+          "equal": 0.03697287071518715,
+          "fee": 0.024465773270554148,
+          "plus": 0.021850856467191156,
+          "pool": 0.03681239809002687,
+          "v3": 0.05045869184185947
+        },
+        "brier": {
+          "equal": 0.021553953761943613,
+          "fee": 0.021460654310523533,
+          "plus": 0.02212956127432906,
+          "pool": 0.021584317042697563,
+          "v3": 0.02141332028149616
+        },
+        "creators": 237,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.028716792945983276,
+          "fee": 0.02522304565166378,
+          "plus": 0.033297242100254136,
+          "pool": 0.028799178450392718,
+          "v3": 0.027630091086032024
+        },
+        "mean_target": 0.021912350597609563,
+        "miss_profiles": 29,
+        "positive_creators": 11,
+        "positive_days": 3,
+        "positive_profiles": 11,
+        "positive_tokens": 11,
+        "profiles": 502,
+        "tokens": 502,
+        "unknown_profiles": 14
+      },
+      "2000000000": {
+        "average_precision": {
+          "equal": 0.035099281773048246,
+          "fee": 0.024465773270554148,
+          "plus": 0.02574038017345341,
+          "pool": 0.035069019726164025,
+          "v3": 0.052621941571958215
+        },
+        "brier": {
+          "equal": 0.021658050283308423,
+          "fee": 0.02147630867524264,
+          "plus": 0.02230008835465361,
+          "pool": 0.02168670615008758,
+          "v3": 0.021614044700269112
+        },
+        "creators": 237,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.033550779682468744,
+          "fee": 0.02750652728733392,
+          "plus": 0.03817089047546663,
+          "pool": 0.03363985708913966,
+          "v3": 0.03497492128460569
+        },
+        "mean_target": 0.021912350597609563,
+        "miss_profiles": 29,
+        "positive_creators": 11,
+        "positive_days": 3,
+        "positive_profiles": 11,
+        "positive_tokens": 11,
+        "profiles": 502,
+        "tokens": 502,
+        "unknown_profiles": 14
+      },
+      "500000000": {
+        "average_precision": {
+          "equal": 0.0267741979712611,
+          "fee": 0.020448782961460445,
+          "plus": 0.02113538489139577,
+          "pool": 0.026462466093164497,
+          "v3": 0.036108048045520556
+        },
+        "brier": {
+          "equal": 0.01580129163156819,
+          "fee": 0.01572956689424227,
+          "plus": 0.01615313138708002,
+          "pool": 0.01579851373256564,
+          "v3": 0.015725674973741825
+        },
+        "creators": 237,
+        "days": 4,
+        "mean_prediction": {
+          "equal": 0.022812478203693753,
+          "fee": 0.02226442126735676,
+          "plus": 0.024812589662259264,
+          "pool": 0.022764665853190733,
+          "v3": 0.02136042368146552
+        },
+        "mean_target": 0.01593625498007968,
+        "miss_profiles": 29,
+        "positive_creators": 8,
+        "positive_days": 3,
+        "positive_profiles": 8,
+        "positive_tokens": 8,
+        "profiles": 502,
+        "tokens": 502,
+        "unknown_profiles": 14
+      }
+    },
+    "watch": {
+      "profiles": 0,
+      "tokens": 0
+    },
+    "weights_per_fee": {
+      "10": {
+        "brier": {
+          "equal": 0.001198113691996453,
+          "fee": 0.0006818510867796453,
+          "plus": 0.0022339924820839307,
+          "pool": 0.0011474599635309811,
+          "v3": 0.0009896897999455202
+        },
+        "first": {
+          "fee": 0.5184963290707224,
+          "plus": 0.34731840193037716,
+          "v3": 0.13418526899890046
+        },
+        "first_prediction_utc_date": "2026-12-30",
+        "if_all_labels_mature": {
+          "fee": 0.5198495990066734,
+          "plus": 0.34580114938121204,
+          "v3": 0.13434925161211458
+        },
+        "last": {
+          "fee": 0.518603026141767,
+          "plus": 0.3471938397881409,
+          "v3": 0.1342031340700921
+        },
+        "last_prediction_utc_date": "2026-12-31",
+        "matured_at_last_prediction": 153,
+        "prior_tokens": 152,
+        "tokens": 9
+      },
+      "100": {
+        "brier": {
+          "equal": 0.04297956955736554,
+          "fee": 0.0419134941056854,
+          "plus": 0.045063901678809075,
+          "pool": 0.043088840033841086,
+          "v3": 0.04246552250049154
+        },
+        "first": {
+          "fee": 0.40451717599405645,
+          "plus": 0.39678761042834954,
+          "v3": 0.19869521357759398
+        },
+        "first_prediction_utc_date": "2026-12-29",
+        "if_all_labels_mature": {
+          "fee": 0.4091878510604291,
+          "plus": 0.39076362326570063,
+          "v3": 0.20004852567387024
+        },
+        "last": {
+          "fee": 0.4090357097501909,
+          "plus": 0.39110663272106444,
+          "v3": 0.19985765752874465
+        },
+        "last_prediction_utc_date": "2026-12-31",
+        "matured_at_last_prediction": 4267,
+        "prior_tokens": 4258,
+        "tokens": 17
+      },
+      "25": {
+        "brier": {
+          "equal": 0.007127704504860491,
+          "fee": 0.0059750188158754726,
+          "plus": 0.011307969496343299,
+          "pool": 0.009366777330680576,
+          "v3": 0.005238543551129668
+        },
+        "first": {
+          "fee": 6.631407150927288e-10,
+          "plus": 0.730650529543905,
+          "v3": 0.2693494697929543
+        },
+        "first_prediction_utc_date": "2026-12-30",
+        "if_all_labels_mature": {
+          "fee": 6.668240855404899e-10,
+          "plus": 0.728855074142168,
+          "v3": 0.2711449251910079
+        },
+        "last": {
+          "fee": 6.655563906784157e-10,
+          "plus": 0.7294701835716279,
+          "v3": 0.27052981576281565
+        },
+        "last_prediction_utc_date": "2026-12-31",
+        "matured_at_last_prediction": 1876,
+        "prior_tokens": 1874,
+        "tokens": 3
+      },
+      "300": {
+        "brier": {
+          "equal": 0.014581151721988712,
+          "fee": 0.014543287473710224,
+          "plus": 0.014875631366695806,
+          "pool": 0.014577925770255558,
+          "v3": 0.014568477882632722
+        },
+        "first": {
+          "fee": 0.3323472894838517,
+          "plus": 0.3250333230424346,
+          "v3": 0.3426193874737137
+        },
+        "first_prediction_utc_date": "2026-12-29",
+        "if_all_labels_mature": {
+          "fee": 0.34143081418732685,
+          "plus": 0.3086762424558989,
+          "v3": 0.34989294335677423
+        },
+        "last": {
+          "fee": 0.34003794327552744,
+          "plus": 0.3087413517588237,
+          "v3": 0.35122070496564894
+        },
+        "last_prediction_utc_date": "2027-01-01",
+        "matured_at_last_prediction": 1860,
+        "prior_tokens": 1395,
+        "tokens": 473
+      }
+    }
+  },
+  "late_days": [
+    {
+      "brier_equal": 0.01528065692244587,
+      "brier_fee": 0.015120756973967607,
+      "brier_plus": 0.015722230901351598,
+      "brier_pool": 0.015280044325615963,
+      "brier_v3": 0.01530608209779035,
+      "cohort": "late",
+      "creators": 83,
+      "first_t0_utc": "2026-12-29T00:05:01+00:00",
+      "last_t0_utc": "2026-12-29T23:58:51+00:00",
+      "latest_prior_ready_utc": "2026-12-27T23:37:56+00:00",
+      "launches": 163,
+      "launches_with_positive": 3,
+      "mean_weight_fee": 0.33456108968355047,
+      "mean_weight_plus": 0.3272343748027378,
+      "mean_weight_v3": 0.33820453551370916,
+      "profiles": 652,
+      "profiles_with_positive": 10,
+      "utc_date": "2026-12-29"
+    },
+    {
+      "brier_equal": 0.016929078628727206,
+      "brier_fee": 0.01696223528309325,
+      "brier_plus": 0.017281524885021254,
+      "brier_pool": 0.016950564258561115,
+      "brier_v3": 0.0167427717792394,
+      "cohort": "late",
+      "creators": 113,
+      "first_t0_utc": "2026-12-30T00:21:19+00:00",
+      "last_t0_utc": "2026-12-30T23:57:45+00:00",
+      "latest_prior_ready_utc": "2026-12-29T23:52:42+00:00",
+      "launches": 230,
+      "launches_with_positive": 6,
+      "mean_weight_fee": 0.33657172727977464,
+      "mean_weight_plus": 0.3236604992795201,
+      "mean_weight_v3": 0.3397677734407045,
+      "profiles": 920,
+      "profiles_with_positive": 16,
+      "utc_date": "2026-12-30"
+    },
+    {
+      "brier_equal": 0.01253302864401302,
+      "brier_fee": 0.012336697237615045,
+      "brier_plus": 0.012937185638273539,
+      "brier_pool": 0.012550144270668693,
+      "brier_v3": 0.012597869535000144,
+      "cohort": "late",
+      "creators": 59,
+      "first_t0_utc": "2026-12-31T00:19:24+00:00",
+      "last_t0_utc": "2026-12-31T23:02:59+00:00",
+      "latest_prior_ready_utc": "2026-12-30T23:57:34+00:00",
+      "launches": 101,
+      "launches_with_positive": 2,
+      "mean_weight_fee": 0.35331194886645584,
+      "mean_weight_plus": 0.3249113729885254,
+      "mean_weight_v3": 0.32177667814501976,
+      "profiles": 404,
+      "profiles_with_positive": 5,
+      "utc_date": "2026-12-31"
+    },
+    {
+      "brier_equal": 0.0011790659633942803,
+      "brier_fee": 0.00044527102787325683,
+      "brier_plus": 0.001519961984227824,
+      "brier_pool": 0.0011818832109999683,
+      "brier_v3": 0.0024141307058247936,
+      "cohort": "late",
+      "creators": 8,
+      "first_t0_utc": "2027-01-01T00:10:15+00:00",
+      "last_t0_utc": "2027-01-01T01:52:17+00:00",
+      "latest_prior_ready_utc": "2026-12-31T23:20:04+00:00",
+      "launches": 8,
+      "launches_with_positive": 0,
+      "mean_weight_fee": 0.3400379432755275,
+      "mean_weight_plus": 0.3087413517588237,
+      "mean_weight_v3": 0.351220704965649,
+      "profiles": 32,
+      "profiles_with_positive": 0,
+      "utc_date": "2027-01-01"
+    }
+  ],
+  "plan_sha256": "47d094ef8d69a8b1b70ab01e14eebe8638655c8db21fd6add23a4972e32b6390",
+  "promotion": false,
+  "retrospective": true,
+  "rolling": {
+    "all": {
+      "brier": {
+        "equal": 0.03979517995627301,
+        "fee": 0.04414601301743047,
+        "plus": 0.03888375776054063,
+        "pool": 0.03893097600287997,
+        "v3": 0.039548176384805234
+      },
+      "creators": 1942,
+      "days": 154,
+      "mean_prediction": {
+        "equal": 0.037576675237507025,
+        "fee": 0.03030588188289809,
+        "plus": 0.04034123280649723,
+        "pool": 0.039970551518688884,
+        "v3": 0.04208291102312525
+      },
+      "mean_target": 0.046929541047188106,
+      "miss_profiles": 2721,
+      "pool_minus_reference": {
+        "equal": {
+          "creator_bootstrap95": [
+            -0.0015108492555379433,
+            -0.00028799758523685064
+          ],
+          "day_mean_delta": -0.000961976463131249,
+          "days_higher": 55,
+          "days_lower": 98,
+          "days_tied": 1,
+          "delta": -0.0008642039533926925,
+          "omit_one_creator_range": [
+            -0.0009339348094571881,
+            -0.0007283390815202903
+          ],
+          "omit_one_date_range": [
+            -0.000989113179870502,
+            -0.0007360147800839946
+          ],
+          "relative_pct": -2.171629715815544
+        },
+        "fee": {
+          "creator_bootstrap95": [
+            -0.008618774758224826,
+            -0.0023449262045347813
+          ],
+          "day_mean_delta": -0.00615204069563006,
+          "days_higher": 45,
+          "days_lower": 109,
+          "days_tied": 0,
+          "delta": -0.005215037014550935,
+          "omit_one_creator_range": [
+            -0.005440290851917192,
+            -0.004479190309855819
+          ],
+          "omit_one_date_range": [
+            -0.0055385613556282924,
+            -0.004759550727574381
+          ],
+          "relative_pct": -11.813155159655691
+        },
+        "plus": {
+          "creator_bootstrap95": [
+            -0.00023365210082182096,
+            0.00034398377847121893
+          ],
+          "day_mean_delta": 0.00021837797998282944,
+          "days_higher": 75,
+          "days_lower": 79,
+          "days_tied": 0,
+          "delta": 4.721824233973019e-05,
+          "omit_one_creator_range": [
+            -2.762239152076542e-05,
+            0.00011067497673769358
+          ],
+          "omit_one_date_range": [
+            1.2614362243692697e-06,
+            0.00012154118394072854
+          ],
+          "relative_pct": 0.1214343598952457
+        },
+        "v3": {
+          "creator_bootstrap95": [
+            -0.0011366273908270225,
+            -0.000169032377474987
+          ],
+          "day_mean_delta": -0.0007970064961772238,
+          "days_higher": 72,
+          "days_lower": 82,
+          "days_tied": 0,
+          "delta": -0.0006172003819256153,
+          "omit_one_creator_range": [
+            -0.0006981361975453446,
+            -0.0004914922767028088
+          ],
+          "omit_one_date_range": [
+            -0.0007377395956771946,
+            -0.00053042938677696
+          ],
+          "relative_pct": -1.5606291827977705
+        }
+      },
+      "positive_creators": 245,
+      "positive_days": 117,
+      "positive_profiles": 1452,
+      "positive_tokens": 523,
+      "profiles": 30937,
+      "tokens": 7735,
+      "unknown_profiles": 592
+    },
+    "decomposition": {
+      "combination_error": 0.03893097600287997,
+      "expert_error_weighted": 0.03921149161371711,
+      "max_identity_gap": 3.3306690738754696e-16,
+      "subtracted_disagreement": 0.00028051561083715
+    },
+    "fee_300": {
+      "brier": {
+        "equal": 0.01988126621320372,
+        "fee": 0.019956795720031898,
+        "plus": 0.019988699326246865,
+        "pool": 0.019882387049832452,
+        "v3": 0.019913154574967635
+      },
+      "creators": 741,
+      "days": 112,
+      "mean_prediction": {
+        "equal": 0.01541767801913978,
+        "fee": 0.016345454189868065,
+        "plus": 0.014360219937904433,
+        "pool": 0.01541479189203676,
+        "v3": 0.015547359929647094
+      },
+      "mean_target": 0.02043010752688172,
+      "miss_profiles": 348,
+      "pool_minus_reference": {
+        "equal": {
+          "creator_bootstrap95": [
+            -2.325217086535139e-06,
+            3.829581784206255e-06
+          ],
+          "day_mean_delta": 2.0497411557116876e-06,
+          "days_higher": 45,
+          "days_lower": 66,
+          "days_tied": 1,
+          "delta": 1.1208366286499517e-06,
+          "omit_one_creator_range": [
+            4.786058374575134e-07,
+            2.3787126422127168e-06
+          ],
+          "omit_one_date_range": [
+            9.442642243119954e-07,
+            1.8832232609902045e-06
+          ],
+          "relative_pct": 0.005637652132566756
+        },
+        "fee": {
+          "creator_bootstrap95": [
+            -0.0002826903834789765,
+            0.00010156265035227931
+          ],
+          "day_mean_delta": -0.00017795521562952732,
+          "days_higher": 47,
+          "days_lower": 65,
+          "days_tied": 0,
+          "delta": -7.440867019984752e-05,
+          "omit_one_creator_range": [
+            -9.620178306159545e-05,
+            -1.6836996755755583e-05
+          ],
+          "omit_one_date_range": [
+            -0.00010863174668365043,
+            -3.3408444865501244e-05
+          ],
+          "relative_pct": -0.37284878416206746
+        },
+        "plus": {
+          "creator_bootstrap95": [
+            -0.0002452086469758581,
+            4.993814624617816e-05
+          ],
+          "day_mean_delta": -0.00010669446876758286,
+          "days_higher": 52,
+          "days_lower": 60,
+          "days_tied": 0,
+          "delta": -0.00010631227641444502,
+          "omit_one_creator_range": [
+            -0.00014574232722083794,
+            -9.000887368642172e-05
+          ],
+          "omit_one_date_range": [
+            -0.0001351780985626924,
+            -9.146908016873591e-05
+          ],
+          "relative_pct": -0.531861901964018
+        },
+        "v3": {
+          "creator_bootstrap95": [
+            -0.0001960865059933626,
+            0.00014824924344801477
+          ],
+          "day_mean_delta": -8.784170933023818e-05,
+          "days_higher": 71,
+          "days_lower": 41,
+          "days_tied": 0,
+          "delta": -3.076752513527965e-05,
+          "omit_one_creator_range": [
+            -8.66756898457431e-05,
+            1.2059120137524377e-05
+          ],
+          "omit_one_date_range": [
+            -6.0580521169478775e-05,
+            -1.9406145760919746e-05
+          ],
+          "relative_pct": -0.15450854368376576
+        }
+      },
+      "positive_creators": 38,
+      "positive_days": 17,
+      "positive_profiles": 114,
+      "positive_tokens": 42,
+      "profiles": 5580,
+      "tokens": 1395,
+      "unknown_profiles": 260
+    },
+    "fee_300_stakes": {
+      "100000000": {
+        "average_precision": {
+          "equal": 0.07474408038683669,
+          "fee": 0.005059904055000482,
+          "plus": 0.02002231354080485,
+          "pool": 0.07472698646881061,
+          "v3": 0.10150012115188778
+        },
+        "brier": {
+          "equal": 0.004942385743203564,
+          "fee": 0.004994755007394287,
+          "plus": 0.004980167910223408,
+          "pool": 0.004941682765265291,
+          "v3": 0.004904339560447643
+        },
+        "creators": 741,
+        "days": 112,
+        "mean_prediction": {
+          "equal": 0.005143462770285742,
+          "fee": 0.004534831698616435,
+          "plus": 0.004358023189095318,
+          "pool": 0.005164029942752707,
+          "v3": 0.006537533423145558
+        },
+        "mean_target": 0.005017921146953405,
+        "miss_profiles": 86,
+        "positive_creators": 7,
+        "positive_days": 4,
+        "positive_profiles": 7,
+        "positive_tokens": 7,
+        "profiles": 1395,
+        "tokens": 1395,
+        "unknown_profiles": 65
+      },
+      "1000000000": {
+        "average_precision": {
+          "equal": 0.04747034024690075,
+          "fee": 0.0356093287094629,
+          "plus": 0.042769267105264006,
+          "pool": 0.04722752062581173,
+          "v3": 0.05253555800985797
+        },
+        "brier": {
+          "equal": 0.025106055102456257,
+          "fee": 0.02517619535120605,
+          "plus": 0.025251238791444256,
+          "pool": 0.025107852949764867,
+          "v3": 0.02515480258117293
+        },
+        "creators": 741,
+        "days": 112,
+        "mean_prediction": {
+          "equal": 0.018657088320706738,
+          "fee": 0.01959875134098834,
+          "plus": 0.017697307541772025,
+          "pool": 0.018652960027639984,
+          "v3": 0.018675206079360046
+        },
+        "mean_target": 0.025806451612903226,
+        "miss_profiles": 87,
+        "positive_creators": 34,
+        "positive_days": 13,
+        "positive_profiles": 36,
+        "positive_tokens": 36,
+        "profiles": 1395,
+        "tokens": 1395,
+        "unknown_profiles": 65
+      },
+      "2000000000": {
+        "average_precision": {
+          "equal": 0.044046161445105175,
+          "fee": 0.030123299226286177,
+          "plus": 0.037804942453120216,
+          "pool": 0.04429023313998305,
+          "v3": 0.05076954392227571
+        },
+        "brier": {
+          "equal": 0.02648765016970477,
+          "fee": 0.026525706382194675,
+          "plus": 0.026707226271527093,
+          "pool": 0.026489312903730956,
+          "v3": 0.026533089085368052
+        },
+        "creators": 741,
+        "days": 112,
+        "mean_prediction": {
+          "equal": 0.02164071552774547,
+          "fee": 0.022226010395008114,
+          "plus": 0.020225330759613212,
+          "pool": 0.02164923149917341,
+          "v3": 0.022470805428615893
+        },
+        "mean_target": 0.02724014336917563,
+        "miss_profiles": 89,
+        "positive_creators": 34,
+        "positive_days": 14,
+        "positive_profiles": 38,
+        "positive_tokens": 38,
+        "profiles": 1395,
+        "tokens": 1395,
+        "unknown_profiles": 65
+      },
+      "500000000": {
+        "average_precision": {
+          "equal": 0.057834377131963516,
+          "fee": 0.02303196273850645,
+          "plus": 0.05079851091666654,
+          "pool": 0.05749048908140873,
+          "v3": 0.054931443651592
+        },
+        "brier": {
+          "equal": 0.02298897383745025,
+          "fee": 0.023130526139333512,
+          "plus": 0.02301616433179242,
+          "pool": 0.022990699580568322,
+          "v3": 0.023060387072881734
+        },
+        "creators": 741,
+        "days": 112,
+        "mean_prediction": {
+          "equal": 0.016229445457821085,
+          "fee": 0.019022223324859706,
+          "plus": 0.015160218261137155,
+          "pool": 0.016192946098580865,
+          "v3": 0.014505894787466486
+        },
+        "mean_target": 0.023655913978494623,
+        "miss_profiles": 86,
+        "positive_creators": 31,
+        "positive_days": 15,
+        "positive_profiles": 33,
+        "positive_tokens": 33,
+        "profiles": 1395,
+        "tokens": 1395,
+        "unknown_profiles": 65
+      }
+    },
+    "first_day": "2026-07-11",
+    "known_only": {
+      "brier": {
+        "equal": 0.040541175431110854,
+        "fee": 0.04499296875922677,
+        "plus": 0.03960214513958366,
+        "pool": 0.039662829027767764,
+        "v3": 0.04026132490721055
+      },
+      "creators": 1882,
+      "days": 154,
+      "mean_prediction": {
+        "equal": 0.03776184258728772,
+        "fee": 0.030440425391873905,
+        "plus": 0.040545147507895694,
+        "pool": 0.04020917719962496,
+        "v3": 0.042299954862093134
+      },
+      "mean_target": 0.04784499802293397,
+      "miss_profiles": 2721,
+      "positive_creators": 245,
+      "positive_days": 117,
+      "positive_profiles": 1452,
+      "positive_tokens": 523,
+      "profiles": 30345,
+      "tokens": 7587,
+      "unknown_profiles": 0
+    },
+    "last_day": "2026-12-27",
+    "post_hoc_contribution_to_pool_minus_reference": {
+      "fee_300": {
+        "absent": {
+          "equal": -0.0008644060952281136,
+          "fee": -0.005201617480623498,
+          "plus": 6.639156174479153e-05,
+          "v3": -0.0006116514876058067
+        },
+        "present": {
+          "equal": 2.0214183541914316e-07,
+          "fee": -1.3419533927444923e-05,
+          "plus": -1.917331940506149e-05,
+          "v3": -5.54889431980805e-06
+        }
+      },
+      "target": {
+        "absent": {
+          "equal": 0.001141213352356256,
+          "fee": 0.002583036827710857,
+          "plus": -8.941707252561873e-05,
+          "v3": -0.0010460570249327152
+        },
+        "present": {
+          "equal": -0.002005417305748964,
+          "fee": -0.0077980738422617785,
+          "plus": 0.00013663531486534866,
+          "v3": 0.0004288566430070881
+        }
+      }
+    },
+    "stakes": {
+      "100000000": {
+        "average_precision": {
+          "equal": 0.2640499533469118,
+          "fee": 0.0756659293422933,
+          "plus": 0.27898957574177724,
+          "pool": 0.2751214941440526,
+          "v3": 0.24985688195112804
+        },
+        "brier": {
+          "equal": 0.019827214289765065,
+          "fee": 0.022824504587413096,
+          "plus": 0.01928767923678855,
+          "pool": 0.019232321931620926,
+          "v3": 0.019585514145456402
+        },
+        "creators": 1942,
+        "days": 154,
+        "mean_prediction": {
+          "equal": 0.017111823043153,
+          "fee": 0.010854679920559388,
+          "plus": 0.018560686220776022,
+          "pool": 0.018755759588816603,
+          "v3": 0.021920102988122945
+        },
+        "mean_target": 0.0237879767291532,
+        "miss_profiles": 672,
+        "positive_creators": 64,
+        "positive_days": 75,
+        "positive_profiles": 184,
+        "positive_tokens": 184,
+        "profiles": 7735,
+        "tokens": 7735,
+        "unknown_profiles": 148
+      },
+      "1000000000": {
+        "average_precision": {
+          "equal": 0.2512346264129275,
+          "fee": 0.09721392253631166,
+          "plus": 0.2635837344305921,
+          "pool": 0.25572719910149844,
+          "v3": 0.23352702615496454
+        },
+        "brier": {
+          "equal": 0.04654916377829144,
+          "fee": 0.051500194949827986,
+          "plus": 0.04547773016431353,
+          "pool": 0.045583550186145974,
+          "v3": 0.046207868273546705
+        },
+        "creators": 1942,
+        "days": 154,
+        "mean_prediction": {
+          "equal": 0.04447304393419527,
+          "fee": 0.0363984878767363,
+          "plus": 0.04749273524502598,
+          "pool": 0.047270457202710586,
+          "v3": 0.04952790868082188
+        },
+        "mean_target": 0.05482286009826739,
+        "miss_profiles": 683,
+        "positive_creators": 194,
+        "positive_days": 110,
+        "positive_profiles": 424,
+        "positive_tokens": 424,
+        "profiles": 7734,
+        "tokens": 7734,
+        "unknown_profiles": 148
+      },
+      "2000000000": {
+        "average_precision": {
+          "equal": 0.24442259442156086,
+          "fee": 0.1075212440122689,
+          "plus": 0.25415713792159517,
+          "pool": 0.2488699324153644,
+          "v3": 0.2235480308614941
+        },
+        "brier": {
+          "equal": 0.05149784324270782,
+          "fee": 0.05625661230562051,
+          "plus": 0.05054326996945554,
+          "pool": 0.05057847152486273,
+          "v3": 0.051432544089191186
+        },
+        "creators": 1942,
+        "days": 154,
+        "mean_prediction": {
+          "equal": 0.0516451316600753,
+          "fee": 0.043689172929873364,
+          "plus": 0.05496799610145953,
+          "pool": 0.05436968846318545,
+          "v3": 0.05627822594889345
+        },
+        "mean_target": 0.06038272562710111,
+        "miss_profiles": 691,
+        "positive_creators": 213,
+        "positive_days": 113,
+        "positive_profiles": 467,
+        "positive_tokens": 467,
+        "profiles": 7734,
+        "tokens": 7734,
+        "unknown_profiles": 148
+      },
+      "500000000": {
+        "average_precision": {
+          "equal": 0.25294909018636297,
+          "fee": 0.09601581645333003,
+          "plus": 0.26564055573680545,
+          "pool": 0.26014748560680506,
+          "v3": 0.23386831689661375
+        },
+        "brier": {
+          "equal": 0.04132451028461398,
+          "fee": 0.04602259481215213,
+          "plus": 0.04024396551763972,
+          "pool": 0.040347202100543426,
+          "v3": 0.040984700116889886
+        },
+        "creators": 1942,
+        "days": 154,
+        "mean_prediction": {
+          "equal": 0.03709233322753521,
+          "fee": 0.030292257273426722,
+          "plus": 0.04036093089175188,
+          "pool": 0.039502957984497565,
+          "v3": 0.04062381151742712
+        },
+        "mean_target": 0.04874579777605379,
+        "miss_profiles": 675,
+        "positive_creators": 168,
+        "positive_days": 112,
+        "positive_profiles": 377,
+        "positive_tokens": 377,
+        "profiles": 7734,
+        "tokens": 7734,
+        "unknown_profiles": 148
+      }
+    },
+    "watch": {
+      "brier": {
+        "equal": 0.24666843509328804,
+        "fee": 0.3474116581539712,
+        "plus": 0.22882305251519663,
+        "pool": 0.22862584033062583,
+        "v3": 0.23729081241962544
+      },
+      "creators": 57,
+      "days": 67,
+      "mean_prediction": {
+        "equal": 0.2612474053018082,
+        "fee": 0.06457850879780408,
+        "plus": 0.3313732968291498,
+        "pool": 0.3422906352693312,
+        "v3": 0.38779041027847155
+      },
+      "mean_target": 0.3931888544891641,
+      "miss_profiles": 31,
+      "positive_creators": 26,
+      "positive_days": 52,
+      "positive_profiles": 127,
+      "positive_tokens": 127,
+      "profiles": 323,
+      "tokens": 323,
+      "unknown_profiles": 2
+    },
+    "weights_per_fee": {
+      "10": {
+        "brier": {
+          "equal": 0.023801515000240765,
+          "fee": 0.01911978065887204,
+          "plus": 0.02439203070762621,
+          "pool": 0.022821006802618164,
+          "v3": 0.036905458267286584
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-15",
+        "if_all_labels_mature": {
+          "fee": 0.5184963290707224,
+          "plus": 0.34731840193037716,
+          "v3": 0.13418526899890046
+        },
+        "last": {
+          "fee": 0.5207016705423749,
+          "plus": 0.34454687870986184,
+          "v3": 0.1347514507477633
+        },
+        "last_prediction_utc_date": "2026-11-27",
+        "matured_at_last_prediction": 151,
+        "prior_tokens": 0,
+        "tokens": 152
+      },
+      "100": {
+        "brier": {
+          "equal": 0.030050131631044804,
+          "fee": 0.030077570699552202,
+          "plus": 0.030086632722416042,
+          "pool": 0.03003702538167904,
+          "v3": 0.030411493732573507
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-11",
+        "if_all_labels_mature": {
+          "fee": 0.40451717599405645,
+          "plus": 0.39678761042834954,
+          "v3": 0.19869521357759398
+        },
+        "last": {
+          "fee": 0.4047304343764897,
+          "plus": 0.396597461824481,
+          "v3": 0.1986721037990292
+        },
+        "last_prediction_utc_date": "2026-12-27",
+        "matured_at_last_prediction": 4252,
+        "prior_tokens": 0,
+        "tokens": 4258
+      },
+      "1000": {
+        "brier": {
+          "equal": 0.0008934161870932061,
+          "fee": 0.0006009571149129095,
+          "plus": 0.003246298271599168,
+          "pool": 0.0008901729928545753,
+          "v3": 0.00014478569636487484
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-23",
+        "if_all_labels_mature": {
+          "fee": 0.33478473364546735,
+          "plus": 0.3295129622124465,
+          "v3": 0.335702304142086
+        },
+        "last": {
+          "fee": 0.3347842771738145,
+          "plus": 0.3297384738235591,
+          "v3": 0.33547724900262643
+        },
+        "last_prediction_utc_date": "2026-11-04",
+        "matured_at_last_prediction": 9,
+        "prior_tokens": 0,
+        "tokens": 12
+      },
+      "200": {
+        "brier": {
+          "equal": 0.0006771387395216722,
+          "fee": 0.0002799666428786166,
+          "plus": 0.0009724133501111052,
+          "pool": 0.0006768084804616766,
+          "v3": 0.0012408486310183408
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-12",
+        "if_all_labels_mature": {
+          "fee": 0.3357253973308626,
+          "plus": 0.3327168236500568,
+          "v3": 0.3315577790190806
+        },
+        "last": {
+          "fee": 0.3357529818787766,
+          "plus": 0.3327326433715902,
+          "v3": 0.33151437474963324
+        },
+        "last_prediction_utc_date": "2026-11-22",
+        "matured_at_last_prediction": 22,
+        "prior_tokens": 0,
+        "tokens": 26
+      },
+      "25": {
+        "brier": {
+          "equal": 0.07922865746627404,
+          "fee": 0.09745439834035202,
+          "plus": 0.07523431946842132,
+          "pool": 0.07577012497308311,
+          "v3": 0.0762993414460326
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-11",
+        "if_all_labels_mature": {
+          "fee": 6.631407150927288e-10,
+          "plus": 0.730650529543905,
+          "v3": 0.2693494697929543
+        },
+        "last": {
+          "fee": 6.609395412532923e-10,
+          "plus": 0.7316004033212383,
+          "v3": 0.2683995960178222
+        },
+        "last_prediction_utc_date": "2026-12-26",
+        "matured_at_last_prediction": 1873,
+        "prior_tokens": 0,
+        "tokens": 1874
+      },
+      "300": {
+        "brier": {
+          "equal": 0.01988126621320372,
+          "fee": 0.019956795720031898,
+          "plus": 0.019988699326246865,
+          "pool": 0.019882387049832452,
+          "v3": 0.019913154574967635
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-11",
+        "if_all_labels_mature": {
+          "fee": 0.3323472894838517,
+          "plus": 0.3250333230424346,
+          "v3": 0.3426193874737137
+        },
+        "last": {
+          "fee": 0.3263862880869745,
+          "plus": 0.32936120412521247,
+          "v3": 0.3442525077878129
+        },
+        "last_prediction_utc_date": "2026-12-27",
+        "matured_at_last_prediction": 1235,
+        "prior_tokens": 0,
+        "tokens": 1395
+      },
+      "50": {
+        "brier": {
+          "equal": 0.0005886911156440838,
+          "fee": 0.0005690576403652656,
+          "plus": 0.0009724837219513432,
+          "pool": 0.0005887172970272847,
+          "v3": 0.00054466527645547
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-07-14",
+        "if_all_labels_mature": {
+          "fee": 0.3335438137232692,
+          "plus": 0.3328716904622602,
+          "v3": 0.3335844958144707
+        },
+        "last": {
+          "fee": 0.3333114858271533,
+          "plus": 0.33297439595991796,
+          "v3": 0.33371411821292857
+        },
+        "last_prediction_utc_date": "2026-12-21",
+        "matured_at_last_prediction": 9,
+        "prior_tokens": 0,
+        "tokens": 10
+      },
+      "500": {
+        "brier": {
+          "equal": 0.00016777811241642965,
+          "fee": 0.000431784653343366,
+          "plus": 0.0002602588319781292,
+          "pool": 0.00016773370503620264,
+          "v3": 1.396488435078903e-05
+        },
+        "first": {
+          "fee": 0.3333333333333333,
+          "plus": 0.3333333333333333,
+          "v3": 0.3333333333333333
+        },
+        "first_prediction_utc_date": "2026-08-21",
+        "if_all_labels_mature": {
+          "fee": 0.33307142648636684,
+          "plus": 0.33330002629894595,
+          "v3": 0.3336285472146872
+        },
+        "last": {
+          "fee": 0.33305066352388746,
+          "plus": 0.33339972065123535,
+          "v3": 0.33354961582487713
+        },
+        "last_prediction_utc_date": "2026-09-27",
+        "matured_at_last_prediction": 7,
+        "prior_tokens": 0,
+        "tokens": 8
+      }
+    }
+  },
+  "schema": "v3plus-pooling-1",
+  "uncertainty": "Intervals and day/creator deletions hold the forecast sequence fixed. Four late calendar dates are not independent validation."
+}

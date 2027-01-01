@@ -1,0 +1,312 @@
+{
+  "code": "5ea834bf0d8df1013e1b7cb5a899c6630a31eb1e8a7da9088ca0d3827b2e6342",
+  "execution_allowed": false,
+  "fit": "cc9e84677003397c47d874a5fb818c5525b85a71cc0b2a198c39a0d9a8bb8c7c",
+  "forecast": "40124fee01cb54ba6071413c843bad6aa63f152170d949770ea9570babbd876a",
+  "inputs": "2d05e097689f1892ee82c85c641dda98882c717f35333213bbd8f74df5aee9b1",
+  "metrics": {
+    "dropped": 0,
+    "hits": 0,
+    "issuers": 2,
+    "models": {
+      "constant": {
+        "actual": 0.0,
+        "ap": null,
+        "brier": 0.029036481510323956,
+        "ece": 0.1704009433962264,
+        "estimated": 0.1704009433962264,
+        "high": {
+          "creators": 2,
+          "forecast": 0.1704009433962264,
+          "hits": 0,
+          "known_mean_ton": -0.074371349,
+          "n": 2,
+          "rate": 0.0,
+          "simulated": 2,
+          "simulated_mean_ton": -0.074371349,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.18681275923745932,
+        "q90": 0.1704009433962264,
+        "rest": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "vs_ridge": {
+          "ci95": null,
+          "creators": 2,
+          "delta": 0.024573480121203587,
+          "drop_10_delta": null,
+          "model": 0.029036481510323956,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": -550.6043574422208,
+          "reference": 0.004463001389120368,
+          "unseen_creator_delta": 0.024573480121203587
+        }
+      },
+      "half": {
+        "actual": 0.0,
+        "ap": null,
+        "brier": 0.004811304096088213,
+        "ece": 0.06935868155399372,
+        "estimated": 0.06935868155399372,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.07188173182602707,
+        "q90": 0.4352795945072654,
+        "rest": {
+          "creators": 2,
+          "forecast": 0.06935868155399372,
+          "hits": 0,
+          "known_mean_ton": -0.074371349,
+          "n": 2,
+          "rate": 0.0,
+          "simulated": 2,
+          "simulated_mean_ton": -0.074371349,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "vs_ridge": {
+          "ci95": null,
+          "creators": 2,
+          "delta": 0.00034830270696784406,
+          "drop_10_delta": null,
+          "model": 0.004811304096088213,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": -7.804225824731215,
+          "reference": 0.004463001389120368,
+          "unseen_creator_delta": 0.00034830270696784406
+        }
+      },
+      "immigration": {
+        "actual": 0.0,
+        "ap": null,
+        "brier": 0.00517420496939376,
+        "ece": 0.07193194679274126,
+        "estimated": 0.07193194679274126,
+        "high": {
+          "creators": 2,
+          "forecast": 0.07193194679274126,
+          "hits": 0,
+          "known_mean_ton": -0.074371349,
+          "n": 2,
+          "rate": 0.0,
+          "simulated": 2,
+          "simulated_mean_ton": -0.074371349,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.07465021568720687,
+        "q90": 0.07193194679274126,
+        "rest": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "vs_ridge": {
+          "ci95": null,
+          "creators": 2,
+          "delta": 0.0007112035802733915,
+          "drop_10_delta": null,
+          "model": 0.00517420496939376,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": -15.935544676439495,
+          "reference": 0.004463001389120368,
+          "unseen_creator_delta": 0.0007112035802733915
+        }
+      },
+      "process": {
+        "actual": 0.0,
+        "ap": null,
+        "brier": 0.00517420496939376,
+        "ece": 0.07193194679274126,
+        "estimated": 0.07193194679274126,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.07465021568720687,
+        "q90": 0.48309956344993565,
+        "rest": {
+          "creators": 2,
+          "forecast": 0.07193194679274126,
+          "hits": 0,
+          "known_mean_ton": -0.074371349,
+          "n": 2,
+          "rate": 0.0,
+          "simulated": 2,
+          "simulated_mean_ton": -0.074371349,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "vs_ridge": {
+          "ci95": null,
+          "creators": 2,
+          "delta": 0.0007112035802733915,
+          "drop_10_delta": null,
+          "model": 0.00517420496939376,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": -15.935544676439495,
+          "reference": 0.004463001389120368,
+          "unseen_creator_delta": 0.0007112035802733915
+        }
+      },
+      "recent_age": {
+        "actual": 0.0,
+        "ap": null,
+        "brier": 0.0029957809600504185,
+        "ece": 0.05473372781065089,
+        "estimated": 0.05473372781065089,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.05628862166542929,
+        "q90": 0.17790697674418604,
+        "rest": {
+          "creators": 2,
+          "forecast": 0.05473372781065089,
+          "hits": 0,
+          "known_mean_ton": -0.074371349,
+          "n": 2,
+          "rate": 0.0,
+          "simulated": 2,
+          "simulated_mean_ton": -0.074371349,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "vs_ridge": {
+          "ci95": null,
+          "creators": 2,
+          "delta": -0.0014672204290699497,
+          "drop_10_delta": null,
+          "model": 0.0029957809600504185,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": 32.87519543790979,
+          "reference": 0.004463001389120368,
+          "unseen_creator_delta": -0.0014672204290699497
+        }
+      },
+      "ridge": {
+        "actual": 0.0,
+        "ap": null,
+        "brier": 0.004463001389120368,
+        "ece": 0.06678541631524618,
+        "estimated": 0.06678541631524618,
+        "high": {
+          "creators": 0,
+          "forecast": null,
+          "hits": 0,
+          "known_mean_ton": null,
+          "n": 0,
+          "rate": null,
+          "simulated": 0,
+          "simulated_mean_ton": null,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "log_loss": 0.06912166697643932,
+        "q90": 0.41835725516784,
+        "rest": {
+          "creators": 2,
+          "forecast": 0.06678541631524618,
+          "hits": 0,
+          "known_mean_ton": -0.074371349,
+          "n": 2,
+          "rate": 0.0,
+          "simulated": 2,
+          "simulated_mean_ton": -0.074371349,
+          "simulated_positive": 0,
+          "unknown": 0
+        },
+        "vs_ridge": {
+          "ci95": null,
+          "creators": 2,
+          "delta": 0.0,
+          "drop_10_delta": null,
+          "model": 0.004463001389120368,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "prior_creator_delta": null,
+          "prior_creator_n": 0,
+          "reduction_pct": 0.0,
+          "reference": 0.004463001389120368,
+          "unseen_creator_delta": 0.0
+        }
+      }
+    },
+    "n": 2,
+    "total": 2
+  },
+  "promotion": false,
+  "sample": "future"
+}

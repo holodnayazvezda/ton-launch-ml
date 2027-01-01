@@ -1,0 +1,23 @@
+{
+  "first15": {
+    "replayed": 14544,
+    "max_forecast_gap": 1.3653740360553002e-09,
+    "max_brier_gap": 1.1934758736842355e-12,
+    "max_ap_gap": 1.3877787807814457e-17,
+    "aggregate_loss_gap": 6.930289675466383e-13
+  },
+  "grid80": {
+    "replayed": 14544,
+    "max_forecast_gap": 2.451311265083689e-09,
+    "max_brier_gap": 5.851052281569125e-12,
+    "max_ap_gap": 2.7755575615628914e-17,
+    "aggregate_loss_gap": 1.1409033440212824e-12
+  },
+  "address80": {
+    "replayed": 14544,
+    "max_forecast_gap": 2.066186444160678e-09,
+    "max_brier_gap": 3.4881403321307403e-12,
+    "max_ap_gap": 2.7755575615628914e-17,
+    "aggregate_loss_gap": 4.003186671042158e-13
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "all": {
+    "failed": {
+      "candidate_mse": 0.07244604119863914,
+      "delta": -0.0003408729339299763,
+      "groups": {
+        "other": {
+          "n": 26172,
+          "share_of_total": -0.00037234043224093275,
+          "tokens": 6746
+        },
+        "positive": {
+          "n": 1452,
+          "share_of_total": 4.958371758926817e-07,
+          "tokens": 523
+        },
+        "refused": {
+          "n": 2721,
+          "share_of_total": 7.968487330952694e-05,
+          "tokens": 692
+        },
+        "unresolved": {
+          "n": 592,
+          "share_of_total": -4.871321217446323e-05,
+          "tokens": 148
+        }
+      },
+      "old_mse": 0.0727869141325691
+    },
+    "gain": {
+      "candidate_mse": 0.015052891044879096,
+      "delta": -0.0002369493654596598,
+      "groups": {
+        "other": {
+          "n": 26172,
+          "share_of_total": -0.00043678067675565965,
+          "tokens": 6746
+        },
+        "positive": {
+          "n": 1452,
+          "share_of_total": 0.00021987633547205325,
+          "tokens": 523
+        },
+        "refused": {
+          "n": 2721,
+          "share_of_total": -1.627994932338794e-05,
+          "tokens": 692
+        },
+        "unresolved": {
+          "n": 592,
+          "share_of_total": -3.7650748526653867e-06,
+          "tokens": 148
+        }
+      },
+      "old_mse": 0.015289840410338757
+    },
+    "risk": {
+      "candidate_mse": 0.07758407179411217,
+      "delta": 0.0011160990828102805,
+      "groups": {
+        "other": {
+          "n": 26172,
+          "share_of_total": 0.002360789714824968,
+          "tokens": 6746
+        },
+        "positive": {
+          "n": 1452,
+          "share_of_total": 4.8662737454077184e-05,
+          "tokens": 523
+        },
+        "refused": {
+          "n": 2721,
+          "share_of_total": -0.0006666475318653299,
+          "tokens": 692
+        },
+        "unresolved": {
+          "n": 592,
+          "share_of_total": -0.0006267058376034356,
+          "tokens": 148
+        }
+      },
+      "old_mse": 0.07646797271130189
+    },
+    "roi": {
+      "candidate_mse": 0.034361253992486546,
+      "delta": 0.002148109299633642,
+      "groups": {
+        "other": {
+          "n": 26172,
+          "share_of_total": 0.002227995516216162,
+          "tokens": 6746
+        },
+        "positive": {
+          "n": 1452,
+          "share_of_total": 0.00035493278723166546,
+          "tokens": 523
+        },
+        "refused": {
+          "n": 2721,
+          "share_of_total": 0.0006064334535668343,
+          "tokens": 692
+        },
+        "unresolved": {
+          "n": 592,
+          "share_of_total": -0.0010412524573810199,
+          "tokens": 148
+        }
+      },
+      "old_mse": 0.032213144692852906
+    }
+  },
+  "by_size": {
+    "100000000": {
+      "actual": 0.08726567550096961,
+      "disagree": 3,
+      "nominal_miss": 675,
+      "ordinary_miss": 672,
+      "v2": 0.09018975197485599,
+      "v3": 0.09053664777244157
+    },
+    "1000000000": {
+      "actual": 0.0886992500646496,
+      "disagree": 3,
+      "nominal_miss": 686,
+      "ordinary_miss": 683,
+      "v2": 0.09008172292776839,
+      "v3": 0.09076508260540407
+    },
+    "2000000000": {
+      "actual": 0.08973364365140936,
+      "disagree": 3,
+      "nominal_miss": 694,
+      "ordinary_miss": 691,
+      "v2": 0.0914991511633651,
+      "v3": 0.09202130913245112
+    },
+    "500000000": {
+      "actual": 0.08766485647788984,
+      "disagree": 3,
+      "nominal_miss": 678,
+      "ordinary_miss": 675,
+      "v2": 0.08860931792583378,
+      "v3": 0.08942999456473734
+    }
+  },
+  "december": {
+    "failed": {
+      "candidate_mse": 0.05643647582870541,
+      "delta": -0.0006456499428920296,
+      "groups": {
+        "other": {
+          "n": 3473,
+          "share_of_total": -0.0013904255403815698,
+          "tokens": 890
+        },
+        "positive": {
+          "n": 112,
+          "share_of_total": -5.460579042973109e-05,
+          "tokens": 40
+        },
+        "refused": {
+          "n": 255,
+          "share_of_total": 0.0011206349115466085,
+          "tokens": 65
+        },
+        "unresolved": {
+          "n": 256,
+          "share_of_total": -0.0003212535236273371,
+          "tokens": 64
+        }
+      },
+      "old_mse": 0.05708212577159744
+    },
+    "gain": {
+      "candidate_mse": 0.006894539131285774,
+      "delta": -5.7643739245548616e-05,
+      "groups": {
+        "other": {
+          "n": 3473,
+          "share_of_total": -0.0001646700201553437,
+          "tokens": 890
+        },
+        "positive": {
+          "n": 112,
+          "share_of_total": 7.20705635712242e-05,
+          "tokens": 40
+        },
+        "refused": {
+          "n": 255,
+          "share_of_total": 3.1907292025497376e-05,
+          "tokens": 65
+        },
+        "unresolved": {
+          "n": 256,
+          "share_of_total": 3.048425313073542e-06,
+          "tokens": 64
+        }
+      },
+      "old_mse": 0.006952182870531323
+    },
+    "risk": {
+      "candidate_mse": 0.12658794179981334,
+      "delta": 0.022633889108069388,
+      "groups": {
+        "other": {
+          "n": 3473,
+          "share_of_total": 0.024120726760483154,
+          "tokens": 890
+        },
+        "positive": {
+          "n": 112,
+          "share_of_total": 0.0009388613940667981,
+          "tokens": 40
+        },
+        "refused": {
+          "n": 255,
+          "share_of_total": 0.0009573370740781374,
+          "tokens": 65
+        },
+        "unresolved": {
+          "n": 256,
+          "share_of_total": -0.003383036120558698,
+          "tokens": 64
+        }
+      },
+      "old_mse": 0.10395405269174395
+    },
+    "roi": {
+      "candidate_mse": 0.0878103074828554,
+      "delta": 0.025645992001931416,
+      "groups": {
+        "other": {
+          "n": 3473,
+          "share_of_total": 0.02508213549622601,
+          "tokens": 890
+        },
+        "positive": {
+          "n": 112,
+          "share_of_total": 0.0018014812993622457,
+          "tokens": 40
+        },
+        "refused": {
+          "n": 255,
+          "share_of_total": 0.003979769579118839,
+          "tokens": 65
+        },
+        "unresolved": {
+          "n": 256,
+          "share_of_total": -0.00521739437277568,
+          "tokens": 64
+        }
+      },
+      "old_mse": 0.062164315480924
+    }
+  },
+  "execution_allowed": false,
+  "jul_nov": {
+    "failed": {
+      "candidate_mse": 0.07488886565681407,
+      "delta": -0.0002943684402364668,
+      "groups": {
+        "other": {
+          "n": 22699,
+          "share_of_total": -0.00021699560274666773,
+          "tokens": 5856
+        },
+        "positive": {
+          "n": 1340,
+          "share_of_total": 8.903535979075329e-06,
+          "tokens": 483
+        },
+        "refused": {
+          "n": 2466,
+          "share_of_total": -7.914880857912921e-05,
+          "tokens": 627
+        },
+        "unresolved": {
+          "n": 336,
+          "share_of_total": -7.12756488974518e-06,
+          "tokens": 84
+        }
+      },
+      "old_mse": 0.07518323409705054
+    },
+    "gain": {
+      "candidate_mse": 0.016297735681970373,
+      "delta": -0.00026430876960855716,
+      "groups": {
+        "other": {
+          "n": 22699,
+          "share_of_total": -0.00047830076502249384,
+          "tokens": 5856
+        },
+        "positive": {
+          "n": 1340,
+          "share_of_total": 0.00024242932465793447,
+          "tokens": 483
+        },
+        "refused": {
+          "n": 2466,
+          "share_of_total": -2.3632614372003426e-05,
+          "tokens": 627
+        },
+        "unresolved": {
+          "n": 336,
+          "share_of_total": -4.80471487199435e-06,
+          "tokens": 84
+        }
+      },
+      "old_mse": 0.01656204445157893
+    },
+    "risk": {
+      "candidate_mse": 0.07010680121061673,
+      "delta": -0.002167199529298992,
+      "groups": {
+        "other": {
+          "n": 22699,
+          "share_of_total": -0.0009594569749014482,
+          "tokens": 5856
+        },
+        "positive": {
+          "n": 1340,
+          "share_of_total": -8.716849848265748e-05,
+          "tokens": 483
+        },
+        "refused": {
+          "n": 2466,
+          "share_of_total": -0.0009144437226693995,
+          "tokens": 627
+        },
+        "unresolved": {
+          "n": 336,
+          "share_of_total": -0.00020613033324548753,
+          "tokens": 84
+        }
+      },
+      "old_mse": 0.07227400073991573
+    },
+    "roi": {
+      "candidate_mse": 0.02620571371918335,
+      "delta": -0.0014373223628835565,
+      "groups": {
+        "other": {
+          "n": 22699,
+          "share_of_total": -0.0012592104649386713,
+          "tokens": 5856
+        },
+        "positive": {
+          "n": 1340,
+          "share_of_total": 0.00013421073739979032,
+          "tokens": 483
+        },
+        "refused": {
+          "n": 2466,
+          "share_of_total": 9.171192286123871e-05,
+          "tokens": 627
+        },
+        "unresolved": {
+          "n": 336,
+          "share_of_total": -0.00040403455820591454,
+          "tokens": 84
+        }
+      },
+      "old_mse": 0.027643036082066908
+    }
+  },
+  "miss_ablation": {
+    "template": 0.07252004400836098,
+    "template_and_flow": 0.07240252520048476
+  },
+  "nominated": {
+    "chosen": {
+      "misses": 31,
+      "n": 323,
+      "v2": {
+        "brier": 0.0900540007857293,
+        "mean": 0.03471079084235291
+      },
+      "v3": {
+        "brier": 0.08842211490291055,
+        "mean": 0.04454769416349826
+      }
+    },
+    "chosen_december": {
+      "misses": 1,
+      "n": 13,
+      "v2": {
+        "brier": 0.07029363952185205,
+        "mean": 0.0543458256880257
+      },
+      "v3": {
+        "brier": 0.07175181932881483,
+        "mean": 0.07009070767060356
+      }
+    }
+  },
+  "selection": "64a6c8b2dd06c9c5b3e15cc1c647d0e04d6fa77916663a735ac569bc8f2b0e88"
+}

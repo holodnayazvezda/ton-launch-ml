@@ -1,0 +1,31 @@
+{
+  "ages_s": [
+    15,
+    20,
+    80,
+    1025
+  ],
+  "allow_money": false,
+  "blind": "After freezing one selected model, use new consecutive 1h UTC windows from 2026-12-31 00:30 through 18:30 inclusive of start, exclusive of end. No result-based stopping. Separately reserve a 30min window beginning on the next 5min boundary strictly after model freeze, if it can mature before final submission. No further fitting/tuning on these. Report empty, unavailable and incomplete windows. Store forecasts before loading outcomes. Offline with no wallets. Use public API only for validation and stop fitting during collection.",
+  "budget_ms": 40,
+  "cutoff": 1798502400,
+  "design": "Compare joint multi-output trees, gradient boosting, shrinkage and two-stage estimates with V2. Test normalized signed flow against virtual depth, decayed and event time flow, concentration, repeated wallets and prior settlement memory. Share across stakes. Mature rows only. Fixed seed 31122026. All development slices have been studied in earlier work.",
+  "execution_allowed": false,
+  "intent": "64efe2f45dd9e3c4d500336a1558ec64a04a651c0a2fc1609b0aa1164f49ff51",
+  "preserve": "Never edit V2 code, weights or ZIP. One input per launch. All open sizes, one vote per launch. Retain refusal costs and full write-offs. No change to positive ROI threshold, holding time, stress fee, issuer or wallet controls.",
+  "promotion": "No production execution. Retain original for any degraded primary head. A primary replacement must improve its overall proper score, December and after dropping best ten issuers with no deterioration in binary log loss overall. Require both weekly and issuer paired 95% upper bounds below zero on the primary loss. For +20% additionally require AP no worse. Otherwise keep as shadow only. Report candidate count, yield and unknowns, no assertion of profitability from historical gains.",
+  "references": [
+    "https://arxiv.org/abs/1011.6402",
+    "https://onlinelibrary.wiley.com/doi/10.1111/mafi.12413",
+    "https://arxiv.org/abs/2403.09267",
+    "https://arxiv.org/abs/2602.14860",
+    "https://arxiv.org/abs/1912.07165"
+  ],
+  "schema": "ton-v3-research-v1",
+  "screen": "Coarser groups may use strictly older fits. For finalist use all 154 V2 cutoffs with maturity t+1025, no current-day targets. Select candidates by July-Nov development, report December, full, omit August, remove ten favorable issuers. Relative Brier for stressed loss, MSE for capped stressed ROI, average precision across sizes and calibration for nominal +20%. Check log loss for probabilities. No threshold optimization on returns.",
+  "source_db": "b258bd9296d7b54d95f878fb4e436caeb478655c72342884f95fce0ec6139e0f",
+  "time_utc": "2026-12-31T19:01:40Z",
+  "v2": "41c667fab5ade03301f5dd86077282668c0d0896ea6445f0d404d0b29c707bed",
+  "v2_archive": "724921699ddbbd73e3629b3f2fb88c6d9cf4db37991a83b17c2284ac58c20585",
+  "v2_oof": "d0b8f0aaaa07a6983d154d6992e442977d7aad267c931b317770f29ff2f3c55d"
+}

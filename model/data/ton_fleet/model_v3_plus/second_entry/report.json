@@ -1,0 +1,2734 @@
+{
+  "bootstrap": 4000,
+  "clocks": {
+    "1799": {
+      "counts": {
+        "attempts": 606,
+        "bounded": 53,
+        "candidates": 606,
+        "down20": 102,
+        "known_total_nt": -37198137509,
+        "miss": 5,
+        "nominal_up20": 4,
+        "plus": 13,
+        "stress_total_nt": -135843961341,
+        "strict": 451,
+        "unknown": 97,
+        "up20": 4
+      },
+      "groups": {
+        "external_interest": {
+          "attempts": 244,
+          "bounded": 32,
+          "candidates": 244,
+          "down20": 97,
+          "known_total_nt": -12877155065,
+          "miss": 4,
+          "nominal_up20": 1,
+          "plus": 2,
+          "stress_total_nt": -106438142617,
+          "strict": 116,
+          "unknown": 92,
+          "up20": 1
+        },
+        "no_external_interest": {
+          "attempts": 362,
+          "bounded": 21,
+          "candidates": 362,
+          "down20": 5,
+          "known_total_nt": -24320982444,
+          "miss": 1,
+          "nominal_up20": 3,
+          "plus": 11,
+          "stress_total_nt": -29405818724,
+          "strict": 335,
+          "unknown": 5,
+          "up20": 3
+        }
+      },
+      "metrics": {
+        "gain20": {
+          "all": {
+            "address": {
+              "average_precision": 0.005975085213439377,
+              "brier": 0.006591925919156573,
+              "brier_minus_constant": 2.1493467903703663e-05,
+              "ci95_delta": [
+                -5.484699881933541e-06,
+                5.7975372598843455e-05
+              ],
+              "logloss": 0.05291719946934111,
+              "mean": 0.0016822877293019372
+            },
+            "constant": {
+              "average_precision": 0.006600660066006601,
+              "brier": 0.0065704324512528695,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.04139231851904022,
+              "mean": 0.0029481132075471696
+            },
+            "hits": 4,
+            "issuers": 314,
+            "n": 606,
+            "rate": 0.006600660066006601,
+            "ridge": {
+              "average_precision": 0.01890949204547288,
+              "brier": 0.006580506147445577,
+              "brier_minus_constant": 1.007369619270785e-05,
+              "ci95_delta": [
+                -7.5210143183792574e-06,
+                3.386222391528338e-05
+              ],
+              "logloss": 0.044338076841798225,
+              "mean": 0.0016564549373402938
+            }
+          },
+          "groups": {
+            "external_interest": {
+              "address": {
+                "average_precision": 0.004098360655737705,
+                "brier": 0.0040816135043380344,
+                "brier_minus_constant": -1.273660527240962e-06,
+                "ci95_delta": null,
+                "logloss": 0.026625608732785175,
+                "mean": 0.0038760800564274366
+              },
+              "constant": {
+                "average_precision": 0.004098360655737705,
+                "brier": 0.004082887164865275,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.02681983399615528,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 1,
+              "issuers": 135,
+              "n": 244,
+              "rate": 0.004098360655737705,
+              "ridge": {
+                "average_precision": 0.05555555555555555,
+                "brier": 0.00407495209211567,
+                "brier_minus_constant": -7.935072749605532e-06,
+                "ci95_delta": null,
+                "logloss": 0.02536766044179215,
+                "mean": 0.0023519816475970567
+              }
+            },
+            "no_external_interest": {
+              "address": {
+                "average_precision": 0.008287292817679558,
+                "brier": 0.00828395970152045,
+                "brier_minus_constant": 3.683926717760154e-05,
+                "ci95_delta": null,
+                "logloss": 0.07063860317022409,
+                "mean": 0.00020359897842176593
+              },
+              "constant": {
+                "average_precision": 0.008287292817679558,
+                "brier": 0.008247120434342848,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.05121465615324995,
+                "mean": 0.00294811320754717
+              },
+              "hits": 3,
+              "issuers": 219,
+              "n": 362,
+              "rate": 0.008287292817679558,
+              "ridge": {
+                "average_precision": 0.010347547796940509,
+                "brier": 0.008269332637778442,
+                "brier_minus_constant": 2.2212203435593644e-05,
+                "ci95_delta": null,
+                "logloss": 0.057124766348984626,
+                "mean": 0.0011876468784931939
+              }
+            }
+          },
+          "known": {
+            "address": {
+              "average_precision": 0.007538646468824319,
+              "brier": 0.007845431615046385,
+              "brier_minus_constant": 2.452984210878084e-05,
+              "ci95_delta": [
+                -7.898603102102804e-06,
+                6.691357109595394e-05
+              ],
+              "logloss": 0.062297667032988474,
+              "mean": 0.0013002927384548938
+            },
+            "constant": {
+              "average_precision": 0.007858546168958742,
+              "brier": 0.007820901772937604,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.04871779111900072,
+              "mean": 0.0029481132075471696
+            },
+            "hits": 4,
+            "issuers": 300,
+            "n": 509,
+            "rate": 0.007858546168958742,
+            "ridge": {
+              "average_precision": 0.03772332198098482,
+              "brier": 0.007833069833337904,
+              "brier_minus_constant": 1.2168060400299247e-05,
+              "ci95_delta": [
+                -8.9858162553919e-06,
+                3.951878830645792e-05
+              ],
+              "logloss": 0.05228235272020606,
+              "mean": 0.001467647516794722
+            }
+          },
+          "subsets": {
+            "2026-12-28": {
+              "address": {
+                "average_precision": 0.018436360051266885,
+                "brier": 0.020356961449235076,
+                "brier_minus_constant": 6.0437963772894815e-05,
+                "ci95_delta": null,
+                "logloss": 0.15531434145470316,
+                "mean": 0.001927416627281571
+              },
+              "constant": {
+                "average_precision": 0.02040816326530612,
+                "brier": 0.02029652348546218,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.12180221105458397,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 3,
+              "issuers": 119,
+              "n": 147,
+              "rate": 0.02040816326530612,
+              "ridge": {
+                "average_precision": 0.08443051201671892,
+                "brier": 0.02033041177215514,
+                "brier_minus_constant": 3.388828669296032e-05,
+                "ci95_delta": null,
+                "logloss": 0.1317006913350118,
+                "mean": 0.0016719311317299704
+              }
+            },
+            "2026-12-29": {
+              "address": {
+                "average_precision": null,
+                "brier": 4.9059149010988475e-06,
+                "brier_minus_constant": -3.785456583415215e-06,
+                "ci95_delta": null,
+                "logloss": 0.0013984222449204612,
+                "mean": 0.0013959629647872437
+              },
+              "constant": {
+                "average_precision": null,
+                "brier": 8.691371484514062e-06,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 0,
+              "issuers": 77,
+              "n": 154,
+              "rate": 0.0,
+              "ridge": {
+                "average_precision": null,
+                "brier": 3.315037812713467e-06,
+                "brier_minus_constant": -5.376333671800596e-06,
+                "ci95_delta": null,
+                "logloss": 0.0015994862764015206,
+                "mean": 0.001597825545171418
+              }
+            },
+            "2026-12-30": {
+              "address": {
+                "average_precision": 0.004524886877828055,
+                "brier": 0.004529458471479672,
+                "brier_minus_constant": 2.2559979701466774e-05,
+                "ci95_delta": null,
+                "logloss": 0.04022657853917997,
+                "mean": 0.001765649753682097
+              },
+              "constant": {
+                "average_precision": 0.004524886877828055,
+                "brier": 0.0045068984917782055,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.029303768070754396,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 1,
+              "issuers": 106,
+              "n": 221,
+              "rate": 0.004524886877828055,
+              "ridge": {
+                "average_precision": 0.0048543689320388345,
+                "brier": 0.004517762849777322,
+                "brier_minus_constant": 1.0864357999116649e-05,
+                "ci95_delta": null,
+                "logloss": 0.032237497974965224,
+                "mean": 0.001692524786624408
+              }
+            },
+            "2026-12-31": {
+              "address": {
+                "average_precision": null,
+                "brier": 5.570724756567058e-06,
+                "brier_minus_constant": -3.120646727947004e-06,
+                "ci95_delta": null,
+                "logloss": 0.0015617119250335748,
+                "mean": 0.0015589193762571923
+              },
+              "constant": {
+                "average_precision": null,
+                "brier": 8.691371484514062e-06,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.0029524674532680826,
+                "mean": 0.00294811320754717
+              },
+              "hits": 0,
+              "issuers": 55,
+              "n": 84,
+              "rate": 0.0,
+              "ridge": {
+                "average_precision": null,
+                "brier": 3.334395491281064e-06,
+                "brier_minus_constant": -5.356975993232999e-06,
+                "ci95_delta": null,
+                "logloss": 0.0016436309624980718,
+                "mean": 0.0016419607602799996
+              }
+            },
+            "new_issuer": {
+              "address": {
+                "average_precision": 0.00505050505050505,
+                "brier": 0.004533081224955535,
+                "brier_minus_constant": 5.736337175994699e-06,
+                "ci95_delta": null,
+                "logloss": 0.033636802701054534,
+                "mean": 0.001705977601242268
+              },
+              "constant": {
+                "average_precision": 0.004545454545454545,
+                "brier": 0.00452734488777954,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.029423546709924808,
+                "mean": 0.00294811320754717
+              },
+              "hits": 2,
+              "issuers": 250,
+              "n": 440,
+              "rate": 0.004545454545454545,
+              "ridge": {
+                "average_precision": 0.04778012684989429,
+                "brier": 0.004527053485827953,
+                "brier_minus_constant": -2.9140195158695176e-07,
+                "ci95_delta": null,
+                "logloss": 0.029767585095448433,
+                "mean": 0.0016633610625960502
+              }
+            },
+            "prior_issuer": {
+              "address": {
+                "average_precision": 0.012048192771084338,
+                "brier": 0.012049104626677397,
+                "brier_minus_constant": 6.325935657956056e-05,
+                "ci95_delta": null,
+                "logloss": 0.10402186560214889,
+                "mean": 0.0016194952976528677
+              },
+              "constant": {
+                "average_precision": 0.012048192771084338,
+                "brier": 0.011985845270097837,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.07311677391669552,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 2,
+              "issuers": 64,
+              "n": 166,
+              "rate": 0.012048192771084338,
+              "ridge": {
+                "average_precision": 0.01472213847854487,
+                "brier": 0.012023392720407953,
+                "brier_minus_constant": 3.7547450310116207e-05,
+                "ci95_delta": null,
+                "logloss": 0.08295865737429167,
+                "mean": 0.0016381495450961212
+              }
+            },
+            "without_2026-12-28": {
+              "address": {
+                "average_precision": 0.002178649237472767,
+                "brier": 0.0021835158474320868,
+                "brier_minus_constant": 9.021047658017839e-06,
+                "ci95_delta": null,
+                "logloss": 0.020123343539388553,
+                "mean": 0.0016037823959620548
+              },
+              "constant": {
+                "average_precision": 0.002178649237472767,
+                "brier": 0.002174494799774069,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.01564013071353928,
+                "mean": 0.00294811320754717
+              },
+              "hits": 1,
+              "issuers": 218,
+              "n": 459,
+              "rate": 0.002178649237472767,
+              "ridge": {
+                "average_precision": 0.0022988505747126436,
+                "brier": 0.0021769416009699634,
+                "brier_minus_constant": 2.446801195894483e-06,
+                "ci95_delta": null,
+                "logloss": 0.016359200304755968,
+                "mean": 0.0016514985090717047
+              }
+            },
+            "without_2026-12-29": {
+              "address": {
+                "average_precision": 0.007925827935407354,
+                "brier": 0.008836176097597596,
+                "brier_minus_constant": 3.0106198813030505e-05,
+                "ci95_delta": null,
+                "logloss": 0.07047005719624548,
+                "mean": 0.0017798408570348198
+              },
+              "constant": {
+                "average_precision": 0.008849557522123894,
+                "brier": 0.008806069898784566,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.054489081935254605,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 4,
+              "issuers": 261,
+              "n": 452,
+              "rate": 0.008849557522123894,
+              "ridge": {
+                "average_precision": 0.02952241969573858,
+                "brier": 0.008821407543205446,
+                "brier_minus_constant": 1.533764442088019e-05,
+                "ci95_delta": null,
+                "logloss": 0.058899455043282936,
+                "mean": 0.0016764304382119906
+              }
+            },
+            "without_2026-12-30": {
+              "address": {
+                "average_precision": 0.0074170274170274175,
+                "brier": 0.007775835804706172,
+                "brier_minus_constant": 2.0881262430184726e-05,
+                "ci95_delta": null,
+                "logloss": 0.06020194550977127,
+                "mean": 0.0016344357620603391
+              },
+              "constant": {
+                "average_precision": 0.007792207792207792,
+                "brier": 0.007754954542275988,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.048331460464679586,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 3,
+              "issuers": 229,
+              "n": 385,
+              "rate": 0.007792207792207792,
+              "ridge": {
+                "average_precision": 0.02907832472959685,
+                "brier": 0.007764574378055148,
+                "brier_minus_constant": 9.619835779160063e-06,
+                "ci95_delta": null,
+                "logloss": 0.051284123412110146,
+                "mean": 0.0016357499069720102
+              }
+            },
+            "without_2026-12-31": {
+              "address": {
+                "average_precision": 0.006920835356969402,
+                "brier": 0.007651799168830138,
+                "brier_minus_constant": 2.5454359913397104e-05,
+                "ci95_delta": null,
+                "logloss": 0.06118130091325267,
+                "mean": 0.0017021401079528157
+              },
+              "constant": {
+                "average_precision": 0.007662835249042145,
+                "brier": 0.007626344808916741,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.04757804167904952,
+                "mean": 0.0029481132075471696
+              },
+              "hits": 4,
+              "issuers": 270,
+              "n": 522,
+              "rate": 0.007662835249042145,
+              "ridge": {
+                "average_precision": 0.022457673347846756,
+                "brier": 0.0076389016017830505,
+                "brier_minus_constant": 1.2556792866309438e-05,
+                "ci95_delta": null,
+                "logloss": 0.051208447443064915,
+                "mean": 0.0016587873336488472
+              }
+            }
+          }
+        },
+        "loss20": {
+          "all": {
+            "address": {
+              "average_precision": 0.3863045055710971,
+              "brier": 0.10929229915039733,
+              "brier_minus_constant": -0.030997234563064344,
+              "ci95_delta": [
+                -0.05027495112457934,
+                -0.014178487249941342
+              ],
+              "logloss": 0.3277066732727839,
+              "mean": 0.13470008265374234
+            },
+            "constant": {
+              "average_precision": 0.16831683168316833,
+              "brier": 0.14028953371346167,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.4542353436150533,
+              "mean": 0.18573113207547173
+            },
+            "hits": 102,
+            "issuers": 314,
+            "n": 606,
+            "rate": 0.16831683168316833,
+            "ridge": {
+              "average_precision": 0.6399222695546914,
+              "brier": 0.09330347401810896,
+              "brier_minus_constant": -0.04698605969535272,
+              "ci95_delta": [
+                -0.0739022919476944,
+                -0.024412842316967078
+              ],
+              "logloss": 0.293742516458948,
+              "mean": 0.13050903605511083
+            }
+          },
+          "groups": {
+            "external_interest": {
+              "address": {
+                "average_precision": 0.3975409836065574,
+                "brier": 0.25086975431605396,
+                "brier_minus_constant": -0.03349580884925485,
+                "ci95_delta": null,
+                "logloss": 0.6979631110662962,
+                "mean": 0.2909220155175455
+              },
+              "constant": {
+                "average_precision": 0.3975409836065574,
+                "brier": 0.2843655631653088,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.793026465871306,
+                "mean": 0.18573113207547168
+              },
+              "hits": 97,
+              "issuers": 135,
+              "n": 244,
+              "rate": 0.3975409836065574,
+              "ridge": {
+                "average_precision": 0.6674131148537278,
+                "brier": 0.20851537890082467,
+                "brier_minus_constant": -0.07585018426448414,
+                "ci95_delta": null,
+                "logloss": 0.594068115296754,
+                "mean": 0.25182023514232876
+              }
+            },
+            "no_external_interest": {
+              "address": {
+                "average_precision": 0.013812154696132596,
+                "brier": 0.01386440119343538,
+                "brier_minus_constant": -0.029313112668505028,
+                "ci95_delta": null,
+                "logloss": 0.07814156050588628,
+                "mean": 0.029401321275930363
+              },
+              "constant": {
+                "average_precision": 0.013812154696132596,
+                "brier": 0.04317751386194041,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.2258788965694024,
+                "mean": 0.18573113207547173
+              },
+              "hits": 5,
+              "issuers": 219,
+              "n": 362,
+              "rate": 0.013812154696132596,
+              "ridge": {
+                "average_precision": 0.04302049352420897,
+                "brier": 0.015646830947991176,
+                "brier_minus_constant": -0.027530682913949233,
+                "ci95_delta": null,
+                "logloss": 0.09131310729755399,
+                "mean": 0.04874126650461031
+              }
+            }
+          },
+          "known": {
+            "address": {
+              "average_precision": 0.03289473684210526,
+              "brier": 0.029988208656754074,
+              "brier_minus_constant": -0.010682085785410484,
+              "ci95_delta": [
+                -0.01536434354257328,
+                -0.00519771891227807
+              ],
+              "logloss": 0.1323462915582748,
+              "mean": 0.1074978743696936
+            },
+            "constant": {
+              "average_precision": 0.009823182711198428,
+              "brier": 0.04067029444216456,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.21998323381272972,
+              "mean": 0.18573113207547168
+            },
+            "hits": 5,
+            "issuers": 300,
+            "n": 509,
+            "rate": 0.009823182711198428,
+            "ridge": {
+              "average_precision": 0.14402630617464376,
+              "brier": 0.022243534510157467,
+              "brier_minus_constant": -0.01842675993200709,
+              "ci95_delta": [
+                -0.024218994117381685,
+                -0.011345797409664175
+              ],
+              "logloss": 0.11116436522926533,
+              "mean": 0.09086489814804738
+            }
+          },
+          "subsets": {
+            "2026-12-28": {
+              "address": {
+                "average_precision": 0.2015675835551612,
+                "brier": 0.10206269024242673,
+                "brier_minus_constant": -0.009397167569289974,
+                "ci95_delta": null,
+                "logloss": 0.33947932078134496,
+                "mean": 0.15215593285872925
+              },
+              "constant": {
+                "average_precision": 0.12244897959183673,
+                "brier": 0.1114598578117167,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.38644309329973897,
+                "mean": 0.18573113207547173
+              },
+              "hits": 18,
+              "issuers": 119,
+              "n": 147,
+              "rate": 0.12244897959183673,
+              "ridge": {
+                "average_precision": 0.4300869480781983,
+                "brier": 0.08536163651254133,
+                "brier_minus_constant": -0.02609822129917537,
+                "ci95_delta": null,
+                "logloss": 0.28694113218837913,
+                "mean": 0.12703741988445563
+              }
+            },
+            "2026-12-29": {
+              "address": {
+                "average_precision": 0.3171975393028025,
+                "brier": 0.08644629001939877,
+                "brier_minus_constant": -0.025596626916482165,
+                "ci95_delta": null,
+                "logloss": 0.27553440882673813,
+                "mean": 0.11431063758814303
+              },
+              "constant": {
+                "average_precision": 0.12337662337662338,
+                "brier": 0.11204291693588093,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.38781414201456604,
+                "mean": 0.18573113207547173
+              },
+              "hits": 19,
+              "issuers": 77,
+              "n": 154,
+              "rate": 0.12337662337662338,
+              "ridge": {
+                "average_precision": 0.5180137176814745,
+                "brier": 0.07948344843481085,
+                "brier_minus_constant": -0.03255946850107008,
+                "ci95_delta": null,
+                "logloss": 0.2558425193098818,
+                "mean": 0.11882234568562525
+              }
+            },
+            "2026-12-30": {
+              "address": {
+                "average_precision": 0.6382978723404256,
+                "brier": 0.15002212634153284,
+                "brier_minus_constant": -0.05511765627029255,
+                "ci95_delta": null,
+                "logloss": 0.40525255209143374,
+                "mean": 0.1406363676954408
+              },
+              "constant": {
+                "average_precision": 0.27149321266968324,
+                "brier": 0.2051397826118254,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.6067290560421921,
+                "mean": 0.18573113207547168
+              },
+              "hits": 60,
+              "issuers": 106,
+              "n": 221,
+              "rate": 0.27149321266968324,
+              "ridge": {
+                "average_precision": 0.9020402208907318,
+                "brier": 0.1283334987121434,
+                "brier_minus_constant": -0.076806283899682,
+                "ci95_delta": null,
+                "logloss": 0.37223386002117353,
+                "mean": 0.147586147268155
+              }
+            },
+            "2026-12-31": {
+              "address": {
+                "average_precision": 0.16129032258064516,
+                "brier": 0.05667022898854644,
+                "brier_minus_constant": -0.01523878490069562,
+                "ci95_delta": null,
+                "logloss": 0.19873417710624786,
+                "mean": 0.12591491081747877
+              },
+              "constant": {
+                "average_precision": 0.05952380952380952,
+                "brier": 0.07190901388924206,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.2934402888106312,
+                "mean": 0.1857311320754717
+              },
+              "hits": 5,
+              "issuers": 55,
+              "n": 84,
+              "rate": 0.05952380952380952,
+              "ridge": {
+                "average_precision": 0.6232441471571906,
+                "brier": 0.040376076348641605,
+                "brier_minus_constant": -0.03153293754060046,
+                "ci95_delta": null,
+                "logloss": 0.1686212798098765,
+                "mean": 0.1130808969587337
+              }
+            },
+            "new_issuer": {
+              "address": {
+                "average_precision": 0.4019119769119769,
+                "brier": 0.11187795230947815,
+                "brier_minus_constant": -0.03261220488614304,
+                "ci95_delta": null,
+                "logloss": 0.3319525252421235,
+                "mean": 0.13638705982931834
+              },
+              "constant": {
+                "average_precision": 0.175,
+                "brier": 0.1444901571956212,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.4641130029946966,
+                "mean": 0.18573113207547168
+              },
+              "hits": 77,
+              "issuers": 250,
+              "n": 440,
+              "rate": 0.175,
+              "ridge": {
+                "average_precision": 0.6360649047958966,
+                "brier": 0.09689852510123627,
+                "brier_minus_constant": -0.047591632094384925,
+                "ci95_delta": null,
+                "logloss": 0.3003834739403443,
+                "mean": 0.1338417547732092
+              }
+            },
+            "prior_issuer": {
+              "address": {
+                "average_precision": 0.3426731927710843,
+                "brier": 0.10243876065644819,
+                "brier_minus_constant": -0.026716590333217105,
+                "ci95_delta": null,
+                "logloss": 0.31645260781188367,
+                "mean": 0.13022857688715542
+              },
+              "constant": {
+                "average_precision": 0.15060240963855423,
+                "brier": 0.1291553509896653,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.4280535958617817,
+                "mean": 0.1857311320754717
+              },
+              "hits": 25,
+              "issuers": 64,
+              "n": 166,
+              "rate": 0.15060240963855423,
+              "ridge": {
+                "average_precision": 0.7080608415236616,
+                "brier": 0.083774422954398,
+                "brier_minus_constant": -0.04538092803526729,
+                "ci95_delta": null,
+                "logloss": 0.27613997855645167,
+                "mean": 0.12167532379027178
+              }
+            },
+            "without_2026-12-28": {
+              "address": {
+                "average_precision": 0.4617722644613401,
+                "brier": 0.11160766409478008,
+                "brier_minus_constant": -0.03791490307741034,
+                "ci95_delta": null,
+                "logloss": 0.32393634825370227,
+                "mean": 0.12910964696717792
+              },
+              "constant": {
+                "average_precision": 0.1830065359477124,
+                "brier": 0.14952256717219042,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.4759465871800885,
+                "mean": 0.1857311320754717
+              },
+              "hits": 84,
+              "issuers": 218,
+              "n": 459,
+              "rate": 0.1830065359477124,
+              "ridge": {
+                "average_precision": 0.7275155867627898,
+                "brier": 0.09584693831727768,
+                "brier_minus_constant": -0.05367562885491274,
+                "ci95_delta": null,
+                "logloss": 0.29592073756520865,
+                "mean": 0.13162086084179125
+              }
+            },
+            "without_2026-12-29": {
+              "address": {
+                "average_precision": 0.40410332141447824,
+                "brier": 0.11707611642069331,
+                "brier_minus_constant": -0.03283726460194407,
+                "ci95_delta": null,
+                "logloss": 0.34548217930086145,
+                "mean": 0.1416469289814023
+              },
+              "constant": {
+                "average_precision": 0.1836283185840708,
+                "brier": 0.14991338102263738,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.47686557601875906,
+                "mean": 0.1857311320754717
+              },
+              "hits": 83,
+              "issuers": 261,
+              "n": 452,
+              "rate": 0.1836283185840708,
+              "ridge": {
+                "average_precision": 0.6900784946177572,
+                "brier": 0.09801206680533883,
+                "brier_minus_constant": -0.051901314217298544,
+                "ci95_delta": null,
+                "logloss": 0.3066553473460193,
+                "mean": 0.13449078454382934
+              }
+            },
+            "without_2026-12-30": {
+              "address": {
+                "average_precision": 0.2302886002886003,
+                "brier": 0.0859123204250962,
+                "brier_minus_constant": -0.01715148599865536,
+                "ci95_delta": null,
+                "logloss": 0.2831933246522083,
+                "mean": 0.13129250085058555
+              },
+              "constant": {
+                "average_precision": 0.10909090909090909,
+                "brier": 0.10306380642375156,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.3666999918062281,
+                "mean": 0.18573113207547173
+              },
+              "hits": 42,
+              "issuers": 229,
+              "n": 385,
+              "rate": 0.10909090909090909,
+              "ridge": {
+                "average_precision": 0.45501110752003504,
+                "brier": 0.07319532997296192,
+                "brier_minus_constant": -0.029868476450789633,
+                "ci95_delta": null,
+                "logloss": 0.24868644651803423,
+                "mean": 0.12070633065749323
+              }
+            },
+            "without_2026-12-31": {
+              "address": {
+                "average_precision": 0.4192392574827247,
+                "brier": 0.11776021848678712,
+                "brier_minus_constant": -0.03353307703746848,
+                "ci95_delta": null,
+                "logloss": 0.34846086805820353,
+                "mean": 0.13611378846647443
+              },
+              "constant": {
+                "average_precision": 0.18582375478927204,
+                "brier": 0.1512932955242556,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.48011040990542003,
+                "mean": 0.1857311320754717
+              },
+              "hits": 97,
+              "issuers": 270,
+              "n": 522,
+              "rate": 0.18582375478927204,
+              "ridge": {
+                "average_precision": 0.6528416806673287,
+                "brier": 0.10182052651664393,
+                "brier_minus_constant": -0.049472769007611675,
+                "ci95_delta": null,
+                "logloss": 0.3138769683335112,
+                "mean": 0.1333135641855623
+              }
+            }
+          }
+        },
+        "positive": {
+          "all": {
+            "address": {
+              "average_precision": 0.029012187236573207,
+              "brier": 0.02095406383835635,
+              "brier_minus_constant": -4.7960123329152116e-05,
+              "ci95_delta": [
+                -9.664408122657845e-05,
+                3.2877341543969924e-06
+              ],
+              "logloss": 0.10258059363350276,
+              "mean": 0.018669905090050527
+            },
+            "constant": {
+              "average_precision": 0.02145214521452145,
+              "brier": 0.021002023961685504,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.1039040336948655,
+              "mean": 0.018278301886792452
+            },
+            "hits": 13,
+            "issuers": 314,
+            "n": 606,
+            "rate": 0.02145214521452145,
+            "ridge": {
+              "average_precision": 0.03817533965284776,
+              "brier": 0.020990775081918187,
+              "brier_minus_constant": -1.124887976731645e-05,
+              "ci95_delta": [
+                -7.354137318971793e-05,
+                8.104603276205973e-05
+              ],
+              "logloss": 0.10362366061562076,
+              "mean": 0.017296640242633082
+            }
+          },
+          "groups": {
+            "external_interest": {
+              "address": {
+                "average_precision": 0.00819672131147541,
+                "brier": 0.008187457459982719,
+                "brier_minus_constant": -4.3715878131305244e-05,
+                "ci95_delta": null,
+                "logloss": 0.049797138742047664,
+                "mean": 0.015807397284429557
+              },
+              "constant": {
+                "average_precision": 0.00819672131147541,
+                "brier": 0.008231173338114024,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.05109981719902055,
+                "mean": 0.018278301886792452
+              },
+              "hits": 2,
+              "issuers": 135,
+              "n": 244,
+              "rate": 0.00819672131147541,
+              "ridge": {
+                "average_precision": 0.007377208309066201,
+                "brier": 0.008264293086359098,
+                "brier_minus_constant": 3.3119748245073397e-05,
+                "ci95_delta": null,
+                "logloss": 0.05227013295065192,
+                "mean": 0.014882515262762555
+              }
+            },
+            "no_external_interest": {
+              "address": {
+                "average_precision": 0.03038674033149171,
+                "brier": 0.02955917973980156,
+                "brier_minus_constant": -5.0820885285712825e-05,
+                "ci95_delta": null,
+                "logloss": 0.13815839195812993,
+                "mean": 0.020599330240800583
+              },
+              "constant": {
+                "average_precision": 0.03038674033149171,
+                "brier": 0.029610000625087275,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.13949582602908145,
+                "mean": 0.01827830188679245
+              },
+              "hits": 11,
+              "issuers": 219,
+              "n": 362,
+              "rate": 0.03038674033149171,
+              "ridge": {
+                "average_precision": 0.06744611892563937,
+                "brier": 0.029568845819256354,
+                "brier_minus_constant": -4.115480583092093e-05,
+                "ci95_delta": null,
+                "logloss": 0.13823764058869364,
+                "mean": 0.018923840505308244
+              }
+            }
+          },
+          "known": {
+            "address": {
+              "average_precision": 0.03000124033291721,
+              "brier": 0.024897942305682878,
+              "brier_minus_constant": -4.276334805884685e-05,
+              "ci95_delta": [
+                -0.00010120094974383255,
+                1.575778365450645e-05
+              ],
+              "logloss": 0.11904493150071029,
+              "mean": 0.019168340438505106
+            },
+            "constant": {
+              "average_precision": 0.025540275049115914,
+              "brier": 0.024940705653741724,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.12018947989620825,
+              "mean": 0.018278301886792452
+            },
+            "hits": 13,
+            "issuers": 300,
+            "n": 509,
+            "rate": 0.025540275049115914,
+            "ridge": {
+              "average_precision": 0.04829755080733337,
+              "brier": 0.024948271831621367,
+              "brier_minus_constant": 7.566177879642089e-06,
+              "ci95_delta": [
+                -6.575063869325032e-05,
+                0.000107632929909247
+              ],
+              "logloss": 0.12064702092740374,
+              "mean": 0.017890287415194644
+            }
+          },
+          "subsets": {
+            "2026-12-28": {
+              "address": {
+                "average_precision": 0.03668236525379383,
+                "brier": 0.03308512687026491,
+                "brier_minus_constant": -1.9152994715963823e-05,
+                "ci95_delta": null,
+                "logloss": 0.1535420716610429,
+                "mean": 0.018350055587810096
+              },
+              "constant": {
+                "average_precision": 0.034013605442176874,
+                "brier": 0.03310427986498087,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.15394378121381433,
+                "mean": 0.018278301886792452
+              },
+              "hits": 5,
+              "issuers": 119,
+              "n": 147,
+              "rate": 0.034013605442176874,
+              "ridge": {
+                "average_precision": 0.07627264249145767,
+                "brier": 0.03324611783854313,
+                "brier_minus_constant": 0.0001418379735622574,
+                "ci95_delta": null,
+                "logloss": 0.15932366448750437,
+                "mean": 0.017242127108524703
+              }
+            },
+            "2026-12-29": {
+              "address": {
+                "average_precision": 0.028846153846153848,
+                "brier": 0.01904563817703259,
+                "brier_minus_constant": -5.683599139864881e-05,
+                "ci95_delta": null,
+                "logloss": 0.09445736053473398,
+                "mean": 0.01904350785236843
+              },
+              "constant": {
+                "average_precision": 0.01948051948051948,
+                "brier": 0.01910247416843124,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.0960498788320327,
+                "mean": 0.018278301886792452
+              },
+              "hits": 3,
+              "issuers": 77,
+              "n": 154,
+              "rate": 0.01948051948051948,
+              "ridge": {
+                "average_precision": 0.08362573099415205,
+                "brier": 0.019037728114139674,
+                "brier_minus_constant": -6.474605429156524e-05,
+                "ci95_delta": null,
+                "logloss": 0.09392570268068436,
+                "mean": 0.017398754754670027
+              }
+            },
+            "2026-12-30": {
+              "address": {
+                "average_precision": 0.031496062992125984,
+                "brier": 0.017703998695564986,
+                "brier_minus_constant": -6.798714875972875e-05,
+                "ci95_delta": null,
+                "logloss": 0.08863316560567906,
+                "mean": 0.018561132512751367
+              },
+              "constant": {
+                "average_precision": 0.01809954751131222,
+                "brier": 0.017771985844324715,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.09054864828896748,
+                "mean": 0.01827830188679245
+              },
+              "hits": 4,
+              "issuers": 106,
+              "n": 221,
+              "rate": 0.01809954751131222,
+              "ridge": {
+                "average_precision": 0.04191919191919192,
+                "brier": 0.01769520663195292,
+                "brier_minus_constant": -7.677921237179627e-05,
+                "ci95_delta": null,
+                "logloss": 0.08788885164943896,
+                "mean": 0.016754835871909228
+              }
+            },
+            "2026-12-31": {
+              "address": {
+                "average_precision": 0.018867924528301886,
+                "brier": 0.011774250537287223,
+                "brier_minus_constant": -2.941002336814824e-05,
+                "ci95_delta": null,
+                "logloss": 0.0649856200776817,
+                "mean": 0.018830878792616034
+              },
+              "constant": {
+                "average_precision": 0.011904761904761904,
+                "brier": 0.011803660560655372,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.06587114248408271,
+                "mean": 0.018278301886792452
+              },
+              "hits": 1,
+              "issuers": 55,
+              "n": 84,
+              "rate": 0.011904761904761904,
+              "ridge": {
+                "average_precision": 0.05263157894736842,
+                "brier": 0.011794995025446132,
+                "brier_minus_constant": -8.665535209239489e-06,
+                "ci95_delta": null,
+                "logloss": 0.06532577650061448,
+                "mean": 0.01863028978775466
+              }
+            },
+            "new_issuer": {
+              "address": {
+                "average_precision": 0.0182983682983683,
+                "brier": 0.013449308214278687,
+                "brier_minus_constant": -2.2652599582600325e-05,
+                "ci95_delta": null,
+                "logloss": 0.07208993958643942,
+                "mean": 0.018638994031376067
+              },
+              "constant": {
+                "average_precision": 0.013636363636363636,
+                "brier": 0.013471960813861287,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.07276913936361415,
+                "mean": 0.01827830188679245
+              },
+              "hits": 6,
+              "issuers": 250,
+              "n": 440,
+              "rate": 0.013636363636363636,
+              "ridge": {
+                "average_precision": 0.02983009627671573,
+                "brier": 0.013464641366142524,
+                "brier_minus_constant": -7.319447718763528e-06,
+                "ci95_delta": null,
+                "logloss": 0.07246549973427799,
+                "mean": 0.017404373674801195
+              }
+            },
+            "prior_issuer": {
+              "address": {
+                "average_precision": 0.05644426445276905,
+                "brier": 0.04084618717928511,
+                "brier_minus_constant": -0.00011504030675373034,
+                "ci95_delta": null,
+                "logloss": 0.1833991947221044,
+                "mean": 0.018751838016657533
+              },
+              "constant": {
+                "average_precision": 0.04216867469879518,
+                "brier": 0.04096122748603884,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.1864302596331222,
+                "mean": 0.018278301886792452
+              },
+              "hits": 7,
+              "issuers": 64,
+              "n": 166,
+              "rate": 0.04216867469879518,
+              "ridge": {
+                "average_precision": 0.09495500079774709,
+                "brier": 0.04093956324421512,
+                "brier_minus_constant": -2.16642418237184e-05,
+                "ci95_delta": null,
+                "logloss": 0.18621155692761357,
+                "mean": 0.017011081747729653
+              }
+            },
+            "without_2026-12-28": {
+              "address": {
+                "average_precision": 0.028169014084507043,
+                "brier": 0.017068952148398712,
+                "brier_minus_constant": -5.718593576082079e-05,
+                "ci95_delta": null,
+                "logloss": 0.08625959740246049,
+                "mean": 0.018772340551552368
+              },
+              "constant": {
+                "average_precision": 0.017429193899782137,
+                "brier": 0.017126138084159533,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.08787823220186883,
+                "mean": 0.01827830188679245
+              },
+              "hits": 8,
+              "issuers": 218,
+              "n": 459,
+              "rate": 0.017429193899782137,
+              "ridge": {
+                "average_precision": 0.03948334514582958,
+                "brier": 0.017065861388620002,
+                "brier_minus_constant": -6.027669553953022e-05,
+                "ci95_delta": null,
+                "logloss": 0.08578509728410243,
+                "mean": 0.01731409869734753
+              }
+            },
+            "without_2026-12-29": {
+              "address": {
+                "average_precision": 0.029230980311449543,
+                "brier": 0.021604279661019753,
+                "brier_minus_constant": -4.493604438512294e-05,
+                "ci95_delta": null,
+                "logloss": 0.10534824384856997,
+                "mean": 0.0185426156533316
+              },
+              "constant": {
+                "average_precision": 0.022123893805309734,
+                "brier": 0.021649215705404876,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.10658000681184837,
+                "mean": 0.01827830188679245
+              },
+              "hits": 10,
+              "issuers": 261,
+              "n": 452,
+              "rate": 0.022123893805309734,
+              "ridge": {
+                "average_precision": 0.03874074058325665,
+                "brier": 0.02165619373908166,
+                "brier_minus_constant": 6.978033676784817e-06,
+                "ci95_delta": null,
+                "logloss": 0.10692783212442648,
+                "mean": 0.017261849015080672
+              }
+            },
+            "without_2026-12-30": {
+              "address": {
+                "average_precision": 0.02836265389456879,
+                "brier": 0.022819685647595036,
+                "brier_minus_constant": -3.646409054951574e-05,
+                "ci95_delta": null,
+                "logloss": 0.11058677959233142,
+                "mean": 0.018732343374682
+              },
+              "constant": {
+                "average_precision": 0.023376623376623377,
+                "brier": 0.02285614973814455,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.1115703718109784,
+                "mean": 0.01827830188679245
+              },
+              "hits": 9,
+              "issuers": 229,
+              "n": 385,
+              "rate": 0.023376623376623377,
+              "ridge": {
+                "average_precision": 0.044048846334201815,
+                "brier": 0.022882516971378764,
+                "brier_minus_constant": 2.6367233234212556e-05,
+                "ci95_delta": null,
+                "logloss": 0.11265584965854583,
+                "mean": 0.017607650024269367
+              }
+            },
+            "without_2026-12-31": {
+              "address": {
+                "average_precision": 0.030800133913625707,
+                "brier": 0.02243127517416058,
+                "brier_minus_constant": -5.094519688609092e-05,
+                "ci95_delta": null,
+                "logloss": 0.10863035949306016,
+                "mean": 0.018644001275844587
+              },
+              "constant": {
+                "average_precision": 0.022988505747126436,
+                "brier": 0.02248222037104667,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.11002426906211792,
+                "mean": 0.018278301886792452
+              },
+              "hits": 12,
+              "issuers": 270,
+              "n": 522,
+              "rate": 0.022988505747126436,
+              "ridge": {
+                "average_precision": 0.040137531258010464,
+                "brier": 0.022470555780660817,
+                "brier_minus_constant": -1.1664590385852824e-05,
+                "ci95_delta": null,
+                "logloss": 0.10978653851918498,
+                "mean": 0.01708202997100432
+              }
+            }
+          }
+        }
+      }
+    },
+    "245": {
+      "counts": {
+        "attempts": 606,
+        "bounded": 13,
+        "candidates": 606,
+        "down20": 36,
+        "known_total_nt": -41958958567,
+        "miss": 5,
+        "nominal_up20": 3,
+        "plus": 12,
+        "stress_total_nt": -73484943503,
+        "strict": 557,
+        "unknown": 31,
+        "up20": 3
+      },
+      "groups": {
+        "external_interest": {
+          "attempts": 244,
+          "bounded": 13,
+          "candidates": 244,
+          "down20": 35,
+          "known_total_nt": -16045162275,
+          "miss": 4,
+          "nominal_up20": 3,
+          "plus": 9,
+          "stress_total_nt": -46554179955,
+          "strict": 197,
+          "unknown": 30,
+          "up20": 3
+        },
+        "no_external_interest": {
+          "attempts": 362,
+          "candidates": 362,
+          "down20": 1,
+          "known_total_nt": -25913796292,
+          "miss": 1,
+          "nominal_up20": 0,
+          "plus": 3,
+          "stress_total_nt": -26930763548,
+          "strict": 360,
+          "unknown": 1,
+          "up20": 0
+        }
+      },
+      "metrics": {
+        "gain20": {
+          "all": {
+            "address": {
+              "average_precision": 0.012295081967213115,
+              "brier": 0.004906660860653504,
+              "brier_minus_constant": -2.000434141093653e-05,
+              "ci95_delta": [
+                -4.2729337425826406e-05,
+                -3.7373204746746737e-06
+              ],
+              "logloss": 0.027977996071590933,
+              "mean": 0.002505722545892396
+            },
+            "constant": {
+              "average_precision": 0.0049504950495049506,
+              "brier": 0.004926665202064441,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.031294225126981406,
+              "mean": 0.004127358490566038
+            },
+            "hits": 3,
+            "issuers": 314,
+            "n": 606,
+            "rate": 0.0049504950495049506,
+            "ridge": {
+              "average_precision": 0.10389309764309765,
+              "brier": 0.004882918617646134,
+              "brier_minus_constant": -4.374658441830704e-05,
+              "ci95_delta": [
+                -0.0001199947591900024,
+                7.299428862510639e-06
+              ],
+              "logloss": 0.02714470685471537,
+              "mean": 0.0021717671829766666
+            }
+          },
+          "groups": {
+            "external_interest": {
+              "address": {
+                "average_precision": 0.012295081967213115,
+                "brier": 0.012186094549782768,
+                "brier_minus_constant": -2.4530083640835615e-05,
+                "ci95_delta": null,
+                "logloss": 0.06906338913369015,
+                "mean": 0.005800343854699348
+              },
+              "constant": {
+                "average_precision": 0.012295081967213115,
+                "brier": 0.012210624633423603,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.0715864950492018,
+                "mean": 0.004127358490566037
+              },
+              "hits": 3,
+              "issuers": 135,
+              "n": 244,
+              "rate": 0.012295081967213115,
+              "ridge": {
+                "average_precision": 0.10389309764309765,
+                "brier": 0.012125440341175926,
+                "brier_minus_constant": -8.518429224767775e-05,
+                "ci95_delta": null,
+                "logloss": 0.06578442951431039,
+                "mean": 0.003762377641192375
+              }
+            },
+            "no_external_interest": {
+              "address": {
+                "average_precision": null,
+                "brier": 8.12469862681979e-08,
+                "brier_minus_constant": -1.695384112337936e-05,
+                "ci95_delta": null,
+                "logloss": 0.00028507920100476517,
+                "mean": 0.00028503856979047223
+              },
+              "constant": {
+                "average_precision": null,
+                "brier": 1.7035088109647557e-05,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.004135899544048307,
+                "mean": 0.004127358490566038
+              },
+              "hits": 0,
+              "issuers": 219,
+              "n": 362,
+              "rate": 0.0,
+              "ridge": {
+                "average_precision": null,
+                "brier": 1.218892394010246e-06,
+                "brier_minus_constant": -1.5816195715637313e-05,
+                "ci95_delta": null,
+                "logloss": 0.0011002529073640397,
+                "mean": 0.001099643006720775
+              }
+            }
+          },
+          "known": {
+            "address": {
+              "average_precision": 0.014018691588785047,
+              "brier": 0.005169438401120096,
+              "brier_minus_constant": -2.1919902740169528e-05,
+              "ci95_delta": [
+                -4.5532899355668656e-05,
+                -4.803628976887844e-06
+              ],
+              "logloss": 0.02918237148645848,
+              "mean": 0.0023376913193043844
+            },
+            "constant": {
+              "average_precision": 0.0052173913043478265,
+              "brier": 0.005191358303860265,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.03275841311493084,
+              "mean": 0.0041273584905660386
+            },
+            "hits": 3,
+            "issuers": 312,
+            "n": 575,
+            "rate": 0.0052173913043478265,
+            "ridge": {
+              "average_precision": 0.10505050505050505,
+              "brier": 0.005145059519809409,
+              "brier_minus_constant": -4.629878405085653e-05,
+              "ci95_delta": [
+                -0.00012471594083247168,
+                6.732201434632663e-06
+              ],
+              "logloss": 0.028399556919324886,
+              "mean": 0.002080808691321364
+            }
+          },
+          "subsets": {
+            "2026-12-28": {
+              "address": {
+                "average_precision": 0.028985507246376812,
+                "brier": 0.013463444878065247,
+                "brier_minus_constant": -4.6723312341925144e-05,
+                "ci95_delta": null,
+                "logloss": 0.07286848178695031,
+                "mean": 0.0028738553361762715
+              },
+              "constant": {
+                "average_precision": 0.013605442176870748,
+                "brier": 0.013510168190407172,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.07877510726857191,
+                "mean": 0.004127358490566038
+              },
+              "hits": 2,
+              "issuers": 119,
+              "n": 147,
+              "rate": 0.013605442176870748,
+              "ridge": {
+                "average_precision": 0.1467391304347826,
+                "brier": 0.013446937345802448,
+                "brier_minus_constant": -6.323084460472389e-05,
+                "ci95_delta": null,
+                "logloss": 0.07498708322208501,
+                "mean": 0.002434536769831186
+              }
+            },
+            "2026-12-29": {
+              "address": {
+                "average_precision": 0.02,
+                "brier": 0.006429155593628641,
+                "brier_minus_constant": -2.778392966846198e-05,
+                "ci95_delta": null,
+                "logloss": 0.035483965212545814,
+                "mean": 0.0020757221038517955
+              },
+              "constant": {
+                "average_precision": 0.006493506493506494,
+                "brier": 0.006456939523297103,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.0397591577762073,
+                "mean": 0.0041273584905660386
+              },
+              "hits": 1,
+              "issuers": 77,
+              "n": 154,
+              "rate": 0.006493506493506494,
+              "ridge": {
+                "average_precision": 0.3333333333333333,
+                "brier": 0.006361180798683603,
+                "brier_minus_constant": -9.575872461349989e-05,
+                "ci95_delta": null,
+                "logloss": 0.031261337042057,
+                "mean": 0.002254822313861875
+              }
+            },
+            "2026-12-30": {
+              "address": {
+                "average_precision": null,
+                "brier": 1.4356802341784703e-05,
+                "brier_minus_constant": -2.6782857678628513e-06,
+                "ci95_delta": null,
+                "logloss": 0.0026381212202050146,
+                "mean": 0.0026309150258150625
+              },
+              "constant": {
+                "average_precision": null,
+                "brier": 1.7035088109647554e-05,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.004135899544048306,
+                "mean": 0.004127358490566038
+              },
+              "hits": 0,
+              "issuers": 106,
+              "n": 221,
+              "rate": 0.0,
+              "ridge": {
+                "average_precision": null,
+                "brier": 9.337943483574091e-06,
+                "brier_minus_constant": -7.697144626073463e-06,
+                "ci95_delta": null,
+                "logloss": 0.0020200790146276,
+                "mean": 0.002015372775417958
+              }
+            },
+            "2026-12-31": {
+              "address": {
+                "average_precision": null,
+                "brier": 1.2467496953421635e-05,
+                "brier_minus_constant": -4.567591156225922e-06,
+                "ci95_delta": null,
+                "logloss": 0.0023267067179172417,
+                "mean": 0.0023204488535068435
+              },
+              "constant": {
+                "average_precision": null,
+                "brier": 1.7035088109647557e-05,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.004135899544048307,
+                "mean": 0.0041273584905660386
+              },
+              "hits": 0,
+              "issuers": 55,
+              "n": 84,
+              "rate": 0.0,
+              "ridge": {
+                "average_precision": null,
+                "brier": 7.897189922055278e-06,
+                "brier_minus_constant": -9.137898187592279e-06,
+                "ci95_delta": null,
+                "logloss": 0.0019750923047802166,
+                "mean": 0.001971118904959266
+              }
+            },
+            "new_issuer": {
+              "address": {
+                "average_precision": 0.005555555555555556,
+                "brier": 0.002260173532947559,
+                "brier_minus_constant": -1.0828107477699103e-05,
+                "ci95_delta": null,
+                "logloss": 0.014239188754067909,
+                "mean": 0.0025412998227077395
+              },
+              "constant": {
+                "average_precision": 0.0022727272727272726,
+                "brier": 0.002271001640425258,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.016604039925303946,
+                "mean": 0.004127358490566038
+              },
+              "hits": 1,
+              "issuers": 250,
+              "n": 440,
+              "rate": 0.0022727272727272726,
+              "ridge": {
+                "average_precision": 0.1111111111111111,
+                "brier": 0.00223757257938918,
+                "brier_minus_constant": -3.342906103607785e-05,
+                "ci95_delta": null,
+                "logloss": 0.01254074143153724,
+                "mean": 0.0021866318321040294
+              }
+            },
+            "prior_issuer": {
+              "address": {
+                "average_precision": 0.03125,
+                "brier": 0.011921446548548783,
+                "brier_minus_constant": -4.432688918578308e-05,
+                "ci95_delta": null,
+                "logloss": 0.06439411185297729,
+                "mean": 0.002411421330237268
+              },
+              "constant": {
+                "average_precision": 0.012048192771084338,
+                "brier": 0.011965773437734566,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.07023206542058427,
+                "mean": 0.0041273584905660386
+              },
+              "hits": 2,
+              "issuers": 64,
+              "n": 166,
+              "rate": 0.012048192771084338,
+              "ridge": {
+                "average_precision": 0.2727272727272727,
+                "brier": 0.011894679200977821,
+                "brier_minus_constant": -7.109423675674513e-05,
+                "ci95_delta": null,
+                "logloss": 0.06585401279566944,
+                "mean": 0.002132366908181247
+              }
+            },
+            "without_2026-12-28": {
+              "address": {
+                "average_precision": 0.005714285714285714,
+                "brier": 0.0021662529073647762,
+                "brier_minus_constant": -1.1447285361141767e-05,
+                "ci95_delta": null,
+                "logloss": 0.01360130456797911,
+                "mean": 0.002387823809134815
+              },
+              "constant": {
+                "average_precision": 0.002178649237472767,
+                "brier": 0.002177700192725918,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.016087929539151755,
+                "mean": 0.004127358490566038
+              },
+              "hits": 1,
+              "issuers": 218,
+              "n": 459,
+              "rate": 0.002178649237472767,
+              "ridge": {
+                "average_precision": 0.14285714285714285,
+                "brier": 0.0021401936654914973,
+                "brier_minus_constant": -3.75065272344207e-05,
+                "ci95_delta": null,
+                "logloss": 0.011822638606342077,
+                "mean": 0.0020876122172520167
+              }
+            },
+            "without_2026-12-29": {
+              "address": {
+                "average_precision": 0.010309278350515464,
+                "brier": 0.004387934779064631,
+                "brier_minus_constant": -1.735377373027463e-05,
+                "ci95_delta": null,
+                "logloss": 0.02542065260321251,
+                "mean": 0.00265222712127791
+              },
+              "constant": {
+                "average_precision": 0.004424778761061947,
+                "brier": 0.004405288552794906,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.028410155153572567,
+                "mean": 0.004127358490566038
+              },
+              "hits": 2,
+              "issuers": 261,
+              "n": 452,
+              "rate": 0.004424778761061947,
+              "ridge": {
+                "average_precision": 0.07056451612903225,
+                "brier": 0.004379262918797085,
+                "brier_minus_constant": -2.602563399782022e-05,
+                "ci95_delta": null,
+                "logloss": 0.025742138162568002,
+                "mean": 0.0021434696383830338
+              }
+            },
+            "without_2026-12-30": {
+              "address": {
+                "average_precision": 0.02,
+                "brier": 0.007714970462957114,
+                "brier_minus_constant": -2.994994737748162e-05,
+                "ci95_delta": null,
+                "logloss": 0.04252374241485402,
+                "mean": 0.0024338588106640607
+              },
+              "constant": {
+                "average_precision": 0.007792207792207792,
+                "brier": 0.007744920410334596,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.04688380942263909,
+                "mean": 0.004127358490566037
+              },
+              "hits": 3,
+              "issuers": 229,
+              "n": 385,
+              "rate": 0.007792207792207792,
+              "ridge": {
+                "average_precision": 0.148989898989899,
+                "brier": 0.00768048051112646,
+                "brier_minus_constant": -6.443989920813624e-05,
+                "ci95_delta": null,
+                "logloss": 0.041566895822661855,
+                "mean": 0.0022615416351077695
+              }
+            },
+            "without_2026-12-31": {
+              "address": {
+                "average_precision": 0.014084507042253521,
+                "brier": 0.005694232206536277,
+                "brier_minus_constant": -2.2488416164567412e-05,
+                "ci95_delta": null,
+                "logloss": 0.032105789760687856,
+                "mean": 0.0025355367032877723
+              },
+              "constant": {
+                "average_precision": 0.005747126436781609,
+                "brier": 0.005716720622700845,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.03566453039320051,
+                "mean": 0.0041273584905660386
+              },
+              "hits": 3,
+              "issuers": 270,
+              "n": 522,
+              "rate": 0.005747126436781609,
+              "ridge": {
+                "average_precision": 0.11532634032634033,
+                "brier": 0.0056674048244063305,
+                "brier_minus_constant": -4.931579829451412e-05,
+                "ci95_delta": null,
+                "logloss": 0.03119498965585436,
+                "mean": 0.0022040554116231448
+              }
+            }
+          }
+        },
+        "loss20": {
+          "all": {
+            "address": {
+              "average_precision": 0.14110827066313186,
+              "brier": 0.0511504657322734,
+              "brier_minus_constant": -0.005826313979729034,
+              "ci95_delta": [
+                -0.00977124860821716,
+                -0.002467936180327956
+              ],
+              "logloss": 0.17881236039804413,
+              "mean": 0.06516090018232998
+            },
+            "constant": {
+              "average_precision": 0.0594059405940594,
+              "brier": 0.056976779712002434,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.2327421970767655,
+              "mean": 0.09257075471698115
+            },
+            "hits": 36,
+            "issuers": 314,
+            "n": 606,
+            "rate": 0.0594059405940594,
+            "ridge": {
+              "average_precision": 0.3012723765908643,
+              "brier": 0.04718146191317365,
+              "brier_minus_constant": -0.009795317798828786,
+              "ci95_delta": [
+                -0.015549315283078824,
+                -0.005333235872545712
+              ],
+              "logloss": 0.16215310843897043,
+              "mean": 0.06227287811928985
+            }
+          },
+          "groups": {
+            "external_interest": {
+              "address": {
+                "average_precision": 0.14344262295081966,
+                "brier": 0.1228899570716787,
+                "brier_minus_constant": -0.0025648267777309414,
+                "ci95_delta": null,
+                "logloss": 0.41125633991427196,
+                "mean": 0.14825096984658787
+              },
+              "constant": {
+                "average_precision": 0.14344262295081966,
+                "brier": 0.12545478384940964,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.42456788537022316,
+                "mean": 0.09257075471698115
+              },
+              "hits": 35,
+              "issuers": 135,
+              "n": 244,
+              "rate": 0.14344262295081966,
+              "ridge": {
+                "average_precision": 0.3041089855489516,
+                "brier": 0.11311223880793943,
+                "brier_minus_constant": -0.012342545041470213,
+                "ci95_delta": null,
+                "logloss": 0.36541565277485966,
+                "mean": 0.1274409435214381
+              }
+            },
+            "no_external_interest": {
+              "address": {
+                "average_precision": 0.0027624309392265192,
+                "brier": 0.002795670464828948,
+                "brier_minus_constant": -0.00802466446947358,
+                "ci95_delta": null,
+                "logloss": 0.022137412878818735,
+                "mean": 0.00915543886166997
+              },
+              "constant": {
+                "average_precision": 0.0027624309392265192,
+                "brier": 0.010820334934302529,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.10344532430437955,
+                "mean": 0.09257075471698116
+              },
+              "hits": 1,
+              "issuers": 219,
+              "n": 362,
+              "rate": 0.0027624309392265192,
+              "ridge": {
+                "average_precision": 1.0,
+                "brier": 0.002741932735486231,
+                "brier_minus_constant": -0.008078402198816299,
+                "ci95_delta": null,
+                "logloss": 0.025147415571686028,
+                "mean": 0.018347441770880536
+              }
+            }
+          },
+          "known": {
+            "address": {
+              "average_precision": 0.02336448598130841,
+              "brier": 0.014349768658090307,
+              "brier_minus_constant": -0.0013053019757032457,
+              "ci95_delta": [
+                -0.0034668227197131502,
+                0.00124795233228084
+              ],
+              "logloss": 0.08069812567178115,
+              "mean": 0.060923166915187246
+            },
+            "constant": {
+              "average_precision": 0.008695652173913044,
+              "brier": 0.015655070633793552,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.11698874623897411,
+              "mean": 0.09257075471698113
+            },
+            "hits": 5,
+            "issuers": 312,
+            "n": 575,
+            "rate": 0.008695652173913044,
+            "ridge": {
+              "average_precision": 0.05098687423687424,
+              "brier": 0.015431394325537588,
+              "brier_minus_constant": -0.00022367630825596493,
+              "ci95_delta": [
+                -0.006173647268062017,
+                0.0077047927614190175
+              ],
+              "logloss": 0.07565852249518693,
+              "mean": 0.05423563570288232
+            }
+          },
+          "subsets": {
+            "2026-12-28": {
+              "address": {
+                "average_precision": 0.08695652173913043,
+                "brier": 0.039075051950685356,
+                "brier_minus_constant": -0.0027538229053713434,
+                "ci95_delta": null,
+                "logloss": 0.15156256684734662,
+                "mean": 0.07444517789540694
+              },
+              "constant": {
+                "average_precision": 0.04081632653061224,
+                "brier": 0.0418288748560567,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.19030875714523737,
+                "mean": 0.09257075471698115
+              },
+              "hits": 6,
+              "issuers": 119,
+              "n": 147,
+              "rate": 0.04081632653061224,
+              "ridge": {
+                "average_precision": 0.5535714285714286,
+                "brier": 0.02761129655578179,
+                "brier_minus_constant": -0.01421757830027491,
+                "ci95_delta": null,
+                "logloss": 0.10468549761615849,
+                "mean": 0.0504575961299646
+              }
+            },
+            "2026-12-29": {
+              "address": {
+                "average_precision": 0.1289935064935065,
+                "brier": 0.045544224297175986,
+                "brier_minus_constant": -0.005355431529931225,
+                "ci95_delta": null,
+                "logloss": 0.16819887114153215,
+                "mean": 0.05431632554508488
+              },
+              "constant": {
+                "average_precision": 0.05194805194805195,
+                "brier": 0.05089965582710721,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.21571850477221963,
+                "mean": 0.09257075471698115
+              },
+              "hits": 8,
+              "issuers": 77,
+              "n": 154,
+              "rate": 0.05194805194805195,
+              "ridge": {
+                "average_precision": 0.24431665754581738,
+                "brier": 0.04437136790923749,
+                "brier_minus_constant": -0.006528287917869718,
+                "ci95_delta": null,
+                "logloss": 0.15016609464954506,
+                "mean": 0.05859785401197251
+              }
+            },
+            "2026-12-30": {
+              "address": {
+                "average_precision": 0.19148936170212766,
+                "brier": 0.06669491128018427,
+                "brier_minus_constant": -0.008242998191169915,
+                "ci95_delta": null,
+                "logloss": 0.21593931301696498,
+                "mean": 0.06831824389597896
+              },
+              "constant": {
+                "average_precision": 0.08144796380090498,
+                "brier": 0.07493790947135419,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.28305625225428266,
+                "mean": 0.09257075471698115
+              },
+              "hits": 18,
+              "issuers": 106,
+              "n": 221,
+              "rate": 0.08144796380090498,
+              "ridge": {
+                "average_precision": 0.3538681596223625,
+                "brier": 0.0644659164523792,
+                "brier_minus_constant": -0.010471993018974987,
+                "ci95_delta": null,
+                "logloss": 0.21544191479197533,
+                "mean": 0.08185396116181486
+              }
+            },
+            "2026-12-31": {
+              "address": {
+                "average_precision": 0.12903225806451613,
+                "brier": 0.0416638531228703,
+                "brier_minus_constant": -0.00570827677105059,
+                "ci95_delta": null,
+                "logloss": 0.14827831835844735,
+                "mean": 0.060488313391818274
+              },
+              "constant": {
+                "average_precision": 0.047619047619047616,
+                "brier": 0.04737212989392089,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.20583693625061547,
+                "mean": 0.09257075471698113
+              },
+              "hits": 4,
+              "issuers": 55,
+              "n": 84,
+              "rate": 0.047619047619047616,
+              "ridge": {
+                "average_precision": 0.3333333333333333,
+                "brier": 0.04110651347243965,
+                "brier_minus_constant": -0.00626561642148124,
+                "ci95_delta": null,
+                "logloss": 0.14449730737362274,
+                "mean": 0.03817026874500005
+              }
+            },
+            "new_issuer": {
+              "address": {
+                "average_precision": 0.12472643097643098,
+                "brier": 0.04804554830911422,
+                "brier_minus_constant": -0.004970623077904773,
+                "ci95_delta": null,
+                "logloss": 0.17311785289188694,
+                "mean": 0.06605815608277275
+              },
+              "constant": {
+                "average_precision": 0.05454545454545454,
+                "brier": 0.053016171387018994,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.22164744588518212,
+                "mean": 0.09257075471698115
+              },
+              "hits": 24,
+              "issuers": 250,
+              "n": 440,
+              "rate": 0.05454545454545454,
+              "ridge": {
+                "average_precision": 0.23130956436088257,
+                "brier": 0.047109454766515166,
+                "brier_minus_constant": -0.005906716620503828,
+                "ci95_delta": null,
+                "logloss": 0.16507371330870496,
+                "mean": 0.06302279833469408
+              }
+            },
+            "prior_issuer": {
+              "address": {
+                "average_precision": 0.1875,
+                "brier": 0.05938036733582782,
+                "brier_minus_constant": -0.008094410346010252,
+                "ci95_delta": null,
+                "logloss": 0.19390623571556923,
+                "mean": 0.06278263153055398
+              },
+              "constant": {
+                "average_precision": 0.07228915662650602,
+                "brier": 0.06747477768183807,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.2621499713195165,
+                "mean": 0.09257075471698113
+              },
+              "hits": 12,
+              "issuers": 64,
+              "n": 166,
+              "rate": 0.07228915662650602,
+              "ridge": {
+                "average_precision": 0.5348583877995643,
+                "brier": 0.04737232422961779,
+                "brier_minus_constant": -0.02010245345222028,
+                "ci95_delta": null,
+                "logloss": 0.15441174613365014,
+                "mean": 0.06028513778930271
+              }
+            },
+            "without_2026-12-28": {
+              "address": {
+                "average_precision": 0.16236912542794896,
+                "brier": 0.05501775511330486,
+                "brier_minus_constant": -0.006810314389163866,
+                "ci95_delta": null,
+                "logloss": 0.18753941846330016,
+                "mean": 0.062187504051998146
+              },
+              "constant": {
+                "average_precision": 0.06535947712418301,
+                "brier": 0.061828069502468726,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.2463319915646405,
+                "mean": 0.09257075471698115
+              },
+              "hits": 30,
+              "issuers": 218,
+              "n": 459,
+              "rate": 0.06535947712418301,
+              "ridge": {
+                "average_precision": 0.2731717610518011,
+                "brier": 0.053449031210639014,
+                "brier_minus_constant": -0.008379038291829712,
+                "ci95_delta": null,
+                "logloss": 0.1805577681142501,
+                "mean": 0.06605685731848551
+              }
+            },
+            "without_2026-12-29": {
+              "address": {
+                "average_precision": 0.14432989690721648,
+                "brier": 0.05306055684069154,
+                "brier_minus_constant": -0.0059867473807663565,
+                "ci95_delta": null,
+                "logloss": 0.18242846071995306,
+                "mean": 0.06885573313395775
+              },
+              "constant": {
+                "average_precision": 0.061946902654867256,
+                "brier": 0.059047304221457896,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.2385423046318541,
+                "mean": 0.09257075471698116
+              },
+              "hits": 28,
+              "issuers": 261,
+              "n": 452,
+              "rate": 0.061946902654867256,
+              "ridge": {
+                "average_precision": 0.3633624378810928,
+                "brier": 0.048138883321594376,
+                "brier_minus_constant": -0.010908420899863519,
+                "ci95_delta": null,
+                "logloss": 0.16623717950881894,
+                "mean": 0.06352498810275639
+              }
+            },
+            "without_2026-12-30": {
+              "address": {
+                "average_precision": 0.10963443963443963,
+                "brier": 0.04222755023594014,
+                "brier_minus_constant": -0.004439074471343493,
+                "ci95_delta": null,
+                "logloss": 0.1575005252583519,
+                "mean": 0.06334850288176785
+              },
+              "constant": {
+                "average_precision": 0.046753246753246755,
+                "brier": 0.04666662470728363,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.20386062254629453,
+                "mean": 0.09257075471698116
+              },
+              "hits": 18,
+              "issuers": 229,
+              "n": 385,
+              "rate": 0.046753246753246755,
+              "ridge": {
+                "average_precision": 0.2867054050783866,
+                "brier": 0.037259736060798514,
+                "brier_minus_constant": -0.009406888646485118,
+                "ci95_delta": null,
+                "logloss": 0.1315639494675053,
+                "mean": 0.05103282785332095
+              }
+            },
+            "without_2026-12-31": {
+              "address": {
+                "average_precision": 0.1429074928498192,
+                "brier": 0.05267704707171757,
+                "brier_minus_constant": -0.005845308473079597,
+                "ci95_delta": null,
+                "logloss": 0.183725884404416,
+                "mean": 0.06591281070034337
+              },
+              "constant": {
+                "average_precision": 0.06130268199233716,
+                "brier": 0.058522355544797164,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.23707177927867465,
+                "mean": 0.09257075471698116
+              },
+              "hits": 32,
+              "issuers": 270,
+              "n": 522,
+              "rate": 0.06130268199233716,
+              "ridge": {
+                "average_precision": 0.3130295984993798,
+                "brier": 0.04815903982317682,
+                "brier_minus_constant": -0.010363315721620345,
+                "ci95_delta": null,
+                "logloss": 0.16499427182879653,
+                "mean": 0.06615145893814108
+              }
+            }
+          }
+        },
+        "positive": {
+          "all": {
+            "address": {
+              "average_precision": 0.03261442947573446,
+              "brier": 0.019265273818508673,
+              "brier_minus_constant": -0.0003352076882905501,
+              "ci95_delta": [
+                -0.000730740601305807,
+                5.724501080339078e-05
+              ],
+              "logloss": 0.09336190043802484,
+              "mean": 0.026681858529266782
+            },
+            "constant": {
+              "average_precision": 0.019801980198019802,
+              "brier": 0.019600481506799224,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.10069693683394501,
+              "mean": 0.033608490566037735
+            },
+            "hits": 12,
+            "issuers": 314,
+            "n": 606,
+            "rate": 0.019801980198019802,
+            "ridge": {
+              "average_precision": 0.13782018948448096,
+              "brier": 0.018464793748875333,
+              "brier_minus_constant": -0.0011356877579238901,
+              "ci95_delta": [
+                -0.0024389243712054556,
+                -9.838374165446423e-05
+              ],
+              "logloss": 0.08513626836361145,
+              "mean": 0.025660268594076042
+            }
+          },
+          "groups": {
+            "external_interest": {
+              "address": {
+                "average_precision": 0.036885245901639344,
+                "brier": 0.035615832657104794,
+                "brier_minus_constant": 8.037099516045032e-05,
+                "ci95_delta": null,
+                "logloss": 0.15901957101538136,
+                "mean": 0.0464303032974784
+              },
+              "constant": {
+                "average_precision": 0.036885245901639344,
+                "brier": 0.035535461661944344,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.15807604415795112,
+                "mean": 0.03360849056603775
+              },
+              "hits": 9,
+              "issuers": 135,
+              "n": 244,
+              "rate": 0.036885245901639344,
+              "ridge": {
+                "average_precision": 0.19150383317654646,
+                "brier": 0.033247636079173574,
+                "brier_minus_constant": -0.0022878255827707694,
+                "ci95_delta": null,
+                "logloss": 0.1335618851913638,
+                "mean": 0.036512288564332224
+              }
+            },
+            "no_external_interest": {
+              "address": {
+                "average_precision": 0.008287292817679558,
+                "brier": 0.008244455153819568,
+                "brier_minus_constant": -0.000615321497025487,
+                "ci95_delta": null,
+                "logloss": 0.049106453971519345,
+                "mean": 0.013370752110914208
+              },
+              "constant": {
+                "average_precision": 0.008287292817679558,
+                "brier": 0.008859776650845055,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.06202151642770885,
+                "mean": 0.03360849056603774
+              },
+              "hits": 3,
+              "issuers": 219,
+              "n": 362,
+              "rate": 0.008287292817679558,
+              "ridge": {
+                "average_precision": 0.01669706005569383,
+                "brier": 0.008500667979282048,
+                "brier_minus_constant": -0.00035910867156300694,
+                "ci95_delta": null,
+                "logloss": 0.05249579735264023,
+                "mean": 0.018345647398654744
+              }
+            }
+          },
+          "known": {
+            "address": {
+              "average_precision": 0.03675944737911418,
+              "brier": 0.020191137330565857,
+              "brier_minus_constant": -0.0004051693535008852,
+              "ci95_delta": [
+                -0.000808762066138414,
+                -1.0366517653346344e-05
+              ],
+              "logloss": 0.09589142241925597,
+              "mean": 0.025674654639478968
+            },
+            "constant": {
+              "average_precision": 0.020869565217391306,
+              "brier": 0.020596306684066742,
+              "brier_minus_constant": 0.0,
+              "ci95_delta": null,
+              "logloss": 0.10428273105308192,
+              "mean": 0.033608490566037735
+            },
+            "hits": 12,
+            "issuers": 312,
+            "n": 575,
+            "rate": 0.020869565217391306,
+            "ridge": {
+              "average_precision": 0.14222834871178391,
+              "brier": 0.019401178191701042,
+              "brier_minus_constant": -0.0011951284923657005,
+              "ci95_delta": [
+                -0.0025972691019784146,
+                -9.630013948283922e-05
+              ],
+              "logloss": 0.08827065272991297,
+              "mean": 0.02561891712427662
+            }
+          },
+          "subsets": {
+            "2026-12-28": {
+              "address": {
+                "average_precision": 0.06569801833776989,
+                "brier": 0.051824254440360824,
+                "brier_minus_constant": -6.897790486456307e-05,
+                "ci95_delta": null,
+                "logloss": 0.220036593494998,
+                "mean": 0.028888500627056574
+              },
+              "constant": {
+                "average_precision": 0.05442176870748299,
+                "brier": 0.05189323234522539,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.2169775470452584,
+                "mean": 0.033608490566037735
+              },
+              "hits": 8,
+              "issuers": 119,
+              "n": 147,
+              "rate": 0.05442176870748299,
+              "ridge": {
+                "average_precision": 0.2716028168513782,
+                "brier": 0.04958479794802171,
+                "brier_minus_constant": -0.0023084343972036778,
+                "ci95_delta": null,
+                "logloss": 0.20184038054620537,
+                "mean": 0.0292247580017424
+              }
+            },
+            "2026-12-29": {
+              "address": {
+                "average_precision": 0.04,
+                "brier": 0.012601689930351137,
+                "brier_minus_constant": -0.0006419058878792266,
+                "ci95_delta": null,
+                "logloss": 0.06377660224799069,
+                "mean": 0.02410437262603245
+              },
+              "constant": {
+                "average_precision": 0.012987012987012988,
+                "brier": 0.013243595818230364,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.0778068909964509,
+                "mean": 0.033608490566037735
+              },
+              "hits": 2,
+              "issuers": 77,
+              "n": 154,
+              "rate": 0.012987012987012988,
+              "ridge": {
+                "average_precision": 0.125,
+                "brier": 0.012614708929946344,
+                "brier_minus_constant": -0.0006288868882840196,
+                "ci95_delta": null,
+                "logloss": 0.06269973473773939,
+                "mean": 0.024038021217117844
+              }
+            },
+            "2026-12-30": {
+              "address": {
+                "average_precision": 0.010638297872340425,
+                "brier": 0.00512437439807382,
+                "brier_minus_constant": -0.00022589388198993813,
+                "ci95_delta": null,
+                "logloss": 0.04163266873813531,
+                "mean": 0.0274322806699053
+              },
+              "constant": {
+                "average_precision": 0.004524886877828055,
+                "brier": 0.005350268280063758,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.0493843838112281,
+                "mean": 0.03360849056603774
+              },
+              "hits": 1,
+              "issuers": 106,
+              "n": 221,
+              "rate": 0.004524886877828055,
+              "ridge": {
+                "average_precision": 0.3333333333333333,
+                "brier": 0.004325176397026106,
+                "brier_minus_constant": -0.0010250918830376522,
+                "ci95_delta": null,
+                "logloss": 0.03115674288957742,
+                "mean": 0.021427170540332798
+              }
+            },
+            "2026-12-31": {
+              "address": {
+                "average_precision": 0.03225806451612903,
+                "brier": 0.011707661190890764,
+                "brier_minus_constant": -0.0005264291956643529,
+                "ci95_delta": null,
+                "logloss": 0.062018046242379506,
+                "mean": 0.0255713007630986
+              },
+              "constant": {
+                "average_precision": 0.011904761904761904,
+                "brier": 0.012234090386555117,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.07417183654741487,
+                "mean": 0.033608490566037735
+              },
+              "hits": 1,
+              "issuers": 55,
+              "n": 84,
+              "rate": 0.011904761904761904,
+              "ridge": {
+                "average_precision": 0.07142857142857142,
+                "brier": 0.01193060183934234,
+                "brier_minus_constant": -0.0003034885472127779,
+                "ci95_delta": null,
+                "logloss": 0.06405527809342705,
+                "mean": 0.03353361172505062
+              }
+            },
+            "new_issuer": {
+              "address": {
+                "average_precision": 0.03479236812570146,
+                "brier": 0.019843213454745202,
+                "brier_minus_constant": -0.00036596984204433775,
+                "ci95_delta": null,
+                "logloss": 0.09503593969638309,
+                "mean": 0.026895113959963187
+              },
+              "constant": {
+                "average_precision": 0.020454545454545454,
+                "brier": 0.02020918329678954,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.1028887666947994,
+                "mean": 0.03360849056603775
+              },
+              "hits": 9,
+              "issuers": 250,
+              "n": 440,
+              "rate": 0.020454545454545454,
+              "ridge": {
+                "average_precision": 0.17750101941286964,
+                "brier": 0.01882550969659128,
+                "brier_minus_constant": -0.001383673600198261,
+                "ci95_delta": null,
+                "logloss": 0.08490216122825707,
+                "mean": 0.02646361084359025
+              }
+            },
+            "prior_issuer": {
+              "address": {
+                "average_precision": 0.026857429718875503,
+                "brier": 0.01773338562607449,
+                "brier_minus_constant": -0.00025366944942508893,
+                "ci95_delta": null,
+                "logloss": 0.08892468794599094,
+                "mean": 0.026116603170794377
+              },
+              "constant": {
+                "average_precision": 0.018072289156626505,
+                "brier": 0.01798705507549958,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.09488726732324664,
+                "mean": 0.033608490566037735
+              },
+              "hits": 3,
+              "issuers": 64,
+              "n": 166,
+              "rate": 0.018072289156626505,
+              "ridge": {
+                "average_precision": 0.08472732218142254,
+                "brier": 0.01750867918866439,
+                "brier_minus_constant": -0.0004783758868351917,
+                "ci95_delta": null,
+                "logloss": 0.08575679330069534,
+                "mean": 0.02353092769174922
+              }
+            },
+            "without_2026-12-28": {
+              "address": {
+                "average_precision": 0.022857142857142857,
+                "brier": 0.00883788786771942,
+                "brier_minus_constant": -0.00042047082154462664,
+                "ci95_delta": null,
+                "logloss": 0.05279288109298115,
+                "mean": 0.025975156158079202
+              },
+              "constant": {
+                "average_precision": 0.008714596949891068,
+                "brier": 0.009258358689264046,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.06345674140679237,
+                "mean": 0.03360849056603775
+              },
+              "hits": 4,
+              "issuers": 218,
+              "n": 459,
+              "rate": 0.008714596949891068,
+              "ridge": {
+                "average_precision": 0.10105540651315299,
+                "brier": 0.008498256456338261,
+                "brier_minus_constant": -0.0007601022329257849,
+                "ci95_delta": null,
+                "logloss": 0.04776044158617941,
+                "mean": 0.024518700090967214
+              }
+            },
+            "without_2026-12-29": {
+              "address": {
+                "average_precision": 0.031894900100355804,
+                "brier": 0.021535609921995973,
+                "brier_minus_constant": -0.00023071316896166455,
+                "ci95_delta": null,
+                "logloss": 0.1034418471664878,
+                "mean": 0.027560028505147504
+              },
+              "constant": {
+                "average_precision": 0.022123893805309734,
+                "brier": 0.021766323090957638,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.10849575776087884,
+                "mean": 0.03360849056603775
+              },
+              "hits": 10,
+              "issuers": 261,
+              "n": 452,
+              "rate": 0.022123893805309734,
+              "ridge": {
+                "average_precision": 0.17669573734262758,
+                "brier": 0.020457964240280346,
+                "brier_minus_constant": -0.0013083588506772915,
+                "ci95_delta": null,
+                "logloss": 0.09278057406800147,
+                "mean": 0.026212981195960033
+              }
+            },
+            "without_2026-12-30": {
+              "address": {
+                "average_precision": 0.04658008658008658,
+                "brier": 0.027382517381927117,
+                "brier_minus_constant": -0.0003979566524267529,
+                "ci95_delta": null,
+                "logloss": 0.12305582305016922,
+                "mean": 0.0262510967290561
+              },
+              "constant": {
+                "average_precision": 0.02857142857142857,
+                "brier": 0.02778047403435387,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.13015167506256953,
+                "mean": 0.03360849056603775
+              },
+              "hits": 11,
+              "issuers": 229,
+              "n": 385,
+              "rate": 0.02857142857142857,
+              "ridge": {
+                "average_precision": 0.14488358879235438,
+                "brier": 0.026581301371625152,
+                "brier_minus_constant": -0.0011991726627287175,
+                "ci95_delta": null,
+                "logloss": 0.1161219180513037,
+                "mean": 0.02809017682752346
+              }
+            },
+            "without_2026-12-31": {
+              "address": {
+                "average_precision": 0.03306253403387935,
+                "brier": 0.020481441367780517,
+                "brier_minus_constant": -0.0003044364112418929,
+                "ci95_delta": null,
+                "logloss": 0.09840573904422063,
+                "mean": 0.026860568974397293
+              },
+              "constant": {
+                "average_precision": 0.0210727969348659,
+                "brier": 0.02078587777902241,
+                "brier_minus_constant": 0.0,
+                "ci95_delta": null,
+                "logloss": 0.10496534377660502,
+                "mean": 0.03360849056603774
+              },
+              "hits": 11,
+              "issuers": 270,
+              "n": 522,
+              "rate": 0.0210727969348659,
+              "ridge": {
+                "average_precision": 0.15705580294751117,
+                "brier": 0.019516272906731216,
+                "brier_minus_constant": -0.0012696048722911947,
+                "ci95_delta": null,
+                "logloss": 0.08852861162548019,
+                "mean": 0.02439329383736749
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "decisions_or_positions_opened": 0,
+  "execution_allowed": false,
+  "fit": "14c47c308cf5fddf09f0ac0e3e97356d474c428a5bb1047595cdc705ab27c7ef",
+  "labels": "b324033f2b7afa76325675f304ea0cea3008403ac5e7db7e896379a8337283a3",
+  "promotion": false,
+  "scope": "1 TON counterfactual, +80 observation, +85 entry. Each independent, no portfolio, no execution. All simulated positions, not realized PnL."
+}

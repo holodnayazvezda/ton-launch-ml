@@ -1,0 +1,14 @@
+{
+  "code": "345c517acfec0b1a8a5fe004d4c346c8a64a458342fdc50970be14db71097926",
+  "execution_allowed": false,
+  "input_pairs": 248,
+  "network": false,
+  "timing": {
+    "max_ms": 10.550083,
+    "n": 1240,
+    "over_budget": 0,
+    "p50_ms": 0.751625,
+    "p95_ms": 2.6145,
+    "p99_ms": 9.643542
+  }
+}

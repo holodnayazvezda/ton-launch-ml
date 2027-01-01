@@ -1,0 +1,342 @@
+{
+  "api": {
+    "available": 222,
+    "input": 660
+  },
+  "code": "ca9f1d6302bc1bc09194bb95848389b750ffd66699d6034e476ed105f35b9d04",
+  "factory": "d0f8e7555c5c2899bc974759f43958f0cb486ffd3a2106442c0fe2f6c7e78e82",
+  "field_data": false,
+  "pairs": {
+    "1000000000_2000000000": {
+      "api_different": {
+        "mean_capped_roi": 222,
+        "p_loss20": 222,
+        "p_loss_known_joint": 205,
+        "p_miss": 0,
+        "p_nominal20": 222,
+        "p_positive": 0,
+        "p_positive_via_reserve": 0,
+        "p_writeoff": 221
+      },
+      "different_capped_roi": 847,
+      "different_cash_amounts": 835,
+      "identical_reserve_conversion": true,
+      "training": {
+        "loss20": {
+          "different": 5,
+          "left_count": 58,
+          "right_count": 53,
+          "same_pre_projection_coefficients": false
+        },
+        "loss_known_joint": {
+          "different": 5,
+          "left_count": 30,
+          "right_count": 25,
+          "same_pre_projection_coefficients": false
+        },
+        "miss": {
+          "different": 0,
+          "left_count": 12,
+          "right_count": 12,
+          "same_pre_projection_coefficients": true
+        },
+        "nominal20": {
+          "different": 1,
+          "left_count": 3,
+          "right_count": 4,
+          "same_pre_projection_coefficients": false
+        },
+        "positive": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        },
+        "unresolved": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        }
+      }
+    },
+    "100000000_1000000000": {
+      "api_different": {
+        "mean_capped_roi": 222,
+        "p_loss20": 222,
+        "p_loss_known_joint": 222,
+        "p_miss": 222,
+        "p_nominal20": 222,
+        "p_positive": 222,
+        "p_positive_via_reserve": 222,
+        "p_writeoff": 220
+      },
+      "different_capped_roi": 847,
+      "different_cash_amounts": 836,
+      "identical_reserve_conversion": false,
+      "training": {
+        "loss20": {
+          "different": 729,
+          "left_count": 785,
+          "right_count": 58,
+          "same_pre_projection_coefficients": false
+        },
+        "loss_known_joint": {
+          "different": 729,
+          "left_count": 757,
+          "right_count": 30,
+          "same_pre_projection_coefficients": false
+        },
+        "miss": {
+          "different": 1,
+          "left_count": 11,
+          "right_count": 12,
+          "same_pre_projection_coefficients": false
+        },
+        "nominal20": {
+          "different": 1,
+          "left_count": 2,
+          "right_count": 3,
+          "same_pre_projection_coefficients": false
+        },
+        "positive": {
+          "different": 22,
+          "left_count": 6,
+          "right_count": 28,
+          "same_pre_projection_coefficients": false
+        },
+        "unresolved": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        }
+      }
+    },
+    "100000000_2000000000": {
+      "api_different": {
+        "mean_capped_roi": 222,
+        "p_loss20": 222,
+        "p_loss_known_joint": 222,
+        "p_miss": 222,
+        "p_nominal20": 222,
+        "p_positive": 222,
+        "p_positive_via_reserve": 222,
+        "p_writeoff": 221
+      },
+      "different_capped_roi": 847,
+      "different_cash_amounts": 836,
+      "identical_reserve_conversion": false,
+      "training": {
+        "loss20": {
+          "different": 732,
+          "left_count": 785,
+          "right_count": 53,
+          "same_pre_projection_coefficients": false
+        },
+        "loss_known_joint": {
+          "different": 732,
+          "left_count": 757,
+          "right_count": 25,
+          "same_pre_projection_coefficients": false
+        },
+        "miss": {
+          "different": 1,
+          "left_count": 11,
+          "right_count": 12,
+          "same_pre_projection_coefficients": false
+        },
+        "nominal20": {
+          "different": 2,
+          "left_count": 2,
+          "right_count": 4,
+          "same_pre_projection_coefficients": false
+        },
+        "positive": {
+          "different": 22,
+          "left_count": 6,
+          "right_count": 28,
+          "same_pre_projection_coefficients": false
+        },
+        "unresolved": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        }
+      }
+    },
+    "100000000_500000000": {
+      "api_different": {
+        "mean_capped_roi": 222,
+        "p_loss20": 222,
+        "p_loss_known_joint": 222,
+        "p_miss": 0,
+        "p_nominal20": 0,
+        "p_positive": 222,
+        "p_positive_via_reserve": 222,
+        "p_writeoff": 204
+      },
+      "different_capped_roi": 847,
+      "different_cash_amounts": 836,
+      "identical_reserve_conversion": false,
+      "training": {
+        "loss20": {
+          "different": 722,
+          "left_count": 785,
+          "right_count": 63,
+          "same_pre_projection_coefficients": false
+        },
+        "loss_known_joint": {
+          "different": 722,
+          "left_count": 757,
+          "right_count": 35,
+          "same_pre_projection_coefficients": false
+        },
+        "miss": {
+          "different": 0,
+          "left_count": 11,
+          "right_count": 11,
+          "same_pre_projection_coefficients": true
+        },
+        "nominal20": {
+          "different": 0,
+          "left_count": 2,
+          "right_count": 2,
+          "same_pre_projection_coefficients": true
+        },
+        "positive": {
+          "different": 20,
+          "left_count": 6,
+          "right_count": 26,
+          "same_pre_projection_coefficients": false
+        },
+        "unresolved": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        }
+      }
+    },
+    "500000000_1000000000": {
+      "api_different": {
+        "mean_capped_roi": 222,
+        "p_loss20": 222,
+        "p_loss_known_joint": 205,
+        "p_miss": 222,
+        "p_nominal20": 222,
+        "p_positive": 222,
+        "p_positive_via_reserve": 222,
+        "p_writeoff": 220
+      },
+      "different_capped_roi": 847,
+      "different_cash_amounts": 836,
+      "identical_reserve_conversion": false,
+      "training": {
+        "loss20": {
+          "different": 7,
+          "left_count": 63,
+          "right_count": 58,
+          "same_pre_projection_coefficients": false
+        },
+        "loss_known_joint": {
+          "different": 7,
+          "left_count": 35,
+          "right_count": 30,
+          "same_pre_projection_coefficients": false
+        },
+        "miss": {
+          "different": 1,
+          "left_count": 11,
+          "right_count": 12,
+          "same_pre_projection_coefficients": false
+        },
+        "nominal20": {
+          "different": 1,
+          "left_count": 2,
+          "right_count": 3,
+          "same_pre_projection_coefficients": false
+        },
+        "positive": {
+          "different": 4,
+          "left_count": 26,
+          "right_count": 28,
+          "same_pre_projection_coefficients": false
+        },
+        "unresolved": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        }
+      }
+    },
+    "500000000_2000000000": {
+      "api_different": {
+        "mean_capped_roi": 222,
+        "p_loss20": 222,
+        "p_loss_known_joint": 203,
+        "p_miss": 222,
+        "p_nominal20": 222,
+        "p_positive": 222,
+        "p_positive_via_reserve": 222,
+        "p_writeoff": 221
+      },
+      "different_capped_roi": 847,
+      "different_cash_amounts": 836,
+      "identical_reserve_conversion": false,
+      "training": {
+        "loss20": {
+          "different": 10,
+          "left_count": 63,
+          "right_count": 53,
+          "same_pre_projection_coefficients": false
+        },
+        "loss_known_joint": {
+          "different": 10,
+          "left_count": 35,
+          "right_count": 25,
+          "same_pre_projection_coefficients": false
+        },
+        "miss": {
+          "different": 1,
+          "left_count": 11,
+          "right_count": 12,
+          "same_pre_projection_coefficients": false
+        },
+        "nominal20": {
+          "different": 2,
+          "left_count": 2,
+          "right_count": 4,
+          "same_pre_projection_coefficients": false
+        },
+        "positive": {
+          "different": 4,
+          "left_count": 26,
+          "right_count": 28,
+          "same_pre_projection_coefficients": false
+        },
+        "unresolved": {
+          "different": 0,
+          "left_count": 28,
+          "right_count": 28,
+          "same_pre_projection_coefficients": true
+        }
+      }
+    }
+  },
+  "revision": {
+    "bounded_view.py": "71d73b1d41d87406ea4a6b6e3f93266dc7eacd80dc28539b9495be78277dfdf2",
+    "cash_curve.py": "f0d0a676c1b507e24ef04134445142743552db7359f28e772aa197b3252ea9c5",
+    "cash_view.py": "3d8e1a4e85852de0fab81fe2a8cf15aae7ce0a904ddbd8d84ab2fb85b4855e79",
+    "local_api.py": "d19d6c8ad98d469725b2247cacd634e2f32f3f6f325149be609f627ddfd403fb",
+    "payoff_view.py": "638c6dfc2a4a0d23348905bd6ea966ee5923719312b6f3c7333c992f1e070878",
+    "route_core.py": "44399313e0c0a4d53736d6afa64ef16ab3aa251536f3ad54d77058c32022a406",
+    "route_view.py": "7ea56af78d68081223afc8eb4cc2582a55c1b54153ad29f7e094b72c592925f9"
+  },
+  "size_unit": "nanoton",
+  "source": "505fc4d45891f87d9f757a74bb6cb21df96e17b4c975dc83f43301eb96315849",
+  "training": 847,
+  "training_run": false
+}

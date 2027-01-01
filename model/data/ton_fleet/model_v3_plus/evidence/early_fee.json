@@ -1,0 +1,484 @@
+{
+  "execution_allowed": false,
+  "promotion": false,
+  "rule": "68149522cfdcaf3c98f7d689ac2805934ea517cc15036c805143454dd98eb278",
+  "source": "e946ce99edaaa3161a0f6897637528e3b648a6f64f26f9149750b64a8b36727f",
+  "test": {
+    "cases": {
+      "100000000": {
+        "conditional": {
+          "attempts": 614,
+          "loss20": 539,
+          "n": 615,
+          "positive": 1,
+          "statuses": {
+            "bounded": 51,
+            "miss": 37,
+            "strict": 526,
+            "unavailable": 1
+          },
+          "sum_lower_nt": -13760571483,
+          "unknown": 0
+        },
+        "fee": {
+          "attempts": 614,
+          "loss20": 539,
+          "n": 615,
+          "positive": 1,
+          "statuses": {
+            "bounded": 43,
+            "miss": 37,
+            "strict": 526,
+            "unavailable": 1,
+            "unknown": 8
+          },
+          "sum_lower_nt": -14461346054,
+          "unknown": 8
+        },
+        "ordinary": {
+          "attempts": 614,
+          "loss20": 540,
+          "n": 615,
+          "positive": 1,
+          "statuses": {
+            "bounded": 42,
+            "miss": 36,
+            "strict": 521,
+            "unavailable": 1,
+            "unknown": 15
+          },
+          "sum_lower_nt": -15121722228,
+          "unknown": 15
+        },
+        "origins": {
+          "baseline": 600,
+          "post_entry_conditional": 8,
+          "pre_entry_verified": 7
+        },
+        "resolved_by_day": {
+          "2026-12-28": 1,
+          "2026-12-29": 2,
+          "2026-12-30": 2,
+          "2026-12-31": 2
+        }
+      },
+      "1000000000": {
+        "conditional": {
+          "attempts": 614,
+          "loss20": 49,
+          "n": 615,
+          "positive": 16,
+          "statuses": {
+            "bounded": 53,
+            "miss": 37,
+            "strict": 524,
+            "unavailable": 1
+          },
+          "sum_lower_nt": -49508233079,
+          "unknown": 0
+        },
+        "fee": {
+          "attempts": 614,
+          "loss20": 56,
+          "n": 615,
+          "positive": 16,
+          "statuses": {
+            "bounded": 45,
+            "miss": 37,
+            "strict": 524,
+            "unavailable": 1,
+            "unknown": 8
+          },
+          "sum_lower_nt": -56515370566,
+          "unknown": 8
+        },
+        "ordinary": {
+          "attempts": 614,
+          "loss20": 63,
+          "n": 615,
+          "positive": 16,
+          "statuses": {
+            "bounded": 44,
+            "miss": 36,
+            "strict": 519,
+            "unavailable": 1,
+            "unknown": 15
+          },
+          "sum_lower_nt": -62969548352,
+          "unknown": 15
+        },
+        "origins": {
+          "baseline": 600,
+          "post_entry_conditional": 8,
+          "pre_entry_verified": 7
+        },
+        "resolved_by_day": {
+          "2026-12-28": 1,
+          "2026-12-29": 2,
+          "2026-12-30": 2,
+          "2026-12-31": 2
+        }
+      },
+      "2000000000": {
+        "conditional": {
+          "attempts": 614,
+          "loss20": 48,
+          "n": 615,
+          "positive": 16,
+          "statuses": {
+            "bounded": 53,
+            "miss": 37,
+            "strict": 524,
+            "unavailable": 1
+          },
+          "sum_lower_nt": -89254122571,
+          "unknown": 0
+        },
+        "fee": {
+          "attempts": 614,
+          "loss20": 55,
+          "n": 615,
+          "positive": 16,
+          "statuses": {
+            "bounded": 45,
+            "miss": 37,
+            "strict": 524,
+            "unavailable": 1,
+            "unknown": 8
+          },
+          "sum_lower_nt": -103267047684,
+          "unknown": 8
+        },
+        "ordinary": {
+          "attempts": 614,
+          "loss20": 62,
+          "n": 615,
+          "positive": 16,
+          "statuses": {
+            "bounded": 44,
+            "miss": 36,
+            "strict": 519,
+            "unavailable": 1,
+            "unknown": 15
+          },
+          "sum_lower_nt": -116157987820,
+          "unknown": 15
+        },
+        "origins": {
+          "baseline": 600,
+          "post_entry_conditional": 8,
+          "pre_entry_verified": 7
+        },
+        "resolved_by_day": {
+          "2026-12-28": 1,
+          "2026-12-29": 2,
+          "2026-12-30": 2,
+          "2026-12-31": 2
+        }
+      },
+      "500000000": {
+        "conditional": {
+          "attempts": 614,
+          "loss20": 53,
+          "n": 615,
+          "positive": 12,
+          "statuses": {
+            "bounded": 52,
+            "miss": 37,
+            "strict": 525,
+            "unavailable": 1
+          },
+          "sum_lower_nt": -29636255811,
+          "unknown": 0
+        },
+        "fee": {
+          "attempts": 614,
+          "loss20": 60,
+          "n": 615,
+          "positive": 12,
+          "statuses": {
+            "bounded": 44,
+            "miss": 37,
+            "strict": 525,
+            "unavailable": 1,
+            "unknown": 8
+          },
+          "sum_lower_nt": -33139993480,
+          "unknown": 8
+        },
+        "ordinary": {
+          "attempts": 614,
+          "loss20": 67,
+          "n": 615,
+          "positive": 12,
+          "statuses": {
+            "bounded": 43,
+            "miss": 36,
+            "strict": 520,
+            "unavailable": 1,
+            "unknown": 15
+          },
+          "sum_lower_nt": -36375476409,
+          "unknown": 15
+        },
+        "origins": {
+          "baseline": 600,
+          "post_entry_conditional": 8,
+          "pre_entry_verified": 7
+        },
+        "resolved_by_day": {
+          "2026-12-28": 1,
+          "2026-12-29": 2,
+          "2026-12-30": 2,
+          "2026-12-31": 2
+        }
+      }
+    },
+    "data": "d54ef121830f0f6a29438e7ff0a3472ec2ea4a03eee222629d8414332fba739c",
+    "launches": 615,
+    "resolved_any": 7
+  },
+  "train": {
+    "cases": {
+      "100000000": {
+        "conditional": {
+          "attempts": 872,
+          "loss20": 751,
+          "n": 875,
+          "positive": 6,
+          "statuses": {
+            "bounded": 89,
+            "miss": 57,
+            "strict": 721,
+            "unavailable": 3,
+            "unknown": 5
+          },
+          "sum_lower_nt": -20306668604,
+          "unknown": 5
+        },
+        "fee": {
+          "attempts": 872,
+          "loss20": 754,
+          "n": 875,
+          "positive": 6,
+          "statuses": {
+            "bounded": 72,
+            "miss": 57,
+            "strict": 721,
+            "unavailable": 3,
+            "unknown": 22
+          },
+          "sum_lower_nt": -21907564189,
+          "unknown": 22
+        },
+        "ordinary": {
+          "attempts": 872,
+          "loss20": 758,
+          "n": 875,
+          "positive": 5,
+          "statuses": {
+            "bounded": 66,
+            "miss": 55,
+            "strict": 712,
+            "unavailable": 3,
+            "unknown": 39
+          },
+          "sum_lower_nt": -23613470896,
+          "unknown": 39
+        },
+        "origins": {
+          "baseline": 839,
+          "other_operation": 1,
+          "post_entry_conditional": 17,
+          "pre_entry_verified": 18
+        },
+        "resolved_by_day": {
+          "2026-12-17": 8,
+          "2026-12-18": 5,
+          "2026-12-21": 2,
+          "2026-12-22": 2
+        }
+      },
+      "1000000000": {
+        "conditional": {
+          "attempts": 872,
+          "loss20": 80,
+          "n": 875,
+          "positive": 29,
+          "statuses": {
+            "bounded": 88,
+            "miss": 58,
+            "strict": 721,
+            "unavailable": 3,
+            "unknown": 5
+          },
+          "sum_lower_nt": -78464267298,
+          "unknown": 5
+        },
+        "fee": {
+          "attempts": 872,
+          "loss20": 97,
+          "n": 875,
+          "positive": 27,
+          "statuses": {
+            "bounded": 71,
+            "miss": 58,
+            "strict": 721,
+            "unavailable": 3,
+            "unknown": 22
+          },
+          "sum_lower_nt": -94472128167,
+          "unknown": 22
+        },
+        "ordinary": {
+          "attempts": 872,
+          "loss20": 112,
+          "n": 875,
+          "positive": 26,
+          "statuses": {
+            "bounded": 65,
+            "miss": 56,
+            "strict": 712,
+            "unavailable": 3,
+            "unknown": 39
+          },
+          "sum_lower_nt": -111228889768,
+          "unknown": 39
+        },
+        "origins": {
+          "baseline": 839,
+          "other_operation": 1,
+          "post_entry_conditional": 17,
+          "pre_entry_verified": 18
+        },
+        "resolved_by_day": {
+          "2026-12-17": 8,
+          "2026-12-18": 5,
+          "2026-12-21": 2,
+          "2026-12-22": 2
+        }
+      },
+      "2000000000": {
+        "conditional": {
+          "attempts": 872,
+          "loss20": 73,
+          "n": 875,
+          "positive": 30,
+          "statuses": {
+            "bounded": 90,
+            "miss": 59,
+            "strict": 718,
+            "unavailable": 3,
+            "unknown": 5
+          },
+          "sum_lower_nt": -144096152058,
+          "unknown": 5
+        },
+        "fee": {
+          "attempts": 872,
+          "loss20": 90,
+          "n": 875,
+          "positive": 28,
+          "statuses": {
+            "bounded": 73,
+            "miss": 59,
+            "strict": 718,
+            "unavailable": 3,
+            "unknown": 22
+          },
+          "sum_lower_nt": -176109447771,
+          "unknown": 22
+        },
+        "ordinary": {
+          "attempts": 872,
+          "loss20": 105,
+          "n": 875,
+          "positive": 27,
+          "statuses": {
+            "bounded": 67,
+            "miss": 57,
+            "strict": 709,
+            "unavailable": 3,
+            "unknown": 39
+          },
+          "sum_lower_nt": -209581200513,
+          "unknown": 39
+        },
+        "origins": {
+          "baseline": 839,
+          "other_operation": 1,
+          "post_entry_conditional": 17,
+          "pre_entry_verified": 18
+        },
+        "resolved_by_day": {
+          "2026-12-17": 8,
+          "2026-12-18": 5,
+          "2026-12-21": 2,
+          "2026-12-22": 2
+        }
+      },
+      "500000000": {
+        "conditional": {
+          "attempts": 872,
+          "loss20": 85,
+          "n": 875,
+          "positive": 24,
+          "statuses": {
+            "bounded": 89,
+            "miss": 57,
+            "strict": 721,
+            "unavailable": 3,
+            "unknown": 5
+          },
+          "sum_lower_nt": -46195562053,
+          "unknown": 5
+        },
+        "fee": {
+          "attempts": 872,
+          "loss20": 101,
+          "n": 875,
+          "positive": 22,
+          "statuses": {
+            "bounded": 72,
+            "miss": 57,
+            "strict": 721,
+            "unavailable": 3,
+            "unknown": 22
+          },
+          "sum_lower_nt": -54199796505,
+          "unknown": 22
+        },
+        "ordinary": {
+          "attempts": 872,
+          "loss20": 116,
+          "n": 875,
+          "positive": 21,
+          "statuses": {
+            "bounded": 66,
+            "miss": 55,
+            "strict": 712,
+            "unavailable": 3,
+            "unknown": 39
+          },
+          "sum_lower_nt": -62595836063,
+          "unknown": 39
+        },
+        "origins": {
+          "baseline": 839,
+          "other_operation": 1,
+          "post_entry_conditional": 17,
+          "pre_entry_verified": 18
+        },
+        "resolved_by_day": {
+          "2026-12-17": 8,
+          "2026-12-18": 5,
+          "2026-12-21": 2,
+          "2026-12-22": 2
+        }
+      }
+    },
+    "data": "020e62b44ef5e1155fdf99333b3cfc084b3cc03b5f5c1d54e276c6a433ad1671",
+    "launches": 875,
+    "resolved_any": 17
+  }
+}

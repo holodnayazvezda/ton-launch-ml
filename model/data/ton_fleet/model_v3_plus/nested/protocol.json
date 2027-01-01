@@ -1,0 +1,25 @@
+{
+  "arms": 7,
+  "clock": "At the first eligible daily cutoff of each UTC month ending in December 2026 use only outcomes fully matured before that cutoff. Freeze selection and weights for the entire month, train the underlying trees daily on data matured by the same day. Never re-use December outcomes for selection.",
+  "commercial": "Keep the exact V3 decision method. Report the unfiltered economic counterfactual even if it is worse. For signal ranking compare P(+20%) using historical top 1% and 5% thresholds by past score with 500 mature launches. No threshold tuning.",
+  "created_ns": 1798770669716310000,
+  "exclusions": "Never rank by realized cash or ex-post stake. Do not mix the conditional nominal event and the stressed cash outcome. No tuning on later 439, 188, or other sealed windows.",
+  "execution_allowed": false,
+  "first_screen": "962b217d136fb54a04b43cd08932b3043e901ae977ace01ab23947c3ef5872a7",
+  "locked_candidate": "3404db228ab4204e358f84a95dc63cd4dfd56d831547340846977ea4ac2ff601",
+  "matrix": "f35cbfaf7fe30543dd0cd55b49399c04161da952e899a367cf8c2a968a50f90d",
+  "neutral_below": 500,
+  "pool": [
+    "genesis",
+    "combined",
+    "returns",
+    "history",
+    "burst",
+    "smooth",
+    "focused"
+  ],
+  "selection": "Repeat the four-date screen within each past cohort, then choose the two best overall plus one specialized third as in the main design; use daily OOF results for the same convex grid. Freeze before testing each month. V3 fallback before 500 launches. The methods were researched on these archives, so still not independent.",
+  "status": "Secondary robustness only. No replacement of deployed estimates, learned weights, signals or final holdout.",
+  "study": "Residual selection optimism",
+  "trading_signal": false
+}

@@ -1,0 +1,1861 @@
+{
+  "controls": "057dd90ce5d2ff6ad395d8d1297c7636b71c28c9acd70ee0930c642d02678284",
+  "execution_allowed": false,
+  "omit_train_cluster": {
+    "day": {
+      "delta_nonnegative": 0,
+      "largest_removed_count": 415,
+      "largest_removed_crossing_count": 22,
+      "max_absolute_shift": 0.0001430330396264615,
+      "n": 11,
+      "original_delta": -0.0005019649926895652,
+      "range_delta": [
+        -0.0005123682543476664,
+        -0.00035893195306310375
+      ]
+    },
+    "owner": {
+      "delta_nonnegative": 0,
+      "largest_removed_count": 29,
+      "largest_removed_crossing_count": 2,
+      "max_absolute_shift": 4.6401395768299757e-05,
+      "n": 524,
+      "original_delta": -0.0005019649926895652,
+      "range_delta": [
+        -0.0005346067504696736,
+        -0.0004555635969212655
+      ]
+    }
+  },
+  "promotion": false,
+  "prospective": false,
+  "protocol": "5b34468ef630a031175a516fbac7d1afc1ea26266aafdc3ddf9fc3a7430c2130",
+  "stakes_nt": {
+    "100000000": {
+      "all": {
+        "additional_notH_H_max": [
+          30,
+          7
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.15476190476190477
+        ],
+        "rate_pairs": 248,
+        "upper_rates": [
+          0.037794299876084264,
+          0.32142857142857145
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": 7.390006162302478e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              3.700719065227655e-05,
+              0.00029901161611269907
+            ],
+            "train_outer_test_fixed": [
+              2.2516265167175234e-05,
+              0.0018900667329216658
+            ],
+            "train_test_outer": [
+              -0.0011992280339540161,
+              0.0018900667329216658
+            ]
+          },
+          "direct_roles": {
+            "delta": 9.72505161180138e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              7.997107588191293e-05,
+              0.0003385903266625995
+            ],
+            "train_outer_test_fixed": [
+              4.586671966216421e-05,
+              0.0019134171874166548
+            ],
+            "train_test_outer": [
+              -0.0011400358926694683,
+              0.0019134171874166548
+            ]
+          },
+          "forest": {
+            "delta": -3.572710834541015e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 4,
+              "notH_H_combinations": [
+                [
+                  4,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00012289682006221523,
+              0.00019689039350209044
+            ],
+            "train_outer_test_fixed": [
+              -8.711090480125968e-05,
+              0.0017804395629532307
+            ],
+            "train_test_outer": [
+              -0.0013516260973106809,
+              0.0017804395629532307
+            ]
+          },
+          "grid": {
+            "delta": -7.352971340197967e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003016723858287156,
+              -2.86412622755478e-05
+            ],
+            "train_outer_test_fixed": [
+              -0.00012491350985782934,
+              0.0017426369578966614
+            ],
+            "train_test_outer": [
+              -0.0017181307137982501,
+              0.0017426369578966614
+            ]
+          }
+        }
+      },
+      "bounded": {
+        "additional_notH_H_max": [
+          4,
+          5
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.15476190476190477
+        ],
+        "rate_pairs": 30,
+        "upper_rates": [
+          0.0055762081784386614,
+          0.27380952380952384
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": 7.390006162302478e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              3.700719065227655e-05,
+              0.00029901161611269907
+            ],
+            "train_outer_test_fixed": [
+              2.2516265167175234e-05,
+              0.00011649875345199916
+            ],
+            "train_test_outer": [
+              -0.000574190756170263,
+              0.00029901161611269907
+            ]
+          },
+          "direct_roles": {
+            "delta": 9.72505161180138e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              7.997107588191293e-05,
+              0.0003385903266625995
+            ],
+            "train_outer_test_fixed": [
+              4.586671966216421e-05,
+              0.00013984920794698816
+            ],
+            "train_test_outer": [
+              -0.0005149986148857153,
+              0.0003385903266625995
+            ]
+          },
+          "forest": {
+            "delta": -3.572710834541015e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 4,
+              "notH_H_combinations": [
+                [
+                  4,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00012289682006221523,
+              0.00019689039350209044
+            ],
+            "train_outer_test_fixed": [
+              -8.711090480125968e-05,
+              6.871583483564228e-06
+            ],
+            "train_test_outer": [
+              -0.0007265888195269285,
+              0.00019689039350209044
+            ]
+          },
+          "grid": {
+            "delta": -7.352971340197967e-05,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.0003016723858287156,
+              -2.86412622755478e-05
+            ],
+            "train_outer_test_fixed": [
+              -0.00012491350985782934,
+              -3.093102157300528e-05
+            ],
+            "train_test_outer": [
+              -0.0010930934360144976,
+              -1.8916057594388758e-05
+            ]
+          }
+        }
+      },
+      "unknown": {
+        "additional_notH_H_max": [
+          26,
+          2
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.15476190476190477
+        ],
+        "rate_pairs": 81,
+        "upper_rates": [
+          0.03283767038413878,
+          0.20238095238095238
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": 7.390006162302478e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              3.700719065227655e-05,
+              0.00029901161611269907
+            ],
+            "train_outer_test_fixed": [
+              4.109936547086689e-05,
+              0.0012386304988092184
+            ],
+            "train_test_outer": [
+              -0.0008784111687617404,
+              0.0012386304988092184
+            ]
+          },
+          "direct_roles": {
+            "delta": 9.72505161180138e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              7.997107588191293e-05,
+              0.0003385903266625995
+            ],
+            "train_outer_test_fixed": [
+              6.444981996585587e-05,
+              0.0012619809533042073
+            ],
+            "train_test_outer": [
+              -0.0008192190274771927,
+              0.0012619809533042073
+            ]
+          },
+          "forest": {
+            "delta": -3.572710834541015e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 0,
+              "notH_H_combinations": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 4,
+              "notH_H_combinations": [
+                [
+                  4,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00012289682006221523,
+              0.00019689039350209044
+            ],
+            "train_outer_test_fixed": [
+              -6.852780449756807e-05,
+              0.0011290033288407835
+            ],
+            "train_test_outer": [
+              -0.0010308092321184058,
+              0.0011290033288407835
+            ]
+          },
+          "grid": {
+            "delta": -7.352971340197967e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003016723858287156,
+              -2.86412622755478e-05
+            ],
+            "train_outer_test_fixed": [
+              -0.00010633040955413763,
+              0.001091200723784214
+            ],
+            "train_test_outer": [
+              -0.001397313848605975,
+              0.001091200723784214
+            ]
+          }
+        }
+      }
+    },
+    "1000000000": {
+      "all": {
+        "additional_notH_H_max": [
+          35,
+          7
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6785714285714286
+        ],
+        "rate_pairs": 288,
+        "upper_rates": [
+          0.04399008674101611,
+          0.8452380952380952
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.00027129502130494523,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0006119085732596558,
+              -0.0002540215410593647
+            ],
+            "train_outer_test_fixed": [
+              -0.00027487517355279887,
+              0.0026318656142931447
+            ],
+            "train_test_outer": [
+              -0.0016702218416901505,
+              0.0026318656142931447
+            ]
+          },
+          "direct_roles": {
+            "delta": -0.0001471573813913857,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003473983110167802,
+              -0.00014037892617874825
+            ],
+            "train_outer_test_fixed": [
+              -0.00015073753363923926,
+              0.002756003254206704
+            ],
+            "train_test_outer": [
+              -0.0014162066044802182,
+              0.002756003254206704
+            ]
+          },
+          "forest": {
+            "delta": -0.000623724477571341,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0011493554027897856,
+              -0.00049842975082885
+            ],
+            "train_outer_test_fixed": [
+              -0.0006273046298191944,
+              0.002279436158026749
+            ],
+            "train_test_outer": [
+              -0.00209964742472337,
+              0.002279436158026749
+            ]
+          },
+          "grid": {
+            "delta": -0.0005019649926895646,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 14,
+              "notH_H_combinations": [
+                [
+                  14,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 14,
+              "notH_H_combinations": [
+                [
+                  14,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0015660965970824832,
+              -0.00044698954338475463
+            ],
+            "train_outer_test_fixed": [
+              -0.0005055451449374179,
+              0.0024011956429085255
+            ],
+            "train_test_outer": [
+              -0.002586707896453748,
+              0.0024011956429085255
+            ]
+          }
+        }
+      },
+      "bounded": {
+        "additional_notH_H_max": [
+          9,
+          5
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6785714285714286
+        ],
+        "rate_pairs": 60,
+        "upper_rates": [
+          0.011771995043370507,
+          0.7976190476190477
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.00027129502130494523,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  9,
+                  1
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  9,
+                  1
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0006119085732596558,
+              -0.0002540215410593647
+            ],
+            "train_outer_test_fixed": [
+              -0.00027487517355279887,
+              0.00011262613808002077
+            ],
+            "train_test_outer": [
+              -0.0014440660469127607,
+              0.00011262613808002077
+            ]
+          },
+          "direct_roles": {
+            "delta": -0.0001471573813913857,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003473983110167802,
+              -0.00014037892617874825
+            ],
+            "train_outer_test_fixed": [
+              -0.00015073753363923926,
+              0.00023676377799358006
+            ],
+            "train_test_outer": [
+              -0.0011900508097028287,
+              0.00023676377799358006
+            ]
+          },
+          "forest": {
+            "delta": -0.000623724477571341,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.0011493554027897856,
+              -0.00049842975082885
+            ],
+            "train_outer_test_fixed": [
+              -0.0006273046298191944,
+              -0.00023980331818637514
+            ],
+            "train_test_outer": [
+              -0.0018734916299459807,
+              -0.00023980331818637514
+            ]
+          },
+          "grid": {
+            "delta": -0.0005019649926895646,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.0015660965970824832,
+              -0.00044698954338475463
+            ],
+            "train_outer_test_fixed": [
+              -0.0005055451449374179,
+              -0.00011804383330459847
+            ],
+            "train_test_outer": [
+              -0.0023605521016763593,
+              -0.00011804383330459847
+            ]
+          }
+        }
+      },
+      "unknown": {
+        "additional_notH_H_max": [
+          26,
+          2
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6785714285714286
+        ],
+        "rate_pairs": 81,
+        "upper_rates": [
+          0.03283767038413878,
+          0.7261904761904762
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.00027129502130494523,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0006119085732596558,
+              -0.0002540215410593647
+            ],
+            "train_outer_test_fixed": [
+              -0.00027487517355279887,
+              0.0012380800735178267
+            ],
+            "train_test_outer": [
+              -0.0014212662688964164,
+              0.0012380800735178267
+            ]
+          },
+          "direct_roles": {
+            "delta": -0.0001471573813913857,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 6,
+              "notH_H_combinations": [
+                [
+                  6,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003473983110167802,
+              -0.00014037892617874825
+            ],
+            "train_outer_test_fixed": [
+              -0.00015073753363923926,
+              0.0013622177134313864
+            ],
+            "train_test_outer": [
+              -0.0011672510316864842,
+              0.0013622177134313864
+            ]
+          },
+          "forest": {
+            "delta": -0.000623724477571341,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0011493554027897856,
+              -0.00049842975082885
+            ],
+            "train_outer_test_fixed": [
+              -0.0006273046298191944,
+              0.0008856506172514315
+            ],
+            "train_test_outer": [
+              -0.0018506918519296362,
+              0.0008856506172514315
+            ]
+          },
+          "grid": {
+            "delta": -0.0005019649926895646,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 14,
+              "notH_H_combinations": [
+                [
+                  14,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 14,
+              "notH_H_combinations": [
+                [
+                  14,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0015660965970824832,
+              -0.00044698954338475463
+            ],
+            "train_outer_test_fixed": [
+              -0.0005055451449374179,
+              0.001007410102133208
+            ],
+            "train_test_outer": [
+              -0.0023377523236600144,
+              0.001007410102133208
+            ]
+          }
+        }
+      }
+    },
+    "2000000000": {
+      "all": {
+        "additional_notH_H_max": [
+          35,
+          7
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6785714285714286
+        ],
+        "rate_pairs": 288,
+        "upper_rates": [
+          0.04399008674101611,
+          0.8452380952380952
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.0002653706504940256,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.000605984202448736,
+              -0.00024809717024844503
+            ],
+            "train_outer_test_fixed": [
+              -0.00027137023545553023,
+              0.002487088142643373
+            ],
+            "train_test_outer": [
+              -0.0017466955463999474,
+              0.002487088142643373
+            ]
+          },
+          "direct_roles": {
+            "delta": -0.00014442284484857002,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 7,
+              "notH_H_combinations": [
+                [
+                  7,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 7,
+              "notH_H_combinations": [
+                [
+                  7,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003446637744739645,
+              -0.00013764438963593257
+            ],
+            "train_outer_test_fixed": [
+              -0.00015042242981007476,
+              0.0026080359482888275
+            ],
+            "train_test_outer": [
+              -0.0014958701434581187,
+              0.0026080359482888275
+            ]
+          },
+          "forest": {
+            "delta": -0.0006061939614124354,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 17,
+              "notH_H_combinations": [
+                [
+                  17,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 17,
+              "notH_H_combinations": [
+                [
+                  17,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00113182488663088,
+              -0.0004808992346699445
+            ],
+            "train_outer_test_fixed": [
+              -0.0006121935463739403,
+              0.0021462648317249634
+            ],
+            "train_test_outer": [
+              -0.002164514984085181,
+              0.0021462648317249634
+            ]
+          },
+          "grid": {
+            "delta": -0.0004838681238174637,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0015479997282103824,
+              -0.00042889267451265385
+            ],
+            "train_outer_test_fixed": [
+              -0.0004898677087789683,
+              0.0022685906693199346
+            ],
+            "train_test_outer": [
+              -0.0026510091031023645,
+              0.0022685906693199346
+            ]
+          }
+        }
+      },
+      "bounded": {
+        "additional_notH_H_max": [
+          9,
+          5
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6785714285714286
+        ],
+        "rate_pairs": 60,
+        "upper_rates": [
+          0.011771995043370507,
+          0.7976190476190477
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.0002653706504940256,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 12,
+              "notH_H_combinations": [
+                [
+                  9,
+                  3
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 12,
+              "notH_H_combinations": [
+                [
+                  9,
+                  3
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.000605984202448736,
+              -0.00024809717024844503
+            ],
+            "train_outer_test_fixed": [
+              -0.00027137023545553023,
+              7.512392976139292e-05
+            ],
+            "train_test_outer": [
+              -0.0014815682552313887,
+              7.512392976139292e-05
+            ]
+          },
+          "direct_roles": {
+            "delta": -0.00014442284484857002,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 7,
+              "notH_H_combinations": [
+                [
+                  7,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 7,
+              "notH_H_combinations": [
+                [
+                  7,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003446637744739645,
+              -0.00013764438963593257
+            ],
+            "train_outer_test_fixed": [
+              -0.00015042242981007476,
+              0.00019607173540684827
+            ],
+            "train_test_outer": [
+              -0.0012307428522895605,
+              0.00019607173540684827
+            ]
+          },
+          "forest": {
+            "delta": -0.0006061939614124354,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.00113182488663088,
+              -0.0004808992346699445
+            ],
+            "train_outer_test_fixed": [
+              -0.0006121935463739403,
+              -0.0002656993811570172
+            ],
+            "train_test_outer": [
+              -0.0018993876929166223,
+              -0.0002656993811570172
+            ]
+          },
+          "grid": {
+            "delta": -0.0004838681238174637,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.0015479997282103824,
+              -0.00042889267451265385
+            ],
+            "train_outer_test_fixed": [
+              -0.0004898677087789683,
+              -0.0001433735435620452
+            ],
+            "train_test_outer": [
+              -0.002385881811933806,
+              -0.0001433735435620452
+            ]
+          }
+        }
+      },
+      "unknown": {
+        "additional_notH_H_max": [
+          26,
+          2
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6785714285714286
+        ],
+        "rate_pairs": 81,
+        "upper_rates": [
+          0.03283767038413878,
+          0.7261904761904762
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.0002653706504940256,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 10,
+              "notH_H_combinations": [
+                [
+                  10,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.000605984202448736,
+              -0.00024809717024844503
+            ],
+            "train_outer_test_fixed": [
+              -0.00027137023545553023,
+              0.0011367291809976025
+            ],
+            "train_test_outer": [
+              -0.0015047867026212448,
+              0.0011367291809976025
+            ]
+          },
+          "direct_roles": {
+            "delta": -0.00014442284484857002,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 7,
+              "notH_H_combinations": [
+                [
+                  7,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 7,
+              "notH_H_combinations": [
+                [
+                  7,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0003446637744739645,
+              -0.00013764438963593257
+            ],
+            "train_outer_test_fixed": [
+              -0.00015042242981007476,
+              0.0012576769866430582
+            ],
+            "train_test_outer": [
+              -0.0012539612996794163,
+              0.0012576769866430582
+            ]
+          },
+          "forest": {
+            "delta": -0.0006061939614124354,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 17,
+              "notH_H_combinations": [
+                [
+                  17,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 17,
+              "notH_H_combinations": [
+                [
+                  17,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00113182488663088,
+              -0.0004808992346699445
+            ],
+            "train_outer_test_fixed": [
+              -0.0006121935463739403,
+              0.000795905870079193
+            ],
+            "train_test_outer": [
+              -0.001922606140306478,
+              0.000795905870079193
+            ]
+          },
+          "grid": {
+            "delta": -0.0004838681238174637,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0015479997282103824,
+              -0.00042889267451265385
+            ],
+            "train_outer_test_fixed": [
+              -0.0004898677087789683,
+              0.0009182317076741647
+            ],
+            "train_test_outer": [
+              -0.0024091002593236615,
+              0.0009182317076741647
+            ]
+          }
+        }
+      }
+    },
+    "500000000": {
+      "all": {
+        "additional_notH_H_max": [
+          35,
+          5
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6309523809523809
+        ],
+        "rate_pairs": 216,
+        "upper_rates": [
+          0.04399008674101611,
+          0.75
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.000195309973433134,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 9,
+              "notH_H_combinations": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 9,
+              "notH_H_combinations": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00036882589406955286,
+              -0.0001652239714781944
+            ],
+            "train_outer_test_fixed": [
+              -0.0002182976077465126,
+              0.0023428011025032136
+            ],
+            "train_test_outer": [
+              -0.0014429986445998258,
+              0.0023428011025032136
+            ]
+          },
+          "direct_roles": {
+            "delta": -7.074552060016386e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 3,
+              "notH_H_combinations": [
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 4,
+              "notH_H_combinations": [
+                [
+                  4,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00014534401036617368,
+              -1.0736550930174269e-05
+            ],
+            "train_outer_test_fixed": [
+              -9.373315491354254e-05,
+              0.002467365555336184
+            ],
+            "train_test_outer": [
+              -0.0011895937931813965,
+              0.002467365555336184
+            ]
+          },
+          "forest": {
+            "delta": -0.0005365815901037373,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0009440206883791986,
+              -0.0003463369981872667
+            ],
+            "train_outer_test_fixed": [
+              -0.0005595692244171159,
+              0.002001529485832611
+            ],
+            "train_test_outer": [
+              -0.001858034848947941,
+              0.002001529485832611
+            ]
+          },
+          "grid": {
+            "delta": -0.0004753999944543191,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.001467735997453291,
+              -0.00042641761879770265
+            ],
+            "train_outer_test_fixed": [
+              -0.0004983876287676978,
+              0.0020627110814820286
+            ],
+            "train_test_outer": [
+              -0.002523012374281887,
+              0.0020627110814820286
+            ]
+          }
+        }
+      },
+      "bounded": {
+        "additional_notH_H_max": [
+          9,
+          3
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6309523809523809
+        ],
+        "rate_pairs": 40,
+        "upper_rates": [
+          0.011771995043370507,
+          0.7023809523809523
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.000195309973433134,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 9,
+              "notH_H_combinations": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 9,
+              "notH_H_combinations": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00036882589406955286,
+              -0.0001652239714781944
+            ],
+            "train_outer_test_fixed": [
+              -0.0002182976077465126,
+              6.903419934446525e-05
+            ],
+            "train_test_outer": [
+              -0.001104546968971618,
+              6.903419934446525e-05
+            ]
+          },
+          "direct_roles": {
+            "delta": -7.074552060016386e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 3,
+              "notH_H_combinations": [
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 4,
+              "notH_H_combinations": [
+                [
+                  4,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00014534401036617368,
+              -1.0736550930174269e-05
+            ],
+            "train_outer_test_fixed": [
+              -9.373315491354254e-05,
+              0.00019359865217743541
+            ],
+            "train_test_outer": [
+              -0.000851142117553189,
+              0.00019359865217743541
+            ]
+          },
+          "forest": {
+            "delta": -0.0005365815901037373,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.0009440206883791986,
+              -0.0003463369981872667
+            ],
+            "train_outer_test_fixed": [
+              -0.0005595692244171159,
+              -0.00027223741732613826
+            ],
+            "train_test_outer": [
+              -0.0015195831733197333,
+              -0.00027223741732613826
+            ]
+          },
+          "grid": {
+            "delta": -0.0004753999944543191,
+            "minimum_to_erase_some_test_completion": null,
+            "minimum_to_erase_with_test_fixed": null,
+            "train_fixed_test_outer": [
+              -0.001467735997453291,
+              -0.00042641761879770265
+            ],
+            "train_outer_test_fixed": [
+              -0.0004983876287676978,
+              -0.00021105582167671997
+            ],
+            "train_test_outer": [
+              -0.0021845606986536795,
+              -0.00021105582167671997
+            ]
+          }
+        }
+      },
+      "unknown": {
+        "additional_notH_H_max": [
+          26,
+          2
+        ],
+        "lower_rates": [
+          0.0006195786864931846,
+          0.6309523809523809
+        ],
+        "rate_pairs": 81,
+        "upper_rates": [
+          0.03283767038413878,
+          0.6785714285714286
+        ],
+        "vs": {
+          "direct_any": {
+            "delta": -0.000195309973433134,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 9,
+              "notH_H_combinations": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 9,
+              "notH_H_combinations": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00036882589406955286,
+              -0.0001652239714781944
+            ],
+            "train_outer_test_fixed": [
+              -0.000214717455498659,
+              0.0011913288348624504
+            ],
+            "train_test_outer": [
+              -0.0012699610301761279,
+              0.0011913288348624504
+            ]
+          },
+          "direct_roles": {
+            "delta": -7.074552060016386e-05,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 3,
+              "notH_H_combinations": [
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 4,
+              "notH_H_combinations": [
+                [
+                  4,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.00014534401036617368,
+              -1.0736550930174269e-05
+            ],
+            "train_outer_test_fixed": [
+              -9.015300266568899e-05,
+              0.0013158932876954207
+            ],
+            "train_test_outer": [
+              -0.001016556178757699,
+              0.0013158932876954207
+            ]
+          },
+          "forest": {
+            "delta": -0.0005365815901037373,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 16,
+              "notH_H_combinations": [
+                [
+                  16,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.0009440206883791986,
+              -0.0003463369981872667
+            ],
+            "train_outer_test_fixed": [
+              -0.0005559890721692622,
+              0.0008500572181918477
+            ],
+            "train_test_outer": [
+              -0.0016849972345242428,
+              0.0008500572181918477
+            ]
+          },
+          "grid": {
+            "delta": -0.0004753999944543191,
+            "minimum_to_erase_some_test_completion": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "minimum_to_erase_with_test_fixed": {
+              "additional_positive": 15,
+              "notH_H_combinations": [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ]
+            },
+            "train_fixed_test_outer": [
+              -0.001467735997453291,
+              -0.00042641761879770265
+            ],
+            "train_outer_test_fixed": [
+              -0.0004948074765198442,
+              0.0009112388138412655
+            ],
+            "train_test_outer": [
+              -0.0023499747598581893,
+              0.0009112388138412655
+            ]
+          }
+        }
+      }
+    }
+  },
+  "training_support": {
+    "C": {
+      "effective_min_p10_p50_p90_max": [
+        11.040553406537853,
+        17.85081471572702,
+        42.042882613576005,
+        43.66203253946816,
+        56.85135638455377
+      ],
+      "largest_fraction_min_p10_p50_p90_max": [
+        0.027561224670023674,
+        0.032044730251680316,
+        0.03302830630023935,
+        0.12312843505395468,
+        0.1771914282694352
+      ],
+      "n": 72
+    },
+    "C_H": {
+      "effective_min_p10_p50_p90_max": [
+        1.0291560660185808,
+        1.0932735134444387,
+        1.141091663072931,
+        1.8787868896832842,
+        2.0
+      ],
+      "largest_fraction_min_p10_p50_p90_max": [
+        0.5,
+        0.627000668313243,
+        0.933793606904588,
+        0.9553483236731825,
+        0.9856284214536271
+      ],
+      "n": 2
+    },
+    "E": {
+      "effective_min_p10_p50_p90_max": [
+        35.2402690459825,
+        44.85770471315223,
+        50.168671449978426,
+        66.24811039887074,
+        84.66308568887032
+      ],
+      "largest_fraction_min_p10_p50_p90_max": [
+        0.026127495265142728,
+        0.030911174684626317,
+        0.03601444743929771,
+        0.05965939896692371,
+        0.08716492520196759
+      ],
+      "n": 144
+    },
+    "E_H": {
+      "effective_min_p10_p50_p90_max": [
+        7.716143795310123,
+        12.944107840648133,
+        14.61560267634797,
+        21.007633883981207,
+        25.514897974528825
+      ],
+      "largest_fraction_min_p10_p50_p90_max": [
+        0.07112102581777928,
+        0.09826572114748869,
+        0.12741118849520092,
+        0.16838790404568615,
+        0.2908270251227543
+      ],
+      "n": 39
+    }
+  }
+}

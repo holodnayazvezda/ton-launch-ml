@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-12-28 12:44:26 UTC",
+  "task": "Can historical versions inform the first minute while allowing a different launch and return regime on v3.1? Secondary study after the whole 7-block ladder-transfer report was available.",
+  "clock": [
+    60,
+    65,
+    245
+  ],
+  "cost": 6967256,
+  "population": "Identical 9886 eligible v3.1 validation activations, canonical seven historical folds at the original clocks. Fit eligible v3.1 only when t0+1025 is mature. Legacy only when complete t0+1800 is available. Never drop launches based on future activity. Missing is no net hit. No December 28 outcome or 28 Nov to 12 Dec covered. Compare before any subsequent calendar.",
+  "transfer": "c4e67161fe0b3ce61fe424b1364b198897bd928fe358013fca37255ddf10e3e0",
+  "baseline": "V3.1 reference ladder and all-history ladder pinned forecast matrices from the previous study. Both on the same prediction rows. Unchanged common and per-stage slope penalties, priors, cost, 20 features, continuous log reserve barriers, pooled four sizes. One total log-likelihood weight per activation. The transfers may adapt intercepts/slopes, no extra labels; do not make a new size an independent launch.",
+  "sizes": [
+    100000000,
+    250000000,
+    500000000,
+    1000000000
+  ],
+  "levels": [
+    0,
+    20,
+    50,
+    100,
+    300
+  ],
+  "variants": [
+    "domain",
+    "decay",
+    "both",
+    "flow"
+  ],
+  "specifications": {
+    "domain": "Use a shared model plus 3 origin-specific feature deviations for v1 v2 v30. The current v31 links always use the shared component, and old cohorts partially pool through it. Allow older cohorts stage-specific intercept deviations, and origin-specific common slopes on normalized features across all stages. L2 penalty 10 on offsets, 40 on each deviation slope, no age weights.",
+    "decay": "Standardized global model, weighted likelihood 2^(-age_days/45) based on launch age relative to cutoff; no upweighting and no new covariates.",
+    "both": "Domain-specific deviations and age weights together.",
+    "flow": "Domain-specific deviations with age weights and extra first-minute covariates listed separately. Shared and stage-specific coefficients for each extra feature."
+  },
+  "flow": [
+    "first_trade_delay",
+    "largest_late_fraction",
+    "elapsed_since_peak",
+    "last_10_buy",
+    "last_10_sell",
+    "realized_volatility",
+    "distinct_owners_left",
+    "requester_gone",
+    "base_fee_bps",
+    "top_exit_risk",
+    "fraction_raised",
+    "margin_to_graduation",
+    "roundtrip_traders",
+    "sell_through_first_group",
+    "late_return_spend_ton",
+    "late_fresh_spend_ton"
+  ],
+  "objective": "Minimize weighted conditional ordinal negative log likelihood with existing global ridge priors. Equal treatment of the four sizes in each fit. Standardize with the training cohort only. No addresses, timestamps or future states as features. Project all predictions to v3.1, never load a curve generation as a user feature.",
+  "primary": "Paired mean log loss for 1 TON net >=20%,50%,100%,300%. Primary method domain vs all. Report other variants as ablations versus both references, plus AP, Brier, expected and actual hits by target. Three-day UTC block resampling with 2000 paired draws. No inference of fill or cash returns.",
+  "selection": "Lowest unweighted mean of primary losses over first four blocks among all four new variants. Require at least 3/4 wins against v3.1 baseline and improved mean, plus lower autumn error vs both v3.1 and simple transfer. December summary only, never determines the choice. If no qualifying challenger, retain existing reference. Diagnostic only even when selected.",
+  "source": "https://aclanthology.org/P07-1033/"
+}

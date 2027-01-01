@@ -1,0 +1,9 @@
+{
+  "adapter": "6e582430ac71871c2972a07114770871df02f35ac3bd6997ee7d4401d4f3b7de",
+  "base": "47329ee1db1c33432128f3d09af9e79ab1905f9ea36f6d1fc9e6aff8071f1244",
+  "execution_allowed": false,
+  "period": "20261230T230000Z_20261230T234500Z",
+  "protocol": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+  "reason": "The Dec 30 UTC gap begins before V2 publication. Same archived numeric reconstruction as the Dec 29 bridge. All pre-lock rows remain explicitly retrospective.",
+  "training": false
+}

@@ -1,0 +1,386 @@
+{
+  "execution_allowed": false,
+  "first_session": "b351035fe055ccac631656cc13627ec65bcc67515363f2ecf86b66cd509d575e",
+  "inputs": {
+    "first": {
+      "files_sha256": {
+        "factory": "6eb86c7252571ca6832294922242e28785cc8e772200fbfa5905bd9a592fa5dc",
+        "prefix": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f"
+      },
+      "flags": [
+        false,
+        0,
+        0
+      ],
+      "matched_expected_sha256": true,
+      "prefix": {
+        "events": [
+          {
+            "account": "0:263E2031EB33235625BC6D678F4566A77C787D3075948C8314EE071055A08C46",
+            "circulating_supply_raw": 838373554952111,
+            "event_utc": 1798781324,
+            "graduated": false,
+            "jetton_raw": 838373554952111,
+            "origin": "factory_initial_buy",
+            "quote_nanoton": 485436893,
+            "raised_funds_nanoton": 485436893,
+            "side": "buy",
+            "trader": "0:92FC9D3EC4EC62A9883CF93809DB22BE43DCA6E2C4B6063F428E733B4F6441FF",
+            "transaction_hash": "785620ef97b39aa797ee79a50c67768370bbdc463822a401e1abd32b23f3fd21",
+            "transaction_lt": 126926376000014
+          }
+        ],
+        "factory": "0:2691DE0F77FC60516E1BF4C2EBCA07F448E7D1D845156BF882B555869D807684",
+        "launch": {
+          "account": "0:263E2031EB33235625BC6D678F4566A77C787D3075948C8314EE071055A08C46",
+          "activation_utc": 1798781324,
+          "initial_buy_nanoton": 500000000,
+          "parameters": {
+            "alpha": 1076923076923076923,
+            "base_fee_bps": 300,
+            "beta": 623076923076,
+            "on_sell_supply": 800000000000000000,
+            "raising_funds": 1750000000000
+          },
+          "request_sender": "0:92FC9D3EC4EC62A9883CF93809DB22BE43DCA6E2C4B6063F428E733B4F6441FF"
+        },
+        "network": "ton-mainnet",
+        "quote": "TON",
+        "schema": "ton-uranus-v3.1-cut-v1",
+        "through_utc_exclusive": 1798781339
+      },
+      "records": [
+        {
+          "aborted": false,
+          "account": "0:263E2031EB33235625BC6D678F4566A77C787D3075948C8314EE071055A08C46",
+          "action_code": 0,
+          "action_success": true,
+          "age_seconds": 0,
+          "base_plus_partner_matches": true,
+          "bounced": false,
+          "compute_skipped": false,
+          "compute_success": true,
+          "excess_destination": null,
+          "exit_code": 0,
+          "gas_fees_nanoton": 1102401,
+          "gas_used": 16536,
+          "hash": "785620ef97b39aa797ee79a50c67768370bbdc463822a401e1abd32b23f3fd21",
+          "in_msg_hash": "fd27e6e868b9b9aa7f201990062be080e657fc071a5f89770d667d8e9d16411b",
+          "lt": 126926376000014,
+          "mc_seqno": 115540033,
+          "message_created_utc": 1798781324,
+          "message_value_nanoton": 598824553,
+          "min_out": 0,
+          "op": "0x796f5a0c",
+          "operation": "init",
+          "out_messages": 2,
+          "partner_fee_bps": 0,
+          "partner_id": null,
+          "prev_trans_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "prev_trans_lt": 0,
+          "query_id": 11932013200550687821,
+          "referrer_fee_bps": 0,
+          "referrer_id": null,
+          "request_owner": null,
+          "requested_amount": 500000000,
+          "sender": "0:2691DE0F77FC60516E1BF4C2EBCA07F448E7D1D845156BF882B555869D807684",
+          "state_after": "f23baf85d4149a32dbbf64095d47ccdc297f46a6bc2039e7e3f59b4719e348a7",
+          "state_before": "90aec8965afabb16ebc3cb9b408ebae71b618d78788bc80d09843593cac98da4",
+          "status": "success",
+          "terms": "decoded",
+          "total_fee_bps_max": 300,
+          "total_fee_bps_min": 300,
+          "total_fees_nanoton": 1269068,
+          "trace_id": "a7b364885a99c8366ffa9810f47e7d7a27955fd6b70e8bb842f1066163925320",
+          "utime": 1798781324
+        }
+      ]
+    },
+    "second": {
+      "events": [
+        {
+          "account": "0:263E2031EB33235625BC6D678F4566A77C787D3075948C8314EE071055A08C46",
+          "age_seconds": 0,
+          "amount_in": 485436893,
+          "amount_out": 838373554952111,
+          "circulating_supply_raw": 838373554952111,
+          "event_utc": 1798781324,
+          "evidence": "toncenter_v3_index_only",
+          "fees_nanoton": {
+            "creator": 2912622,
+            "partner": 0,
+            "protocol": 2912621,
+            "referrer": 0
+          },
+          "graduated": false,
+          "jetton_raw": 838373554952111,
+          "message_hash": "322b1581a7b38285415c2a5874fada1ac3cafb369f34048662878c80950bec93",
+          "origin": "factory_initial_buy",
+          "project": "uranus",
+          "query_id": 11932013200550687821,
+          "quote_nanoton": 485436893,
+          "raised_funds_nanoton": 485436893,
+          "side": "buy",
+          "trader": "0:92FC9D3EC4EC62A9883CF93809DB22BE43DCA6E2C4B6063F428E733B4F6441FF",
+          "transaction_hash": "785620ef97b39aa797ee79a50c67768370bbdc463822a401e1abd32b23f3fd21",
+          "transaction_lt": 126926376000014
+        }
+      ],
+      "launch": {
+        "account": "0:263E2031EB33235625BC6D678F4566A77C787D3075948C8314EE071055A08C46",
+        "activation_code_crosscheck": "matched",
+        "activation_tx": {
+          "chain_utc": 1798781324,
+          "hash": "785620ef97b39aa797ee79a50c67768370bbdc463822a401e1abd32b23f3fd21",
+          "lt": 126926376000014
+        },
+        "activation_utc": 1798781324,
+        "cohort": "2027-01-01",
+        "covered_seconds": 1800,
+        "deploy_opcode": "0x632f5d1c",
+        "evidence": "toncenter_v3_index_only",
+        "factory_tx": {
+          "chain_utc": 1798781324,
+          "hash": "96ab2f4e4be59f9a9c9b7ebe5f96e10cd56ceb246a4b8a05e34eea89dbc744c3",
+          "lt": 126926376000012
+        },
+        "init_message_hash": "fd27e6e868b9b9aa7f201990062be080e657fc071a5f89770d667d8e9d16411b",
+        "initial_buy_nanoton": 500000000,
+        "parameters": {
+          "alpha": 1076923076923076923,
+          "base_fee_bps": 300,
+          "beta": 623076923076,
+          "on_sell_supply": 800000000000000000,
+          "raising_funds": 1750000000000
+        },
+        "partner_config": null,
+        "query_id": 11932013200550687821,
+        "referrer_config": null,
+        "request_sender": "0:92FC9D3EC4EC62A9883CF93809DB22BE43DCA6E2C4B6063F428E733B4F6441FF",
+        "state_init_hash": "6c3e2031eb33235625bc6d678f4566a77c787d3075948c8314ee071055a08c46"
+      }
+    }
+  },
+  "pages": {
+    "factory": "6eb86c7252571ca6832294922242e28785cc8e772200fbfa5905bd9a592fa5dc",
+    "first": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+    "second": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f"
+  },
+  "reading": "trial03",
+  "receipts": {
+    "first": [
+      {
+        "asked": 1798781339015364000,
+        "inference_ns": 18410083,
+        "original_page": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+        "original_score": "a8866c521eb18a35cb413a5582ac396e740351b9d9fdfe042e1cc117af0820ba",
+        "published": 1798781339307735000,
+        "received": 1798781339283371000,
+        "sequence": 136,
+        "time_from_activation": 15.307735
+      },
+      {
+        "asked": 1798781341004240000,
+        "inference_ns": 14205459,
+        "original_page": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+        "original_score": "7ab4c34abcda8003746466fb440d3bcb464bd932ea102f8177e641fc11423008",
+        "published": 1798781341689489000,
+        "received": 1798781341669088000,
+        "sequence": 137,
+        "time_from_activation": 17.689489
+      },
+      {
+        "asked": 1798781343004794000,
+        "inference_ns": 13880500,
+        "original_page": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+        "original_score": "af818320f725c75aa09c3690580376f927f6f702e82ebc9b7543b1639264d734",
+        "published": 1798781343261373000,
+        "received": 1798781343241398000,
+        "sequence": 138,
+        "time_from_activation": 19.261373
+      }
+    ],
+    "second": [
+      {
+        "asked": 1798781404014689000,
+        "inference_ns": 3565250,
+        "original_page": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+        "original_score": "3dcf80dba60b1c5227408f3f9b8a6a2398abe311d5aae04360e6ce92365b473d",
+        "published": 1798781404392592000,
+        "received": 1798781404387914000,
+        "sequence": 1,
+        "time_from_activation": 80.392592
+      },
+      {
+        "asked": 1798781406731352000,
+        "inference_ns": 3175083,
+        "original_page": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+        "original_score": "69c72c61cabbc19d751dc01d78ca739507eacea4ff887f2d4af7fbccd791edce",
+        "published": 1798781407070308000,
+        "received": 1798781407065972000,
+        "sequence": 2,
+        "time_from_activation": 83.070308
+      },
+      {
+        "asked": 1798781408098063000,
+        "inference_ns": 7970833,
+        "original_page": "ff6a82e87417ab1cd34ce2779393aaa11e12b0ced6b066f84e54ba77dbfb153f",
+        "original_score": "29b55d342347aff81ee5900343cbfe0ded3e153357289e7d1b7fbdbf6c29b37d",
+        "published": 1798781408402995000,
+        "received": 1798781408391750000,
+        "sequence": 3,
+        "time_from_activation": 84.402995
+      }
+    ]
+  },
+  "recorded": {
+    "first": {
+      "policy": {
+        "reason": "nonpositive_estimate",
+        "stake_nanoton": null,
+        "state": "skip"
+      },
+      "profile": {
+        "100000000": {
+          "coherent": true,
+          "expected_capped_pnl_ton": -0.02091333450432361,
+          "expected_capped_roi": -0.20913334504323608,
+          "marginals_consistent": false,
+          "p_nominal_miss": 0.04556147248758276,
+          "p_nominal_up20": 0.004798764003477748,
+          "p_robust_up20": 0.0026980303748387357,
+          "p_stressed_loss20": 0.8045841540245873,
+          "p_stressed_positive": 0.0018931744157817286,
+          "stake_nanoton": 100000000
+        },
+        "1000000000": {
+          "coherent": true,
+          "expected_capped_pnl_ton": -0.0717444544691723,
+          "expected_capped_roi": -0.0717444544691723,
+          "marginals_consistent": true,
+          "p_nominal_miss": 0.04302244995164315,
+          "p_nominal_up20": 0.004705293325968782,
+          "p_robust_up20": 0.002639149242643312,
+          "p_stressed_loss20": 0.01180508982092054,
+          "p_stressed_positive": 0.00835528688164392,
+          "stake_nanoton": 1000000000
+        },
+        "2000000000": {
+          "coherent": true,
+          "expected_capped_pnl_ton": -0.13068906984513773,
+          "expected_capped_roi": -0.06534453492256886,
+          "marginals_consistent": true,
+          "p_nominal_miss": 0.044616673674864195,
+          "p_nominal_up20": 0.004763940438101444,
+          "p_robust_up20": 0.002664979063122748,
+          "p_stressed_loss20": 0.011652498417371638,
+          "p_stressed_positive": 0.00959201610487537,
+          "stake_nanoton": 2000000000
+        },
+        "500000000": {
+          "coherent": true,
+          "expected_capped_pnl_ton": -0.0426518102463521,
+          "expected_capped_roi": -0.0853036204927042,
+          "marginals_consistent": true,
+          "p_nominal_miss": 0.04254907786785443,
+          "p_nominal_up20": 0.00465724057695869,
+          "p_robust_up20": 0.0026156709087245245,
+          "p_stressed_loss20": 0.012130056001851382,
+          "p_stressed_positive": 0.0049470548628929465,
+          "stake_nanoton": 500000000
+        }
+      },
+      "weights": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4"
+    },
+    "second": {
+      "activation_utc": 1798781324,
+      "by_nanoton": {
+        "100000000": {
+          "loss20": 0.9554112736258064,
+          "loss_known_joint": 0.9456378647335931,
+          "miss": 0.007937714643964743,
+          "nominal20": 0.0008456887336721685,
+          "on_boundary": [],
+          "positive": 0.0018682919299716526,
+          "single_buy_scenario": {
+            "break_even_nt": 73210384614,
+            "flat_net_fraction": -0.22707667,
+            "flat_net_nt": -22707667,
+            "payment_plus20_nt": 131980728289,
+            "status": "attainable_single_buy"
+          },
+          "unresolved": 0.009773408892213195
+        },
+        "1000000000": {
+          "loss20": 0.012698471418310708,
+          "loss_known_joint": 0.0037789418872905788,
+          "miss": 0.007675962164769477,
+          "nominal20": 0.001102937851880828,
+          "on_boundary": [],
+          "positive": 0.016447078270697885,
+          "single_buy_scenario": {
+            "break_even_nt": 24915524286,
+            "flat_net_fraction": -0.074371349,
+            "flat_net_nt": -74371349,
+            "payment_plus20_nt": 87727579325,
+            "status": "attainable_single_buy"
+          },
+          "unresolved": 0.00891952953102013
+        },
+        "2000000000": {
+          "loss20": 0.011855376319268831,
+          "loss_known_joint": 0.002806477694935406,
+          "miss": 0.007675962164769477,
+          "nominal20": 0.0018431691489295967,
+          "on_boundary": [],
+          "positive": 0.016447078270697885,
+          "single_buy_scenario": {
+            "break_even_nt": 22172585246,
+            "flat_net_fraction": -0.06588772,
+            "flat_net_nt": -131775440,
+            "payment_plus20_nt": 85380312124,
+            "status": "attainable_single_buy"
+          },
+          "unresolved": 0.009048898624333425
+        },
+        "500000000": {
+          "loss20": 0.014208631148896818,
+          "loss_known_joint": 0.0051067023797012395,
+          "miss": 0.007937714643964743,
+          "nominal20": 0.0008456887336721685,
+          "on_boundary": [],
+          "positive": 0.01326548387539537,
+          "single_buy_scenario": {
+            "break_even_nt": 30434970925,
+            "flat_net_fraction": -0.091338606,
+            "flat_net_nt": -45669303,
+            "payment_plus20_nt": 92696968787,
+            "status": "attainable_single_buy"
+          },
+          "unresolved": 0.00910192876919558
+        }
+      },
+      "calibration_certified": false,
+      "clock": [
+        80,
+        85,
+        245
+      ],
+      "coverage_proved": false,
+      "execution_allowed": false,
+      "fee_bps": 300,
+      "group": "no_external_interest",
+      "model": "ccfde93d2924650b14b7c9f1aaeeee06119eefa1bc91d4b3a9fb28cd2e9089b3",
+      "projection": "b8be1c2da9f1f385fe5889df87e05cae37a335b7236ed670013391bb762dee3e",
+      "reason": null,
+      "research_only": true,
+      "token_sha256": "437ecc957665518209575c18385351c1c0a7f241d6a26e8a1d664b86363aa8ac",
+      "trading_signal": false,
+      "training_and_rule_before_launch": true
+    }
+  },
+  "second_session": "26ba9c88aa6ee859880b7591881b6e9fdcde51a4dfd01993e352d41139081994",
+  "t0": 1798781324,
+  "token_sha256": "437ecc957665518209575c18385351c1c0a7f241d6a26e8a1d664b86363aa8ac",
+  "trading_signal": false
+}

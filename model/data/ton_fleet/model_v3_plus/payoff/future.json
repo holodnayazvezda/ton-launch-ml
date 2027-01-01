@@ -1,0 +1,324 @@
+{
+  "code": "26ef3754fa9c68a9884276539de38a6fcc4d3c633d6f82b13d50cda1b705e21b",
+  "execution_allowed": false,
+  "explanation": "Hypothetical net mean and required win fraction assume conditional magnitudes fixed. No order placement or selected rule. Same launches across models.",
+  "freeze": "2b92a087a56e411453f4321170e434e98f6eeb0b8ccbef4a77d3c1d28479e7fc",
+  "outcomes": "6a83d5bf0a65b8ef3a21482036799bb531032ebd901a9e3956965ce00e6a4e5c",
+  "promotion": false,
+  "results": {
+    "by_size": {
+      "100000000": {
+        "actual_mean": -0.22707667,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 0,
+        "average_prediction": -0.23490455433577329,
+        "crps": {
+          "difference": 7.879423999223913e-05,
+          "model": 0.0004992691602012772,
+          "reduction_pct": -18.739343586311122,
+          "reference": 0.000420474920209038
+        },
+        "ex_unknown_crps": {
+          "difference": 7.879423999223913e-05,
+          "model": 0.0004992691602012772,
+          "reduction_pct": -18.739343586311122,
+          "reference": 0.000420474920209038
+        },
+        "highest_prediction": -0.23454735907578816,
+        "known_n": 3,
+        "mean_on_known": -0.22707667,
+        "mean_required_win_fraction": 0.4738873162720329,
+        "median_effective_positive": 5.298436393864143,
+        "mse": {
+          "difference": 3.782360185005228e-05,
+          "model": 6.151015660708796e-05,
+          "reduction_pct": -159.68384696730718,
+          "reference": 2.3686554757035685e-05
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.22707667,
+            "n": 3,
+            "prior_mse": 2.8608236978683623e-05,
+            "undefined_conditional": 0,
+            "updated_mse": 7.693586204777242e-05
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.22707667,
+            "n": 3,
+            "prior_mse": 0.0005259417640616071,
+            "undefined_conditional": 0,
+            "updated_mse": 7.693586204777242e-05
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 0
+      },
+      "1000000000": {
+        "actual_mean": -0.074371349,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 0,
+        "average_prediction": -0.08177238479769765,
+        "crps": {
+          "difference": -2.7477047099382554e-06,
+          "model": 0.00039607452701406987,
+          "reduction_pct": 0.688954750105229,
+          "reference": 0.0003988222317240081
+        },
+        "ex_unknown_crps": {
+          "difference": -2.7477047099382554e-06,
+          "model": 0.00039607452701406987,
+          "reduction_pct": 0.688954750105229,
+          "reference": 0.0003988222317240081
+        },
+        "highest_prediction": -0.08170141351326013,
+        "known_n": 3,
+        "mean_on_known": -0.074371349,
+        "mean_required_win_fraction": 0.5296520899475412,
+        "median_effective_positive": 11.638596833141701,
+        "mse": {
+          "difference": 1.9511012415494983e-05,
+          "model": 5.4782115922798614e-05,
+          "reduction_pct": -55.31727242799426,
+          "reference": 3.527110350730363e-05
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.074371349,
+            "n": 3,
+            "prior_mse": 7.608293663502682e-05,
+            "undefined_conditional": 0,
+            "updated_mse": 0.0001013582688599408
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.074371349,
+            "n": 3,
+            "prior_mse": 0.0003750997996924206,
+            "undefined_conditional": 0,
+            "updated_mse": 0.0001013582688599408
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 0
+      },
+      "2000000000": {
+        "actual_mean": -0.06588772,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 0,
+        "average_prediction": -0.07337944964607451,
+        "crps": {
+          "difference": -6.026812514944626e-07,
+          "model": 0.00039546614509859457,
+          "reduction_pct": 0.1521657882162589,
+          "reference": 0.00039606882635008907
+        },
+        "ex_unknown_crps": {
+          "difference": -6.026812514944626e-07,
+          "model": 0.00039546614509859457,
+          "reduction_pct": 0.1521657882162589,
+          "reference": 0.00039606882635008907
+        },
+        "highest_prediction": -0.07327688095298068,
+        "known_n": 3,
+        "mean_on_known": -0.06588772,
+        "mean_required_win_fraction": 0.47127940053027645,
+        "median_effective_positive": 12.166424084852233,
+        "mse": {
+          "difference": 2.0064354810379373e-05,
+          "model": 5.614202218074686e-05,
+          "reduction_pct": -55.61433505221378,
+          "reference": 3.6077667370367485e-05
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.06588772,
+            "n": 3,
+            "prior_mse": 7.71800186914919e-05,
+            "undefined_conditional": 0,
+            "updated_mse": 0.0001038526022438418
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.06588772,
+            "n": 3,
+            "prior_mse": 0.0004081605986433895,
+            "undefined_conditional": 0,
+            "updated_mse": 0.0001038526022438418
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 0
+      },
+      "500000000": {
+        "actual_mean": -0.091338606,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 0,
+        "average_prediction": -0.09863972237495033,
+        "crps": {
+          "difference": 2.0806732364295893e-05,
+          "model": 0.00042379139554194617,
+          "reduction_pct": -5.163157376816479,
+          "reference": 0.0004029846631776503
+        },
+        "ex_unknown_crps": {
+          "difference": 2.0806732364295893e-05,
+          "model": 0.00042379139554194617,
+          "reduction_pct": -5.163157376816479,
+          "reference": 0.0004029846631776503
+        },
+        "highest_prediction": -0.09856129022503324,
+        "known_n": 3,
+        "mean_on_known": -0.091338606,
+        "mean_required_win_fraction": 0.5496388618476492,
+        "median_effective_positive": 9.98014956369398,
+        "mse": {
+          "difference": 1.9811052875179608e-05,
+          "model": 5.3314420945362204e-05,
+          "reduction_pct": -59.131526220526744,
+          "reference": 3.3503368070182596e-05
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.091338606,
+            "n": 3,
+            "prior_mse": 6.66265623156142e-05,
+            "undefined_conditional": 0,
+            "updated_mse": 9.579984691406776e-05
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.091338606,
+            "n": 3,
+            "prior_mse": 0.00033273136767026794,
+            "undefined_conditional": 0,
+            "updated_mse": 9.579984691406776e-05
+          },
+          "given_win": {
+            "actual": null,
+            "n": 0,
+            "prior_mse": null,
+            "undefined_conditional": 0,
+            "updated_mse": null
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 0
+      }
+    },
+    "comparisons_vs_forest": {
+      "all": {
+        "difference": 2.4062646598775578e-05,
+        "model": 0.0004286503069639719,
+        "reduction_pct": -5.947449454354508,
+        "reference": 0.00040458766036519637
+      },
+      "loss": {
+        "difference": 2.552178227102457e-05,
+        "model": 0.00042149563565099167,
+        "reduction_pct": -6.445320076862367,
+        "reference": 0.0003959738533799671
+      },
+      "mild_gain": {
+        "difference": -1.6040674136335295e-06,
+        "model": 6.980045088694024e-06,
+        "reduction_pct": 18.68646774140707,
+        "reference": 8.584112502327554e-06
+      },
+      "tail_gain": {
+        "difference": 1.4493174126817225e-07,
+        "model": 1.7462622425219978e-07,
+        "reduction_pct": -488.07632497299255,
+        "reference": 2.9694482984027542e-08
+      }
+    },
+    "crps_vs_uniform_states": {
+      "difference": -0.002292181307558379,
+      "model": 0.0004286503069639719,
+      "reduction_pct": 84.24561429395098,
+      "reference": 0.002720831614522351
+    },
+    "forecast_checksum": "352434773f190994f71df31a176d4c3f31a24546f73acee41b074c967de9f39c",
+    "issuers": 3,
+    "leave_one_issuer_delta_range": [
+      1.6974007937922133e-05,
+      3.816319425328026e-05
+    ],
+    "max_marginal_or_mean_error": 4.440892098500626e-16,
+    "max_mean": -0.07327688095298068,
+    "mse_vs_forest": {
+      "difference": 2.4302505487776564e-05,
+      "model": 5.643717891399891e-05,
+      "reduction_pct": -75.62704983939676,
+      "reference": 3.2134673426222346e-05
+    },
+    "mse_vs_uniform_states": {
+      "difference": -0.00026069901259300377,
+      "model": 5.643717891399891e-05,
+      "reduction_pct": 82.2041191054813,
+      "reference": 0.0003171361915070027
+    },
+    "n": 3,
+    "positive_forecasts": 0
+  },
+  "sample": "future",
+  "training": false
+}

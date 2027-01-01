@@ -1,0 +1,19 @@
+{
+  "comparison": "c1d4a6b6ef66bf902d28bbb94eca165fc71ecb74f51424597782f5f7ad32268b",
+  "exact_integer_quantiles": true,
+  "execution_allowed": false,
+  "fit": "174072a695f5f6004a536d3101295961e50b5936bf9e108ed23173751c92be64",
+  "max_allowed_error": 1e-10,
+  "predictor": "f7fe9efdda6c263aa50c0f8b0ca494f02a456b299c5a98d74e8cca99cf6ca268",
+  "probabilities": 12048,
+  "profiles": 2008,
+  "quantiles": 6024,
+  "thresholds_bps": [
+    -10000,
+    -2000,
+    0,
+    500,
+    2000,
+    10000
+  ]
+}

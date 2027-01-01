@@ -1,0 +1,2409 @@
+{
+  "code": "039be2183b92a1b73d17440274f7418988f73f7b7885118197f5a7ad73e15335",
+  "execution_allowed": false,
+  "inputs": "5214dc77df13c7711a798dae9a20eb063b93b1f09c4f2bd2028c9cfffa8f425b",
+  "metrics": {
+    "100000000": {
+      "arms": {
+        "base": {
+          "point": {
+            "cover": 1.0,
+            "crps": 0.003503942095586618,
+            "mass_at_max": 0.00022558121037778497,
+            "mass_worst_settled": 6.411505518898586e-07,
+            "mean": -0.24821077816835896,
+            "miss": 0.0008916330119215733,
+            "miss_p": 0.029860224579221994,
+            "mse": 0.00044665052807189653,
+            "net20": 1.0733671577893173e-06,
+            "pin10": 0.0024018999999999985,
+            "pin50": 0.0,
+            "pin90": 0.004767113999999999,
+            "unknown": 0.001167766003313565,
+            "unknown_p": 0.034172591404714465
+          }
+        },
+        "depth_fixed": {
+          "paired": {
+            "crps": {
+              "change_pct": -20.645905237148867,
+              "delta": -0.0007234205646193814,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007234205646193814,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": -1.432187701766452e-12,
+              "delta": -1.2793585635328952e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.2793585635328952e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -47.51590869972039,
+              "delta": -0.00021223005712546134,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.00021223005712546134,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -9.103828801926284e-13,
+              "delta": -9.740878893424454e-21,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -9.740878893424454e-21,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0024018999999999985,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0024018999999999985,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 3.8873414816595453,
+              "delta": 0.0001853139999999998,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0001853139999999998,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -1.1102230246251565e-13,
+              "delta": -1.3010426069826053e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.3010426069826053e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0027805215309672365,
+            "mass_at_max": 0.00021662308301083143,
+            "mass_worst_settled": 1.0498721694762383e-08,
+            "mean": -0.24238746589526408,
+            "miss": 0.0008916330119215605,
+            "miss_p": 0.02986022457922178,
+            "mse": 0.0002344204709464352,
+            "net20": 1.0733671577893076e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.004952427999999999,
+            "unknown": 0.0011677660033135636,
+            "unknown_p": 0.034172591404714445
+          }
+        },
+        "depth_mean": {
+          "paired": {
+            "crps": {
+              "change_pct": -15.981344112849104,
+              "delta": -0.0005599770438106735,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0005599770438106735,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": -1.432187701766452e-12,
+              "delta": -1.2793585635328952e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.2793585635328952e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -2.0750068330244176e-11,
+              "delta": -9.269928574751063e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -9.269928574751063e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -9.103828801926284e-13,
+              "delta": -9.740878893424454e-21,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -9.740878893424454e-21,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0024018999999999985,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0024018999999999985,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -0.6975079681333041,
+              "delta": -3.325099999999803e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -3.325099999999803e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -1.1102230246251565e-13,
+              "delta": -1.3010426069826053e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.3010426069826053e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0029439650517759444,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.005820104763972996,
+            "mean": -0.24821077816835677,
+            "miss": 0.0008916330119215605,
+            "miss_p": 0.02986022457922178,
+            "mse": 0.00044665052807180383,
+            "net20": 1.0733671577893076e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.004733863000000001,
+            "unknown": 0.0011677660033135636,
+            "unknown_p": 0.034172591404714445
+          }
+        },
+        "depth_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 122.04252683903914,
+              "delta": 0.004276299472430689,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.004276299472430689,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": -1.432187701766452e-12,
+              "delta": -1.2793585635328952e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.2793585635328952e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -90.71650638226323,
+              "delta": -0.00040518575480475447,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.00040518575480475447,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -9.103828801926284e-13,
+              "delta": -9.740878893424454e-21,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -9.740878893424454e-21,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0024018999999999985,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0024018999999999985,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 374.97032795943204,
+              "delta": 0.017875262999999995,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.017875262999999995,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -1.1102230246251565e-13,
+              "delta": -1.3010426069826053e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.3010426069826053e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.007780241568017307,
+            "mass_at_max": 0.0010360343419932119,
+            "mass_worst_settled": 0.0,
+            "mean": -0.220637355341813,
+            "miss": 0.0008916330119215605,
+            "miss_p": 0.02986022457922178,
+            "mse": 4.1464773267142044e-05,
+            "net20": 1.0733671577893076e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.022642376999999995,
+            "unknown": 0.0011677660033135636,
+            "unknown_p": 0.034172591404714445
+          }
+        },
+        "plain_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 122.95544919995432,
+              "delta": 0.004308287743334818,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.004308287743334818,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -90.71650638227685,
+              "delta": -0.00040518575480481524,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.00040518575480481524,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0024018999999999985,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0024018999999999985,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 374.97032795943204,
+              "delta": 0.017875262999999995,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.017875262999999995,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.007812229838921436,
+            "mass_at_max": 0.0010360343419932166,
+            "mass_worst_settled": 0.0,
+            "mean": -0.22063735534181772,
+            "miss": 0.0008916330119215733,
+            "miss_p": 0.029860224579221994,
+            "mse": 4.1464773267081275e-05,
+            "net20": 1.0733671577893173e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.022642376999999995,
+            "unknown": 0.001167766003313565,
+            "unknown_p": 0.034172591404714465
+          }
+        }
+      },
+      "issuers": 1,
+      "max_shift": [
+        0.0058200942652513014,
+        0.12646149839539814,
+        0.12011239318311495
+      ],
+      "n": 1,
+      "profiles": 1,
+      "v3_clipped": 0
+    },
+    "1000000000": {
+      "arms": {
+        "base": {
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0012608834001294686,
+            "mass_at_max": 0.0006271416448500921,
+            "mass_worst_settled": 2.1711333575299786e-07,
+            "mean": -0.08197238700852463,
+            "miss": 0.00023266998884261903,
+            "miss_p": 0.015253523817223974,
+            "mse": 5.777577880703607e-05,
+            "net20": 1.7495071931526203e-05,
+            "pin10": 0.0017760159999999998,
+            "pin50": 0.0,
+            "pin90": 0.001471006,
+            "unknown": 0.0001371000139668338,
+            "unknown_p": 0.011708971516185092
+          }
+        },
+        "depth_fixed": {
+          "paired": {
+            "crps": {
+              "change_pct": -58.18946958698179,
+              "delta": -0.000733701362645639,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.000733701362645639,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 6.883382752675971e-13,
+              "delta": 1.599198204416119e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.599198204416119e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -71.49914678885368,
+              "delta": -4.1309188897646135e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -4.1309188897646135e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -6.550315845288424e-13,
+              "delta": -1.1519648082658485e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.1519648082658485e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0017760159999999998,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0017760159999999998,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -71.58490855917651,
+              "delta": -0.0010530183000000003,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010530183000000003,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 8.881784197001252e-14,
+              "delta": 1.3552527156068805e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.3552527156068805e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005271820374838296,
+            "mass_at_max": 0.0006119605925213547,
+            "mass_worst_settled": 7.00222193471922e-08,
+            "mean": -0.07842925362053878,
+            "miss": 0.00023266998884262062,
+            "miss_p": 0.015253523817224026,
+            "mse": 1.6466589909389933e-05,
+            "net20": 1.7495071931526088e-05,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.00041798769999999973,
+            "unknown": 0.00013710001396683393,
+            "unknown_p": 0.011708971516185097
+          }
+        },
+        "depth_mean": {
+          "paired": {
+            "crps": {
+              "change_pct": -56.65917121984142,
+              "delta": -0.0007144060845619138,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007144060845619138,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 6.883382752675971e-13,
+              "delta": 1.599198204416119e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.599198204416119e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": 8.106848525812893e-11,
+              "delta": 4.683753385137379e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 4.683753385137379e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -6.550315845288424e-13,
+              "delta": -1.1519648082658485e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.1519648082658485e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0017760159999999998,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0017760159999999998,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -71.58490855917651,
+              "delta": -0.0010530183000000003,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010530183000000003,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 8.881784197001252e-14,
+              "delta": 1.3552527156068805e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.3552527156068805e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005464773155675548,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.002501344971290495,
+            "mean": -0.08197238700852771,
+            "miss": 0.00023266998884262062,
+            "miss_p": 0.015253523817224026,
+            "mse": 5.7775778807082906e-05,
+            "net20": 1.7495071931526088e-05,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.00041798769999999973,
+            "unknown": 0.00013710001396683393,
+            "unknown_p": 0.011708971516185097
+          }
+        },
+        "depth_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": -58.12119446057791,
+              "delta": -0.000732840492910395,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.000732840492910395,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 6.883382752675971e-13,
+              "delta": 1.599198204416119e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.599198204416119e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -65.62407857748244,
+              "delta": -3.7914822483081794e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -3.7914822483081794e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -6.550315845288424e-13,
+              "delta": -1.1519648082658485e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.1519648082658485e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0017760159999999998,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0017760159999999998,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -71.58490855917651,
+              "delta": -0.0010530183000000003,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010530183000000003,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 8.881784197001252e-14,
+              "delta": 1.3552527156068805e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.3552527156068805e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005280429072190736,
+            "mass_at_max": 0.0003906247931454855,
+            "mass_worst_settled": 0.0002214058215952151,
+            "mean": -0.07882791228620545,
+            "miss": 0.00023266998884262062,
+            "miss_p": 0.015253523817224026,
+            "mse": 1.9860956323954274e-05,
+            "net20": 1.7495071931526088e-05,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.00041798769999999973,
+            "unknown": 0.00013710001396683393,
+            "unknown_p": 0.011708971516185097
+          }
+        },
+        "plain_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 0.11879325931709594,
+              "delta": 1.4978444872019991e-06,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.4978444872019991e-06,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -65.62407857743662,
+              "delta": -3.7914822483055326e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -3.7914822483055326e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -4.412516553904922,
+              "delta": -7.836699999999998e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -7.836699999999998e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 10.04252192037287,
+              "delta": 0.00014772610000000018,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.00014772610000000018,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0012623812446166706,
+            "mass_at_max": 0.0031035328514127077,
+            "mass_worst_settled": 0.0,
+            "mean": -0.07882791228620842,
+            "miss": 0.00023266998884261903,
+            "miss_p": 0.015253523817223974,
+            "mse": 1.9860956323980746e-05,
+            "net20": 1.7495071931526203e-05,
+            "pin10": 0.0016976489999999999,
+            "pin50": 0.0,
+            "pin90": 0.0016187321000000001,
+            "unknown": 0.0001371000139668338,
+            "unknown_p": 0.011708971516185092
+          }
+        }
+      },
+      "issuers": 1,
+      "max_shift": [
+        0.002501274949071148,
+        0.0002213357993758679,
+        0.0024763912065626187
+      ],
+      "n": 1,
+      "profiles": 1,
+      "v3_clipped": 0
+    },
+    "2000000000": {
+      "arms": {
+        "base": {
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0013088974941491693,
+            "mass_at_max": 0.0004970884979423331,
+            "mass_worst_settled": 2.3129557326353198e-07,
+            "mean": -0.07549616764681057,
+            "miss": 0.0002740121297488066,
+            "miss_p": 0.016553311745653998,
+            "mse": 9.232226618149957e-05,
+            "net20": 1.1819193317344225e-05,
+            "pin10": 0.0021282349500000007,
+            "pin50": 0.0,
+            "pin90": 0.0014675591499999992,
+            "unknown": 0.00015618262935249705,
+            "unknown_p": 0.012497304883553776
+          }
+        },
+        "depth_fixed": {
+          "paired": {
+            "crps": {
+              "change_pct": -59.707498231848845,
+              "delta": -0.0007815099481758292,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007815099481758292,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 4.640732242933154e-12,
+              "delta": 1.2739375526704677e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.2739375526704677e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -70.85123579036122,
+              "delta": -6.541146649925919e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -6.541146649925919e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 2.6645352591003757e-13,
+              "delta": 3.218725199566341e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 3.218725199566341e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0021282349500000007,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0021282349500000007,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -71.54974639352699,
+              "delta": -0.0010500348499999997,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010500348499999997,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 3.9968028886505635e-13,
+              "delta": 6.2341624917916505e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 6.2341624917916505e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005273875459733401,
+            "mass_at_max": 0.00048608301808716285,
+            "mass_worst_settled": 5.528141888030679e-08,
+            "mean": -0.07107528201719462,
+            "miss": 0.00027401212974881935,
+            "miss_p": 0.016553311745654383,
+            "mse": 2.691079968224039e-05,
+            "net20": 1.1819193317344258e-05,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0004175242999999994,
+            "unknown": 0.00015618262935249768,
+            "unknown_p": 0.0124973048835538
+          }
+        },
+        "depth_mean": {
+          "paired": {
+            "crps": {
+              "change_pct": -57.488480428609215,
+              "delta": -0.0007524652797545016,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007524652797545016,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 4.640732242933154e-12,
+              "delta": 1.2739375526704677e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.2739375526704677e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": 1.63202784619898e-10,
+              "delta": 1.5067699692117298e-16,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.5067699692117298e-16,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 2.6645352591003757e-13,
+              "delta": 3.218725199566341e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 3.218725199566341e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0021282349500000007,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0021282349500000007,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -72.07761949492803,
+              "delta": -0.0010577816999999994,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010577816999999994,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 3.9968028886505635e-13,
+              "delta": 6.2341624917916505e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 6.2341624917916505e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005564322143946678,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.0038444875033576426,
+            "mean": -0.07549616764681841,
+            "miss": 0.00027401212974881935,
+            "miss_p": 0.016553311745654383,
+            "mse": 9.232226618165025e-05,
+            "net20": 1.1819193317344258e-05,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0004097774499999997,
+            "unknown": 0.00015618262935249768,
+            "unknown_p": 0.0124973048835538
+          }
+        },
+        "depth_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": -59.33630554023013,
+              "delta": -0.0007766514163367669,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007766514163367669,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 4.640732242933154e-12,
+              "delta": 1.2739375526704677e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.2739375526704677e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -54.48116179601175,
+              "delta": -5.029824321208742e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -5.029824321208742e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 2.6645352591003757e-13,
+              "delta": 3.218725199566341e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 3.218725199566341e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0021282349500000007,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0021282349500000007,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -71.54974639352699,
+              "delta": -0.0010500348499999997,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010500348499999997,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 3.9968028886505635e-13,
+              "delta": 6.2341624917916505e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 6.2341624917916505e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005322460778124025,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.0007429449768861065,
+            "mean": -0.0723703138457852,
+            "miss": 0.00027401212974881935,
+            "miss_p": 0.016553311745654383,
+            "mse": 4.2024022969412155e-05,
+            "net20": 1.1819193317344258e-05,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0004175242999999994,
+            "unknown": 0.00015618262935249768,
+            "unknown_p": 0.0124973048835538
+          }
+        },
+        "plain_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": -0.5215575687089524,
+              "delta": -6.8266539473768595e-06,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -6.8266539473768595e-06,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -54.48116179597764,
+              "delta": -5.029824321205593e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -5.029824321205593e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -12.115962572647376,
+              "delta": -0.0002578561500000006,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0002578561500000006,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 1.9919708176668882,
+              "delta": 2.9233350000000373e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 2.9233350000000373e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0013020708402017925,
+            "mass_at_max": 0.003096092668468108,
+            "mass_worst_settled": 0.0,
+            "mean": -0.07237031384578763,
+            "miss": 0.0002740121297488066,
+            "miss_p": 0.016553311745653998,
+            "mse": 4.2024022969443645e-05,
+            "net20": 1.1819193317344225e-05,
+            "pin10": 0.0018703788,
+            "pin50": 0.0,
+            "pin90": 0.0014967924999999996,
+            "unknown": 0.00015618262935249705,
+            "unknown_p": 0.012497304883553776
+          }
+        }
+      },
+      "issuers": 1,
+      "max_shift": [
+        0.004311974628131461,
+        0.0007428896954672262,
+        0.0025990041705257778
+      ],
+      "n": 1,
+      "profiles": 1,
+      "v3_clipped": 0
+    },
+    "500000000": {
+      "arms": {
+        "base": {
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0011000747240927644,
+            "mass_at_max": 0.00045250343786321464,
+            "mass_worst_settled": 2.1576518426599432e-07,
+            "mean": -0.10008296467618337,
+            "miss": 0.00022588721864904473,
+            "miss_p": 0.015029544858346334,
+            "mse": 7.646380865774332e-05,
+            "net20": 6.257728078333214e-06,
+            "pin10": 0.001697013,
+            "pin50": 0.0,
+            "pin90": 0.0013976643999999993,
+            "unknown": 0.00013512501373697634,
+            "unknown_p": 0.011624328528434506
+          }
+        },
+        "depth_fixed": {
+          "paired": {
+            "crps": {
+              "change_pct": -61.486455123377425,
+              "delta": -0.0006763969515529156,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0006763969515529156,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 1.2434497875801753e-12,
+              "delta": 2.8189256484623115e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 2.8189256484623115e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -55.43709085088122,
+              "delta": -4.238931107363715e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -4.238931107363715e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -6.661338147750939e-14,
+              "delta": -4.235164736271502e-21,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -4.235164736271502e-21,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.001697013,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.001697013,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -76.88837177222227,
+              "delta": -0.0010746413999999994,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0010746413999999994,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -1.5543122344752192e-13,
+              "delta": -2.168404344971009e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.168404344971009e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.00042367777253984884,
+            "mass_at_max": 0.00043671098394614677,
+            "mass_worst_settled": 7.001768176640881e-08,
+            "mean": -0.09717594251455064,
+            "miss": 0.00022588721864904754,
+            "miss_p": 0.015029544858346428,
+            "mse": 3.4074497584106174e-05,
+            "net20": 6.25772807833321e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.000323023,
+            "unknown": 0.00013512501373697612,
+            "unknown_p": 0.011624328528434497
+          }
+        },
+        "depth_mean": {
+          "paired": {
+            "crps": {
+              "change_pct": -59.495368864782236,
+              "delta": -0.0006544935148872257,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0006544935148872257,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 1.2434497875801753e-12,
+              "delta": 2.8189256484623115e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 2.8189256484623115e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -4.665157149474908e-11,
+              "delta": -3.5670251474773096e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -3.5670251474773096e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -6.661338147750939e-14,
+              "delta": -4.235164736271502e-21,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -4.235164736271502e-21,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.001697013,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.001697013,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -78.99105107062893,
+              "delta": -0.0011040297999999988,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0011040297999999988,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -1.5543122344752192e-13,
+              "delta": -2.168404344971009e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.168404344971009e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.00044558120920553876,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.002230219882193304,
+            "mean": -0.10008296467618133,
+            "miss": 0.00022588721864904754,
+            "miss_p": 0.015029544858346428,
+            "mse": 7.646380865770765e-05,
+            "net20": 6.25772807833321e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.00029363460000000056,
+            "unknown": 0.00013512501373697612,
+            "unknown_p": 0.011624328528434497
+          }
+        },
+        "depth_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": -50.407837440753944,
+              "delta": -0.0005545238786475032,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0005545238786475032,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 1.2434497875801753e-12,
+              "delta": 2.8189256484623115e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 2.8189256484623115e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -97.57048114295539,
+              "delta": -7.460610600758893e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -7.460610600758893e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -6.661338147750939e-14,
+              "delta": -4.235164736271502e-21,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -4.235164736271502e-21,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.001697013,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.001697013,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -70.07723742552218,
+              "delta": -0.0009794445999999997,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0009794445999999997,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -1.5543122344752192e-13,
+              "delta": -2.168404344971009e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.168404344971009e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0005455508454452612,
+            "mass_at_max": 0.002501545138176245,
+            "mass_worst_settled": 0.0,
+            "mean": -0.09270158166014746,
+            "miss": 0.00022588721864904754,
+            "miss_p": 0.015029544858346428,
+            "mse": 1.8577026501543852e-06,
+            "net20": 6.25772807833321e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.00041821979999999973,
+            "unknown": 0.00013512501373697612,
+            "unknown_p": 0.011624328528434497
+          }
+        },
+        "plain_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 10.633192738001252,
+              "delta": 0.00011697306567481913,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.00011697306567481913,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -97.57048114301054,
+              "delta": -7.460610600763112e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -7.460610600763112e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -33.590549984001306,
+              "delta": -0.0005700360000000001,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0005700360000000001,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 98.79590551208153,
+              "delta": 0.0013808352000000007,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0013808352000000007,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0012170477897675835,
+            "mass_at_max": 0.002501545138176246,
+            "mass_worst_settled": 0.0,
+            "mean": -0.09270158166013198,
+            "miss": 0.00022588721864904473,
+            "miss_p": 0.015029544858346334,
+            "mse": 1.8577026501122047e-06,
+            "net20": 6.257728078333214e-06,
+            "pin10": 0.001126977,
+            "pin50": 0.0,
+            "pin90": 0.0027784996,
+            "unknown": 0.00013512501373697634,
+            "unknown_p": 0.011624328528434506
+          }
+        }
+      },
+      "issuers": 1,
+      "max_shift": [
+        0.0022301498645115377,
+        0.01092211781440883,
+        0.02306582614567619
+      ],
+      "n": 1,
+      "profiles": 1,
+      "v3_clipped": 0
+    },
+    "all": {
+      "arms": {
+        "base": {
+          "point": {
+            "cover": 1.0,
+            "crps": 0.001793449428489505,
+            "mass_at_max": 0.00045057869775835623,
+            "mass_worst_settled": 3.263311612930957e-07,
+            "mean": -0.1264405743749694,
+            "miss": 0.0004060505872905109,
+            "miss_p": 0.019174151250111574,
+            "mse": 0.00016830309542954384,
+            "net20": 9.161340121248239e-06,
+            "pin10": 0.0020007909875,
+            "pin50": 0.0,
+            "pin90": 0.002275835887499999,
+            "unknown": 0.000399043415092468,
+            "unknown_p": 0.01750079908322196
+          }
+        },
+        "depth_fixed": {
+          "paired": {
+            "crps": {
+              "change_pct": -40.63438841217963,
+              "delta": -0.0007287572067484413,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007287572067484413,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 2.886579864025407e-13,
+              "delta": 1.0909784360635388e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.0909784360635388e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -53.67400146054804,
+              "delta": -9.033500589900094e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -9.033500589900094e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -2.55351295663786e-13,
+              "delta": -2.4246318115154347e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.4246318115154347e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0020007909875,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0020007909875,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -32.871225100584056,
+              "delta": -0.0007480951374999999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007480951374999999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -4.440892098500626e-14,
+              "delta": -1.8973538018496328e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.8973538018496328e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0010646922217410638,
+            "mass_at_max": 0.0004378444193913739,
+            "mass_worst_settled": 5.145501042216755e-08,
+            "mean": -0.12226698601188701,
+            "miss": 0.00040605058729051204,
+            "miss_p": 0.019174151250111654,
+            "mse": 7.796808953054291e-05,
+            "net20": 9.161340121248215e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0015277407499999995,
+            "unknown": 0.00039904341509246785,
+            "unknown_p": 0.017500799083221958
+          }
+        },
+        "depth_mean": {
+          "paired": {
+            "crps": {
+              "change_pct": -37.3768822306941,
+              "delta": -0.0006703354807535786,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0006703354807535786,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 2.886579864025407e-13,
+              "delta": 1.0909784360635388e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.0909784360635388e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": 1.028066520802895e-11,
+              "delta": 1.728624838756576e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.728624838756576e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -2.55351295663786e-13,
+              "delta": -2.4246318115154347e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.4246318115154347e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0020007909875,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0020007909875,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -35.6800859174429,
+              "delta": -0.0008120201999999991,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0008120201999999991,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -4.440892098500626e-14,
+              "delta": -1.8973538018496328e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.8973538018496328e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0011231139477359264,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.0035990392802036095,
+            "mean": -0.12644057437497105,
+            "miss": 0.00040605058729051204,
+            "miss_p": 0.019174151250111654,
+            "mse": 0.00016830309542956114,
+            "net20": 9.161340121248215e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0014638156875000003,
+            "unknown": 0.00039904341509246785,
+            "unknown_p": 0.017500799083221958
+          }
+        },
+        "depth_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 30.838389549674574,
+              "delta": 0.000553070921134006,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.000553070921134006,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 2.886579864025407e-13,
+              "delta": 1.0909784360635388e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.0909784360635388e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -84.37232319730187,
+              "delta": -0.00014200123162687816,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.00014200123162687816,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -2.55351295663786e-13,
+              "delta": -2.4246318115154347e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.4246318115154347e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0020007909875,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0020007909875,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 162.49815431825598,
+              "delta": 0.003698191312499999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.003698191312499999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -4.440892098500626e-14,
+              "delta": -1.8973538018496328e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.8973538018496328e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.002346520349623511,
+            "mass_at_max": 0.0009820510683287357,
+            "mass_worst_settled": 0.00024108769962033038,
+            "mean": -0.11613429078348778,
+            "miss": 0.00040605058729051204,
+            "miss_p": 0.019174151250111654,
+            "mse": 2.6301863802665716e-05,
+            "net20": 9.161340121248215e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.005974027199999999,
+            "unknown": 0.00039904341509246785,
+            "unknown_p": 0.017500799083221958
+          }
+        },
+        "plain_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 61.61216381874868,
+              "delta": 0.0011049829998873656,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0011049829998873656,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -84.37232319730855,
+              "delta": -0.0001420012316268894,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0001420012316268894,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -41.33564138717914,
+              "delta": -0.0008270397874999999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0008270397874999999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 213.47164965558184,
+              "delta": 0.004858264412499999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.004858264412499999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0028984324283768707,
+            "mass_at_max": 0.0024343012500125695,
+            "mass_worst_settled": 0.0,
+            "mean": -0.11613429078348644,
+            "miss": 0.0004060505872905109,
+            "miss_p": 0.019174151250111574,
+            "mse": 2.630186380265447e-05,
+            "net20": 9.161340121248239e-06,
+            "pin10": 0.0011737511999999999,
+            "pin50": 0.0,
+            "pin90": 0.007134100299999999,
+            "unknown": 0.000399043415092468,
+            "unknown_p": 0.01750079908322196
+          }
+        }
+      },
+      "issuers": 1,
+      "max_shift": [
+        0.0058200942652513014,
+        0.12646149839539814,
+        0.12011239318311495
+      ],
+      "n": 1,
+      "profiles": 4,
+      "v3_clipped": 0
+    },
+    "fee300": {
+      "arms": {
+        "base": {
+          "point": {
+            "cover": 1.0,
+            "crps": 0.001793449428489505,
+            "mass_at_max": 0.00045057869775835623,
+            "mass_worst_settled": 3.263311612930957e-07,
+            "mean": -0.1264405743749694,
+            "miss": 0.0004060505872905109,
+            "miss_p": 0.019174151250111574,
+            "mse": 0.00016830309542954384,
+            "net20": 9.161340121248239e-06,
+            "pin10": 0.0020007909875,
+            "pin50": 0.0,
+            "pin90": 0.002275835887499999,
+            "unknown": 0.000399043415092468,
+            "unknown_p": 0.01750079908322196
+          }
+        },
+        "depth_fixed": {
+          "paired": {
+            "crps": {
+              "change_pct": -40.63438841217963,
+              "delta": -0.0007287572067484413,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007287572067484413,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 2.886579864025407e-13,
+              "delta": 1.0909784360635388e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.0909784360635388e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -53.67400146054804,
+              "delta": -9.033500589900094e-05,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -9.033500589900094e-05,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -2.55351295663786e-13,
+              "delta": -2.4246318115154347e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.4246318115154347e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0020007909875,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0020007909875,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -32.871225100584056,
+              "delta": -0.0007480951374999999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0007480951374999999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -4.440892098500626e-14,
+              "delta": -1.8973538018496328e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.8973538018496328e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0010646922217410638,
+            "mass_at_max": 0.0004378444193913739,
+            "mass_worst_settled": 5.145501042216755e-08,
+            "mean": -0.12226698601188701,
+            "miss": 0.00040605058729051204,
+            "miss_p": 0.019174151250111654,
+            "mse": 7.796808953054291e-05,
+            "net20": 9.161340121248215e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0015277407499999995,
+            "unknown": 0.00039904341509246785,
+            "unknown_p": 0.017500799083221958
+          }
+        },
+        "depth_mean": {
+          "paired": {
+            "crps": {
+              "change_pct": -37.3768822306941,
+              "delta": -0.0006703354807535786,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0006703354807535786,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 2.886579864025407e-13,
+              "delta": 1.0909784360635388e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.0909784360635388e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": 1.028066520802895e-11,
+              "delta": 1.728624838756576e-17,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.728624838756576e-17,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -2.55351295663786e-13,
+              "delta": -2.4246318115154347e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.4246318115154347e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0020007909875,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0020007909875,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": -35.6800859174429,
+              "delta": -0.0008120201999999991,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0008120201999999991,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -4.440892098500626e-14,
+              "delta": -1.8973538018496328e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.8973538018496328e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0011231139477359264,
+            "mass_at_max": 0.0,
+            "mass_worst_settled": 0.0035990392802036095,
+            "mean": -0.12644057437497105,
+            "miss": 0.00040605058729051204,
+            "miss_p": 0.019174151250111654,
+            "mse": 0.00016830309542956114,
+            "net20": 9.161340121248215e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.0014638156875000003,
+            "unknown": 0.00039904341509246785,
+            "unknown_p": 0.017500799083221958
+          }
+        },
+        "depth_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 30.838389549674574,
+              "delta": 0.000553070921134006,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.000553070921134006,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 2.886579864025407e-13,
+              "delta": 1.0909784360635388e-18,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 1.0909784360635388e-18,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -84.37232319730187,
+              "delta": -0.00014200123162687816,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.00014200123162687816,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": -2.55351295663786e-13,
+              "delta": -2.4246318115154347e-20,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -2.4246318115154347e-20,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -100.0,
+              "delta": -0.0020007909875,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0020007909875,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 162.49815431825598,
+              "delta": 0.003698191312499999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.003698191312499999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": -4.440892098500626e-14,
+              "delta": -1.8973538018496328e-19,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -1.8973538018496328e-19,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.002346520349623511,
+            "mass_at_max": 0.0009820510683287357,
+            "mass_worst_settled": 0.00024108769962033038,
+            "mean": -0.11613429078348778,
+            "miss": 0.00040605058729051204,
+            "miss_p": 0.019174151250111654,
+            "mse": 2.6301863802665716e-05,
+            "net20": 9.161340121248215e-06,
+            "pin10": 0.0,
+            "pin50": 0.0,
+            "pin90": 0.005974027199999999,
+            "unknown": 0.00039904341509246785,
+            "unknown_p": 0.017500799083221958
+          }
+        },
+        "plain_v3": {
+          "paired": {
+            "crps": {
+              "change_pct": 61.61216381874868,
+              "delta": 0.0011049829998873656,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0011049829998873656,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "miss": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "mse": {
+              "change_pct": -84.37232319730855,
+              "delta": -0.0001420012316268894,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0001420012316268894,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "net20": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin10": {
+              "change_pct": -41.33564138717914,
+              "delta": -0.0008270397874999999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": -0.0008270397874999999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin50": {
+              "change_pct": null,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "pin90": {
+              "change_pct": 213.47164965558184,
+              "delta": 0.004858264412499999,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.004858264412499999,
+              "omit_one_day": null,
+              "week_ci95": null
+            },
+            "unknown": {
+              "change_pct": 0.0,
+              "delta": 0.0,
+              "drop_10_delta": null,
+              "issuer_ci95": null,
+              "issuer_equal_delta": 0.0,
+              "omit_one_day": null,
+              "week_ci95": null
+            }
+          },
+          "point": {
+            "cover": 1.0,
+            "crps": 0.0028984324283768707,
+            "mass_at_max": 0.0024343012500125695,
+            "mass_worst_settled": 0.0,
+            "mean": -0.11613429078348644,
+            "miss": 0.0004060505872905109,
+            "miss_p": 0.019174151250111574,
+            "mse": 2.630186380265447e-05,
+            "net20": 9.161340121248239e-06,
+            "pin10": 0.0011737511999999999,
+            "pin50": 0.0,
+            "pin90": 0.007134100299999999,
+            "unknown": 0.000399043415092468,
+            "unknown_p": 0.01750079908322196
+          }
+        }
+      },
+      "issuers": 1,
+      "max_shift": [
+        0.0058200942652513014,
+        0.12646149839539814,
+        0.12011239318311495
+      ],
+      "n": 1,
+      "profiles": 4,
+      "v3_clipped": 0
+    },
+    "watch": {
+      "n": 0,
+      "profiles": 0
+    }
+  },
+  "model": "174072a695f5f6004a536d3101295961e50b5936bf9e108ed23173751c92be64",
+  "promotion": false,
+  "sample": "first",
+  "total": 1
+}

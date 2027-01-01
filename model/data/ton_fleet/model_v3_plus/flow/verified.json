@@ -1,0 +1,28 @@
+{
+  "attempts": {
+    "200": 5850,
+    "500": 1
+  },
+  "commitment": "29610ab777958f27d66ff6ff952d59bfb05cc84f7d3234bc0b75474bb7bf36f7",
+  "execution_allowed": false,
+  "lanes": {
+    "1": 650,
+    "2": 650,
+    "3": 650,
+    "4": 650,
+    "5": 650,
+    "6": 650,
+    "7": 650,
+    "8": 650,
+    "9": 650
+  },
+  "plan": "04919e8d926e154f4ca868d91eef9be847b17771a8e30d315c202d1d995956b6",
+  "status": {
+    "capped": 517,
+    "empty": 2099,
+    "verified": 3234
+  },
+  "successful_wire_bytes": 26083792,
+  "transactions": 37601,
+  "wallets": 5850
+}

@@ -1,0 +1,448 @@
+{
+  "execution_allowed": false,
+  "extra": {
+    "all": {
+      "additional_conflicts": 0,
+      "changed": 0,
+      "changed_tokens": 0,
+      "decreases": 0,
+      "increases": 0,
+      "increases_by_field": {
+        "failed": 0,
+        "gain": 0,
+        "positive": 0,
+        "risk": 0,
+        "robust": 0,
+        "roi": 0
+      },
+      "loss": {
+        "joint": {
+          "combined": 0.001745843429,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.001360576748,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        },
+        "joint_v3": {
+          "combined": 0.00167699151,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.000947465234,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        },
+        "v3": {
+          "combined": 0.00167699151,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.000947465234,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        },
+        "v3_plus": {
+          "combined": 0.001745843429,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.001360576748,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        }
+      },
+      "max_single_loss_increase": {
+        "failed": 0.0,
+        "gain": 0.0,
+        "positive": 0.0,
+        "risk": 0.0,
+        "robust": 0.0,
+        "roi": 0.0
+      },
+      "nonpositive_to_positive_mean": 0,
+      "positive_only": {
+        "baseline": 0.001360576748,
+        "limited": 0.001360576748,
+        "unavailable": 0
+      },
+      "positive_to_nonpositive_mean": 0,
+      "prior_hidden": 0,
+      "rows": 8,
+      "tokens": 2,
+      "v3_conflicts": 0
+    },
+    "by_nanoton": {
+      "100000000": {
+        "additional_conflicts": 0,
+        "changed": 0,
+        "changed_tokens": 0,
+        "decreases": 0,
+        "increases": 0,
+        "increases_by_field": {
+          "failed": 0,
+          "gain": 0,
+          "positive": 0,
+          "risk": 0,
+          "robust": 0,
+          "roi": 0
+        },
+        "loss": {
+          "joint": {
+            "combined": 0.003721526326,
+            "failed": 0.00459398015,
+            "gain": 5.495818e-05,
+            "positive": 5.3973626e-05,
+            "risk": 0.017497283797,
+            "robust": 1.7516039e-05,
+            "roi": 0.000111446167
+          },
+          "joint_v3": {
+            "combined": 0.003738359374,
+            "failed": 0.00459398015,
+            "gain": 5.495818e-05,
+            "positive": 0.00015497191,
+            "risk": 0.017497283797,
+            "robust": 1.7516039e-05,
+            "roi": 0.000111446167
+          },
+          "v3": {
+            "combined": 0.003738359374,
+            "failed": 0.00459398015,
+            "gain": 5.495818e-05,
+            "positive": 0.00015497191,
+            "risk": 0.017497283797,
+            "robust": 1.7516039e-05,
+            "roi": 0.000111446167
+          },
+          "v3_plus": {
+            "combined": 0.003721526326,
+            "failed": 0.00459398015,
+            "gain": 5.495818e-05,
+            "positive": 5.3973626e-05,
+            "risk": 0.017497283797,
+            "robust": 1.7516039e-05,
+            "roi": 0.000111446167
+          }
+        },
+        "max_single_loss_increase": {
+          "failed": 0.0,
+          "gain": 0.0,
+          "positive": 0.0,
+          "risk": 0.0,
+          "robust": 0.0,
+          "roi": 0.0
+        },
+        "nonpositive_to_positive_mean": 0,
+        "positive_only": {
+          "baseline": 5.3973626e-05,
+          "limited": 5.3973626e-05,
+          "unavailable": 0
+        },
+        "positive_to_nonpositive_mean": 0,
+        "prior_hidden": 0,
+        "rows": 2,
+        "tokens": 2,
+        "v3_conflicts": 0
+      },
+      "1000000000": {
+        "additional_conflicts": 0,
+        "changed": 0,
+        "changed_tokens": 0,
+        "decreases": 0,
+        "increases": 0,
+        "increases_by_field": {
+          "failed": 0,
+          "gain": 0,
+          "positive": 0,
+          "risk": 0,
+          "robust": 0,
+          "roi": 0
+        },
+        "loss": {
+          "joint": {
+            "combined": 0.00105262077,
+            "failed": 0.004248145906,
+            "gain": 3.8906091e-05,
+            "positive": 0.001651045456,
+            "risk": 0.000343140047,
+            "robust": 1.2315912e-05,
+            "roi": 2.217121e-05
+          },
+          "joint_v3": {
+            "combined": 0.000966079233,
+            "failed": 0.004248145906,
+            "gain": 3.8906091e-05,
+            "positive": 0.001131796232,
+            "risk": 0.000343140047,
+            "robust": 1.2315912e-05,
+            "roi": 2.217121e-05
+          },
+          "v3": {
+            "combined": 0.000966079233,
+            "failed": 0.004248145906,
+            "gain": 3.8906091e-05,
+            "positive": 0.001131796232,
+            "risk": 0.000343140047,
+            "robust": 1.2315912e-05,
+            "roi": 2.217121e-05
+          },
+          "v3_plus": {
+            "combined": 0.00105262077,
+            "failed": 0.004248145906,
+            "gain": 3.8906091e-05,
+            "positive": 0.001651045456,
+            "risk": 0.000343140047,
+            "robust": 1.2315912e-05,
+            "roi": 2.217121e-05
+          }
+        },
+        "max_single_loss_increase": {
+          "failed": 0.0,
+          "gain": 0.0,
+          "positive": 0.0,
+          "risk": 0.0,
+          "robust": 0.0,
+          "roi": 0.0
+        },
+        "nonpositive_to_positive_mean": 0,
+        "positive_only": {
+          "baseline": 0.001651045456,
+          "limited": 0.001651045456,
+          "unavailable": 0
+        },
+        "positive_to_nonpositive_mean": 0,
+        "prior_hidden": 0,
+        "rows": 2,
+        "tokens": 2,
+        "v3_conflicts": 0
+      },
+      "2000000000": {
+        "additional_conflicts": 0,
+        "changed": 0,
+        "changed_tokens": 0,
+        "decreases": 0,
+        "increases": 0,
+        "increases_by_field": {
+          "failed": 0,
+          "gain": 0,
+          "positive": 0,
+          "risk": 0,
+          "robust": 0,
+          "roi": 0
+        },
+        "loss": {
+          "joint": {
+            "combined": 0.001276636383,
+            "failed": 0.00460349691,
+            "gain": 4.151063e-05,
+            "positive": 0.002626302011,
+            "risk": 0.000331879211,
+            "robust": 1.3037722e-05,
+            "roi": 4.3591814e-05
+          },
+          "joint_v3": {
+            "combined": 0.001146956103,
+            "failed": 0.00460349691,
+            "gain": 4.151063e-05,
+            "positive": 0.001848220335,
+            "risk": 0.000331879211,
+            "robust": 1.3037722e-05,
+            "roi": 4.3591814e-05
+          },
+          "v3": {
+            "combined": 0.001146956103,
+            "failed": 0.00460349691,
+            "gain": 4.151063e-05,
+            "positive": 0.001848220335,
+            "risk": 0.000331879211,
+            "robust": 1.3037722e-05,
+            "roi": 4.3591814e-05
+          },
+          "v3_plus": {
+            "combined": 0.001276636383,
+            "failed": 0.00460349691,
+            "gain": 4.151063e-05,
+            "positive": 0.002626302011,
+            "risk": 0.000331879211,
+            "robust": 1.3037722e-05,
+            "roi": 4.3591814e-05
+          }
+        },
+        "max_single_loss_increase": {
+          "failed": 0.0,
+          "gain": 0.0,
+          "positive": 0.0,
+          "risk": 0.0,
+          "robust": 0.0,
+          "roi": 0.0
+        },
+        "nonpositive_to_positive_mean": 0,
+        "positive_only": {
+          "baseline": 0.002626302011,
+          "limited": 0.002626302011,
+          "unavailable": 0
+        },
+        "positive_to_nonpositive_mean": 0,
+        "prior_hidden": 0,
+        "rows": 2,
+        "tokens": 2,
+        "v3_conflicts": 0
+      },
+      "500000000": {
+        "additional_conflicts": 0,
+        "changed": 0,
+        "changed_tokens": 0,
+        "decreases": 0,
+        "increases": 0,
+        "increases_by_field": {
+          "failed": 0,
+          "gain": 0,
+          "positive": 0,
+          "risk": 0,
+          "robust": 0,
+          "roi": 0
+        },
+        "loss": {
+          "joint": {
+            "combined": 0.000932590235,
+            "failed": 0.004060251317,
+            "gain": 3.9457297e-05,
+            "positive": 0.001110985899,
+            "risk": 0.000369979092,
+            "robust": 1.2537556e-05,
+            "roi": 2.330249e-06
+          },
+          "joint_v3": {
+            "combined": 0.000856571328,
+            "failed": 0.004060251317,
+            "gain": 3.9457297e-05,
+            "positive": 0.000654872459,
+            "risk": 0.000369979092,
+            "robust": 1.2537556e-05,
+            "roi": 2.330249e-06
+          },
+          "v3": {
+            "combined": 0.000856571328,
+            "failed": 0.004060251317,
+            "gain": 3.9457297e-05,
+            "positive": 0.000654872459,
+            "risk": 0.000369979092,
+            "robust": 1.2537556e-05,
+            "roi": 2.330249e-06
+          },
+          "v3_plus": {
+            "combined": 0.000932590235,
+            "failed": 0.004060251317,
+            "gain": 3.9457297e-05,
+            "positive": 0.001110985899,
+            "risk": 0.000369979092,
+            "robust": 1.2537556e-05,
+            "roi": 2.330249e-06
+          }
+        },
+        "max_single_loss_increase": {
+          "failed": 0.0,
+          "gain": 0.0,
+          "positive": 0.0,
+          "risk": 0.0,
+          "robust": 0.0,
+          "roi": 0.0
+        },
+        "nonpositive_to_positive_mean": 0,
+        "positive_only": {
+          "baseline": 0.001110985899,
+          "limited": 0.001110985899,
+          "unavailable": 0
+        },
+        "positive_to_nonpositive_mean": 0,
+        "prior_hidden": 0,
+        "rows": 2,
+        "tokens": 2,
+        "v3_conflicts": 0
+      }
+    },
+    "input": "441c6031248073a2ababf69d37ee1b8363056e8f0f6fa49ac603622f8b0c9702",
+    "launches": 2,
+    "previously_visible": {
+      "additional_conflicts": 0,
+      "changed": 0,
+      "changed_tokens": 0,
+      "decreases": 0,
+      "increases": 0,
+      "increases_by_field": {
+        "failed": 0,
+        "gain": 0,
+        "positive": 0,
+        "risk": 0,
+        "robust": 0,
+        "roi": 0
+      },
+      "loss": {
+        "joint": {
+          "combined": 0.001745843429,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.001360576748,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        },
+        "joint_v3": {
+          "combined": 0.00167699151,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.000947465234,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        },
+        "v3": {
+          "combined": 0.00167699151,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.000947465234,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        },
+        "v3_plus": {
+          "combined": 0.001745843429,
+          "failed": 0.004376468571,
+          "gain": 4.3708049e-05,
+          "positive": 0.001360576748,
+          "risk": 0.004635570537,
+          "robust": 1.3851807e-05,
+          "roi": 4.488486e-05
+        }
+      },
+      "max_single_loss_increase": {
+        "failed": 0.0,
+        "gain": 0.0,
+        "positive": 0.0,
+        "risk": 0.0,
+        "robust": 0.0,
+        "roi": 0.0
+      },
+      "nonpositive_to_positive_mean": 0,
+      "positive_only": {
+        "baseline": 0.001360576748,
+        "limited": 0.001360576748,
+        "unavailable": 0
+      },
+      "positive_to_nonpositive_mean": 0,
+      "prior_hidden": 0,
+      "rows": 8,
+      "tokens": 2,
+      "v3_conflicts": 0
+    },
+    "watch": {
+      "rows": 0,
+      "tokens": 0
+    }
+  },
+  "operator": "f15aeec40d3864b460c63e0164b1d0117ca0816d49e7f3eb196dbd3ad828cd1c",
+  "promotion": false,
+  "training": false
+}

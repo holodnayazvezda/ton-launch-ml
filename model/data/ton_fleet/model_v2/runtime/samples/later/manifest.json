@@ -1,0 +1,11 @@
+{
+  "cases": 99,
+  "excluded_pre_issue": 0,
+  "execution_allowed": false,
+  "jobs": "ac8b86758a94fae6736e6c70d9eabcbf102a59b7d8c3a50118080ae332186962",
+  "max_transactions": 28,
+  "model": "41c667fab5ade03301f5dd86077282668c0d0896ea6445f0d404d0b29c707bed",
+  "scores": "a42bc9508584798058ecad75efd92bf4dbb968c619d9ce4efe5aad941636094f",
+  "source": "b9f9830df773a074fec1a11077cd9ff8a9844fa25616950799b7e2c32cccecab",
+  "tag": "later"
+}

@@ -1,0 +1,25 @@
+{
+  "after": [
+    "20270101T074500Z_20270101T084500Z"
+  ],
+  "before": [],
+  "code": "c309d6e71ce20c973c8a157b11b8254463aadb39fbe906aac0d1223d0fd71783",
+  "created_ns": 1798777585488960000,
+  "diagnostics": {
+    "cash": "234d35d5ca67b6f5ef0ea054bfe65624f25a4067966bcf27dce111f462ac6002",
+    "demand": "97caeaa94a898b7c217102d56003dff64e8e3b1001249f81e6c2d3684d12537b",
+    "forest": "8a73e74e1832c5b96a0b680e5b0d0888fe228472bf287c6da383d95a6a79ea6d",
+    "grid": "b8be1c2da9f1f385fe5889df87e05cae37a335b7236ed670013391bb762dee3e",
+    "payoff": "2b92a087a56e411453f4321170e434e98f6eeb0b8ccbef4a77d3c1d28479e7fc"
+  },
+  "end": 1798793100,
+  "execution_allowed": false,
+  "max_requests": 1600,
+  "original": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+  "predictor": "43a3a40cdfcfb84d08f389019182c067437a3beb89e4b5c5b801c7d94255166e",
+  "purpose": "Additional sixth hour, registered separately. Same eligibility, forecast before verified outcomes. No overlap, tuning, changes to original protocols or model. Retain all V3 decisions and pairwise errors. Supplemental diagnostics are replays only. No profit or execution claim.",
+  "start": 1798789500,
+  "timestamp_basis": "Factory time, half-open UTC",
+  "training": false,
+  "v3_plus": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4"
+}

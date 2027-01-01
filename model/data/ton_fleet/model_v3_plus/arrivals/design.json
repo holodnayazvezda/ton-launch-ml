@@ -1,0 +1,50 @@
+{
+  "channels": [
+    "external_buy",
+    "creator_buy",
+    "sale"
+  ],
+  "clock": [
+    80,
+    85,
+    245
+  ],
+  "code": "7e5467991ea22ca71d0579b42581887d3480c08b87cda23bd993c7be063d2b3a",
+  "data": "ef4699ec9f6e9a4a28559583a0d2b220050477ac0997cc3e7a24ad574ce433c3",
+  "execution_allowed": false,
+  "future": {
+    "end": 1798789500,
+    "parent": "9db9a3dd685fa6ee771548418702c548752aaa4a1c977539b33d3610ae7becfb",
+    "rule": "Lock all fits before start. Replay only these two windows. Include every eligible launch even when empty. Same data source as previous protocols. No tuning.",
+    "slots": [
+      "20270101T054500Z_20270101T064500Z",
+      "20270101T064500Z_20270101T074500Z"
+    ],
+    "start": 1798782300
+  },
+  "knots": [
+    80,
+    100,
+    125,
+    165,
+    205,
+    245
+  ],
+  "model": "Three-channel discrete time conditionally Poisson process with nonnegative offspring mass. Events sharing one clock second cannot trigger each other. Fit by conditional likelihood from ages 80 to 244 inclusive given the observed prefix, with independent piecewise constant immigration on fixed age intervals. Normalize each positive lag geometric kernel to unit mass on integers 1..infinity, decay exp(-1/scale). L2 penalty 10 on excitation amplitudes, add one half pseudo-count per immigration rate with prior exposure 60 seconds. Use exact finite-horizon Poisson cluster recursion for probability of at least one buy, including all possible parent types during the unseen five-second gap. No path simulation and no horizon shortcuts.",
+  "primary": "Compare Brier error of the fixed 50:50 arithmetic mean of the existing eight-input ridge demand probability and the count forecast against the ridge on 606 later launches.",
+  "promotion": false,
+  "reference": "97caeaa94a898b7c217102d56003dff64e8e3b1001249f81e6c2d3684d12537b",
+  "sample": "Uranus v3.1, fee 3%, same age-80 eligibility as the demand study. Fit December 13–27 (847), compare December 28–31 (606). Restrict model fitting to confirmed series with the entire 245 seconds. Count only filled events at chain times. Previously viewed cohorts. A small, separate January timing cohort is supplementary.",
+  "secondary": "Always show raw process, intercept-only, and simple time-since-last-purchase control. Evaluate AP, log loss, calibration, issuer bootstrap 4000 paired draws and leave-one-day and ten-issuer sensitivity. Inspect cash for top group at each training 90th percentile. Report spectral radius of fitted offspring matrix. Include a sanity comparison with a truncated history that forgets all pre-80 excitation. No tuning after reading metrics, no promotion.",
+  "seconds": [
+    5,
+    20,
+    80
+  ],
+  "sources": [
+    "https://arxiv.org/abs/1502.04592",
+    "https://arxiv.org/abs/1301.1135"
+  ],
+  "target": "One or more filled buys other than by the creator in [85,245), regardless of whether an attempted entry would have worked. All input events must be in [0,80). Never reveal events in [80,85).",
+  "time_ns": 1798780524182520000
+}

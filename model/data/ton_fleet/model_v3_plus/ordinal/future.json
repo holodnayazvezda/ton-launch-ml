@@ -1,0 +1,2998 @@
+{
+  "clock": [
+    80,
+    85,
+    245
+  ],
+  "code": "14be574f626e9569ab1bd4393c5674a9e5acb0459b5b8a360ed80f16757c2cec",
+  "engine": "97ee2fcbcabcd8605ba2940acebbd694086f80e4ecbaf86042a9baa293b905e7",
+  "evidence": "Shared four future hours of indexed history; no independent sessions or proof of time of arrival. Not enough to certify profitable trading.",
+  "execution_allowed": false,
+  "labels": "ddaec38d14783d6cc2e7071a95650aa48af6dd01bfa3a7a722e0b3f78115170d",
+  "n": 3,
+  "n_all": 3,
+  "parent": "9db9a3dd685fa6ee771548418702c548752aaa4a1c977539b33d3610ae7becfb",
+  "plan": "797b54ee5e2a2210ff97a4523c10e8e830c0922546575a2a2888ee2f8aaa28f7",
+  "predictions": "d7553c2ad66a06c174b9639b2d489903b822a44e902fd5a1fe9e32080e0a9e4c",
+  "promotion": false,
+  "scores": {
+    "conditional": {
+      "by_size": {
+        "100000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.005432107177821295,
+                "difference": 0.00533572091597351,
+                "error_reduction_pct": -98.22561929114137,
+                "logloss": 0.07656017809622727,
+                "mean": 0.9262971698113208
+              },
+              "hits": 3,
+              "ordinal": {
+                "brier": 0.010767828093794805,
+                "logloss": 0.10953334890643339,
+                "mean": 0.8962549449224982
+              },
+              "pooled": {
+                "brier": 0.009328413324391084,
+                "difference": 0.0014394147694037213,
+                "error_reduction_pct": -15.430435159214806,
+                "logloss": 0.10153324528456137,
+                "mean": 0.9034553079518054
+              },
+              "rate": 1.0,
+              "separate": {
+                "brier": 0.0020277516825978133,
+                "difference": 0.008740076411196993,
+                "error_reduction_pct": -431.02301362659057,
+                "logloss": 0.046070512367853346,
+                "mean": 0.9549748790198395
+              },
+              "tokens_with_hit": 3
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.011389520848166601,
+                "difference": 0.0015847492187603882,
+                "error_reduction_pct": -13.914099108177048,
+                "logloss": 0.11285709840837883,
+                "mean": 0.8932783018867925
+              },
+              "hits": 3,
+              "ordinal": {
+                "brier": 0.01297427006692699,
+                "logloss": 0.12090834365565077,
+                "mean": 0.8861180941981059
+              },
+              "pooled": {
+                "brier": 0.011388974425412236,
+                "difference": 0.0015852956415147532,
+                "error_reduction_pct": -13.919564504223313,
+                "logloss": 0.11281716594492579,
+                "mean": 0.8933184572274131
+              },
+              "rate": 1.0,
+              "separate": {
+                "brier": 0.002986458629780703,
+                "difference": 0.009987811437146287,
+                "error_reduction_pct": -334.43662462117203,
+                "logloss": 0.056197134730723984,
+                "mean": 0.9453528327571218
+              },
+              "tokens_with_hit": 3
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00018390942061231758,
+                "difference": -0.00011973848636580695,
+                "error_reduction_pct": 65.10731531160471,
+                "logloss": 0.01365411536502441,
+                "mean": 0.01356132075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 6.417093424651063e-05,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "pooled": {
+                "brier": 6.417093424651063e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 6.258193649031015e-05,
+                "difference": 1.5889977562004811e-06,
+                "error_reduction_pct": -2.5390677331413647,
+                "logloss": 0.007942228141762016,
+                "mean": 0.007910771155644904
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 8.691371484514062e-06,
+                "difference": -7.011665560758521e-06,
+                "error_reduction_pct": 80.67386802245913,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471705
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.679705923755541e-06,
+                "logloss": 0.0012968162296225023,
+                "mean": 0.0012959756502022883
+              },
+              "pooled": {
+                "brier": 1.5043531449029073e-06,
+                "difference": 1.753527788526338e-07,
+                "error_reduction_pct": -11.65635738169386,
+                "logloss": 0.0012272697384164046,
+                "mean": 0.0012265169462317735
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 7.170331606533362e-07,
+                "difference": 9.626727631022048e-07,
+                "error_reduction_pct": -134.25777438592243,
+                "logloss": 0.0008471352516393722,
+                "mean": 0.000846776532539966
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 5.875367123531506e-05,
+                "difference": -4.6006418315389536e-05,
+                "error_reduction_pct": 78.30390399117131,
+                "logloss": 0.007694622161042375,
+                "mean": 0.007665094339622642
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.2747252919925522e-05,
+                "logloss": 0.003575936918273,
+                "mean": 0.0035695480703150395
+              },
+              "pooled": {
+                "brier": 1.1735973809979788e-05,
+                "difference": 1.0112791099457346e-06,
+                "error_reduction_pct": -8.616916894325243,
+                "logloss": 0.003430835492965412,
+                "mean": 0.003424954060042848
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.4914907730158626e-06,
+                "difference": 9.25576214690966e-06,
+                "error_reduction_pct": -265.09484769208666,
+                "logloss": 0.0018703010048913948,
+                "mean": 0.0018685530817738902
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "1000000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.00475904737006052,
+                "difference": -0.004256552472250862,
+                "error_reduction_pct": 89.44127135672389,
+                "logloss": 0.0714808020962063,
+                "mean": 0.06898584905660378
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0005024948978096586,
+                "logloss": 0.022670352830213375,
+                "mean": 0.022415285806382215
+              },
+              "pooled": {
+                "brier": 0.0005866770249309321,
+                "difference": -8.41821271212735e-05,
+                "error_reduction_pct": 14.348972866490561,
+                "logloss": 0.024516379479750484,
+                "mean": 0.02421821451390771
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00014450158504672486,
+                "difference": 0.00035799331276293374,
+                "error_reduction_pct": -247.74351966255313,
+                "logloss": 0.012091783394211622,
+                "mean": 0.012018948030141465
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.0012936237317550728,
+                "difference": -0.0011427672763102623,
+                "error_reduction_pct": 88.33845949624455,
+                "logloss": 0.03662973302049461,
+                "mean": 0.03596698113207547
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00015085645544481052,
+                "logloss": 0.012354487294603242,
+                "mean": 0.012278435081990008
+              },
+              "pooled": {
+                "brier": 0.0001985163321887481,
+                "difference": -4.765987674393757e-05,
+                "error_reduction_pct": 24.008038138959197,
+                "logloss": 0.014181565961373955,
+                "mean": 0.014081363789515503
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 2.214054722089071e-05,
+                "difference": 0.00012871590822391982,
+                "error_reduction_pct": -581.3582967925469,
+                "logloss": 0.004714062363074551,
+                "mean": 0.004702957185145687
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00021728428711285152,
+                "difference": -0.00014125584426510673,
+                "error_reduction_pct": 65.00969128602581,
+                "logloss": 0.014850287756454668,
+                "mean": 0.014740566037735848
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 7.602844284774477e-05,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "pooled": {
+                "brier": 7.602844284774477e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 5.856256958520619e-05,
+                "difference": 1.7465873262538585e-05,
+                "error_reduction_pct": -29.824294572878053,
+                "logloss": 0.007681969218069799,
+                "mean": 0.007652537680138909
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 1.703508810964756e-05,
+                "difference": -1.3705318881014515e-05,
+                "error_reduction_pct": 80.45346635602499,
+                "logloss": 0.0041358995440483074,
+                "mean": 0.004127358490566038
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 3.329769228633046e-06,
+                "logloss": 0.001826349347638768,
+                "mean": 0.0018246824346202794
+              },
+              "pooled": {
+                "brier": 2.98112097076469e-06,
+                "difference": 3.486482578683557e-07,
+                "error_reduction_pct": -11.695206644999834,
+                "logloss": 0.001728079219222129,
+                "mean": 0.0017265869407690141
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 1.223368945188182e-06,
+                "difference": 2.1064002834448635e-06,
+                "error_reduction_pct": -172.1802970174996,
+                "logloss": 0.0011066623781464952,
+                "mean": 0.0011060502422474423
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0008533321709345903,
+                "error_reduction_pct": 75.5475010708215,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00027619846719285717,
+                "logloss": 0.016755328094424916,
+                "mean": 0.01661567844363793
+              },
+              "pooled": {
+                "brier": 0.00025616095665149117,
+                "difference": 2.0037510541366004e-05,
+                "error_reduction_pct": -7.822234427640429,
+                "logloss": 0.016130730078266448,
+                "mean": 0.0160012653556881
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.0002795092413929994,
+                "difference": -3.310774200142221e-06,
+                "error_reduction_pct": 1.1844954333682156,
+                "logloss": 0.016855086649182147,
+                "mean": 0.016713753175131647
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "2000000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.003980300485048061,
+                "difference": -0.0035726414785151256,
+                "error_reduction_pct": 89.75808464551106,
+                "logloss": 0.06516764981513241,
+                "mean": 0.06308962264150944
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00040765900653293527,
+                "logloss": 0.020396487409551616,
+                "mean": 0.020189871758564352
+              },
+              "pooled": {
+                "brier": 0.0004683176143119468,
+                "difference": -6.065860777901153e-05,
+                "error_reduction_pct": 12.952450628646817,
+                "logloss": 0.02187606691462376,
+                "mean": 0.021638473007518307
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00012741817034488305,
+                "difference": 0.00028024083618805224,
+                "error_reduction_pct": -219.93789067094883,
+                "logloss": 0.011350602991854397,
+                "mean": 0.01128641017588787
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.000904250289248843,
+                "difference": -0.0008031220751174786,
+                "error_reduction_pct": 88.81634705194608,
+                "logloss": 0.030532153152376115,
+                "mean": 0.030070754716981132
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0001011282141313644,
+                "logloss": 0.010103927046249994,
+                "mean": 0.010053021034172141
+              },
+              "pooled": {
+                "brier": 0.00013244262060270963,
+                "difference": -3.1314406471345235e-05,
+                "error_reduction_pct": 23.643753293948777,
+                "logloss": 0.011568357014405015,
+                "mean": 0.011501622283126102
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 1.2828414406866387e-05,
+                "difference": 8.829979972449801e-05,
+                "error_reduction_pct": -688.3142134637909,
+                "logloss": 0.0035861390892896407,
+                "mean": 0.003579709499279478
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00021728428711285152,
+                "difference": -0.00014125584426510673,
+                "error_reduction_pct": 65.00969128602581,
+                "logloss": 0.014850287756454668,
+                "mean": 0.014740566037735848
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 7.602844284774477e-05,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "pooled": {
+                "brier": 7.602844284774477e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 5.856256958520619e-05,
+                "difference": 1.7465873262538585e-05,
+                "error_reduction_pct": -29.824294572878053,
+                "logloss": 0.007681969218069799,
+                "mean": 0.007652537680138909
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 2.816004360982556e-05,
+                "difference": -2.263123058856585e-05,
+                "error_reduction_pct": 80.36646143782745,
+                "logloss": 0.00532073380588008,
+                "mean": 0.005306603773584905
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 5.528813021259709e-06,
+                "logloss": 0.002354004604239233,
+                "mean": 0.0023512358560972614
+              },
+              "pooled": {
+                "brier": 4.949507210820935e-06,
+                "difference": 5.793058104387735e-07,
+                "error_reduction_pct": -11.70431288941771,
+                "logloss": 0.0022272203285608225,
+                "mean": 0.0022247418983156763
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.4092947147369214e-06,
+                "difference": 2.1195183065227874e-06,
+                "error_reduction_pct": -62.168820353400875,
+                "logloss": 0.00184812785537324,
+                "mean": 0.001846421106745091
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0008533321709345903,
+                "error_reduction_pct": 75.5475010708215,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00027619846719285717,
+                "logloss": 0.016755328094424916,
+                "mean": 0.01661567844363793
+              },
+              "pooled": {
+                "brier": 0.00025616095665149117,
+                "difference": 2.0037510541366004e-05,
+                "error_reduction_pct": -7.822234427640429,
+                "logloss": 0.016130730078266448,
+                "mean": 0.0160012653556881
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.0002795092413929994,
+                "difference": -3.310774200142221e-06,
+                "error_reduction_pct": 1.1844954333682156,
+                "logloss": 0.016855086649182147,
+                "mean": 0.016713753175131647
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "500000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.005607325226949092,
+                "difference": -0.005000239532860103,
+                "error_reduction_pct": 89.17334612283048,
+                "logloss": 0.0778340636188158,
+                "mean": 0.07488207547169812
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0006070856940889887,
+                "logloss": 0.02494615751914742,
+                "mean": 0.024637533652050222
+              },
+              "pooled": {
+                "brier": 0.0007190213480798815,
+                "difference": -0.00011193565399089276,
+                "error_reduction_pct": 15.567778938666088,
+                "logloss": 0.027176335149780018,
+                "mean": 0.02681026234140306
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.000189478986658107,
+                "difference": 0.0004176067074308817,
+                "error_reduction_pct": -220.3973721816472,
+                "logloss": 0.013857672759878628,
+                "mean": 0.013762054183357554
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.0017525281461374153,
+                "difference": -0.0015421244202362423,
+                "error_reduction_pct": 87.9942740797114,
+                "logloss": 0.042764721588010514,
+                "mean": 0.0418632075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0002104037259011729,
+                "logloss": 0.014606914322705805,
+                "mean": 0.014500682927658015
+              },
+              "pooled": {
+                "brier": 0.0002783254422064744,
+                "difference": -6.792171630530151e-05,
+                "error_reduction_pct": 24.403703724258918,
+                "logloss": 0.01681414456999109,
+                "mean": 0.016673411617010855
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.476904658353477e-05,
+                "difference": 0.00017563467931763812,
+                "error_reduction_pct": -505.14666513982485,
+                "logloss": 0.005909988723308228,
+                "mean": 0.0058925354147413974
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00018390942061231758,
+                "difference": -0.00011973848636580695,
+                "error_reduction_pct": 65.10731531160471,
+                "logloss": 0.01365411536502441,
+                "mean": 0.01356132075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 6.417093424651063e-05,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "pooled": {
+                "brier": 6.417093424651063e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 6.258193649031015e-05,
+                "difference": 1.5889977562004811e-06,
+                "error_reduction_pct": -2.5390677331413647,
+                "logloss": 0.007942228141762016,
+                "mean": 0.007910771155644904
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 8.691371484514062e-06,
+                "difference": -7.011665560758521e-06,
+                "error_reduction_pct": 80.67386802245913,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471705
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.679705923755541e-06,
+                "logloss": 0.0012968162296225023,
+                "mean": 0.0012959756502022883
+              },
+              "pooled": {
+                "brier": 1.5043531449029073e-06,
+                "difference": 1.753527788526338e-07,
+                "error_reduction_pct": -11.65635738169386,
+                "logloss": 0.0012272697384164046,
+                "mean": 0.0012265169462317735
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 7.170331606533362e-07,
+                "difference": 9.626727631022048e-07,
+                "error_reduction_pct": -134.25777438592243,
+                "logloss": 0.0008471352516393722,
+                "mean": 0.000846776532539966
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0009765625,
+                "difference": -0.0007416482130049058,
+                "error_reduction_pct": 75.94477701170236,
+                "logloss": 0.0317486983145803,
+                "mean": 0.03125
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0002349142869950942,
+                "logloss": 0.015442311968084611,
+                "mean": 0.015323639886019839
+              },
+              "pooled": {
+                "brier": 0.00021766881413116146,
+                "difference": 1.724547286393273e-05,
+                "error_reduction_pct": -7.922803701930881,
+                "logloss": 0.014860043434475402,
+                "mean": 0.01475012578697493
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00018244845691228618,
+                "difference": 5.246583008280801e-05,
+                "error_reduction_pct": -28.756521688770142,
+                "logloss": 0.013594727424567176,
+                "mean": 0.013502672431375371
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        }
+      },
+      "overall": {
+        "issuers": 3,
+        "metrics": {
+          "loss20": {
+            "constant": {
+              "average_precision": 1.0,
+              "brier": 0.004944695064969742,
+              "difference": -0.0018734281419131448,
+              "error_reduction_pct": 37.88763750438894,
+              "logloss": 0.07276067340659546,
+              "mean": 0.283313679245283
+            },
+            "hits": 3,
+            "ordinal": {
+              "average_precision": 1.0,
+              "brier": 0.0030712669230565973,
+              "logloss": 0.04438658666633644,
+              "mean": 0.24087440903487375
+            },
+            "pooled": {
+              "average_precision": 1.0,
+              "brier": 0.0027756073279284615,
+              "difference": 0.0002956595951281358,
+              "error_reduction_pct": -10.652068545617999,
+              "logloss": 0.04377550670717891,
+              "mean": 0.2440305644536586
+            },
+            "rate": 0.25,
+            "separate": {
+              "average_precision": 1.0,
+              "brier": 0.000622287606161882,
+              "difference": 0.0024489793168947153,
+              "error_reduction_pct": -393.5446074524,
+              "logloss": 0.020842642878449502,
+              "mean": 0.24801057285230663
+            },
+            "tokens_with_hit": 3
+          },
+          "loss_known_joint": {
+            "constant": {
+              "average_precision": 1.0,
+              "brier": 0.003834980753826983,
+              "difference": -0.00047581613822589904,
+              "error_reduction_pct": 12.407262741829284,
+              "logloss": 0.055695926542315026,
+              "mean": 0.2502948113207547
+            },
+            "hits": 3,
+            "ordinal": {
+              "average_precision": 1.0,
+              "brier": 0.003359164615601084,
+              "logloss": 0.03949341807980245,
+              "mean": 0.2307375583104815
+            },
+            "pooled": {
+              "average_precision": 1.0,
+              "brier": 0.002999564705102542,
+              "difference": 0.00035959991049854196,
+              "error_reduction_pct": -11.98840318019574,
+              "logloss": 0.03884530837267396,
+              "mean": 0.2338937137292664
+            },
+            "rate": 0.25,
+            "separate": {
+              "average_precision": 1.0,
+              "brier": 0.0007640491594979987,
+              "difference": 0.0025951154561030853,
+              "error_reduction_pct": -339.65294298709097,
+              "logloss": 0.0176018312265991,
+              "mean": 0.2398820087140721
+            },
+            "tokens_with_hit": 3
+          },
+          "miss": {
+            "constant": {
+              "brier": 0.0002005968538625846,
+              "difference": -0.0001304971653154569,
+              "error_reduction_pct": 65.05444268076693,
+              "logloss": 0.014252201560739539,
+              "mean": 0.014150943396226414
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 7.00996885471277e-05,
+              "logloss": 0.008400230464865216,
+              "mean": 0.0083649832070902
+            },
+            "pooled": {
+              "brier": 7.00996885471277e-05,
+              "difference": 0.0,
+              "error_reduction_pct": 0.0,
+              "logloss": 0.008400230464865216,
+              "mean": 0.0083649832070902
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 6.0572253037758175e-05,
+              "difference": 9.527435509369526e-06,
+              "error_reduction_pct": -15.729042641736513,
+              "logloss": 0.007812098679915907,
+              "mean": 0.0077816544178919075
+            },
+            "tokens_with_hit": 0
+          },
+          "nominal20": {
+            "constant": {
+              "brier": 1.564446867212531e-05,
+              "difference": -1.2589970147774352e-05,
+              "error_reduction_pct": 80.47553682795669,
+              "logloss": 0.003840392064116138,
+              "mean": 0.0038325471698113203
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 3.054498524350959e-06,
+              "logloss": 0.0016934966027807516,
+              "mean": 0.0016919673977805296
+            },
+            "pooled": {
+              "brier": 2.73483361784786e-06,
+              "difference": 3.196649065030991e-07,
+              "error_reduction_pct": -11.688641839742164,
+              "logloss": 0.0016024597561539403,
+              "mean": 0.001601090682887059
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 1.516682495307944e-06,
+              "difference": 1.537816029043015e-06,
+              "error_reduction_pct": -101.39340526448022,
+              "logloss": 0.0011622651841996197,
+              "mean": 0.0011615061035181163
+            },
+            "tokens_with_hit": 0
+          },
+          "positive": {
+            "constant": {
+              "brier": 0.0008235943618725526,
+              "difference": -0.0006235797432973692,
+              "error_reduction_pct": 75.71442595594957,
+              "logloss": 0.026953948922915017,
+              "mean": 0.02653301886792453
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 0.0002000146185751835,
+              "logloss": 0.013132226268801861,
+              "mean": 0.013031136210902683
+            },
+            "pooled": {
+              "brier": 0.00018543167531103087,
+              "difference": 1.4582943264152622e-05,
+              "error_reduction_pct": -7.8643215835116465,
+              "logloss": 0.012638084770993424,
+              "mean": 0.012544402639598494
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 0.0001862396076178252,
+              "difference": 1.377501095735828e-05,
+              "error_reduction_pct": -7.396391741559838,
+              "logloss": 0.012293800431955717,
+              "mean": 0.012199682965853139
+            },
+            "tokens_with_hit": 0
+          },
+          "unresolved": {
+            "constant": {
+              "brier": 0.0011295306381274475,
+              "difference": -0.0010267672688726295,
+              "error_reduction_pct": 90.90211758884375,
+              "logloss": 0.03418623760801869,
+              "mean": 0.03360849056603774
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 0.00010276336925481793,
+              "logloss": 0.010188582355176229,
+              "mean": 0.010136850724392204
+            },
+            "pooled": {
+              "brier": 0.00010276336925481793,
+              "difference": 0.0,
+              "error_reduction_pct": 0.0,
+              "logloss": 0.010188582355176229,
+              "mean": 0.010136850724392204
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 9.383259785880068e-05,
+              "difference": 8.93077139601725e-06,
+              "error_reduction_pct": -9.517770582731044,
+              "logloss": 0.009733572620243115,
+              "mean": 0.009686351090781005
+            },
+            "tokens_with_hit": 0
+          }
+        },
+        "rows": 12,
+        "status": {
+          "strict": 12
+        },
+        "tokens": 3
+      }
+    },
+    "ordinary": {
+      "by_size": {
+        "100000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.005432107177821295,
+                "difference": 0.00533572091597351,
+                "error_reduction_pct": -98.22561929114137,
+                "logloss": 0.07656017809622727,
+                "mean": 0.9262971698113208
+              },
+              "hits": 3,
+              "ordinal": {
+                "brier": 0.010767828093794805,
+                "logloss": 0.10953334890643339,
+                "mean": 0.8962549449224982
+              },
+              "pooled": {
+                "brier": 0.009328413324391084,
+                "difference": 0.0014394147694037213,
+                "error_reduction_pct": -15.430435159214806,
+                "logloss": 0.10153324528456137,
+                "mean": 0.9034553079518054
+              },
+              "rate": 1.0,
+              "separate": {
+                "brier": 0.0020277516825978133,
+                "difference": 0.008740076411196993,
+                "error_reduction_pct": -431.02301362659057,
+                "logloss": 0.046070512367853346,
+                "mean": 0.9549748790198395
+              },
+              "tokens_with_hit": 3
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.011389520848166601,
+                "difference": 0.0015847492187603882,
+                "error_reduction_pct": -13.914099108177048,
+                "logloss": 0.11285709840837883,
+                "mean": 0.8932783018867925
+              },
+              "hits": 3,
+              "ordinal": {
+                "brier": 0.01297427006692699,
+                "logloss": 0.12090834365565077,
+                "mean": 0.8861180941981059
+              },
+              "pooled": {
+                "brier": 0.011388974425412236,
+                "difference": 0.0015852956415147532,
+                "error_reduction_pct": -13.919564504223313,
+                "logloss": 0.11281716594492579,
+                "mean": 0.8933184572274131
+              },
+              "rate": 1.0,
+              "separate": {
+                "brier": 0.002986458629780703,
+                "difference": 0.009987811437146287,
+                "error_reduction_pct": -334.43662462117203,
+                "logloss": 0.056197134730723984,
+                "mean": 0.9453528327571218
+              },
+              "tokens_with_hit": 3
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00018390942061231758,
+                "difference": -0.00011973848636580695,
+                "error_reduction_pct": 65.10731531160471,
+                "logloss": 0.01365411536502441,
+                "mean": 0.01356132075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 6.417093424651063e-05,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "pooled": {
+                "brier": 6.417093424651063e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 6.258193649031015e-05,
+                "difference": 1.5889977562004811e-06,
+                "error_reduction_pct": -2.5390677331413647,
+                "logloss": 0.007942228141762016,
+                "mean": 0.007910771155644904
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 8.691371484514062e-06,
+                "difference": -7.011665560758521e-06,
+                "error_reduction_pct": 80.67386802245913,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471705
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.679705923755541e-06,
+                "logloss": 0.0012968162296225023,
+                "mean": 0.0012959756502022883
+              },
+              "pooled": {
+                "brier": 1.5043531449029073e-06,
+                "difference": 1.753527788526338e-07,
+                "error_reduction_pct": -11.65635738169386,
+                "logloss": 0.0012272697384164046,
+                "mean": 0.0012265169462317735
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 7.170331606533362e-07,
+                "difference": 9.626727631022048e-07,
+                "error_reduction_pct": -134.25777438592243,
+                "logloss": 0.0008471352516393722,
+                "mean": 0.000846776532539966
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 5.875367123531506e-05,
+                "difference": -4.6006418315389536e-05,
+                "error_reduction_pct": 78.30390399117131,
+                "logloss": 0.007694622161042375,
+                "mean": 0.007665094339622642
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.2747252919925522e-05,
+                "logloss": 0.003575936918273,
+                "mean": 0.0035695480703150395
+              },
+              "pooled": {
+                "brier": 1.1735973809979788e-05,
+                "difference": 1.0112791099457346e-06,
+                "error_reduction_pct": -8.616916894325243,
+                "logloss": 0.003430835492965412,
+                "mean": 0.003424954060042848
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.4914907730158626e-06,
+                "difference": 9.25576214690966e-06,
+                "error_reduction_pct": -265.09484769208666,
+                "logloss": 0.0018703010048913948,
+                "mean": 0.0018685530817738902
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "1000000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.00475904737006052,
+                "difference": -0.004256552472250862,
+                "error_reduction_pct": 89.44127135672389,
+                "logloss": 0.0714808020962063,
+                "mean": 0.06898584905660378
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0005024948978096586,
+                "logloss": 0.022670352830213375,
+                "mean": 0.022415285806382215
+              },
+              "pooled": {
+                "brier": 0.0005866770249309321,
+                "difference": -8.41821271212735e-05,
+                "error_reduction_pct": 14.348972866490561,
+                "logloss": 0.024516379479750484,
+                "mean": 0.02421821451390771
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00014450158504672486,
+                "difference": 0.00035799331276293374,
+                "error_reduction_pct": -247.74351966255313,
+                "logloss": 0.012091783394211622,
+                "mean": 0.012018948030141465
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.0012936237317550728,
+                "difference": -0.0011427672763102623,
+                "error_reduction_pct": 88.33845949624455,
+                "logloss": 0.03662973302049461,
+                "mean": 0.03596698113207547
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00015085645544481052,
+                "logloss": 0.012354487294603242,
+                "mean": 0.012278435081990008
+              },
+              "pooled": {
+                "brier": 0.0001985163321887481,
+                "difference": -4.765987674393757e-05,
+                "error_reduction_pct": 24.008038138959197,
+                "logloss": 0.014181565961373955,
+                "mean": 0.014081363789515503
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 2.214054722089071e-05,
+                "difference": 0.00012871590822391982,
+                "error_reduction_pct": -581.3582967925469,
+                "logloss": 0.004714062363074551,
+                "mean": 0.004702957185145687
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00021728428711285152,
+                "difference": -0.00014125584426510673,
+                "error_reduction_pct": 65.00969128602581,
+                "logloss": 0.014850287756454668,
+                "mean": 0.014740566037735848
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 7.602844284774477e-05,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "pooled": {
+                "brier": 7.602844284774477e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 5.856256958520619e-05,
+                "difference": 1.7465873262538585e-05,
+                "error_reduction_pct": -29.824294572878053,
+                "logloss": 0.007681969218069799,
+                "mean": 0.007652537680138909
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 1.703508810964756e-05,
+                "difference": -1.3705318881014515e-05,
+                "error_reduction_pct": 80.45346635602499,
+                "logloss": 0.0041358995440483074,
+                "mean": 0.004127358490566038
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 3.329769228633046e-06,
+                "logloss": 0.001826349347638768,
+                "mean": 0.0018246824346202794
+              },
+              "pooled": {
+                "brier": 2.98112097076469e-06,
+                "difference": 3.486482578683557e-07,
+                "error_reduction_pct": -11.695206644999834,
+                "logloss": 0.001728079219222129,
+                "mean": 0.0017265869407690141
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 1.223368945188182e-06,
+                "difference": 2.1064002834448635e-06,
+                "error_reduction_pct": -172.1802970174996,
+                "logloss": 0.0011066623781464952,
+                "mean": 0.0011060502422474423
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0008533321709345903,
+                "error_reduction_pct": 75.5475010708215,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00027619846719285717,
+                "logloss": 0.016755328094424916,
+                "mean": 0.01661567844363793
+              },
+              "pooled": {
+                "brier": 0.00025616095665149117,
+                "difference": 2.0037510541366004e-05,
+                "error_reduction_pct": -7.822234427640429,
+                "logloss": 0.016130730078266448,
+                "mean": 0.0160012653556881
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.0002795092413929994,
+                "difference": -3.310774200142221e-06,
+                "error_reduction_pct": 1.1844954333682156,
+                "logloss": 0.016855086649182147,
+                "mean": 0.016713753175131647
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "2000000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.003980300485048061,
+                "difference": -0.0035726414785151256,
+                "error_reduction_pct": 89.75808464551106,
+                "logloss": 0.06516764981513241,
+                "mean": 0.06308962264150944
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00040765900653293527,
+                "logloss": 0.020396487409551616,
+                "mean": 0.020189871758564352
+              },
+              "pooled": {
+                "brier": 0.0004683176143119468,
+                "difference": -6.065860777901153e-05,
+                "error_reduction_pct": 12.952450628646817,
+                "logloss": 0.02187606691462376,
+                "mean": 0.021638473007518307
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00012741817034488305,
+                "difference": 0.00028024083618805224,
+                "error_reduction_pct": -219.93789067094883,
+                "logloss": 0.011350602991854397,
+                "mean": 0.01128641017588787
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.000904250289248843,
+                "difference": -0.0008031220751174786,
+                "error_reduction_pct": 88.81634705194608,
+                "logloss": 0.030532153152376115,
+                "mean": 0.030070754716981132
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0001011282141313644,
+                "logloss": 0.010103927046249994,
+                "mean": 0.010053021034172141
+              },
+              "pooled": {
+                "brier": 0.00013244262060270963,
+                "difference": -3.1314406471345235e-05,
+                "error_reduction_pct": 23.643753293948777,
+                "logloss": 0.011568357014405015,
+                "mean": 0.011501622283126102
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 1.2828414406866387e-05,
+                "difference": 8.829979972449801e-05,
+                "error_reduction_pct": -688.3142134637909,
+                "logloss": 0.0035861390892896407,
+                "mean": 0.003579709499279478
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00021728428711285152,
+                "difference": -0.00014125584426510673,
+                "error_reduction_pct": 65.00969128602581,
+                "logloss": 0.014850287756454668,
+                "mean": 0.014740566037735848
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 7.602844284774477e-05,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "pooled": {
+                "brier": 7.602844284774477e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 5.856256958520619e-05,
+                "difference": 1.7465873262538585e-05,
+                "error_reduction_pct": -29.824294572878053,
+                "logloss": 0.007681969218069799,
+                "mean": 0.007652537680138909
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 2.816004360982556e-05,
+                "difference": -2.263123058856585e-05,
+                "error_reduction_pct": 80.36646143782745,
+                "logloss": 0.00532073380588008,
+                "mean": 0.005306603773584905
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 5.528813021259709e-06,
+                "logloss": 0.002354004604239233,
+                "mean": 0.0023512358560972614
+              },
+              "pooled": {
+                "brier": 4.949507210820935e-06,
+                "difference": 5.793058104387735e-07,
+                "error_reduction_pct": -11.70431288941771,
+                "logloss": 0.0022272203285608225,
+                "mean": 0.0022247418983156763
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.4092947147369214e-06,
+                "difference": 2.1195183065227874e-06,
+                "error_reduction_pct": -62.168820353400875,
+                "logloss": 0.00184812785537324,
+                "mean": 0.001846421106745091
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0008533321709345903,
+                "error_reduction_pct": 75.5475010708215,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00027619846719285717,
+                "logloss": 0.016755328094424916,
+                "mean": 0.01661567844363793
+              },
+              "pooled": {
+                "brier": 0.00025616095665149117,
+                "difference": 2.0037510541366004e-05,
+                "error_reduction_pct": -7.822234427640429,
+                "logloss": 0.016130730078266448,
+                "mean": 0.0160012653556881
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.0002795092413929994,
+                "difference": -3.310774200142221e-06,
+                "error_reduction_pct": 1.1844954333682156,
+                "logloss": 0.016855086649182147,
+                "mean": 0.016713753175131647
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "500000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.005607325226949092,
+                "difference": -0.005000239532860103,
+                "error_reduction_pct": 89.17334612283048,
+                "logloss": 0.0778340636188158,
+                "mean": 0.07488207547169812
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0006070856940889887,
+                "logloss": 0.02494615751914742,
+                "mean": 0.024637533652050222
+              },
+              "pooled": {
+                "brier": 0.0007190213480798815,
+                "difference": -0.00011193565399089276,
+                "error_reduction_pct": 15.567778938666088,
+                "logloss": 0.027176335149780018,
+                "mean": 0.02681026234140306
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.000189478986658107,
+                "difference": 0.0004176067074308817,
+                "error_reduction_pct": -220.3973721816472,
+                "logloss": 0.013857672759878628,
+                "mean": 0.013762054183357554
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.0017525281461374153,
+                "difference": -0.0015421244202362423,
+                "error_reduction_pct": 87.9942740797114,
+                "logloss": 0.042764721588010514,
+                "mean": 0.0418632075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0002104037259011729,
+                "logloss": 0.014606914322705805,
+                "mean": 0.014500682927658015
+              },
+              "pooled": {
+                "brier": 0.0002783254422064744,
+                "difference": -6.792171630530151e-05,
+                "error_reduction_pct": 24.403703724258918,
+                "logloss": 0.01681414456999109,
+                "mean": 0.016673411617010855
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.476904658353477e-05,
+                "difference": 0.00017563467931763812,
+                "error_reduction_pct": -505.14666513982485,
+                "logloss": 0.005909988723308228,
+                "mean": 0.0058925354147413974
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00018390942061231758,
+                "difference": -0.00011973848636580695,
+                "error_reduction_pct": 65.10731531160471,
+                "logloss": 0.01365411536502441,
+                "mean": 0.01356132075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 6.417093424651063e-05,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "pooled": {
+                "brier": 6.417093424651063e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 6.258193649031015e-05,
+                "difference": 1.5889977562004811e-06,
+                "error_reduction_pct": -2.5390677331413647,
+                "logloss": 0.007942228141762016,
+                "mean": 0.007910771155644904
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 8.691371484514062e-06,
+                "difference": -7.011665560758521e-06,
+                "error_reduction_pct": 80.67386802245913,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471705
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.679705923755541e-06,
+                "logloss": 0.0012968162296225023,
+                "mean": 0.0012959756502022883
+              },
+              "pooled": {
+                "brier": 1.5043531449029073e-06,
+                "difference": 1.753527788526338e-07,
+                "error_reduction_pct": -11.65635738169386,
+                "logloss": 0.0012272697384164046,
+                "mean": 0.0012265169462317735
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 7.170331606533362e-07,
+                "difference": 9.626727631022048e-07,
+                "error_reduction_pct": -134.25777438592243,
+                "logloss": 0.0008471352516393722,
+                "mean": 0.000846776532539966
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0009765625,
+                "difference": -0.0007416482130049058,
+                "error_reduction_pct": 75.94477701170236,
+                "logloss": 0.0317486983145803,
+                "mean": 0.03125
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0002349142869950942,
+                "logloss": 0.015442311968084611,
+                "mean": 0.015323639886019839
+              },
+              "pooled": {
+                "brier": 0.00021766881413116146,
+                "difference": 1.724547286393273e-05,
+                "error_reduction_pct": -7.922803701930881,
+                "logloss": 0.014860043434475402,
+                "mean": 0.01475012578697493
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00018244845691228618,
+                "difference": 5.246583008280801e-05,
+                "error_reduction_pct": -28.756521688770142,
+                "logloss": 0.013594727424567176,
+                "mean": 0.013502672431375371
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        }
+      },
+      "overall": {
+        "issuers": 3,
+        "metrics": {
+          "loss20": {
+            "constant": {
+              "average_precision": 1.0,
+              "brier": 0.004944695064969742,
+              "difference": -0.0018734281419131448,
+              "error_reduction_pct": 37.88763750438894,
+              "logloss": 0.07276067340659546,
+              "mean": 0.283313679245283
+            },
+            "hits": 3,
+            "ordinal": {
+              "average_precision": 1.0,
+              "brier": 0.0030712669230565973,
+              "logloss": 0.04438658666633644,
+              "mean": 0.24087440903487375
+            },
+            "pooled": {
+              "average_precision": 1.0,
+              "brier": 0.0027756073279284615,
+              "difference": 0.0002956595951281358,
+              "error_reduction_pct": -10.652068545617999,
+              "logloss": 0.04377550670717891,
+              "mean": 0.2440305644536586
+            },
+            "rate": 0.25,
+            "separate": {
+              "average_precision": 1.0,
+              "brier": 0.000622287606161882,
+              "difference": 0.0024489793168947153,
+              "error_reduction_pct": -393.5446074524,
+              "logloss": 0.020842642878449502,
+              "mean": 0.24801057285230663
+            },
+            "tokens_with_hit": 3
+          },
+          "loss_known_joint": {
+            "constant": {
+              "average_precision": 1.0,
+              "brier": 0.003834980753826983,
+              "difference": -0.00047581613822589904,
+              "error_reduction_pct": 12.407262741829284,
+              "logloss": 0.055695926542315026,
+              "mean": 0.2502948113207547
+            },
+            "hits": 3,
+            "ordinal": {
+              "average_precision": 1.0,
+              "brier": 0.003359164615601084,
+              "logloss": 0.03949341807980245,
+              "mean": 0.2307375583104815
+            },
+            "pooled": {
+              "average_precision": 1.0,
+              "brier": 0.002999564705102542,
+              "difference": 0.00035959991049854196,
+              "error_reduction_pct": -11.98840318019574,
+              "logloss": 0.03884530837267396,
+              "mean": 0.2338937137292664
+            },
+            "rate": 0.25,
+            "separate": {
+              "average_precision": 1.0,
+              "brier": 0.0007640491594979987,
+              "difference": 0.0025951154561030853,
+              "error_reduction_pct": -339.65294298709097,
+              "logloss": 0.0176018312265991,
+              "mean": 0.2398820087140721
+            },
+            "tokens_with_hit": 3
+          },
+          "miss": {
+            "constant": {
+              "brier": 0.0002005968538625846,
+              "difference": -0.0001304971653154569,
+              "error_reduction_pct": 65.05444268076693,
+              "logloss": 0.014252201560739539,
+              "mean": 0.014150943396226414
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 7.00996885471277e-05,
+              "logloss": 0.008400230464865216,
+              "mean": 0.0083649832070902
+            },
+            "pooled": {
+              "brier": 7.00996885471277e-05,
+              "difference": 0.0,
+              "error_reduction_pct": 0.0,
+              "logloss": 0.008400230464865216,
+              "mean": 0.0083649832070902
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 6.0572253037758175e-05,
+              "difference": 9.527435509369526e-06,
+              "error_reduction_pct": -15.729042641736513,
+              "logloss": 0.007812098679915907,
+              "mean": 0.0077816544178919075
+            },
+            "tokens_with_hit": 0
+          },
+          "nominal20": {
+            "constant": {
+              "brier": 1.564446867212531e-05,
+              "difference": -1.2589970147774352e-05,
+              "error_reduction_pct": 80.47553682795669,
+              "logloss": 0.003840392064116138,
+              "mean": 0.0038325471698113203
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 3.054498524350959e-06,
+              "logloss": 0.0016934966027807516,
+              "mean": 0.0016919673977805296
+            },
+            "pooled": {
+              "brier": 2.73483361784786e-06,
+              "difference": 3.196649065030991e-07,
+              "error_reduction_pct": -11.688641839742164,
+              "logloss": 0.0016024597561539403,
+              "mean": 0.001601090682887059
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 1.516682495307944e-06,
+              "difference": 1.537816029043015e-06,
+              "error_reduction_pct": -101.39340526448022,
+              "logloss": 0.0011622651841996197,
+              "mean": 0.0011615061035181163
+            },
+            "tokens_with_hit": 0
+          },
+          "positive": {
+            "constant": {
+              "brier": 0.0008235943618725526,
+              "difference": -0.0006235797432973692,
+              "error_reduction_pct": 75.71442595594957,
+              "logloss": 0.026953948922915017,
+              "mean": 0.02653301886792453
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 0.0002000146185751835,
+              "logloss": 0.013132226268801861,
+              "mean": 0.013031136210902683
+            },
+            "pooled": {
+              "brier": 0.00018543167531103087,
+              "difference": 1.4582943264152622e-05,
+              "error_reduction_pct": -7.8643215835116465,
+              "logloss": 0.012638084770993424,
+              "mean": 0.012544402639598494
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 0.0001862396076178252,
+              "difference": 1.377501095735828e-05,
+              "error_reduction_pct": -7.396391741559838,
+              "logloss": 0.012293800431955717,
+              "mean": 0.012199682965853139
+            },
+            "tokens_with_hit": 0
+          },
+          "unresolved": {
+            "constant": {
+              "brier": 0.0011295306381274475,
+              "difference": -0.0010267672688726295,
+              "error_reduction_pct": 90.90211758884375,
+              "logloss": 0.03418623760801869,
+              "mean": 0.03360849056603774
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 0.00010276336925481793,
+              "logloss": 0.010188582355176229,
+              "mean": 0.010136850724392204
+            },
+            "pooled": {
+              "brier": 0.00010276336925481793,
+              "difference": 0.0,
+              "error_reduction_pct": 0.0,
+              "logloss": 0.010188582355176229,
+              "mean": 0.010136850724392204
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 9.383259785880068e-05,
+              "difference": 8.93077139601725e-06,
+              "error_reduction_pct": -9.517770582731044,
+              "logloss": 0.009733572620243115,
+              "mean": 0.009686351090781005
+            },
+            "tokens_with_hit": 0
+          }
+        },
+        "rows": 12,
+        "status": {
+          "strict": 12
+        },
+        "tokens": 3
+      }
+    },
+    "pre_entry": {
+      "by_size": {
+        "100000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.005432107177821295,
+                "difference": 0.00533572091597351,
+                "error_reduction_pct": -98.22561929114137,
+                "logloss": 0.07656017809622727,
+                "mean": 0.9262971698113208
+              },
+              "hits": 3,
+              "ordinal": {
+                "brier": 0.010767828093794805,
+                "logloss": 0.10953334890643339,
+                "mean": 0.8962549449224982
+              },
+              "pooled": {
+                "brier": 0.009328413324391084,
+                "difference": 0.0014394147694037213,
+                "error_reduction_pct": -15.430435159214806,
+                "logloss": 0.10153324528456137,
+                "mean": 0.9034553079518054
+              },
+              "rate": 1.0,
+              "separate": {
+                "brier": 0.0020277516825978133,
+                "difference": 0.008740076411196993,
+                "error_reduction_pct": -431.02301362659057,
+                "logloss": 0.046070512367853346,
+                "mean": 0.9549748790198395
+              },
+              "tokens_with_hit": 3
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.011389520848166601,
+                "difference": 0.0015847492187603882,
+                "error_reduction_pct": -13.914099108177048,
+                "logloss": 0.11285709840837883,
+                "mean": 0.8932783018867925
+              },
+              "hits": 3,
+              "ordinal": {
+                "brier": 0.01297427006692699,
+                "logloss": 0.12090834365565077,
+                "mean": 0.8861180941981059
+              },
+              "pooled": {
+                "brier": 0.011388974425412236,
+                "difference": 0.0015852956415147532,
+                "error_reduction_pct": -13.919564504223313,
+                "logloss": 0.11281716594492579,
+                "mean": 0.8933184572274131
+              },
+              "rate": 1.0,
+              "separate": {
+                "brier": 0.002986458629780703,
+                "difference": 0.009987811437146287,
+                "error_reduction_pct": -334.43662462117203,
+                "logloss": 0.056197134730723984,
+                "mean": 0.9453528327571218
+              },
+              "tokens_with_hit": 3
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00018390942061231758,
+                "difference": -0.00011973848636580695,
+                "error_reduction_pct": 65.10731531160471,
+                "logloss": 0.01365411536502441,
+                "mean": 0.01356132075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 6.417093424651063e-05,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "pooled": {
+                "brier": 6.417093424651063e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 6.258193649031015e-05,
+                "difference": 1.5889977562004811e-06,
+                "error_reduction_pct": -2.5390677331413647,
+                "logloss": 0.007942228141762016,
+                "mean": 0.007910771155644904
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 8.691371484514062e-06,
+                "difference": -7.011665560758521e-06,
+                "error_reduction_pct": 80.67386802245913,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471705
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.679705923755541e-06,
+                "logloss": 0.0012968162296225023,
+                "mean": 0.0012959756502022883
+              },
+              "pooled": {
+                "brier": 1.5043531449029073e-06,
+                "difference": 1.753527788526338e-07,
+                "error_reduction_pct": -11.65635738169386,
+                "logloss": 0.0012272697384164046,
+                "mean": 0.0012265169462317735
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 7.170331606533362e-07,
+                "difference": 9.626727631022048e-07,
+                "error_reduction_pct": -134.25777438592243,
+                "logloss": 0.0008471352516393722,
+                "mean": 0.000846776532539966
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 5.875367123531506e-05,
+                "difference": -4.6006418315389536e-05,
+                "error_reduction_pct": 78.30390399117131,
+                "logloss": 0.007694622161042375,
+                "mean": 0.007665094339622642
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.2747252919925522e-05,
+                "logloss": 0.003575936918273,
+                "mean": 0.0035695480703150395
+              },
+              "pooled": {
+                "brier": 1.1735973809979788e-05,
+                "difference": 1.0112791099457346e-06,
+                "error_reduction_pct": -8.616916894325243,
+                "logloss": 0.003430835492965412,
+                "mean": 0.003424954060042848
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.4914907730158626e-06,
+                "difference": 9.25576214690966e-06,
+                "error_reduction_pct": -265.09484769208666,
+                "logloss": 0.0018703010048913948,
+                "mean": 0.0018685530817738902
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "1000000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.00475904737006052,
+                "difference": -0.004256552472250862,
+                "error_reduction_pct": 89.44127135672389,
+                "logloss": 0.0714808020962063,
+                "mean": 0.06898584905660378
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0005024948978096586,
+                "logloss": 0.022670352830213375,
+                "mean": 0.022415285806382215
+              },
+              "pooled": {
+                "brier": 0.0005866770249309321,
+                "difference": -8.41821271212735e-05,
+                "error_reduction_pct": 14.348972866490561,
+                "logloss": 0.024516379479750484,
+                "mean": 0.02421821451390771
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00014450158504672486,
+                "difference": 0.00035799331276293374,
+                "error_reduction_pct": -247.74351966255313,
+                "logloss": 0.012091783394211622,
+                "mean": 0.012018948030141465
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.0012936237317550728,
+                "difference": -0.0011427672763102623,
+                "error_reduction_pct": 88.33845949624455,
+                "logloss": 0.03662973302049461,
+                "mean": 0.03596698113207547
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00015085645544481052,
+                "logloss": 0.012354487294603242,
+                "mean": 0.012278435081990008
+              },
+              "pooled": {
+                "brier": 0.0001985163321887481,
+                "difference": -4.765987674393757e-05,
+                "error_reduction_pct": 24.008038138959197,
+                "logloss": 0.014181565961373955,
+                "mean": 0.014081363789515503
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 2.214054722089071e-05,
+                "difference": 0.00012871590822391982,
+                "error_reduction_pct": -581.3582967925469,
+                "logloss": 0.004714062363074551,
+                "mean": 0.004702957185145687
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00021728428711285152,
+                "difference": -0.00014125584426510673,
+                "error_reduction_pct": 65.00969128602581,
+                "logloss": 0.014850287756454668,
+                "mean": 0.014740566037735848
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 7.602844284774477e-05,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "pooled": {
+                "brier": 7.602844284774477e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 5.856256958520619e-05,
+                "difference": 1.7465873262538585e-05,
+                "error_reduction_pct": -29.824294572878053,
+                "logloss": 0.007681969218069799,
+                "mean": 0.007652537680138909
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 1.703508810964756e-05,
+                "difference": -1.3705318881014515e-05,
+                "error_reduction_pct": 80.45346635602499,
+                "logloss": 0.0041358995440483074,
+                "mean": 0.004127358490566038
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 3.329769228633046e-06,
+                "logloss": 0.001826349347638768,
+                "mean": 0.0018246824346202794
+              },
+              "pooled": {
+                "brier": 2.98112097076469e-06,
+                "difference": 3.486482578683557e-07,
+                "error_reduction_pct": -11.695206644999834,
+                "logloss": 0.001728079219222129,
+                "mean": 0.0017265869407690141
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 1.223368945188182e-06,
+                "difference": 2.1064002834448635e-06,
+                "error_reduction_pct": -172.1802970174996,
+                "logloss": 0.0011066623781464952,
+                "mean": 0.0011060502422474423
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0008533321709345903,
+                "error_reduction_pct": 75.5475010708215,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00027619846719285717,
+                "logloss": 0.016755328094424916,
+                "mean": 0.01661567844363793
+              },
+              "pooled": {
+                "brier": 0.00025616095665149117,
+                "difference": 2.0037510541366004e-05,
+                "error_reduction_pct": -7.822234427640429,
+                "logloss": 0.016130730078266448,
+                "mean": 0.0160012653556881
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.0002795092413929994,
+                "difference": -3.310774200142221e-06,
+                "error_reduction_pct": 1.1844954333682156,
+                "logloss": 0.016855086649182147,
+                "mean": 0.016713753175131647
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "2000000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.003980300485048061,
+                "difference": -0.0035726414785151256,
+                "error_reduction_pct": 89.75808464551106,
+                "logloss": 0.06516764981513241,
+                "mean": 0.06308962264150944
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00040765900653293527,
+                "logloss": 0.020396487409551616,
+                "mean": 0.020189871758564352
+              },
+              "pooled": {
+                "brier": 0.0004683176143119468,
+                "difference": -6.065860777901153e-05,
+                "error_reduction_pct": 12.952450628646817,
+                "logloss": 0.02187606691462376,
+                "mean": 0.021638473007518307
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00012741817034488305,
+                "difference": 0.00028024083618805224,
+                "error_reduction_pct": -219.93789067094883,
+                "logloss": 0.011350602991854397,
+                "mean": 0.01128641017588787
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.000904250289248843,
+                "difference": -0.0008031220751174786,
+                "error_reduction_pct": 88.81634705194608,
+                "logloss": 0.030532153152376115,
+                "mean": 0.030070754716981132
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0001011282141313644,
+                "logloss": 0.010103927046249994,
+                "mean": 0.010053021034172141
+              },
+              "pooled": {
+                "brier": 0.00013244262060270963,
+                "difference": -3.1314406471345235e-05,
+                "error_reduction_pct": 23.643753293948777,
+                "logloss": 0.011568357014405015,
+                "mean": 0.011501622283126102
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 1.2828414406866387e-05,
+                "difference": 8.829979972449801e-05,
+                "error_reduction_pct": -688.3142134637909,
+                "logloss": 0.0035861390892896407,
+                "mean": 0.003579709499279478
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00021728428711285152,
+                "difference": -0.00014125584426510673,
+                "error_reduction_pct": 65.00969128602581,
+                "logloss": 0.014850287756454668,
+                "mean": 0.014740566037735848
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 7.602844284774477e-05,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "pooled": {
+                "brier": 7.602844284774477e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.008757593361704301,
+                "mean": 0.008719356704588345
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 5.856256958520619e-05,
+                "difference": 1.7465873262538585e-05,
+                "error_reduction_pct": -29.824294572878053,
+                "logloss": 0.007681969218069799,
+                "mean": 0.007652537680138909
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 2.816004360982556e-05,
+                "difference": -2.263123058856585e-05,
+                "error_reduction_pct": 80.36646143782745,
+                "logloss": 0.00532073380588008,
+                "mean": 0.005306603773584905
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 5.528813021259709e-06,
+                "logloss": 0.002354004604239233,
+                "mean": 0.0023512358560972614
+              },
+              "pooled": {
+                "brier": 4.949507210820935e-06,
+                "difference": 5.793058104387735e-07,
+                "error_reduction_pct": -11.70431288941771,
+                "logloss": 0.0022272203285608225,
+                "mean": 0.0022247418983156763
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.4092947147369214e-06,
+                "difference": 2.1195183065227874e-06,
+                "error_reduction_pct": -62.168820353400875,
+                "logloss": 0.00184812785537324,
+                "mean": 0.001846421106745091
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0008533321709345903,
+                "error_reduction_pct": 75.5475010708215,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00027619846719285717,
+                "logloss": 0.016755328094424916,
+                "mean": 0.01661567844363793
+              },
+              "pooled": {
+                "brier": 0.00025616095665149117,
+                "difference": 2.0037510541366004e-05,
+                "error_reduction_pct": -7.822234427640429,
+                "logloss": 0.016130730078266448,
+                "mean": 0.0160012653556881
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.0002795092413929994,
+                "difference": -3.310774200142221e-06,
+                "error_reduction_pct": 1.1844954333682156,
+                "logloss": 0.016855086649182147,
+                "mean": 0.016713753175131647
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        },
+        "500000000": {
+          "issuers": 3,
+          "metrics": {
+            "loss20": {
+              "constant": {
+                "brier": 0.005607325226949092,
+                "difference": -0.005000239532860103,
+                "error_reduction_pct": 89.17334612283048,
+                "logloss": 0.0778340636188158,
+                "mean": 0.07488207547169812
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0006070856940889887,
+                "logloss": 0.02494615751914742,
+                "mean": 0.024637533652050222
+              },
+              "pooled": {
+                "brier": 0.0007190213480798815,
+                "difference": -0.00011193565399089276,
+                "error_reduction_pct": 15.567778938666088,
+                "logloss": 0.027176335149780018,
+                "mean": 0.02681026234140306
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.000189478986658107,
+                "difference": 0.0004176067074308817,
+                "error_reduction_pct": -220.3973721816472,
+                "logloss": 0.013857672759878628,
+                "mean": 0.013762054183357554
+              },
+              "tokens_with_hit": 0
+            },
+            "loss_known_joint": {
+              "constant": {
+                "brier": 0.0017525281461374153,
+                "difference": -0.0015421244202362423,
+                "error_reduction_pct": 87.9942740797114,
+                "logloss": 0.042764721588010514,
+                "mean": 0.0418632075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0002104037259011729,
+                "logloss": 0.014606914322705805,
+                "mean": 0.014500682927658015
+              },
+              "pooled": {
+                "brier": 0.0002783254422064744,
+                "difference": -6.792171630530151e-05,
+                "error_reduction_pct": 24.403703724258918,
+                "logloss": 0.01681414456999109,
+                "mean": 0.016673411617010855
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 3.476904658353477e-05,
+                "difference": 0.00017563467931763812,
+                "error_reduction_pct": -505.14666513982485,
+                "logloss": 0.005909988723308228,
+                "mean": 0.0058925354147413974
+              },
+              "tokens_with_hit": 0
+            },
+            "miss": {
+              "constant": {
+                "brier": 0.00018390942061231758,
+                "difference": -0.00011973848636580695,
+                "error_reduction_pct": 65.10731531160471,
+                "logloss": 0.01365411536502441,
+                "mean": 0.01356132075471698
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 6.417093424651063e-05,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "pooled": {
+                "brier": 6.417093424651063e-05,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.00804286756802613,
+                "mean": 0.008010609709592052
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 6.258193649031015e-05,
+                "difference": 1.5889977562004811e-06,
+                "error_reduction_pct": -2.5390677331413647,
+                "logloss": 0.007942228141762016,
+                "mean": 0.007910771155644904
+              },
+              "tokens_with_hit": 0
+            },
+            "nominal20": {
+              "constant": {
+                "brier": 8.691371484514062e-06,
+                "difference": -7.011665560758521e-06,
+                "error_reduction_pct": 80.67386802245913,
+                "logloss": 0.002952467453268083,
+                "mean": 0.0029481132075471705
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 1.679705923755541e-06,
+                "logloss": 0.0012968162296225023,
+                "mean": 0.0012959756502022883
+              },
+              "pooled": {
+                "brier": 1.5043531449029073e-06,
+                "difference": 1.753527788526338e-07,
+                "error_reduction_pct": -11.65635738169386,
+                "logloss": 0.0012272697384164046,
+                "mean": 0.0012265169462317735
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 7.170331606533362e-07,
+                "difference": 9.626727631022048e-07,
+                "error_reduction_pct": -134.25777438592243,
+                "logloss": 0.0008471352516393722,
+                "mean": 0.000846776532539966
+              },
+              "tokens_with_hit": 0
+            },
+            "positive": {
+              "constant": {
+                "brier": 0.0009765625,
+                "difference": -0.0007416482130049058,
+                "error_reduction_pct": 75.94477701170236,
+                "logloss": 0.0317486983145803,
+                "mean": 0.03125
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.0002349142869950942,
+                "logloss": 0.015442311968084611,
+                "mean": 0.015323639886019839
+              },
+              "pooled": {
+                "brier": 0.00021766881413116146,
+                "difference": 1.724547286393273e-05,
+                "error_reduction_pct": -7.922803701930881,
+                "logloss": 0.014860043434475402,
+                "mean": 0.01475012578697493
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 0.00018244845691228618,
+                "difference": 5.246583008280801e-05,
+                "error_reduction_pct": -28.756521688770142,
+                "logloss": 0.013594727424567176,
+                "mean": 0.013502672431375371
+              },
+              "tokens_with_hit": 0
+            },
+            "unresolved": {
+              "constant": {
+                "brier": 0.0011295306381274475,
+                "difference": -0.0010267672688726295,
+                "error_reduction_pct": 90.90211758884375,
+                "logloss": 0.03418623760801869,
+                "mean": 0.033608490566037735
+              },
+              "hits": 0,
+              "ordinal": {
+                "brier": 0.00010276336925481793,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "pooled": {
+                "brier": 0.00010276336925481793,
+                "difference": 0.0,
+                "error_reduction_pct": 0.0,
+                "logloss": 0.010188582355176225,
+                "mean": 0.010136850724392205
+              },
+              "rate": 0.0,
+              "separate": {
+                "brier": 9.383259785880068e-05,
+                "difference": 8.93077139601725e-06,
+                "error_reduction_pct": -9.517770582731044,
+                "logloss": 0.009733572620243115,
+                "mean": 0.009686351090781005
+              },
+              "tokens_with_hit": 0
+            }
+          },
+          "rows": 3,
+          "status": {
+            "strict": 3
+          },
+          "tokens": 3
+        }
+      },
+      "overall": {
+        "issuers": 3,
+        "metrics": {
+          "loss20": {
+            "constant": {
+              "average_precision": 1.0,
+              "brier": 0.004944695064969742,
+              "difference": -0.0018734281419131448,
+              "error_reduction_pct": 37.88763750438894,
+              "logloss": 0.07276067340659546,
+              "mean": 0.283313679245283
+            },
+            "hits": 3,
+            "ordinal": {
+              "average_precision": 1.0,
+              "brier": 0.0030712669230565973,
+              "logloss": 0.04438658666633644,
+              "mean": 0.24087440903487375
+            },
+            "pooled": {
+              "average_precision": 1.0,
+              "brier": 0.0027756073279284615,
+              "difference": 0.0002956595951281358,
+              "error_reduction_pct": -10.652068545617999,
+              "logloss": 0.04377550670717891,
+              "mean": 0.2440305644536586
+            },
+            "rate": 0.25,
+            "separate": {
+              "average_precision": 1.0,
+              "brier": 0.000622287606161882,
+              "difference": 0.0024489793168947153,
+              "error_reduction_pct": -393.5446074524,
+              "logloss": 0.020842642878449502,
+              "mean": 0.24801057285230663
+            },
+            "tokens_with_hit": 3
+          },
+          "loss_known_joint": {
+            "constant": {
+              "average_precision": 1.0,
+              "brier": 0.003834980753826983,
+              "difference": -0.00047581613822589904,
+              "error_reduction_pct": 12.407262741829284,
+              "logloss": 0.055695926542315026,
+              "mean": 0.2502948113207547
+            },
+            "hits": 3,
+            "ordinal": {
+              "average_precision": 1.0,
+              "brier": 0.003359164615601084,
+              "logloss": 0.03949341807980245,
+              "mean": 0.2307375583104815
+            },
+            "pooled": {
+              "average_precision": 1.0,
+              "brier": 0.002999564705102542,
+              "difference": 0.00035959991049854196,
+              "error_reduction_pct": -11.98840318019574,
+              "logloss": 0.03884530837267396,
+              "mean": 0.2338937137292664
+            },
+            "rate": 0.25,
+            "separate": {
+              "average_precision": 1.0,
+              "brier": 0.0007640491594979987,
+              "difference": 0.0025951154561030853,
+              "error_reduction_pct": -339.65294298709097,
+              "logloss": 0.0176018312265991,
+              "mean": 0.2398820087140721
+            },
+            "tokens_with_hit": 3
+          },
+          "miss": {
+            "constant": {
+              "brier": 0.0002005968538625846,
+              "difference": -0.0001304971653154569,
+              "error_reduction_pct": 65.05444268076693,
+              "logloss": 0.014252201560739539,
+              "mean": 0.014150943396226414
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 7.00996885471277e-05,
+              "logloss": 0.008400230464865216,
+              "mean": 0.0083649832070902
+            },
+            "pooled": {
+              "brier": 7.00996885471277e-05,
+              "difference": 0.0,
+              "error_reduction_pct": 0.0,
+              "logloss": 0.008400230464865216,
+              "mean": 0.0083649832070902
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 6.0572253037758175e-05,
+              "difference": 9.527435509369526e-06,
+              "error_reduction_pct": -15.729042641736513,
+              "logloss": 0.007812098679915907,
+              "mean": 0.0077816544178919075
+            },
+            "tokens_with_hit": 0
+          },
+          "nominal20": {
+            "constant": {
+              "brier": 1.564446867212531e-05,
+              "difference": -1.2589970147774352e-05,
+              "error_reduction_pct": 80.47553682795669,
+              "logloss": 0.003840392064116138,
+              "mean": 0.0038325471698113203
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 3.054498524350959e-06,
+              "logloss": 0.0016934966027807516,
+              "mean": 0.0016919673977805296
+            },
+            "pooled": {
+              "brier": 2.73483361784786e-06,
+              "difference": 3.196649065030991e-07,
+              "error_reduction_pct": -11.688641839742164,
+              "logloss": 0.0016024597561539403,
+              "mean": 0.001601090682887059
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 1.516682495307944e-06,
+              "difference": 1.537816029043015e-06,
+              "error_reduction_pct": -101.39340526448022,
+              "logloss": 0.0011622651841996197,
+              "mean": 0.0011615061035181163
+            },
+            "tokens_with_hit": 0
+          },
+          "positive": {
+            "constant": {
+              "brier": 0.0008235943618725526,
+              "difference": -0.0006235797432973692,
+              "error_reduction_pct": 75.71442595594957,
+              "logloss": 0.026953948922915017,
+              "mean": 0.02653301886792453
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 0.0002000146185751835,
+              "logloss": 0.013132226268801861,
+              "mean": 0.013031136210902683
+            },
+            "pooled": {
+              "brier": 0.00018543167531103087,
+              "difference": 1.4582943264152622e-05,
+              "error_reduction_pct": -7.8643215835116465,
+              "logloss": 0.012638084770993424,
+              "mean": 0.012544402639598494
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 0.0001862396076178252,
+              "difference": 1.377501095735828e-05,
+              "error_reduction_pct": -7.396391741559838,
+              "logloss": 0.012293800431955717,
+              "mean": 0.012199682965853139
+            },
+            "tokens_with_hit": 0
+          },
+          "unresolved": {
+            "constant": {
+              "brier": 0.0011295306381274475,
+              "difference": -0.0010267672688726295,
+              "error_reduction_pct": 90.90211758884375,
+              "logloss": 0.03418623760801869,
+              "mean": 0.03360849056603774
+            },
+            "hits": 0,
+            "ordinal": {
+              "brier": 0.00010276336925481793,
+              "logloss": 0.010188582355176229,
+              "mean": 0.010136850724392204
+            },
+            "pooled": {
+              "brier": 0.00010276336925481793,
+              "difference": 0.0,
+              "error_reduction_pct": 0.0,
+              "logloss": 0.010188582355176229,
+              "mean": 0.010136850724392204
+            },
+            "rate": 0.0,
+            "separate": {
+              "brier": 9.383259785880068e-05,
+              "difference": 8.93077139601725e-06,
+              "error_reduction_pct": -9.517770582731044,
+              "logloss": 0.009733572620243115,
+              "mean": 0.009686351090781005
+            },
+            "tokens_with_hit": 0
+          }
+        },
+        "rows": 12,
+        "status": {
+          "strict": 12
+        },
+        "tokens": 3
+      }
+    }
+  },
+  "smoke_only": false,
+  "weights": "ccfde93d2924650b14b7c9f1aaeeee06119eefa1bc91d4b3a9fb28cd2e9089b3"
+}

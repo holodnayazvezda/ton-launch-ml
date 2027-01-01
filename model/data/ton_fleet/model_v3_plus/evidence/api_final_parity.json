@@ -1,0 +1,60 @@
+{
+  "after": "Published local_api.Session.forecast",
+  "before": "Prior path reproduced by original portable._finish and cash_view.extend, without support_view.",
+  "by_size": {
+    "100000000": {
+      "mass_moved": 244,
+      "profile": 244,
+      "quantiles_changed": 157,
+      "risk_changed": 0
+    },
+    "500000000": {
+      "mass_moved": 244,
+      "profile": 244,
+      "quantiles_changed": 14,
+      "risk_changed": 227
+    },
+    "1000000000": {
+      "mass_moved": 244,
+      "profile": 244,
+      "quantiles_changed": 124,
+      "risk_changed": 231
+    },
+    "2000000000": {
+      "mass_moved": 244,
+      "profile": 244,
+      "quantiles_changed": 139,
+      "risk_changed": 232
+    }
+  },
+  "compared_legacy_responses": 1320,
+  "independent_projection": "Direct per-atom split with original cash weights and empirical CDF",
+  "legacy_changes": 0,
+  "legacy_profile_slots": 5280,
+  "max_abs_error": {
+    "mean_capped_roi": 1.1102230246251565e-16,
+    "moved_mass": 1.1102230246251565e-16,
+    "projected_mass_at_minimum": 2.7755575615628914e-17,
+    "projected_p_loss20": 3.3306690738754696e-16
+  },
+  "status": {
+    "15": {
+      "available": 244,
+      "before_base_release": 415,
+      "graduated_in_prefix": 1
+    },
+    "80": {
+      "above_at_80": 1,
+      "available": 222,
+      "before_base_release": 412,
+      "graduated_by_80": 1,
+      "other_fee": 23,
+      "previous_peak_only": 1
+    }
+  },
+  "support_fields_are_diagnostic_only": true,
+  "support_status": {
+    "ordinary": 976
+  },
+  "timeout_retries_only_for_parity": {}
+}

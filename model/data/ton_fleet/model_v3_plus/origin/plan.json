@@ -1,0 +1,24 @@
+{
+  "actors": "issuer and early buyers before +15, including no-trade activations",
+  "chain": "TON",
+  "cohorts": [
+    14329,
+    439
+  ],
+  "cutoff": "first observed launch UTC second excluded",
+  "endpoints": [
+    "toncenter.com/api/v3/transactions"
+  ],
+  "execution_allowed": false,
+  "method": "first 3 public account transactions strictly before first appearance on Uranus in this cohort",
+  "platform": "Uranus v3.1",
+  "roster": "18a77db21d8323755abd439e01360a8e6065d4f2bebd24984395c746f19d53b3",
+  "rows_per_wallet": 3,
+  "source": "b258bd9296d7b54d95f878fb4e436caeb478655c72342884f95fce0ec6139e0f",
+  "threads": 9,
+  "unique_cumulative": [
+    5405,
+    5561
+  ],
+  "version": 1
+}

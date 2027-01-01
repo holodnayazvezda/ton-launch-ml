@@ -1,0 +1,11 @@
+{
+  "comparison": "Frozen V2 nominal P(+)=v[4]+v[5]+v[6] as naive baseline. Also report independently against auxiliary logistic control and candidate using the same sample.",
+  "created": "2026-12-31T20:07:37Z",
+  "design": "Each amount and each of 7 nominal events has a separate rate of strictly positive economic payouts. Prior strength 12 as in V2 tables, use uniform return between 0 and 20% within class 4, extra fee .01, 0 at or below class 3, 1 for class 5 and 6. Posterior mean only, no tuning. Allow full mature warm sample as V2 does, not post-cut outcomes, one forecast per (token,stake).",
+  "evaluation": "Use the same 154 daily cuts. Require improvement over nominal naive in Brier overall, December, after dropping top ten issuers with upper paired 95% limits both <0 and log loss no worse, report AP and error on 323 picks. No optimization on Dec31 or any trading policy.",
+  "execution_allowed": false,
+  "intent": "Second exploratory projection after seeing historical results of the V3 auxiliary logistic diagnostic. No external new test. Net outcome depends on the small-profit class surviving the extra .01 TON, which is 10% for 0.1 TON and 0.5% for 2 TON. Apply total probability to the V2 nominal law. Separate diagnostic with no impact on the law or selection.",
+  "parent": "2e2b79a4585b45b4645583f8f3659ec0978a9da9904297b43259e54aa998d5b8",
+  "schema": "ton-v3-cash-table-1",
+  "target": "P(ordinary simulated stressed pnl > 0) per stake. Same fees, failed entries and full write-offs as V2. This is distinct from +20% nominal growth."
+}

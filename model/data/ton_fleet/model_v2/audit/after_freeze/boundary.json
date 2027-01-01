@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "end": 1798676100,
+  "ended_ns": 1798677137945276000,
+  "execution_allowed": false,
+  "pins": {
+    "commitment": "7bf3ddcd978f7292f0824a895057e03359326f1928266309cf0e6f8ad69528a8",
+    "manifest": "d7d13bef955596529d2a0ea48deab05cb37b5b7443bdf44a72f2c703a5488ac9",
+    "plan": "8cf3045bad99c42777879cc5e1ea274f38fc4607656b01682c11fcbb667be00b",
+    "results": "3f480e61ed40195d749b4b3496de958310ec85027ee0c9e712af8a10d86a07ac"
+  },
+  "start": 1798674300,
+  "window": "20261230T234500Z_20261231T001500Z"
+}

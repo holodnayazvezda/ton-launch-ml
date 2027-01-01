@@ -1,0 +1,89 @@
+{
+  "buy": {
+    "hits": 0,
+    "models": {
+      "half": {
+        "actual": 0.0,
+        "ap": null,
+        "drop_10_delta": null,
+        "equal_issuer_delta": -0.0005112094289370303,
+        "high": {
+          "cut": 0.6045296011829532,
+          "hits": 0,
+          "n": 0
+        },
+        "log_loss": 0.16254879199789285,
+        "paired": {
+          "ci95": null,
+          "creators": 2,
+          "delta": -0.0005112094289370303,
+          "model": 0.022751011250365674,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 2.197595130682739,
+          "reference": 0.023262220679302704
+        },
+        "predicted": 0.14985155917363013
+      },
+      "process": {
+        "actual": 0.0,
+        "ap": null,
+        "drop_10_delta": null,
+        "equal_issuer_delta": -0.0004282123094036996,
+        "high": {
+          "cut": 0.722852834323465,
+          "hits": 0,
+          "n": 0
+        },
+        "log_loss": 0.16382479318947332,
+        "paired": {
+          "ci95": null,
+          "creators": 2,
+          "delta": -0.0004282123094036996,
+          "model": 0.022834008369899003,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 1.8408058082979961,
+          "reference": 0.023262220679302704
+        },
+        "predicted": 0.15110925970932093
+      },
+      "ridge": {
+        "actual": 0.0,
+        "ap": null,
+        "drop_10_delta": null,
+        "equal_issuer_delta": 0.0,
+        "high": {
+          "cut": 0.5579700761793279,
+          "hits": 0,
+          "n": 0
+        },
+        "log_loss": 0.1616820304999671,
+        "paired": {
+          "ci95": null,
+          "creators": 2,
+          "delta": 0.0,
+          "model": 0.023262220679302704,
+          "n": 2,
+          "omit_day": {
+            "2027-01-01": null
+          },
+          "reduction_pct": 0.0,
+          "reference": 0.023262220679302704
+        },
+        "predicted": 0.14859385863793928
+      }
+    },
+    "n": 2
+  },
+  "code": "f88528cef4edd922267bd1544e0893983f4dc371f586f7f3a4aa6b494697cd0e",
+  "execution_allowed": false,
+  "fit": "0d5431a68b9b3ffb66cc2121bcac9f372711dd3e59edfd1a5b41c8a172140c4c",
+  "inputs": "5f1002132faa86630cd9f8a9375cdcb5f6cc998d75b1985ac1b6660b22e6db62",
+  "promotion": false,
+  "sample": "future"
+}

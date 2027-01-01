@@ -1,0 +1,34 @@
+{
+  "clock": [
+    80,
+    85,
+    245
+  ],
+  "execution_allowed": false,
+  "forecast": "034328c9551ba4e5fc3366b7beb10ec357f7859321524303283b32628674d526",
+  "future": "9db9a3dd685fa6ee771548418702c548752aaa4a1c977539b33d3610ae7becfb",
+  "interpretation": "Risk is a stress write-off when the lower outcome is unresolved. A bounded payment uses its lower endpoint. No trading economics implied by smaller mean squared error.",
+  "issued_ns": 1798774327523219000,
+  "labels": [
+    "positive",
+    "nominal20",
+    "loss20",
+    "unresolved",
+    "miss",
+    "loss_known_joint"
+  ],
+  "metrics": "Paired per-launch Brier over six event types, relative to simple separate logits and constant, each launch weighted once. Report all individual events and four sizes. Check the projection variational inequality against each feasible outcome vertex and every labelled instance.",
+  "model": "ccfde93d2924650b14b7c9f1aaeeee06119eefa1bc91d4b3a9fb28cd2e9089b3",
+  "objective": "Project the separate direct logits onto the probability simplex in six-dimensional marginal probability coordinates, with equal squared-error weights.",
+  "operator": "4523a5b8111d1136212a24c9d0ea3f1baf6013228fa35f681d6a13d2a346273b",
+  "parent": "3d53705e87612fdbf431cfb6680d25828cbbad0b5bb7884ab6a2c02c1ddac92f",
+  "promotion": false,
+  "scope": "Chosen after seeing the ordinal validation results. No tuning. Descriptive 606 and fixed recheck on the four later forward slots.",
+  "sizes": [
+    100000000,
+    500000000,
+    1000000000,
+    2000000000
+  ],
+  "training": false
+}

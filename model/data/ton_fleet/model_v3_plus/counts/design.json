@@ -1,0 +1,37 @@
+{
+  "clock": [
+    80,
+    85,
+    245
+  ],
+  "code": "d2270349596f07b6a0be260da8386ea302c56226d39ebc2c52bfe8da3df7bab1",
+  "data": "b735606b31b071984070ca9a381420a786159297d25adcc73a2e11f507d2ca58",
+  "execution_allowed": false,
+  "forecast": "cc9e84677003397c47d874a5fb818c5525b85a71cc0b2a198c39a0d9a8bb8c7c",
+  "future": {
+    "end": 1798789500,
+    "parent": "9db9a3dd685fa6ee771548418702c548752aaa4a1c977539b33d3610ae7becfb",
+    "rule": "Lock all fits before start. Replay only these two windows. Include every eligible launch even when empty. Same data source as previous protocols. No tuning.",
+    "slots": [
+      "20270101T054500Z_20270101T064500Z",
+      "20270101T064500Z_20270101T074500Z"
+    ],
+    "start": 1798782300
+  },
+  "known": "A preliminary review suggested positive average counterfactual cash for the nine observed test examples with at least five buys. This is outcome information, unavailable to the model. The level five is descriptive. All December results are exploratory.",
+  "last": 10,
+  "levels": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "method_source": "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/cluster-process-representation-of-a-selfexciting-process/E836A3D07D808068E2F9F3E7E366B081",
+  "model": "With the three-channel count model held fixed use the probability generating function of all future cluster events, retaining degrees 0 to 9 and all remaining probability mass at 10+. Do not assume zero events at unobserved seconds 80-84. Direct reference is the existing eight inputs, ridge penalty 10, one model per threshold, Euclidean isotonic repair in count order. Fixed half blend of process tails and repaired reference. No calibration or model tuning.",
+  "population": "Same 847 December training and 606 later 3% launches as the initial study, no conditioning on subsequent fills. Use only seconds 0 to 79 for prediction. Counts include repeat buyers, exclude creator and include neither requests nor failed transactions. Number of actual filled buys in [85,245).",
+  "primary": "Compare average of the Brier losses at four thresholds 2,3,5,10 between half blend and repaired reference. Equal launch weight, paired issuer bootstrap with 4000 draws, omit each calendar day and ten favorable issuers. Threshold 1 excluded from primary endpoint due to prior selection.",
+  "promotion": false,
+  "secondary": "Compare raw process, direct model and mixture at all levels. Show Brier, average precision and predicted means, paired intervals, and profitability of top groups defined by the 90th percentile of each training prediction (higher). Never trade. Separately evaluate same frozen last two windows as external demand.",
+  "time_ns": 1798781405582652000
+}

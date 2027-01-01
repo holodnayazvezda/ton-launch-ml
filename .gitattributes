@@ -1,0 +1,5 @@
+# The manifest and signed-off model use raw file digests across platforms.
+* -text
+*.npz -diff
+*.bin -diff
+*.gz -diff

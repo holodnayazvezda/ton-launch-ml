@@ -1,0 +1,20 @@
+{
+  "code": "11ff3e47061977a834c04897f3756af5483f30e6afab7e6b6cd0dedc91059252",
+  "network": false,
+  "numerical_dependencies_loaded": [],
+  "passed": {
+    "ton_v3_plus.test_factory_cells": 11,
+    "ton_v3_plus.test_portable": 9
+  },
+  "skipped": 0,
+  "source": {
+    "factory_cells.py": "dc9a5ced9629fde9a35991098d96619008dade6e403948d1098314f0d5fcbadf",
+    "factory_fast.py": "ce33975851b74fc9d0466e4d8bab25471a0c57f04bb79fdb0eece25ec9ba03cc",
+    "local_api.py": "d19d6c8ad98d469725b2247cacd634e2f32f3f6f325149be609f627ddfd403fb",
+    "startup.py": "6e5d8b7f4ef5b7b67d4c024a11b816d7cdc6be28aa4b15a6abe02d3f7b41061c",
+    "test_factory_cells.py": "68ae76b9e61b0905f074f4e3593cfc2e1ce1279219cf9a3fa9df1383130a9d53",
+    "test_portable.py": "9d7c5d8efc09311197743ec599f7d3d5d97c69c459616d5fd26e97bfc8bf93d6"
+  },
+  "total": 20,
+  "training": false
+}

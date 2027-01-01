@@ -1,0 +1,1174 @@
+{
+  "absolute_tolerance": 1e-12,
+  "arithmetic": {
+    "100000000": {
+      "facets": 17,
+      "subsets": 1716,
+      "vertices": 13
+    },
+    "1000000000": {
+      "facets": 17,
+      "subsets": 1716,
+      "vertices": 13
+    },
+    "2000000000": {
+      "facets": 17,
+      "subsets": 1716,
+      "vertices": 13
+    },
+    "500000000": {
+      "facets": 17,
+      "subsets": 1716,
+      "vertices": 13
+    }
+  },
+  "branch_evidence": {
+    "known_interval_mismatches": 0,
+    "matching_known_intervals": 45757,
+    "ordinary_payout_verified": false,
+    "ordinary_to_conditional": {
+      "bounded_to_bounded": 11191,
+      "miss_to_miss": 3954,
+      "strict_to_strict": 30612,
+      "unknown_to_bounded": 488,
+      "unknown_to_miss": 12,
+      "unknown_to_strict": 88,
+      "unknown_to_unknown": 146
+    }
+  },
+  "census": {
+    "history": {
+      "all": {
+        "facet_violations": 0,
+        "patterns": {
+          "known_miss": 3954,
+          "loss_other": 6771,
+          "neutral": 33943,
+          "nominal20_positive_nonrobust": 224,
+          "nominal20_positive_robust": 398,
+          "positive_below_nominal20": 1185,
+          "written_off_nominal_miss": 12,
+          "written_off_nominal_up": 4
+        },
+        "profiles": 46491,
+        "tokens": 11624,
+        "unknown": 734
+      },
+      "per_stake": {
+        "100000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 978,
+            "loss_other": 4835,
+            "neutral": 5605,
+            "nominal20_positive_nonrobust": 51,
+            "nominal20_positive_robust": 92,
+            "positive_below_nominal20": 59,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 11624,
+          "tokens": 11624,
+          "unknown": 183
+        },
+        "1000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 993,
+            "loss_other": 633,
+            "neutral": 9459,
+            "nominal20_positive_nonrobust": 58,
+            "nominal20_positive_robust": 101,
+            "positive_below_nominal20": 375,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 11623,
+          "tokens": 11623,
+          "unknown": 184
+        },
+        "2000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 1002,
+            "loss_other": 592,
+            "neutral": 9411,
+            "nominal20_positive_nonrobust": 55,
+            "nominal20_positive_robust": 101,
+            "positive_below_nominal20": 456,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 11621,
+          "tokens": 11621,
+          "unknown": 184
+        },
+        "500000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 981,
+            "loss_other": 711,
+            "neutral": 9468,
+            "nominal20_positive_nonrobust": 60,
+            "nominal20_positive_robust": 104,
+            "positive_below_nominal20": 295,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 11623,
+          "tokens": 11623,
+          "unknown": 183
+        }
+      }
+    },
+    "history_fee128": {
+      "all": {
+        "facet_violations": 0,
+        "patterns": {
+          "known_miss": 3966,
+          "loss_other": 6683,
+          "neutral": 34028,
+          "nominal20_positive_nonrobust": 228,
+          "nominal20_positive_robust": 398,
+          "positive_below_nominal20": 1188,
+          "written_off_nominal_miss": 0,
+          "written_off_nominal_up": 0
+        },
+        "profiles": 46491,
+        "tokens": 11624,
+        "unknown": 606
+      },
+      "per_stake": {
+        "100000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 981,
+            "loss_other": 4825,
+            "neutral": 5615,
+            "nominal20_positive_nonrobust": 52,
+            "nominal20_positive_robust": 92,
+            "positive_below_nominal20": 59,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11624,
+          "tokens": 11624,
+          "unknown": 151
+        },
+        "1000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 996,
+            "loss_other": 607,
+            "neutral": 9484,
+            "nominal20_positive_nonrobust": 59,
+            "nominal20_positive_robust": 101,
+            "positive_below_nominal20": 376,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11623,
+          "tokens": 11623,
+          "unknown": 152
+        },
+        "2000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 1005,
+            "loss_other": 566,
+            "neutral": 9436,
+            "nominal20_positive_nonrobust": 56,
+            "nominal20_positive_robust": 101,
+            "positive_below_nominal20": 457,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11621,
+          "tokens": 11621,
+          "unknown": 152
+        },
+        "500000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 984,
+            "loss_other": 685,
+            "neutral": 9493,
+            "nominal20_positive_nonrobust": 61,
+            "nominal20_positive_robust": 104,
+            "positive_below_nominal20": 296,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11623,
+          "tokens": 11623,
+          "unknown": 151
+        }
+      }
+    },
+    "history_fee128_migration13": {
+      "all": {
+        "facet_violations": 0,
+        "patterns": {
+          "known_miss": 3974,
+          "loss_other": 6670,
+          "neutral": 34031,
+          "nominal20_positive_nonrobust": 228,
+          "nominal20_positive_robust": 398,
+          "positive_below_nominal20": 1190,
+          "written_off_nominal_miss": 0,
+          "written_off_nominal_up": 0
+        },
+        "profiles": 46491,
+        "tokens": 11624,
+        "unknown": 593
+      },
+      "per_stake": {
+        "100000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 983,
+            "loss_other": 4821,
+            "neutral": 5617,
+            "nominal20_positive_nonrobust": 52,
+            "nominal20_positive_robust": 92,
+            "positive_below_nominal20": 59,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11624,
+          "tokens": 11624,
+          "unknown": 147
+        },
+        "1000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 998,
+            "loss_other": 604,
+            "neutral": 9484,
+            "nominal20_positive_nonrobust": 59,
+            "nominal20_positive_robust": 101,
+            "positive_below_nominal20": 377,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11623,
+          "tokens": 11623,
+          "unknown": 149
+        },
+        "2000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 1007,
+            "loss_other": 563,
+            "neutral": 9436,
+            "nominal20_positive_nonrobust": 56,
+            "nominal20_positive_robust": 101,
+            "positive_below_nominal20": 458,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11621,
+          "tokens": 11621,
+          "unknown": 149
+        },
+        "500000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 986,
+            "loss_other": 682,
+            "neutral": 9494,
+            "nominal20_positive_nonrobust": 61,
+            "nominal20_positive_robust": 104,
+            "positive_below_nominal20": 296,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 11623,
+          "tokens": 11623,
+          "unknown": 148
+        }
+      }
+    },
+    "late": {
+      "all": {
+        "facet_violations": 0,
+        "patterns": {
+          "known_miss": 116,
+          "loss_other": 604,
+          "neutral": 1253,
+          "nominal20_positive_nonrobust": 0,
+          "nominal20_positive_robust": 4,
+          "positive_below_nominal20": 27,
+          "written_off_nominal_miss": 4,
+          "written_off_nominal_up": 0
+        },
+        "profiles": 2008,
+        "tokens": 502,
+        "unknown": 56
+      },
+      "per_stake": {
+        "100000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 29,
+            "loss_other": 422,
+            "neutral": 49,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 0,
+            "written_off_nominal_miss": 1,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 14
+        },
+        "1000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 29,
+            "loss_other": 60,
+            "neutral": 401,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 10,
+            "written_off_nominal_miss": 1,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 14
+        },
+        "2000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 29,
+            "loss_other": 59,
+            "neutral": 402,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 10,
+            "written_off_nominal_miss": 1,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 14
+        },
+        "500000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 29,
+            "loss_other": 63,
+            "neutral": 401,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 7,
+            "written_off_nominal_miss": 1,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 14
+        }
+      }
+    },
+    "late_edits24": {
+      "all": {
+        "facet_violations": 0,
+        "patterns": {
+          "known_miss": 120,
+          "loss_other": 589,
+          "neutral": 1268,
+          "nominal20_positive_nonrobust": 0,
+          "nominal20_positive_robust": 4,
+          "positive_below_nominal20": 27,
+          "written_off_nominal_miss": 0,
+          "written_off_nominal_up": 0
+        },
+        "profiles": 2008,
+        "tokens": 502,
+        "unknown": 32
+      },
+      "per_stake": {
+        "100000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 30,
+            "loss_other": 422,
+            "neutral": 49,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 0,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 8
+        },
+        "1000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 30,
+            "loss_other": 55,
+            "neutral": 406,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 10,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 8
+        },
+        "2000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 30,
+            "loss_other": 54,
+            "neutral": 407,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 10,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 8
+        },
+        "500000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 30,
+            "loss_other": 58,
+            "neutral": 406,
+            "nominal20_positive_nonrobust": 0,
+            "nominal20_positive_robust": 1,
+            "positive_below_nominal20": 7,
+            "written_off_nominal_miss": 0,
+            "written_off_nominal_up": 0
+          },
+          "profiles": 502,
+          "tokens": 502,
+          "unknown": 8
+        }
+      }
+    },
+    "oof": {
+      "all": {
+        "facet_violations": 0,
+        "patterns": {
+          "known_miss": 2721,
+          "loss_other": 4711,
+          "neutral": 22037,
+          "nominal20_positive_nonrobust": 189,
+          "nominal20_positive_robust": 380,
+          "positive_below_nominal20": 883,
+          "written_off_nominal_miss": 12,
+          "written_off_nominal_up": 4
+        },
+        "profiles": 30937,
+        "tokens": 7735,
+        "unknown": 592
+      },
+      "per_stake": {
+        "100000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 672,
+            "loss_other": 3244,
+            "neutral": 3631,
+            "nominal20_positive_nonrobust": 46,
+            "nominal20_positive_robust": 87,
+            "positive_below_nominal20": 51,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 7735,
+          "tokens": 7735,
+          "unknown": 148
+        },
+        "1000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 683,
+            "loss_other": 479,
+            "neutral": 6144,
+            "nominal20_positive_nonrobust": 48,
+            "nominal20_positive_robust": 97,
+            "positive_below_nominal20": 279,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 7734,
+          "tokens": 7734,
+          "unknown": 148
+        },
+        "2000000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 691,
+            "loss_other": 448,
+            "neutral": 6124,
+            "nominal20_positive_nonrobust": 45,
+            "nominal20_positive_robust": 97,
+            "positive_below_nominal20": 325,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 7734,
+          "tokens": 7734,
+          "unknown": 148
+        },
+        "500000000": {
+          "facet_violations": 0,
+          "patterns": {
+            "known_miss": 675,
+            "loss_other": 540,
+            "neutral": 6138,
+            "nominal20_positive_nonrobust": 50,
+            "nominal20_positive_robust": 99,
+            "positive_below_nominal20": 228,
+            "written_off_nominal_miss": 3,
+            "written_off_nominal_up": 1
+          },
+          "profiles": 7734,
+          "tokens": 7734,
+          "unknown": 148
+        }
+      }
+    }
+  },
+  "execution_allowed": false,
+  "forecasts": {
+    "late": {
+      "promoted": {
+        "both": 0,
+        "breakdown": {
+          "L_plus_M_gt_1": 108,
+          "L_plus_M_gt_1_and_ROI_too_high": 29,
+          "ROI_excess_over_best_P_and_R": {
+            "maximum": 0.48150695722736725,
+            "mean": 0.13989490959259107,
+            "median": 0.06795628054835856,
+            "n": 29
+          },
+          "R_gt_P": {
+            "P": 0.004799424909153743,
+            "R": 0.0055386282362133235,
+            "gap": {
+              "maximum": 0.008835183880281101,
+              "mean": 0.0007392033270595802,
+              "median": 0.0004071987865150884,
+              "n": 129
+            },
+            "observed_R": 0,
+            "observed_positive": 0,
+            "old_P": 0.013561593434259722
+          },
+          "before_and_after": 29,
+          "fix_P_only": {
+            "P_too_high": 0,
+            "P_too_low": 129,
+            "impossible": 29,
+            "possible": 129
+          },
+          "impossible_even_with_P_R": 29,
+          "impossible_even_with_P_R_by_stake": [
+            29,
+            0,
+            0,
+            0
+          ],
+          "new": 129,
+          "resolved": 1,
+          "same_five_heads": true
+        },
+        "groups": {
+          "100000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 129,
+            "mean_violation": 29,
+            "old_pass_but_invalid": 29,
+            "outside": 158,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 158
+          },
+          "1000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 0
+          },
+          "2000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 0
+          },
+          "500000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 0
+          },
+          "all": {
+            "G_gt_LP": 0,
+            "R_gt_P": 129,
+            "mean_violation": 29,
+            "old_pass_but_invalid": 29,
+            "outside": 158,
+            "profiles": 2008,
+            "tokens": 502,
+            "tokens_outside": 158
+          },
+          "fee300": {
+            "G_gt_LP": 0,
+            "R_gt_P": 123,
+            "mean_violation": 29,
+            "old_pass_but_invalid": 29,
+            "outside": 152,
+            "profiles": 1892,
+            "tokens": 473,
+            "tokens_outside": 152
+          },
+          "watch": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 0,
+            "tokens": 0,
+            "tokens_outside": 0
+          }
+        },
+        "mean_only": 29,
+        "old_fail_but_feasible": 0,
+        "old_invalid": 129,
+        "old_pass_but_invalid": 29,
+        "probability_only": 129,
+        "violated_faces": {
+          "R_gt_P": 129,
+          "high_M": 29,
+          "high_MG": 28,
+          "high_free": 1
+        }
+      },
+      "proposed": {
+        "both": 0,
+        "groups": {
+          "100000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 4,
+            "mean_violation": 6,
+            "old_pass_but_invalid": 6,
+            "outside": 23,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 23
+          },
+          "1000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 20,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 20
+          },
+          "2000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 20,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 20
+          },
+          "500000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 22,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 22
+          },
+          "all": {
+            "G_gt_LP": 0,
+            "R_gt_P": 4,
+            "mean_violation": 6,
+            "old_pass_but_invalid": 6,
+            "outside": 85,
+            "profiles": 2008,
+            "tokens": 502,
+            "tokens_outside": 28
+          },
+          "fee300": {
+            "G_gt_LP": 0,
+            "R_gt_P": 4,
+            "mean_violation": 6,
+            "old_pass_but_invalid": 6,
+            "outside": 76,
+            "profiles": 1892,
+            "tokens": 473,
+            "tokens_outside": 25
+          },
+          "watch": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 0,
+            "tokens": 0,
+            "tokens_outside": 0
+          }
+        },
+        "mean_only": 6,
+        "old_fail_but_feasible": 0,
+        "old_invalid": 79,
+        "old_pass_but_invalid": 6,
+        "probability_only": 79,
+        "violated_faces": {
+          "R_gt_G": 79,
+          "R_gt_P": 4,
+          "high_M": 6,
+          "high_MG": 6
+        }
+      },
+      "reference": {
+        "both": 0,
+        "groups": {
+          "100000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 30,
+            "old_pass_but_invalid": 30,
+            "outside": 30,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 30
+          },
+          "1000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 0
+          },
+          "2000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 0
+          },
+          "500000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 502,
+            "tokens": 502,
+            "tokens_outside": 0
+          },
+          "all": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 30,
+            "old_pass_but_invalid": 30,
+            "outside": 30,
+            "profiles": 2008,
+            "tokens": 502,
+            "tokens_outside": 30
+          },
+          "fee300": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 30,
+            "old_pass_but_invalid": 30,
+            "outside": 30,
+            "profiles": 1892,
+            "tokens": 473,
+            "tokens_outside": 30
+          },
+          "watch": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 0,
+            "tokens": 0,
+            "tokens_outside": 0
+          }
+        },
+        "mean_only": 30,
+        "old_fail_but_feasible": 0,
+        "old_invalid": 0,
+        "old_pass_but_invalid": 30,
+        "probability_only": 0,
+        "violated_faces": {
+          "high_M": 30,
+          "high_MG": 28,
+          "high_free": 1
+        }
+      }
+    },
+    "oof": {
+      "promoted": {
+        "both": 91,
+        "breakdown": {
+          "L_plus_M_gt_1": 596,
+          "L_plus_M_gt_1_and_ROI_too_high": 250,
+          "ROI_excess_over_best_P_and_R": {
+            "maximum": 0.7039435356965789,
+            "mean": 0.14748314567739373,
+            "median": 0.09821849060679937,
+            "n": 260
+          },
+          "R_gt_P": {
+            "P": 0.024195158504631022,
+            "R": 0.029250644407900938,
+            "gap": {
+              "maximum": 0.1337925334474152,
+              "mean": 0.005055485903269921,
+              "median": 0.00044551333017078527,
+              "n": 1821
+            },
+            "observed_R": 13,
+            "observed_positive": 51,
+            "old_P": 0.0468805344872075
+          },
+          "before_and_after": 344,
+          "fix_P_only": {
+            "P_too_high": 9,
+            "P_too_low": 1982,
+            "impossible": 263,
+            "possible": 1991
+          },
+          "impossible_even_with_P_R": 263,
+          "impossible_even_with_P_R_by_stake": [
+            240,
+            16,
+            4,
+            3
+          ],
+          "new": 1910,
+          "resolved": 7,
+          "same_five_heads": true
+        },
+        "groups": {
+          "100000000": {
+            "G_gt_LP": 17,
+            "R_gt_P": 1710,
+            "mean_violation": 283,
+            "old_pass_but_invalid": 201,
+            "outside": 1957,
+            "profiles": 7735,
+            "tokens": 7735,
+            "tokens_outside": 1957
+          },
+          "1000000000": {
+            "G_gt_LP": 36,
+            "R_gt_P": 33,
+            "mean_violation": 53,
+            "old_pass_but_invalid": 39,
+            "outside": 86,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 86
+          },
+          "2000000000": {
+            "G_gt_LP": 26,
+            "R_gt_P": 27,
+            "mean_violation": 66,
+            "old_pass_but_invalid": 48,
+            "outside": 89,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 89
+          },
+          "500000000": {
+            "G_gt_LP": 48,
+            "R_gt_P": 51,
+            "mean_violation": 66,
+            "old_pass_but_invalid": 59,
+            "outside": 122,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 122
+          },
+          "all": {
+            "G_gt_LP": 127,
+            "R_gt_P": 1821,
+            "mean_violation": 468,
+            "old_pass_but_invalid": 347,
+            "outside": 2254,
+            "profiles": 30937,
+            "tokens": 7735,
+            "tokens_outside": 1998
+          },
+          "fee300": {
+            "G_gt_LP": 0,
+            "R_gt_P": 651,
+            "mean_violation": 176,
+            "old_pass_but_invalid": 146,
+            "outside": 821,
+            "profiles": 5580,
+            "tokens": 1395,
+            "tokens_outside": 811
+          },
+          "watch": {
+            "G_gt_LP": 25,
+            "R_gt_P": 25,
+            "mean_violation": 24,
+            "old_pass_but_invalid": 19,
+            "outside": 44,
+            "profiles": 323,
+            "tokens": 323,
+            "tokens_outside": 44
+          }
+        },
+        "mean_only": 377,
+        "old_fail_but_feasible": 0,
+        "old_invalid": 1907,
+        "old_pass_but_invalid": 347,
+        "probability_only": 1786,
+        "violated_faces": {
+          "G_gt_LP": 127,
+          "R_gt_P": 1821,
+          "high_G": 168,
+          "high_M": 258,
+          "high_MG": 244,
+          "high_free": 149,
+          "low_M": 4,
+          "low_P": 4,
+          "low_R": 1,
+          "low_total": 1
+        }
+      },
+      "proposed": {
+        "both": 2,
+        "groups": {
+          "100000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 45,
+            "mean_violation": 40,
+            "old_pass_but_invalid": 38,
+            "outside": 617,
+            "profiles": 7735,
+            "tokens": 7735,
+            "tokens_outside": 617
+          },
+          "1000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 1,
+            "old_pass_but_invalid": 0,
+            "outside": 331,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 331
+          },
+          "2000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 379,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 379
+          },
+          "500000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 2,
+            "mean_violation": 5,
+            "old_pass_but_invalid": 4,
+            "outside": 442,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 442
+          },
+          "all": {
+            "G_gt_LP": 0,
+            "R_gt_P": 47,
+            "mean_violation": 46,
+            "old_pass_but_invalid": 42,
+            "outside": 1769,
+            "profiles": 30937,
+            "tokens": 7735,
+            "tokens_outside": 772
+          },
+          "fee300": {
+            "G_gt_LP": 0,
+            "R_gt_P": 20,
+            "mean_violation": 19,
+            "old_pass_but_invalid": 17,
+            "outside": 319,
+            "profiles": 5580,
+            "tokens": 1395,
+            "tokens_outside": 107
+          },
+          "watch": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 4,
+            "profiles": 323,
+            "tokens": 323,
+            "tokens_outside": 4
+          }
+        },
+        "mean_only": 44,
+        "old_fail_but_feasible": 0,
+        "old_invalid": 1727,
+        "old_pass_but_invalid": 42,
+        "probability_only": 1723,
+        "violated_faces": {
+          "R_gt_G": 1725,
+          "R_gt_P": 47,
+          "high_M": 44,
+          "high_MG": 37,
+          "high_free": 1,
+          "low_R": 2
+        }
+      },
+      "reference": {
+        "both": 0,
+        "groups": {
+          "100000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 250,
+            "old_pass_but_invalid": 201,
+            "outside": 250,
+            "profiles": 7735,
+            "tokens": 7735,
+            "tokens_outside": 250
+          },
+          "1000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 31,
+            "old_pass_but_invalid": 22,
+            "outside": 31,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 31
+          },
+          "2000000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 36,
+            "old_pass_but_invalid": 27,
+            "outside": 36,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 36
+          },
+          "500000000": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 34,
+            "old_pass_but_invalid": 25,
+            "outside": 34,
+            "profiles": 7734,
+            "tokens": 7734,
+            "tokens_outside": 34
+          },
+          "all": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 351,
+            "old_pass_but_invalid": 275,
+            "outside": 351,
+            "profiles": 30937,
+            "tokens": 7735,
+            "tokens_outside": 280
+          },
+          "fee300": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 176,
+            "old_pass_but_invalid": 149,
+            "outside": 176,
+            "profiles": 5580,
+            "tokens": 1395,
+            "tokens_outside": 167
+          },
+          "watch": {
+            "G_gt_LP": 0,
+            "R_gt_P": 0,
+            "mean_violation": 0,
+            "old_pass_but_invalid": 0,
+            "outside": 0,
+            "profiles": 323,
+            "tokens": 323,
+            "tokens_outside": 0
+          }
+        },
+        "mean_only": 351,
+        "old_fail_but_feasible": 0,
+        "old_invalid": 76,
+        "old_pass_but_invalid": 275,
+        "probability_only": 0,
+        "violated_faces": {
+          "high_G": 61,
+          "high_M": 257,
+          "high_MG": 244,
+          "high_free": 141,
+          "low_M": 4,
+          "low_P": 4,
+          "low_R": 1,
+          "low_total": 1
+        }
+      }
+    }
+  },
+  "masks_LGMP_R": {
+    "00000": "neutral",
+    "00010": "positive below nominal up",
+    "00100": "known miss",
+    "01010": "nominal gain not robust",
+    "01011": "robust nominal gain",
+    "10000": "loss other",
+    "10100": "nominal miss written off",
+    "11000": "nominal up written off"
+  },
+  "pins_sha256": "c1c8acaff1131a65e2201eb5173ad7a1e14795f7091658825fd415a83aca5b0a",
+  "promotion": false,
+  "schema": "v3plus-shape-qa-1",
+  "scope": "Offline frozen +15,+20,+80. All sizes in nTON. Late 502 active out of 503. Reused retrospective rows. OOF is a subset of history.",
+  "training": false
+}

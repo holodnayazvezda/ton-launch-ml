@@ -1,0 +1,254 @@
+{
+  "arms": {
+    "fast": {
+      "actual_work_per_launch_including_declines_ms": {
+        "max_ms": 48.53083,
+        "n": 320,
+        "p50_ms": 38.61046,
+        "p95_ms": 43.88825,
+        "p99_ms": 45.09675
+      },
+      "call_status": {
+        "agreed": 630,
+        "other_fee": 16,
+        "pending": 630
+      },
+      "pair_status": {
+        "rejected_local_timeout": 2,
+        "same_decline": 8,
+        "same_forecast": 630
+      },
+      "reads": {
+        "age_15_call_1": {
+          "max_ms": 5.73321,
+          "n": 319,
+          "p50_ms": 4.6605,
+          "p95_ms": 5.174,
+          "p99_ms": 5.37083,
+          "wall_over_40ms": 0
+        },
+        "age_15_call_2": {
+          "max_ms": 6.42296,
+          "n": 319,
+          "p50_ms": 3.94133,
+          "p95_ms": 4.55392,
+          "p99_ms": 5.09658,
+          "wall_over_40ms": 0
+        },
+        "age_80_call_1": {
+          "max_ms": 4.34875,
+          "n": 319,
+          "p50_ms": 2.48233,
+          "p95_ms": 2.96846,
+          "p99_ms": 3.1675,
+          "wall_over_40ms": 0
+        },
+        "age_80_call_2": {
+          "max_ms": 2.83871,
+          "n": 319,
+          "p50_ms": 2.20162,
+          "p95_ms": 2.54175,
+          "p99_ms": 2.70038,
+          "wall_over_40ms": 0
+        }
+      },
+      "timed": {
+        "max_ms": 6.42296,
+        "n": 1276,
+        "p50_ms": 3.58763,
+        "p95_ms": 4.87483,
+        "p99_ms": 5.26033,
+        "wall_over_40ms": 0
+      }
+    },
+    "wide": {
+      "actual_work_per_launch_including_declines_ms": {
+        "max_ms": 178.99121,
+        "n": 320,
+        "p50_ms": 111.68446,
+        "p95_ms": 132.33838,
+        "p99_ms": 137.97683
+      },
+      "call_status": {
+        "agreed": 628,
+        "local_timeout": 6,
+        "other_fee": 16,
+        "pending": 630
+      },
+      "pair_status": {
+        "guard_timeout": 4,
+        "same_decline": 8,
+        "same_forecast": 628
+      },
+      "reads": {
+        "age_15_call_1": {
+          "max_ms": 49.20117,
+          "n": 320,
+          "p50_ms": 29.86233,
+          "p95_ms": 35.22217,
+          "p99_ms": 36.35096,
+          "wall_over_40ms": 2
+        },
+        "age_15_call_2": {
+          "max_ms": 67.23258,
+          "n": 320,
+          "p50_ms": 27.6265,
+          "p95_ms": 32.96321,
+          "p99_ms": 34.18612,
+          "wall_over_40ms": 2
+        },
+        "age_80_call_1": {
+          "max_ms": 41.32229,
+          "n": 320,
+          "p50_ms": 27.70196,
+          "p95_ms": 33.20112,
+          "p99_ms": 34.46388,
+          "wall_over_40ms": 1
+        },
+        "age_80_call_2": {
+          "max_ms": 65.19708,
+          "n": 320,
+          "p50_ms": 25.76788,
+          "p95_ms": 31.0125,
+          "p99_ms": 32.45963,
+          "wall_over_40ms": 1
+        }
+      },
+      "timed": {
+        "max_ms": 67.23258,
+        "n": 1280,
+        "p50_ms": 27.671,
+        "p95_ms": 34.15433,
+        "p99_ms": 36.01017,
+        "wall_over_40ms": 6
+      }
+    }
+  },
+  "cold_os_start": false,
+  "completion_guarantee": false,
+  "external_suppressions": {
+    "fast": [],
+    "wide": []
+  },
+  "live": false,
+  "max_rss_with_benchmark_mib": 576.7,
+  "max_tx": 99,
+  "min_tx": 60,
+  "prepare": {
+    "max_ms": 48.53083,
+    "n": 320,
+    "p50_ms": 25.30538,
+    "p95_ms": 30.82062,
+    "p99_ms": 31.5705,
+    "status": {
+      "local_timeout": 1,
+      "ready": 319
+    },
+    "wall_over_40ms": 1
+  },
+  "primary_sha256": "cfd6cfdea49f5dec753550257873bd3ff2ee4052461f8c828ced1ebeff33c5d1",
+  "protocol": "d66923ba10e28cb30c50eca0d513f7cafc26503a984f8a4920242fa2578bd9d1",
+  "recheck_protocol": "5d4b00e95da1e344c02d75c62562e5755598bdf79fbee6cc4ff5e54ff3913d75",
+  "rounds": [
+    {
+      "fast_rejected_local_timeout": 2,
+      "fast_same_decline": 1,
+      "fast_same_forecast": 77,
+      "wide_guard_timeout": 1,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 78
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 79
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 79
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_guard_timeout": 1,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 78
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 79
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_guard_timeout": 2,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 77
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 79
+    },
+    {
+      "fast_same_decline": 1,
+      "fast_same_forecast": 79,
+      "wide_same_decline": 1,
+      "wide_same_forecast": 79
+    }
+  ],
+  "seed": 70216,
+  "startup_ns": [
+    {
+      "age15_ns": 6047625,
+      "age80_ns": 2805833,
+      "fixture_ns": 326084,
+      "load_ns": 1045001209
+    },
+    {
+      "age15_ns": 5294167,
+      "age80_ns": 2599583,
+      "fixture_ns": 318042,
+      "load_ns": 976081708
+    },
+    {
+      "age15_ns": 5072084,
+      "age80_ns": 2610625,
+      "fixture_ns": 340834,
+      "load_ns": 983871208
+    },
+    {
+      "age15_ns": 5241375,
+      "age80_ns": 2596041,
+      "fixture_ns": 298792,
+      "load_ns": 985713167
+    },
+    {
+      "age15_ns": 5139750,
+      "age80_ns": 2636917,
+      "fixture_ns": 317250,
+      "load_ns": 981814458
+    },
+    {
+      "age15_ns": 5170834,
+      "age80_ns": 2617958,
+      "fixture_ns": 359375,
+      "load_ns": 983550833
+    }
+  ],
+  "unique_pairs": 80,
+  "unique_tokens": 40,
+  "wide_then_fast_pairs": {
+    "guard_timeout__rejected_local_timeout": 1,
+    "guard_timeout__same_forecast": 3,
+    "same_decline__same_decline": 8,
+    "same_forecast__rejected_local_timeout": 1,
+    "same_forecast__same_forecast": 627
+  }
+}

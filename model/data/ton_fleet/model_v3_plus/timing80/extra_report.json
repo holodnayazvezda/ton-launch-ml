@@ -1,0 +1,160 @@
+{
+  "execution_allowed": false,
+  "factory": 2,
+  "input": "af66602a5c363236c439afafcb56fefcb086f7fd3cdfdc2f789a6c1b6b4cac51",
+  "labels": "76aa4741c87db96123ae79c268de3f94a3b82fcc4fdba7b31ad0b7011b17fdae",
+  "metrics": {
+    "arms": {
+      "process": {
+        "event_only_rps": null,
+        "mean_rps": 0.007250220957,
+        "timing": {
+          "10": {
+            "brier": 0.000329348321,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.015261856537
+          },
+          "100": {
+            "brier": 0.009548051547,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.090963189095
+          },
+          "160": {
+            "brier": 0.014015324409,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.111557712113
+          },
+          "30": {
+            "brier": 0.002014958884,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.039454316419
+          },
+          "60": {
+            "brier": 0.005444317165,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.06739787672
+          }
+        }
+      },
+      "ridge_count": {
+        "event_only_rps": null,
+        "mean_rps": 0.007234842794,
+        "timing": {
+          "10": {
+            "brier": 0.00051041275,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.021125695444
+          },
+          "100": {
+            "brier": 0.010256807938,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.09470139337
+          },
+          "160": {
+            "brier": 0.012584921266,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.104900004964
+          },
+          "30": {
+            "brier": 0.002485910373,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.046622224428
+          },
+          "60": {
+            "brier": 0.005710432301,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.070661808899
+          }
+        }
+      },
+      "same_total": {
+        "event_only_rps": null,
+        "mean_rps": 0.007639626161,
+        "timing": {
+          "10": {
+            "brier": 0.000538969914,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.021796089567
+          },
+          "100": {
+            "brier": 0.010830667712,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.097706608403
+          },
+          "160": {
+            "brier": 0.013289037022,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.108228858539
+          },
+          "30": {
+            "brier": 0.002624994967,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.048101714906
+          },
+          "60": {
+            "brier": 0.006029926184,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.072904161655
+          }
+        }
+      },
+      "timed": {
+        "event_only_rps": null,
+        "mean_rps": 0.006883726305,
+        "timing": {
+          "10": {
+            "brier": 0.000314558476,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.014862841983
+          },
+          "100": {
+            "brier": 0.009064895254,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.088292196264
+          },
+          "160": {
+            "brier": 0.013289037022,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.108228858539
+          },
+          "30": {
+            "brier": 0.001920897564,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.038371811499
+          },
+          "60": {
+            "brier": 0.005177381805,
+            "count": 0,
+            "observed": 0.0,
+            "predicted": 0.0654648332
+          }
+        }
+      }
+    },
+    "hits": 0,
+    "n": 2,
+    "none": 2
+  },
+  "operator": "a0af9c0967cf4a68542f63de1e3ceb55777fe563ccafdf4e32548e4d1a62e5f5",
+  "promotion": false,
+  "sample": "extra"
+}

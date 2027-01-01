@@ -1,0 +1,204 @@
+{
+  "execution_allowed": false,
+  "inputs": "6e117b6845972a9229d69a8cc7cf377eeafcb720e90fb0d1c73e462b1fcbd8fe",
+  "metrics": {
+    "by_nanoton": {
+      "100000000": {
+        "grid": {
+          "ap": null,
+          "bias": 0.002387560226,
+          "brier": 5.970116e-06,
+          "expected": 0.004775120452
+        },
+        "joint_conflicts": {
+          "p_positive": 0,
+          "parent_positive": 0
+        },
+        "miss": 0,
+        "positive": 0,
+        "reserve": {
+          "observed": 0,
+          "parent": {
+            "ap": null,
+            "bias": 0.031213331873,
+            "brier": 0.001048570165,
+            "expected": 0.062426663747
+          },
+          "transfer": {
+            "ap": null,
+            "bias": 0.002385378008,
+            "brier": 6.323135e-06,
+            "expected": 0.004770756017
+          }
+        },
+        "route": {
+          "ap": null,
+          "bias": 0.005430874266,
+          "brier": 3.1259707e-05,
+          "expected": 0.010861748532
+        },
+        "supported": 2,
+        "transfer": {
+          "ap": null,
+          "bias": 0.00223675012,
+          "brier": 5.294039e-06,
+          "expected": 0.00447350024
+        },
+        "unknown": 0
+      },
+      "1000000000": {
+        "grid": {
+          "ap": null,
+          "bias": 0.020842483116,
+          "brier": 0.000454006638,
+          "expected": 0.041684966232
+        },
+        "joint_conflicts": {
+          "p_positive": 0,
+          "parent_positive": 0
+        },
+        "miss": 0,
+        "positive": 0,
+        "reserve": {
+          "observed": 0,
+          "parent": {
+            "ap": null,
+            "bias": 0.031213331873,
+            "brier": 0.001048570165,
+            "expected": 0.062426663747
+          },
+          "transfer": {
+            "ap": null,
+            "bias": 0.031213331873,
+            "brier": 0.001048570165,
+            "expected": 0.062426663747
+          }
+        },
+        "route": {
+          "ap": null,
+          "bias": 0.021780714771,
+          "brier": 0.000508548323,
+          "expected": 0.043561429542
+        },
+        "supported": 2,
+        "transfer": {
+          "ap": null,
+          "bias": 0.021780714771,
+          "brier": 0.000508548323,
+          "expected": 0.043561429542
+        },
+        "unknown": 0
+      },
+      "2000000000": {
+        "grid": {
+          "ap": null,
+          "bias": 0.020842483116,
+          "brier": 0.000454006638,
+          "expected": 0.041684966232
+        },
+        "joint_conflicts": {
+          "p_positive": 0,
+          "parent_positive": 0
+        },
+        "miss": 0,
+        "positive": 0,
+        "reserve": {
+          "observed": 0,
+          "parent": {
+            "ap": null,
+            "bias": 0.031213331873,
+            "brier": 0.001048570165,
+            "expected": 0.062426663747
+          },
+          "transfer": {
+            "ap": null,
+            "bias": 0.031342390767,
+            "brier": 0.001057065886,
+            "expected": 0.062684781534
+          }
+        },
+        "route": {
+          "ap": null,
+          "bias": 0.021780714771,
+          "brier": 0.000508548323,
+          "expected": 0.043561429542
+        },
+        "supported": 2,
+        "transfer": {
+          "ap": null,
+          "bias": 0.021868210487,
+          "brier": 0.000512561536,
+          "expected": 0.043736420973
+        },
+        "unknown": 0
+      },
+      "500000000": {
+        "grid": {
+          "ap": null,
+          "bias": 0.0169820526,
+          "brier": 0.000302411497,
+          "expected": 0.033964105199
+        },
+        "joint_conflicts": {
+          "p_positive": 0,
+          "parent_positive": 0
+        },
+        "miss": 0,
+        "positive": 0,
+        "reserve": {
+          "observed": 0,
+          "parent": {
+            "ap": null,
+            "bias": 0.031213331873,
+            "brier": 0.001048570165,
+            "expected": 0.062426663747
+          },
+          "transfer": {
+            "ap": null,
+            "bias": 0.025522217051,
+            "brier": 0.000768399112,
+            "expected": 0.051044434102
+          }
+        },
+        "route": {
+          "ap": null,
+          "bias": 0.020294365634,
+          "brier": 0.000441381348,
+          "expected": 0.040588731268
+        },
+        "supported": 2,
+        "transfer": {
+          "ap": null,
+          "bias": 0.01792241295,
+          "brier": 0.000374995421,
+          "expected": 0.035844825899
+        },
+        "unknown": 0
+      }
+    },
+    "n": 2,
+    "pairs_1_2": {
+      "different_probability": 2,
+      "different_result": 0,
+      "mean_absolute_gap": 8.7495716e-05,
+      "one_higher": 0,
+      "two_higher": 2
+    },
+    "primary": {
+      "after": 0.00035034983,
+      "before": 0.000372434425,
+      "difference": -2.2084595e-05,
+      "grid": 0.000304098722,
+      "improved": 2,
+      "n": 2,
+      "worse": 0
+    }
+  },
+  "operator": "df5d8bd6efc597c52fe53255c48361ef069bc24ce4469f26376744e69ffd9afb",
+  "outcomes": "78f94f7e3cfc2ffa38b948ea557dfa84377eba2ad346a1f46c4d5e36be27744e",
+  "parent_input": "af66602a5c363236c439afafcb56fefcb086f7fd3cdfdc2f789a6c1b6b4cac51",
+  "promotion": false,
+  "sample": "extra",
+  "total": 2,
+  "training": false
+}

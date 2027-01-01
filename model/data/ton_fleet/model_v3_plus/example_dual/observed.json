@@ -1,0 +1,37 @@
+{
+  "by_nanoton": {
+    "100000000": {
+      "first": -22707667,
+      "first_status": "strict",
+      "second": -22707667,
+      "second_status": "strict"
+    },
+    "1000000000": {
+      "first": -74371349,
+      "first_status": "strict",
+      "second": -74371349,
+      "second_status": "strict"
+    },
+    "2000000000": {
+      "first": -131775440,
+      "first_status": "strict",
+      "second": -131775440,
+      "second_status": "strict"
+    },
+    "500000000": {
+      "first": -45669303,
+      "first_status": "strict",
+      "second": -45669303,
+      "second_status": "strict"
+    }
+  },
+  "calendar": "20270101T044500Z_20270101T054500Z",
+  "execution_allowed": false,
+  "external_buys": 0,
+  "input": "4e40d990031ce6b40edbd33064859694cb6b0b4552fa06af1a0305970b96246e",
+  "observed_operations": 0,
+  "real_orders": 0,
+  "source_receipt": "6b941c8cf0e94014310212bf7f98400ad9777160321e1943adfee1978c92e0c7",
+  "t0": 1798781324,
+  "token_sha256": "437ecc957665518209575c18385351c1c0a7f241d6a26e8a1d664b86363aa8ac"
+}

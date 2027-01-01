@@ -1,0 +1,19 @@
+{
+  "before_zip": true,
+  "bundle_sha256": "5027f16e8c6c5b2959aeccb407a1cf070179a68c4f9200337ba7cb92b152830d",
+  "cli_demand_fields": 12,
+  "cli_scenario_fields": 36,
+  "full_distribution": false,
+  "isolated_modules": 6,
+  "paired_ages": [
+    15,
+    80
+  ],
+  "parent_sha256": "93cbc0a7bcbc419429c3b8d22ae26a3b7c3208e4c9bccbbab2d2d1e1613989d7",
+  "rounding_boundaries": 3,
+  "shell_calls": 4,
+  "source_and_runtime_files": 502,
+  "standalone_api_tests": 8,
+  "supplemented_missing": [],
+  "support_view_sha256": "4cdceaf6cecb0576202624414dd8e4e0877a425604a155b284643edba61ea360"
+}

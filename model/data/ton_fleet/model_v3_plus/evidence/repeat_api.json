@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "cli_rows_equal_api": 6,
+    "count_fields_exact": 888,
+    "legacy_equal": 1320,
+    "printed_counts": 32
+  },
+  "independent_count_derivation": false,
+  "package_sha256": {
+    "arrivals_view.py": "a0a42b59a23d11f565cd44415a625d4667e864fdb1914f651e675d4e03c6c91c",
+    "count_view.py": "81fd331931fc290826aa91f6ba51c4ca2dfa3aec4f9e80eaea1d2eab39e7e2d6",
+    "local_api.py": "4551a07cb883ea40ed7c3b0c1c4efe8660d5a06f726822fe1dafa35b62ab33c2",
+    "payoff_view.py": "6b8627b7fd1b639149ab9082da2eede1e41344882781a3706391bfca535508a0"
+  },
+  "reference": {
+    "counts": {
+      "grid_marginals": 5328,
+      "observed_trades": 515,
+      "payoff_profiles": 888,
+      "process_and_blend": 222
+    },
+    "frozen_forecast_rows": 606,
+    "max_absolute_difference": {
+      "all_606_compiled": 3.3306690738754696e-16,
+      "all_606_independent": 3.3306690738754696e-16,
+      "blended_probability": 1.1102230246251565e-16,
+      "grid": 3.3306690738754696e-16,
+      "process_probability": 1.1102230246251565e-16,
+      "projection_stationarity": 3.1878801160554007e-16,
+      "ridge_probability": 0
+    },
+    "reference_forecast": "d1ced71f56eed32609c14c83fc996845e38d7f412bdb8a98892bfac2991298bc",
+    "reference_projection_checked": true
+  },
+  "timeout_retries": {}
+}

@@ -1,0 +1,15 @@
+{
+  "checked_target_bps": [
+    -10000,
+    -2000,
+    0,
+    2000,
+    10000
+  ],
+  "largest_error": 2.6856294965682537e-13,
+  "launches": 502,
+  "observed_profitable": 0,
+  "partial_size_patterns": 16,
+  "positive_estimate_profiles": 3,
+  "profiles": 2008
+}

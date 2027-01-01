@@ -1,0 +1,27 @@
+{
+  "days": {
+    "2026-12-29": {
+      "extra_transactions": 661,
+      "jobs": 1,
+      "raw_seconds_1800": 1,
+      "raw_seconds_21600": 1,
+      "raw_seconds_3600": 1,
+      "raw_seconds_86400": 1,
+      "sealed_separate": 1
+    }
+  },
+  "execution_allowed": false,
+  "inventory": "781e83cbe5ae00f43d9e4f3210cecde1643c222db9b013491368c79f418ce495",
+  "labels": false,
+  "plan": "319b92d557138b01402edbb7598e2156d2388ff8cc2471db25706ef9da5bd039",
+  "total": {
+    "extra_transactions": 661,
+    "jobs": 1,
+    "raw_seconds_1800": 1,
+    "raw_seconds_21600": 1,
+    "raw_seconds_3600": 1,
+    "raw_seconds_86400": 1,
+    "sealed_separate": 1
+  },
+  "training": false
+}

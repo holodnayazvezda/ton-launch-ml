@@ -1,0 +1,51 @@
+{
+  "stage": "candidate",
+  "model_sha256": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4",
+  "python": "3.13.5",
+  "machine": "arm64",
+  "load_ms": 1204.899292,
+  "groups": {
+    "15": {
+      "tokens": 7,
+      "published": 21,
+      "calls": 420,
+      "local_timeouts": 0,
+      "late_return": 0,
+      "checked_in_budget": 420,
+      "max_abs_error": 1.1102230246251565e-16,
+      "compared_probabilities_per_call": 8,
+      "max_ms": 13.53625,
+      "p50_ms": 8.929417,
+      "p95_ms": 10.6665,
+      "p99_ms": 11.82325
+    },
+    "80": {
+      "tokens": 5,
+      "published": 15,
+      "calls": 300,
+      "local_timeouts": 0,
+      "late_return": 0,
+      "checked_in_budget": 300,
+      "max_abs_error": 0.0,
+      "compared_probabilities_per_call": 24,
+      "max_ms": 4.262958,
+      "p50_ms": 2.808041,
+      "p95_ms": 3.3325,
+      "p99_ms": 3.56525
+    }
+  },
+  "distinct_tokens": 7,
+  "repetitions": 20,
+  "warmups": 36,
+  "rejected_bad_inputs": 36,
+  "rejected_each": [
+    "other valid token pin",
+    "coverage end plus one second",
+    "reversed page digests"
+  ],
+  "network_requests": 0,
+  "execution_allowed": false,
+  "outcomes_read": false,
+  "clock": "perf_counter_ns before and after the full Session.forecast call with raw bytes and pins in memory",
+  "scope": "All scored pages of six closed local sessions. Repeated inputs are not independent. Warmup excludes one pass. No observation or transaction latency is measured."
+}

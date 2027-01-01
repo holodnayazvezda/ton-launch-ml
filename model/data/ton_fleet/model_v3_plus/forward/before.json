@@ -1,0 +1,141 @@
+{
+  "adapter": "b94d03cc5c6d4d7b994e6cf47fa3df7051194e586eef1be4bcb126c3376ec8e8",
+  "attempted_hours": 2.5,
+  "execution_allowed": false,
+  "incomplete": 0,
+  "live_validated": false,
+  "protocol": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+  "requests": 73,
+  "statistics": {
+    "active": 23,
+    "actual": {
+      "failed": 0.0,
+      "gain": 0.0,
+      "positive": 0.043478260869565216,
+      "risk": 0.2608695652173913,
+      "robust": 0.0,
+      "roi": -0.14986105858152174
+    },
+    "after_weights": 0,
+    "any_nominal20": 0,
+    "any_positive": 2,
+    "available_issuer_origin": 4,
+    "candidate": {
+      "loss": {
+        "failed": 0.004674645825683216,
+        "gain": 3.1668279760700394e-05,
+        "positive": 0.040783868323687404,
+        "risk": 0.04637587020594784,
+        "robust": 3.8881874990834784e-06,
+        "roi": 0.03036900665817611
+      },
+      "mean": {
+        "failed": 0.04825889491643291,
+        "gain": 0.0032216993925281035,
+        "positive": 0.022693361709710567,
+        "risk": 0.2439354878651757,
+        "robust": 0.0010551251799174387,
+        "roi": -0.1227576897655145
+      }
+    },
+    "fees": {
+      "300": 23
+    },
+    "flagged": 0,
+    "issuers": 23,
+    "n": 23,
+    "plus": {
+      "gains": 0,
+      "loss": {
+        "failed": 0.0045275511725405854,
+        "gain": 7.754463476488158e-05,
+        "positive": 0.040783868323687404,
+        "risk": 0.056774184927660995,
+        "robust": 2.378274582750139e-05,
+        "roi": 0.03449757500015209
+      },
+      "losses": 0,
+      "mean": {
+        "failed": 0.04647911045164275,
+        "gain": 0.00542744595923522,
+        "positive": 0.022693361709710567,
+        "risk": 0.2455177346335823,
+        "robust": 0.0030005005728827444,
+        "roi": -0.1254751122417745
+      },
+      "positive": 0,
+      "selected": 0,
+      "unknowns": 0
+    },
+    "trades": 7,
+    "unknown": 1,
+    "v3": {
+      "gains": 0,
+      "loss": {
+        "failed": 0.0045275511725405854,
+        "gain": 7.754463476488158e-05,
+        "positive": 0.03957758976816525,
+        "risk": 0.056774184927660995,
+        "robust": 2.378274582750139e-05,
+        "roi": 0.03449757500015209
+      },
+      "losses": 0,
+      "mean": {
+        "failed": 0.04647911045164275,
+        "gain": 0.00542744595923522,
+        "positive": 0.022230652385212008,
+        "risk": 0.2455177346335823,
+        "robust": 0.0030005005728827444,
+        "roi": -0.1254751122417745
+      },
+      "positive": 0,
+      "selected": 0,
+      "unknowns": 0
+    }
+  },
+  "training": false,
+  "windows": {
+    "20261230T230000Z_20261230T234500Z": {
+      "commit": "a3193c4fb07344f1da58fb0702bd41de9d57bb8f2c29dcd5a132b966c9db11b8",
+      "excluded": 0,
+      "inputs": "5615b48d109cedef83cf95d9bba25a66748517fa26a55c42745f6d0f05f16e21",
+      "name": "20261230T230000Z_20261230T234500Z",
+      "predictions": "d60ffb314e4b6aecab40fbb1310cf217e586ddaab943d42cf5669b1be0b9690c",
+      "prefixes": 20,
+      "protocol": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+      "sealed_ns": 1798771858850962000,
+      "state": "sealed",
+      "unknown": 0
+    },
+    "20270101T010000Z_20270101T020000Z": {
+      "commit": "d24019bec41d334828aed8f146c634033c25c2d3364c1b3801c0d6af07ac2409",
+      "excluded": 0,
+      "inputs": "0880a443845590d9fbe9955f7f0cea4e6f2bcf6e0e00627094eaf4b4455b3f96",
+      "name": "20270101T010000Z_20270101T020000Z",
+      "predictions": "43903f799b8a7c766c9689deff11649074faf983c0d18ccf29ba2de07647eec2",
+      "prefixes": 3,
+      "protocol": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+      "sealed_ns": 1798771885395982000,
+      "state": "sealed",
+      "unknown": 0
+    },
+    "20270101T020000Z_20270101T023000Z": {
+      "excluded": 0,
+      "inputs": "90587833acdd68d543ec0cf6c230894a0600fa78bab2bf48d9dc3334a808a09f",
+      "name": "20270101T020000Z_20270101T023000Z",
+      "prefixes": 0,
+      "protocol": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+      "state": "empty",
+      "unknown": 0
+    },
+    "20270101T023000Z_20270101T024500Z": {
+      "excluded": 0,
+      "inputs": "fd1385d941e4383a41e8df346ccf3d6a1c352ab8613f2270d78b67ac2fcfe504",
+      "name": "20270101T023000Z_20270101T024500Z",
+      "prefixes": 0,
+      "protocol": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+      "state": "empty",
+      "unknown": 0
+    }
+  }
+}

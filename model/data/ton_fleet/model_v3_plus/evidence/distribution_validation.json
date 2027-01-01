@@ -1,0 +1,594 @@
+{
+  "crps_decomposition": {
+    "-0.2..0": {
+      "by_stake_delta": [
+        -0.000295912755296884,
+        -0.001988859542429844,
+        -0.002055217425619653,
+        -0.0020743038739710357
+      ],
+      "delta": -0.001603573399329353,
+      "delta_ci95_by_creator": [
+        -0.0021492193659219208,
+        -0.0009994576463974308
+      ],
+      "drop_one_day_delta": {
+        "2026-12-28": -0.001515107375263827,
+        "2026-12-29": -0.001591029163136803,
+        "2026-12-30": -0.0017582117777429774,
+        "2026-12-31": -0.001578171338248638
+      },
+      "drop_one_issuer_delta_range": [
+        -0.001876676009066498,
+        -0.001504201881592386
+      ],
+      "drop_one_issuer_worse_count": 0,
+      "forest": 0.009051241630892343,
+      "reduction_pct": 15.050222784543141,
+      "reference": 0.010654815030221696,
+      "share_of_total_improvement_pct": 37.76468714939012
+    },
+    "-inf..-0.2": {
+      "by_stake_delta": [
+        -0.004015412145106055,
+        -0.0021885217913465227,
+        -0.00210406866524862,
+        -0.002067039665424542
+      ],
+      "delta": -0.0025937605667814383,
+      "delta_ci95_by_creator": [
+        -0.004007865884955488,
+        -0.0013174973209276871
+      ],
+      "drop_one_day_delta": {
+        "2026-12-28": -0.002709152929097451,
+        "2026-12-29": -0.0027795132683664787,
+        "2026-12-30": -0.0021223030263588538,
+        "2026-12-31": -0.0026791740488565407
+      },
+      "drop_one_issuer_delta_range": [
+        -0.0026875687110930065,
+        -0.0020622482449097527
+      ],
+      "drop_one_issuer_worse_count": 0,
+      "forest": 0.024876256206011298,
+      "reduction_pct": 9.442151376297627,
+      "reference": 0.027470016772792736,
+      "share_of_total_improvement_pct": 61.08392443145514
+    },
+    "0..0.2": {
+      "by_stake_delta": [
+        -1.1021748637830925e-05,
+        -4.586138048966122e-05,
+        -5.9715876656958174e-05,
+        -6.695205258412377e-05
+      ],
+      "delta": -4.5887764592143386e-05,
+      "delta_ci95_by_creator": [
+        -0.00011346717135919198,
+        7.136917562822529e-07
+      ],
+      "drop_one_day_delta": {
+        "2026-12-28": -4.179357420418979e-05,
+        "2026-12-29": -3.381334401449825e-05,
+        "2026-12-30": -5.739810015693804e-05,
+        "2026-12-31": -5.145365021804484e-05
+      },
+      "drop_one_issuer_delta_range": [
+        -4.909223487542152e-05,
+        -2.6234491043100153e-05
+      ],
+      "drop_one_issuer_worse_count": 0,
+      "forest": 0.0013904080232881974,
+      "reduction_pct": 3.1948687017918305,
+      "reference": 0.0014362957878803408,
+      "share_of_total_improvement_pct": 1.0806721254742102
+    },
+    "0.2..inf": {
+      "by_stake_delta": [
+        2.3643983099616605e-06,
+        -3.834209603703331e-06,
+        -4.995076446388441e-06,
+        -5.546202620253641e-06
+      ],
+      "delta": -3.002772590095953e-06,
+      "delta_ci95_by_creator": [
+        -1.5119627464428145e-05,
+        4.809306269239027e-06
+      ],
+      "drop_one_day_delta": {
+        "2026-12-28": -6.605060381543071e-07,
+        "2026-12-29": -2.614066700413553e-06,
+        "2026-12-30": -5.700415774327811e-06,
+        "2026-12-31": -3.4092913325254976e-06
+      },
+      "drop_one_issuer_delta_range": [
+        -4.299858086930956e-06,
+        1.4795456849318907e-06
+      ],
+      "drop_one_issuer_worse_count": 1,
+      "forest": 0.0006637137818462915,
+      "reduction_pct": 0.45038218567024535,
+      "reference": 0.0006667165544363875,
+      "share_of_total_improvement_pct": 0.07071629368082757
+    }
+  },
+  "independent_pairwise_error": 3.3133218391157016e-16,
+  "portable": {
+    "closest_cdf_to_quantile": 2.503473922610411e-07,
+    "effective_issuers_min_median_max": [
+      62.18745380151855,
+      214.58946116488178,
+      223.69609457341423
+    ],
+    "largest_issuer_share_min_median_max": [
+      0.01921865439179247,
+      0.023541320519887256,
+      0.07248725993026353
+    ],
+    "max_profile_difference": 9.103828801926284e-15,
+    "maximum_weight_error": 1.0408340855860843e-17,
+    "mean_range": [
+      -0.33772006450738984,
+      -0.07097253826782067
+    ],
+    "net_thresholds_bps": {
+      "0": {
+        "brier": {
+          "delta": -0.0007820205493964238,
+          "forest": 0.015510808383905532,
+          "reduction_pct": 4.799783712195014,
+          "reference": 0.016292828933301955
+        },
+        "range": [
+          0.0009441077856597074,
+          0.12865596968516627
+        ],
+        "sensitivity": {
+          "delta_ci95_by_creator": [
+            -0.0016313600401401001,
+            -0.00015589598453820581
+          ],
+          "drop_one_day_delta": {
+            "2026-12-28": -0.0007488512340625647,
+            "2026-12-29": -0.0007266123181012471,
+            "2026-12-30": -0.0007983459202156859,
+            "2026-12-31": -0.0008471239373623974
+          },
+          "drop_one_issuer_delta_range": [
+            -0.0008243925274282787,
+            -0.0005937869885035315
+          ],
+          "drop_one_issuer_worse_count": 0,
+          "omit_one_hit_launch_delta_range": [
+            -0.0008176858655045852,
+            -0.0005926219031339587
+          ],
+          "positive_days": 4,
+          "positive_issuers": 12
+        },
+        "test_launches_with_any_hit": 13,
+        "test_rows": 606,
+        "test_size_hits": 40
+      },
+      "10000": {
+        "brier": {
+          "delta": 0.0,
+          "forest": 0.0,
+          "reduction_pct": null,
+          "reference": 0.0
+        },
+        "range": [
+          0.0,
+          0.0
+        ],
+        "sensitivity": {
+          "delta_ci95_by_creator": [
+            0.0,
+            0.0
+          ],
+          "drop_one_day_delta": {
+            "2026-12-28": 0.0,
+            "2026-12-29": 0.0,
+            "2026-12-30": 0.0,
+            "2026-12-31": 0.0
+          },
+          "drop_one_issuer_delta_range": [
+            0.0,
+            0.0
+          ],
+          "drop_one_issuer_worse_count": 0,
+          "omit_one_hit_launch_delta_range": null,
+          "positive_days": 0,
+          "positive_issuers": 0
+        },
+        "test_launches_with_any_hit": 0,
+        "test_rows": 606,
+        "test_size_hits": 0
+      },
+      "2000": {
+        "brier": {
+          "delta": -5.8596919368807815e-05,
+          "forest": 0.004462321792659098,
+          "reduction_pct": 1.2961285769839366,
+          "reference": 0.004520918712027906
+        },
+        "range": [
+          0.00027788697433362347,
+          0.024916481285615924
+        ],
+        "sensitivity": {
+          "delta_ci95_by_creator": [
+            -0.00017960032822522855,
+            2.0069425196758076e-05
+          ],
+          "drop_one_day_delta": {
+            "2026-12-28": -4.79031517264699e-05,
+            "2026-12-29": -2.7815315841613372e-05,
+            "2026-12-30": -9.513696932867507e-05,
+            "2026-12-31": -6.770382532201665e-05
+          },
+          "drop_one_issuer_delta_range": [
+            -6.611152586843238e-05,
+            -1.826353979443988e-05
+          ],
+          "drop_one_issuer_worse_count": 0,
+          "omit_one_hit_launch_delta_range": [
+            -6.577952229314316e-05,
+            -1.8222383809761286e-05
+          ],
+          "positive_days": 2,
+          "positive_issuers": 3
+        },
+        "test_launches_with_any_hit": 3,
+        "test_rows": 606,
+        "test_size_hits": 11
+      }
+    },
+    "positive_mean_count": 0,
+    "profiles_checked": 7272
+  },
+  "rows": {
+    "test": 606,
+    "train": 847
+  },
+  "sensitivity": {
+    "all_without_unknown": {
+      "delta": -0.0016865558622654285,
+      "forest": 0.013798067357646422,
+      "issuers": 314,
+      "n": 588,
+      "reduction_pct": 10.891810787469906,
+      "reference": 0.01548462321991185
+    },
+    "any_miss": {
+      "delta": -0.0018523644918748139,
+      "forest": 0.10391197070834586,
+      "issuers": 5,
+      "n": 6,
+      "reduction_pct": 1.751407493242532,
+      "reference": 0.10576433520022067
+    },
+    "any_unknown": {
+      "delta": -0.08786206677686137,
+      "forest": 0.760644327598834,
+      "issuers": 6,
+      "n": 18,
+      "reduction_pct": 10.35490920978946,
+      "reference": 0.8485063943756954
+    },
+    "by_stake": {
+      "100000000": {
+        "delta": -0.004319982250730811,
+        "forest": 0.036965187584306385,
+        "reduction_pct": 10.46376281844577,
+        "reference": 0.041285169835037196
+      },
+      "1000000000": {
+        "delta": -0.004223997043971611,
+        "forest": 0.035637440465238285,
+        "reduction_pct": 10.596700239412254,
+        "reference": 0.039861437509209896
+      },
+      "2000000000": {
+        "delta": -0.004213841794599958,
+        "forest": 0.03555848816852495,
+        "reduction_pct": 10.59490806424175,
+        "reference": 0.03977232996312491
+      },
+      "500000000": {
+        "delta": -0.004227076923869734,
+        "forest": 0.03576536235008291,
+        "reduction_pct": 10.569690172969416,
+        "reference": 0.03999243927395264
+      }
+    },
+    "complete_without_miss": {
+      "delta": -0.001684846494949866,
+      "forest": 0.012869058044752614,
+      "issuers": 312,
+      "n": 582,
+      "reduction_pct": 11.576594379560968,
+      "reference": 0.01455390453970248
+    },
+    "days": {
+      "2026-12-28": {
+        "delta": -0.0041822458943028135,
+        "delta_without_day": -0.004266714384603619,
+        "forest": 0.03276324352927832,
+        "issuers": 119,
+        "n": 147,
+        "reduction_pct": 11.320044637528657,
+        "reference": 0.036945489423581133
+      },
+      "2026-12-29": {
+        "delta": -0.0037744264955386526,
+        "delta_without_day": -0.00440696984221819,
+        "forest": 0.03120167558319561,
+        "issuers": 77,
+        "n": 154,
+        "reduction_pct": 10.79144407527771,
+        "reference": 0.034976102078734264
+      },
+      "2026-12-30": {
+        "delta": -0.004773397831596526,
+        "delta_without_day": -0.003943613320033092,
+        "forest": 0.046626620283683466,
+        "issuers": 106,
+        "n": 221,
+        "reduction_pct": 9.286762936329607,
+        "reference": 0.05140001811527999
+      },
+      "2026-12-31": {
+        "delta": -0.003836182159967557,
+        "delta_without_day": -0.0043122083286557455,
+        "forest": 0.02237051883053602,
+        "issuers": 55,
+        "n": 84,
+        "reduction_pct": 14.638172738177383,
+        "reference": 0.026206700990503578
+      }
+    },
+    "delta": -0.004246224503293018,
+    "delta_ci95_by_creator": [
+      -0.006013209266593821,
+      -0.002866912619619765
+    ],
+    "delta_ci95_new_issuers": [
+      -0.005860678663300283,
+      -0.0022866565413223417
+    ],
+    "drop_10_most_active": {
+      "delta": -0.003251937906415113,
+      "forest": 0.019445537320112272,
+      "issuers": 304,
+      "n": 402,
+      "reduction_pct": 14.327311183115434,
+      "reference": 0.022697475226527385
+    },
+    "drop_1_most_active": {
+      "delta": -0.00430197463396232,
+      "forest": 0.03898099143984546,
+      "issuers": 313,
+      "n": 553,
+      "reduction_pct": 9.939186299354871,
+      "reference": 0.04328296607380778
+    },
+    "drop_5_most_active": {
+      "delta": -0.0032838496123830906,
+      "forest": 0.02032984343034143,
+      "issuers": 309,
+      "n": 444,
+      "reduction_pct": 13.906548232170143,
+      "reference": 0.02361369304272452
+    },
+    "drop_most_helpful_issuer": {
+      "delta": -0.0036169400919496275,
+      "forest": 0.03010610804711881,
+      "issuers": 313,
+      "n": 592,
+      "reduction_pct": 10.725424573229406,
+      "reference": 0.033723048139068436
+    },
+    "drop_one_issuer_delta_range": [
+      -0.004309043992236219,
+      -0.00361694009194962
+    ],
+    "emitter_new": {
+      "delta": -0.00374373012068583,
+      "forest": 0.032928172357176544,
+      "issuers": 250,
+      "n": 440,
+      "reduction_pct": 10.208715304437224,
+      "reference": 0.036671902477862374
+    },
+    "emitter_seen_in_train": {
+      "delta": -0.005578137324661482,
+      "forest": 0.04407509437299658,
+      "issuers": 64,
+      "n": 166,
+      "reduction_pct": 11.234187854331704,
+      "reference": 0.04965323169765806
+    },
+    "equal_issuer_weight": {
+      "delta": -0.0033253124338799775,
+      "forest": 0.018202849643743198,
+      "reduction_pct": 15.446336858158354,
+      "reference": 0.021528162077623175
+    },
+    "forest": 0.03598161964203814,
+    "issuers": 314,
+    "issuers_improved": 255,
+    "largest_issuer_launch_count": 53,
+    "n": 606,
+    "reduction_pct": 10.555436398611569,
+    "reference": 0.040227844145331156
+  },
+  "source_sha256": {
+    "design.json": "6e885d0cfdf2be3432131855212c6da930ec6c09160fefacad04049e77207645",
+    "fit.json": "8a73e74e1832c5b96a0b680e5b0d0888fe228472bf287c6da383d95a6a79ea6d",
+    "forest.json.gz": "505fc4d45891f87d9f757a74bb6cb21df96e17b4c975dc83f43301eb96315849",
+    "outcomes.json.gz": "3c7e830cef4a6807183df31175b75c45d8ddc7812a43fe1d6de651cbbcd4f78a",
+    "report.json": "46b2400672bea7d7daccf336d36ba4207e6adfd664b5025679eb1b34545fdfcf",
+    "test.jsonl": "a61e1862ee58463e9a530a2ff508bf558c0bfdfcfec1bce83bbbb98cf9b5a8d3",
+    "train.jsonl": "93ce9d6abaf8dcfc72e006ef0f9da5621945f31de026b9ef03b28fe3b03749bb"
+  },
+  "support_test": {
+    "100000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 6,
+      "net100": 0,
+      "net20": 2,
+      "nominal20": 3,
+      "positive": 3,
+      "roi_range": [
+        -1.16967256,
+        0.31403705
+      ],
+      "unknown": 18,
+      "zero": 0
+    },
+    "1000000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 6,
+      "net100": 0,
+      "net20": 3,
+      "nominal20": 3,
+      "positive": 12,
+      "roi_range": [
+        -1.016967256,
+        0.465451323
+      ],
+      "unknown": 18,
+      "zero": 0
+    },
+    "2000000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 6,
+      "net100": 0,
+      "net20": 3,
+      "nominal20": 3,
+      "positive": 13,
+      "roi_range": [
+        -1.008483628,
+        0.4725072325
+      ],
+      "unknown": 18,
+      "zero": 0
+    },
+    "500000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 6,
+      "net100": 0,
+      "net20": 3,
+      "nominal20": 3,
+      "positive": 12,
+      "roi_range": [
+        -1.033934512,
+        0.449200598
+      ],
+      "unknown": 18,
+      "zero": 0
+    }
+  },
+  "support_train": {
+    "100000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 11,
+      "net100": 0,
+      "net20": 2,
+      "nominal20": 2,
+      "positive": 6,
+      "roi_range": [
+        -1.16967256,
+        0.54173146
+      ],
+      "unknown": 28,
+      "zero": 0
+    },
+    "1000000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 12,
+      "net100": 0,
+      "net20": 2,
+      "nominal20": 3,
+      "positive": 28,
+      "roi_range": [
+        -1.016967256,
+        0.691255676
+      ],
+      "unknown": 28,
+      "zero": 0
+    },
+    "2000000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 12,
+      "net100": 0,
+      "net20": 3,
+      "nominal20": 4,
+      "positive": 28,
+      "roi_range": [
+        -1.008483628,
+        0.697707961
+      ],
+      "unknown": 28,
+      "zero": 0
+    },
+    "500000000": {
+      "clipped_above_plus_one": 0,
+      "miss": 11,
+      "net100": 0,
+      "net20": 2,
+      "nominal20": 2,
+      "positive": 26,
+      "roi_range": [
+        -1.033934512,
+        0.675307948
+      ],
+      "unknown": 28,
+      "zero": 0
+    }
+  },
+  "synthetic": {
+    "exact_cdf_tie_ten_equal_weights": {
+      "expected_lower_q90_nt": 8,
+      "portable_q90_nt": 9,
+      "support_nt": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "nine_observations_per_stake": {
+      "0bp_inclusive": 8,
+      "10000bp_inclusive": 2,
+      "2000bp_inclusive": 5,
+      "capped": 1,
+      "nominal20": 6,
+      "positive": 7
+    }
+  },
+  "trees": {
+    "backoff_leaves": 153,
+    "global_prior_weight": 0.1,
+    "issuer_overlap_in_tree": 0,
+    "leaves": 930,
+    "minimum_issuers_per_leaf": 6,
+    "nodes": 1764,
+    "smallest_estimation_leaf": 12,
+    "structure_tree_count_range_for_issuer": [
+      31,
+      67
+    ],
+    "test_native_routes": 58176,
+    "trees": 96
+  },
+  "unknown_share_of_total_improvement_pct": 61.46081908021659
+}

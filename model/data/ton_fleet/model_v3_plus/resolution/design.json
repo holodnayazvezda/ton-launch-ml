@@ -1,0 +1,22 @@
+{
+  "design": "6836a71b49cd9a8d016e146ef1597a8cea97bb45b64c89541750645d5df7676c",
+  "execution_allowed": false,
+  "inputs": {
+    "convention": "9d571257d3596cdc99d7421f1dd677009ec6b77db27594710cc61982397e710b",
+    "earlier_parent_refit": "cb7b90bc95786ec7a49dac4e1096350ab40a6502dc10303bbe68ff04ee57cc7c",
+    "earlier_tree_refit": "14056ac0188cfe314a492e50c086a3ac8c5b39cfe8b1c1473fc704bcf1726a76",
+    "late": "2ae44edf1b55128a1c84bcc30b782902b262ab1a50ec8e1fcc9a6f1cbabe669b",
+    "late_changes": "deed7def169d5591b73f3e648ef3893740dafdfd11e6f578ea7246a17184ba5d",
+    "original_scores": "01d148ee608e2d5e815d78ad042e9e86dcc248d421b5abdb0be4dad7a0254c38",
+    "rolling": "f97234dd2deb05282ad810d275d220982e11fbcd45f782ff923358358acc2b7a",
+    "rolling_changes": "807743f74a3fb1c36fbd64917ef9d90471659885263d339818adcf11c0d6439d",
+    "training": "210147ba592293ec16339f30c53681380988d75dd3cbac871f8e0d0d8898e740"
+  },
+  "issued_ns": 1798780188269716000,
+  "known_limit": "Both calendar groups and marginal writeoff risk have been inspected before. Reused history is a sensitivity analysis, not a new test. Exact on-chain transfers cannot establish counterfactual execution.",
+  "method": "Score old and new predictions on identical revised truth. Rebuild historical atoms with the original 154 cutoffs. Incumbent keeps old atom locations and old forecast masses. First intervention changes only the atoms for 128 earlier profiles. Second changes both these atoms and the three economic heads, and refits the two existing trees. Keep the nominal 7-event vector and time, fee, charge and size conventions unchanged. Verify original late predictions before any corrected head comparison. No tuning.",
+  "primary": "V3+ cash CRPS on 502 later launches (2008 profiles, 24 labels corrected in validation only), first intervention versus incumbent. Never use late edits for fitting. If authentic model covariates are available, repeat in second intervention.",
+  "promotion": false,
+  "question": "Can the corrected labels improve the forecast of the full capped, stressed return, separately from their mechanical effect on scoring?",
+  "secondary": "Rolling CRPS, squared error and Brier scores for each intervention. Report per-launch weighted means and paired 95% resampling by issuer, by week in long cohorts only. Inspect December, fee=3%, stake=1 TON and the old watch set. Show the effect of deleting the ten most favorable issuers. Contrast corrected V3 with V3+ using identical data. No order or score threshold changes."
+}

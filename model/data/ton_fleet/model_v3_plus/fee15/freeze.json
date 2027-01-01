@@ -1,0 +1,96 @@
+{
+  "arms": {
+    "genesis": {
+      "center": false,
+      "count": 96,
+      "depth": 17,
+      "features": 36,
+      "kind": "et",
+      "leaf": 8,
+      "seed": 31011,
+      "view": "plus",
+      "weights": [
+        2.0,
+        1.0,
+        1.5,
+        0.8,
+        1.0,
+        1.0
+      ]
+    },
+    "returns": {
+      "center": false,
+      "count": 96,
+      "depth": 17,
+      "features": 36,
+      "kind": "et",
+      "leaf": 10,
+      "seed": 31013,
+      "view": "plus",
+      "weights": [
+        4.0,
+        1.5,
+        1.0,
+        0.25,
+        1.5,
+        0.25
+      ]
+    }
+  },
+  "baseline": "01d148ee608e2d5e815d78ad042e9e86dcc248d421b5abdb0be4dad7a0254c38",
+  "edits": "807743f74a3fb1c36fbd64917ef9d90471659885263d339818adcf11c0d6439d",
+  "execution_allowed": false,
+  "implementation": "888d63841f7b41451d5894f8ddd7ef3e26bd01b66d5e0827023b15573743e344",
+  "methods": {
+    "failed": {
+      "loss": 0.07488305347227207,
+      "members": [
+        "genesis"
+      ],
+      "weight": 0.1
+    },
+    "gain": {
+      "loss": 0.016088769508699693,
+      "members": [
+        "genesis",
+        "returns"
+      ],
+      "weight": 0.75
+    },
+    "positive": {
+      "loss": 0.040769349198386026,
+      "members": [
+        "genesis",
+        "returns"
+      ],
+      "weight": 0.75
+    },
+    "risk": {
+      "loss": 0.06963570893297905,
+      "members": [
+        "genesis",
+        "returns"
+      ],
+      "weight": 0.75
+    },
+    "robust": {
+      "loss": 0.011494361912431951,
+      "members": [
+        "genesis"
+      ],
+      "weight": 0.75
+    },
+    "roi": {
+      "loss": 0.026179474133648472,
+      "members": [
+        "genesis"
+      ],
+      "weight": 0.75
+    }
+  },
+  "promotion": false,
+  "protocol": "2cc42eb1da22450322871a419e6ddee12db761d6c2ed949256d808e97e663a2f",
+  "time_ns": 1798779294834520000,
+  "trainer": "28704b66eafcc954e84120c4df35cb77919f97027610b10b8edf9b9dc8a03a19",
+  "version": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4"
+}

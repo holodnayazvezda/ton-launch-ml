@@ -1,0 +1,902 @@
+{
+  "code": "8a803a67ff6747cc681467e8f61d2a0e39a71308d4078aea2a13682ec6981998",
+  "execution_allowed": false,
+  "promotion": false,
+  "rule": "b8be1c2da9f1f385fe5889df87e05cae37a335b7236ed670013391bb762dee3e",
+  "scope": "Post hoc descriptive reliability only. The probability of a positive trade is not expected return. Fixed-size hypothetical attempts with conservative payment, all unknowns charged. No portfolio, stake choice or strategy.",
+  "sizes": {
+    "100000000": {
+      "all": {
+        "below20_known": 551,
+        "distinct_winning_issuers": 3,
+        "hits": 3,
+        "issuers": 314,
+        "known_mean_nt": -22413668.1207483,
+        "known_upper_mean_nt": -21943935.338435374,
+        "lower_mean_nt": -25222190.5330033,
+        "max": 0.054743660189942873,
+        "mean": 0.004187724611881861,
+        "min": 0.0,
+        "n": 606,
+        "nominal20": 3,
+        "observed": 0.0049504950495049506,
+        "possible_known_positive": 6,
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "stress_loss": 569
+      },
+      "bins": [
+        {
+          "below20_known": 519,
+          "distinct_winning_issuers": 1,
+          "hits": 1,
+          "issuers": 291,
+          "known_mean_nt": -22552085.280733947,
+          "known_upper_mean_nt": -22349545.042201836,
+          "lower_mean_nt": -24916687.051878355,
+          "max": 0.009880309823365121,
+          "mean": 0.0026859631441273246,
+          "min": 0.0,
+          "n": 559,
+          "nominal20": 1,
+          "observed": 0.0017889087656529517,
+          "possible_known_positive": 2,
+          "start": 0,
+          "status": {
+            "bounded": 8,
+            "miss": 2,
+            "strict": 535,
+            "unknown": 14
+          },
+          "stop_exclusive": 0.01,
+          "stress_loss": 533
+        },
+        {
+          "below20_known": 20,
+          "distinct_winning_issuers": 1,
+          "hits": 1,
+          "issuers": 27,
+          "known_mean_nt": -21188215.96,
+          "known_upper_mean_nt": -15305211.44,
+          "lower_mean_nt": -31450255.964285713,
+          "max": 0.019649324979201365,
+          "mean": 0.014519795522127496,
+          "min": 0.010726186760426632,
+          "n": 28,
+          "nominal20": 1,
+          "observed": 0.03571428571428571,
+          "possible_known_positive": 2,
+          "start": 0.01,
+          "status": {
+            "bounded": 4,
+            "miss": 2,
+            "strict": 19,
+            "unknown": 3
+          },
+          "stop_exclusive": 0.02,
+          "stress_loss": 23
+        },
+        {
+          "below20_known": 11,
+          "distinct_winning_issuers": 1,
+          "hits": 1,
+          "issuers": 16,
+          "known_mean_nt": -21024817.25,
+          "known_upper_mean_nt": -19853358.9375,
+          "lower_mean_nt": -26668490.11764706,
+          "max": 0.04537878024196375,
+          "mean": 0.030758162933090548,
+          "min": 0.020359769184578755,
+          "n": 17,
+          "nominal20": 1,
+          "observed": 0.058823529411764705,
+          "possible_known_positive": 2,
+          "start": 0.02,
+          "status": {
+            "bounded": 1,
+            "miss": 1,
+            "strict": 14,
+            "unknown": 1
+          },
+          "stop_exclusive": 0.05,
+          "stress_loss": 12
+        },
+        {
+          "below20_known": 1,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 2,
+          "known_mean_nt": -11123951.0,
+          "known_upper_mean_nt": -11123951.0,
+          "lower_mean_nt": -11123951.0,
+          "max": 0.054743660189942873,
+          "mean": 0.05343233637556204,
+          "min": 0.05212101256118121,
+          "n": 2,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0.05,
+          "status": {
+            "miss": 1,
+            "strict": 1
+          },
+          "stop_exclusive": 0.1,
+          "stress_loss": 1
+        },
+        {
+          "n": 0,
+          "start": 0.1,
+          "stop_exclusive": 0.2
+        },
+        {
+          "n": 0,
+          "start": 0.2,
+          "stop_exclusive": 1.00001
+        }
+      ],
+      "contrast": {
+        "difference_pp": 7.827882960413081,
+        "issuer_interval_pp": [
+          -0.3418803418803419,
+          20.525459936881177
+        ],
+        "issuer_rest_group_mean_nt": [
+          -27671806.450414278,
+          -23015669.480243105
+        ],
+        "issuer_upper_group_mean_nt": [
+          -33420845.423413794,
+          -14862804.547916666
+        ],
+        "usable_replicates": 4000
+      },
+      "rest": {
+        "below20_known": 534,
+        "distinct_winning_issuers": 1,
+        "hits": 1,
+        "issuers": 302,
+        "known_mean_nt": -22539096.134751774,
+        "known_upper_mean_nt": -22097401.09751773,
+        "lower_mean_nt": -25302054.34079174,
+        "max": 0.016183103266413704,
+        "mean": 0.0030931207830215174,
+        "min": 0.0,
+        "n": 581,
+        "nominal20": 1,
+        "observed": 0.0017211703958691911,
+        "possible_known_positive": 3,
+        "status": {
+          "bounded": 10,
+          "miss": 4,
+          "strict": 550,
+          "unknown": 17
+        },
+        "stress_loss": 551
+      },
+      "train_q90": 0.016385409294864296,
+      "upper_bin": {
+        "below20_known": 17,
+        "distinct_winning_issuers": 2,
+        "hits": 2,
+        "issuers": 23,
+        "known_mean_nt": -19466109.791666668,
+        "known_upper_mean_nt": -18337490.0,
+        "lower_mean_nt": -23366155.64,
+        "max": 0.054743660189942873,
+        "mean": 0.029626317594596246,
+        "min": 0.017172279104804976,
+        "n": 25,
+        "nominal20": 2,
+        "observed": 0.08,
+        "possible_known_positive": 3,
+        "status": {
+          "bounded": 3,
+          "miss": 2,
+          "strict": 19,
+          "unknown": 1
+        },
+        "stress_loss": 18
+      }
+    },
+    "1000000000": {
+      "all": {
+        "below20_known": 5,
+        "distinct_winning_issuers": 12,
+        "hits": 12,
+        "issuers": 314,
+        "known_mean_nt": -72973648.3877551,
+        "known_upper_mean_nt": -68291082.47619048,
+        "lower_mean_nt": -101013062.47524753,
+        "max": 0.20277024149851774,
+        "mean": 0.025660268594076042,
+        "min": 0.00802441636371926,
+        "n": 606,
+        "nominal20": 3,
+        "observed": 0.019801980198019802,
+        "possible_known_positive": 15,
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "stress_loss": 23
+      },
+      "bins": [
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 6,
+          "known_mean_nt": -74371349.0,
+          "known_upper_mean_nt": -74371349.0,
+          "lower_mean_nt": -137211076.13333333,
+          "max": 0.009847739025708705,
+          "mean": 0.009136091110058699,
+          "min": 0.00802441636371926,
+          "n": 30,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0,
+          "status": {
+            "strict": 28,
+            "unknown": 2
+          },
+          "stop_exclusive": 0.01,
+          "stress_loss": 2
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 221,
+          "known_mean_nt": -72403296.44266666,
+          "known_upper_mean_nt": -72403296.44266666,
+          "lower_mean_nt": -94541514.24479167,
+          "max": 0.019971825320798126,
+          "mean": 0.01627754546005206,
+          "min": 0.010416993346964006,
+          "n": 384,
+          "nominal20": 0,
+          "observed": 0.0078125,
+          "possible_known_positive": 3,
+          "start": 0.01,
+          "status": {
+            "miss": 1,
+            "strict": 374,
+            "unknown": 9
+          },
+          "stop_exclusive": 0.02,
+          "stress_loss": 9
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 96,
+          "known_mean_nt": -73092569.03968254,
+          "known_upper_mean_nt": -64347591.952380955,
+          "lower_mean_nt": -115995963.90151516,
+          "max": 0.049501913863121666,
+          "mean": 0.029532582025519623,
+          "min": 0.020122813135942642,
+          "n": 132,
+          "nominal20": 1,
+          "observed": 0.022727272727272728,
+          "possible_known_positive": 5,
+          "start": 0.02,
+          "status": {
+            "bounded": 8,
+            "strict": 118,
+            "unknown": 6
+          },
+          "stop_exclusive": 0.05,
+          "stress_loss": 6
+        },
+        {
+          "below20_known": 4,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 35,
+          "known_mean_nt": -85602278.34693877,
+          "known_upper_mean_nt": -55999000.81632653,
+          "lower_mean_nt": -104229577.9,
+          "max": 0.09975004046955861,
+          "mean": 0.0748509970379053,
+          "min": 0.050740176513594415,
+          "n": 50,
+          "nominal20": 1,
+          "observed": 0.06,
+          "possible_known_positive": 4,
+          "start": 0.05,
+          "status": {
+            "bounded": 3,
+            "miss": 4,
+            "strict": 42,
+            "unknown": 1
+          },
+          "stop_exclusive": 0.1,
+          "stress_loss": 5
+        },
+        {
+          "below20_known": 1,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 9,
+          "known_mean_nt": -30034137.888888888,
+          "known_upper_mean_nt": -7709577.444444444,
+          "lower_mean_nt": -30034137.888888888,
+          "max": 0.1695479123845286,
+          "mean": 0.13131573969843952,
+          "min": 0.10381898153476642,
+          "n": 9,
+          "nominal20": 1,
+          "observed": 0.3333333333333333,
+          "possible_known_positive": 3,
+          "start": 0.1,
+          "status": {
+            "bounded": 2,
+            "strict": 7
+          },
+          "stop_exclusive": 0.2,
+          "stress_loss": 1
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 1,
+          "known_mean_nt": -388735.0,
+          "known_upper_mean_nt": -388735.0,
+          "lower_mean_nt": -388735.0,
+          "max": 0.20277024149851774,
+          "mean": 0.20277024149851774,
+          "min": 0.20277024149851774,
+          "n": 1,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0.2,
+          "status": {
+            "miss": 1
+          },
+          "stop_exclusive": 1.00001,
+          "stress_loss": 0
+        }
+      ],
+      "contrast": {
+        "difference_pp": 12.263814616755793,
+        "issuer_interval_pp": [
+          2.8639134128759296,
+          28.01755873868037
+        ],
+        "issuer_rest_group_mean_nt": [
+          -125573282.33437161,
+          -77780952.58932824
+        ],
+        "issuer_upper_group_mean_nt": [
+          -163297473.40525872,
+          -41325515.06022727
+        ],
+        "usable_replicates": 4000
+      },
+      "rest": {
+        "below20_known": 1,
+        "distinct_winning_issuers": 6,
+        "hits": 6,
+        "issuers": 295,
+        "known_mean_nt": -72944558.47426471,
+        "known_upper_mean_nt": -70790558.78860295,
+        "lower_mean_nt": -101551306.88413547,
+        "max": 0.06214935818009125,
+        "mean": 0.0200985220438951,
+        "min": 0.00802441636371926,
+        "n": 561,
+        "nominal20": 1,
+        "observed": 0.0106951871657754,
+        "possible_known_positive": 8,
+        "status": {
+          "bounded": 9,
+          "miss": 3,
+          "strict": 532,
+          "unknown": 17
+        },
+        "stress_loss": 18
+      },
+      "train_q90": 0.06383269081584485,
+      "upper_bin": {
+        "below20_known": 4,
+        "distinct_winning_issuers": 6,
+        "hits": 6,
+        "issuers": 32,
+        "known_mean_nt": -73333305.5,
+        "known_upper_mean_nt": -37388466.25,
+        "lower_mean_nt": -94302948.84444444,
+        "max": 0.20277024149851774,
+        "mean": 0.0949967089196651,
+        "min": 0.06559808198037695,
+        "n": 45,
+        "nominal20": 2,
+        "observed": 0.13333333333333333,
+        "possible_known_positive": 7,
+        "status": {
+          "bounded": 4,
+          "miss": 3,
+          "strict": 37,
+          "unknown": 1
+        },
+        "stress_loss": 5
+      }
+    },
+    "2000000000": {
+      "all": {
+        "below20_known": 4,
+        "distinct_winning_issuers": 12,
+        "hits": 13,
+        "issuers": 314,
+        "known_mean_nt": -129192993.39455782,
+        "known_upper_mean_nt": -118983078.1292517,
+        "lower_mean_nt": -185265496.24422443,
+        "max": 0.20277024149851774,
+        "mean": 0.025660268594076042,
+        "min": 0.00802441636371926,
+        "n": 606,
+        "nominal20": 3,
+        "observed": 0.02145214521452145,
+        "possible_known_positive": 16,
+        "status": {
+          "bounded": 14,
+          "miss": 6,
+          "strict": 568,
+          "unknown": 18
+        },
+        "stress_loss": 22
+      },
+      "bins": [
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 6,
+          "known_mean_nt": -131775440.0,
+          "known_upper_mean_nt": -131775440.0,
+          "lower_mean_nt": -257454894.4,
+          "max": 0.009847739025708705,
+          "mean": 0.009136091110058699,
+          "min": 0.00802441636371926,
+          "n": 30,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0,
+          "status": {
+            "strict": 28,
+            "unknown": 2
+          },
+          "stop_exclusive": 0.01,
+          "stress_loss": 2
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 4,
+          "hits": 4,
+          "issuers": 221,
+          "known_mean_nt": -127900330.93333334,
+          "known_upper_mean_nt": -127900330.93333334,
+          "lower_mean_nt": -172175336.98958334,
+          "max": 0.019971825320798126,
+          "mean": 0.01627754546005206,
+          "min": 0.010416993346964006,
+          "n": 384,
+          "nominal20": 0,
+          "observed": 0.010416666666666666,
+          "possible_known_positive": 4,
+          "start": 0.01,
+          "status": {
+            "miss": 1,
+            "strict": 374,
+            "unknown": 9
+          },
+          "stop_exclusive": 0.02,
+          "stress_loss": 9
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 96,
+          "known_mean_nt": -129284627.90476191,
+          "known_upper_mean_nt": -111829346.84920634,
+          "lower_mean_nt": -215088383.72727272,
+          "max": 0.049501913863121666,
+          "mean": 0.029532582025519623,
+          "min": 0.020122813135942642,
+          "n": 132,
+          "nominal20": 1,
+          "observed": 0.022727272727272728,
+          "possible_known_positive": 5,
+          "start": 0.02,
+          "status": {
+            "bounded": 8,
+            "strict": 118,
+            "unknown": 6
+          },
+          "stop_exclusive": 0.05,
+          "stress_loss": 6
+        },
+        {
+          "below20_known": 3,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 35,
+          "known_mean_nt": -155709593.6734694,
+          "known_upper_mean_nt": -86273693.04081632,
+          "lower_mean_nt": -192934746.92,
+          "max": 0.09975004046955861,
+          "mean": 0.0748509970379053,
+          "min": 0.050740176513594415,
+          "n": 50,
+          "nominal20": 1,
+          "observed": 0.06,
+          "possible_known_positive": 4,
+          "start": 0.05,
+          "status": {
+            "bounded": 4,
+            "miss": 4,
+            "strict": 41,
+            "unknown": 1
+          },
+          "stop_exclusive": 0.1,
+          "stress_loss": 4
+        },
+        {
+          "below20_known": 1,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 9,
+          "known_mean_nt": -43680195.0,
+          "known_upper_mean_nt": 953764.1111111111,
+          "lower_mean_nt": -43680195.0,
+          "max": 0.1695479123845286,
+          "mean": 0.13131573969843952,
+          "min": 0.10381898153476642,
+          "n": 9,
+          "nominal20": 1,
+          "observed": 0.3333333333333333,
+          "possible_known_positive": 3,
+          "start": 0.1,
+          "status": {
+            "bounded": 2,
+            "strict": 7
+          },
+          "stop_exclusive": 0.2,
+          "stress_loss": 1
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 1,
+          "known_mean_nt": -388735.0,
+          "known_upper_mean_nt": -388735.0,
+          "lower_mean_nt": -388735.0,
+          "max": 0.20277024149851774,
+          "mean": 0.20277024149851774,
+          "min": 0.20277024149851774,
+          "n": 1,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0.2,
+          "status": {
+            "miss": 1
+          },
+          "stop_exclusive": 1.00001,
+          "stress_loss": 0
+        }
+      ],
+      "contrast": {
+        "difference_pp": 12.085561497326204,
+        "issuer_interval_pp": [
+          2.618221662621643,
+          27.936427072404936
+        ],
+        "issuer_rest_group_mean_nt": [
+          -234305707.43217233,
+          -138698379.60175738
+        ],
+        "issuer_upper_group_mean_nt": [
+          -310802422.24085367,
+          -67361476.70977272
+        ],
+        "usable_replicates": 4000
+      },
+      "rest": {
+        "below20_known": 1,
+        "distinct_winning_issuers": 6,
+        "hits": 7,
+        "issuers": 295,
+        "known_mean_nt": -129042505.4889706,
+        "known_upper_mean_nt": -124742442.8125,
+        "lower_mean_nt": -186252346.41354725,
+        "max": 0.06214935818009125,
+        "mean": 0.0200985220438951,
+        "min": 0.00802441636371926,
+        "n": 561,
+        "nominal20": 1,
+        "observed": 0.012477718360071301,
+        "possible_known_positive": 9,
+        "status": {
+          "bounded": 9,
+          "miss": 3,
+          "strict": 532,
+          "unknown": 17
+        },
+        "stress_loss": 18
+      },
+      "train_q90": 0.06383269081584485,
+      "upper_bin": {
+        "below20_known": 3,
+        "distinct_winning_issuers": 6,
+        "hits": 6,
+        "issuers": 32,
+        "known_mean_nt": -131053571.13636364,
+        "known_upper_mean_nt": -47776387.5,
+        "lower_mean_nt": -172962764.13333333,
+        "max": 0.20277024149851774,
+        "mean": 0.0949967089196651,
+        "min": 0.06559808198037695,
+        "n": 45,
+        "nominal20": 2,
+        "observed": 0.13333333333333333,
+        "possible_known_positive": 7,
+        "status": {
+          "bounded": 5,
+          "miss": 3,
+          "strict": 36,
+          "unknown": 1
+        },
+        "stress_loss": 4
+      }
+    },
+    "500000000": {
+      "all": {
+        "below20_known": 6,
+        "distinct_winning_issuers": 12,
+        "hits": 12,
+        "issuers": 314,
+        "known_mean_nt": -44880380.57653061,
+        "known_upper_mean_nt": -42535002.8877551,
+        "lower_mean_nt": -58902763.01485149,
+        "max": 0.22868791308419834,
+        "mean": 0.022660841123730912,
+        "min": 0.006027639977773107,
+        "n": 606,
+        "nominal20": 3,
+        "observed": 0.019801980198019802,
+        "possible_known_positive": 15,
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "stress_loss": 24
+      },
+      "bins": [
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 6,
+          "known_mean_nt": -46475494.027027026,
+          "known_upper_mean_nt": -46475494.027027026,
+          "lower_mean_nt": -70603276.6923077,
+          "max": 0.009600144854522662,
+          "mean": 0.007800727975471384,
+          "min": 0.006027639977773107,
+          "n": 39,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0,
+          "status": {
+            "strict": 37,
+            "unknown": 2
+          },
+          "stop_exclusive": 0.01,
+          "stress_loss": 2
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 243,
+          "known_mean_nt": -44756653.4278607,
+          "known_upper_mean_nt": -44623374.1119403,
+          "lower_mean_nt": -55097031.58637469,
+          "max": 0.01994455796683897,
+          "mean": 0.013905952545971068,
+          "min": 0.010347517286283517,
+          "n": 411,
+          "nominal20": 0,
+          "observed": 0.0072992700729927005,
+          "possible_known_positive": 3,
+          "start": 0.01,
+          "status": {
+            "bounded": 3,
+            "miss": 1,
+            "strict": 398,
+            "unknown": 9
+          },
+          "stop_exclusive": 0.02,
+          "stress_loss": 9
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 76,
+          "known_mean_nt": -44475464.404255316,
+          "known_upper_mean_nt": -39716302.095744684,
+          "lower_mean_nt": -72824971.9,
+          "max": 0.04786809448991534,
+          "mean": 0.029206076945324084,
+          "min": 0.020070798579272364,
+          "n": 100,
+          "nominal20": 1,
+          "observed": 0.03,
+          "possible_known_positive": 4,
+          "start": 0.02,
+          "status": {
+            "bounded": 4,
+            "strict": 90,
+            "unknown": 6
+          },
+          "stop_exclusive": 0.05,
+          "stress_loss": 6
+        },
+        {
+          "below20_known": 5,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 32,
+          "known_mean_nt": -50543513.0,
+          "known_upper_mean_nt": -33490604.06521739,
+          "lower_mean_nt": -60467422.42553192,
+          "max": 0.09888645869240305,
+          "mean": 0.07290813123236331,
+          "min": 0.0502925476399658,
+          "n": 47,
+          "nominal20": 1,
+          "observed": 0.06382978723404255,
+          "possible_known_positive": 5,
+          "start": 0.05,
+          "status": {
+            "bounded": 5,
+            "miss": 4,
+            "strict": 37,
+            "unknown": 1
+          },
+          "stop_exclusive": 0.1,
+          "stress_loss": 6
+        },
+        {
+          "below20_known": 1,
+          "distinct_winning_issuers": 3,
+          "hits": 3,
+          "issuers": 8,
+          "known_mean_nt": -21476479.375,
+          "known_upper_mean_nt": -9762888.375,
+          "lower_mean_nt": -21476479.375,
+          "max": 0.19030028671927546,
+          "mean": 0.1421146322507199,
+          "min": 0.10320484617021353,
+          "n": 8,
+          "nominal20": 1,
+          "observed": 0.375,
+          "possible_known_positive": 3,
+          "start": 0.1,
+          "status": {
+            "bounded": 1,
+            "strict": 7
+          },
+          "stop_exclusive": 0.2,
+          "stress_loss": 1
+        },
+        {
+          "below20_known": 0,
+          "distinct_winning_issuers": 0,
+          "hits": 0,
+          "issuers": 1,
+          "known_mean_nt": -388735.0,
+          "known_upper_mean_nt": -388735.0,
+          "lower_mean_nt": -388735.0,
+          "max": 0.22868791308419834,
+          "mean": 0.22868791308419834,
+          "min": 0.22868791308419834,
+          "n": 1,
+          "nominal20": 0,
+          "observed": 0.0,
+          "possible_known_positive": 0,
+          "start": 0.2,
+          "status": {
+            "miss": 1
+          },
+          "stop_exclusive": 1.00001,
+          "stress_loss": 0
+        }
+      ],
+      "contrast": {
+        "difference_pp": 11.972049689440993,
+        "issuer_interval_pp": [
+          2.762571949366302,
+          27.422764898650982
+        ],
+        "issuer_rest_group_mean_nt": [
+          -71151306.87237057,
+          -47078212.26062572
+        ],
+        "issuer_upper_group_mean_nt": [
+          -90640319.20767857,
+          -31480401.032450397
+        ],
+        "usable_replicates": 4000
+      },
+      "rest": {
+        "below20_known": 1,
+        "distinct_winning_issuers": 6,
+        "hits": 6,
+        "issuers": 295,
+        "known_mean_nt": -44723944.07918969,
+        "known_upper_mean_nt": -43708323.23388582,
+        "lower_mean_nt": -59059901.7625,
+        "max": 0.057603560810374196,
+        "mean": 0.016915450774283185,
+        "min": 0.006027639977773107,
+        "n": 560,
+        "nominal20": 1,
+        "observed": 0.010714285714285714,
+        "possible_known_positive": 8,
+        "status": {
+          "bounded": 8,
+          "miss": 4,
+          "strict": 531,
+          "unknown": 17
+        },
+        "stress_loss": 18
+      },
+      "train_q90": 0.05830802076777613,
+      "upper_bin": {
+        "below20_known": 5,
+        "distinct_winning_issuers": 6,
+        "hits": 6,
+        "issuers": 32,
+        "known_mean_nt": -46768047.64444444,
+        "known_upper_mean_nt": -28376937.377777778,
+        "lower_mean_nt": -56989769.56521739,
+        "max": 0.22868791308419834,
+        "mean": 0.09260472363874675,
+        "min": 0.05852434698974594,
+        "n": 46,
+        "nominal20": 2,
+        "observed": 0.13043478260869565,
+        "possible_known_positive": 7,
+        "status": {
+          "bounded": 5,
+          "miss": 2,
+          "strict": 38,
+          "unknown": 1
+        },
+        "stress_loss": 6
+      }
+    }
+  },
+  "threshold": "90th percentile (higher) of fitted stressed positive score on 847 earlier launches. All ties retained. No optimization by PnL."
+}

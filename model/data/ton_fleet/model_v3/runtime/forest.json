@@ -1,0 +1,26 @@
+{
+  "cutoff": 1798502400,
+  "execution_allowed": false,
+  "latest_maturity": 1798414676,
+  "parity": {
+    "peer_et": {
+      "max_error": 1.2212453270876722e-15,
+      "tested": 11624,
+      "width": 24
+    },
+    "template_et": {
+      "max_error": 1.1102230246251565e-15,
+      "tested": 11624,
+      "width": 24
+    }
+  },
+  "peers": "3f8a004e942cce0a095f4ace1f5a9581ccadc88d9b63f40a350b328c1722db0a",
+  "schema": "ton-v3-forest-1",
+  "selection": "64a6c8b2dd06c9c5b3e15cc1c647d0e04d6fa77916663a735ac569bc8f2b0e88",
+  "train_launches": 11621,
+  "trees": {
+    "peer_et": "c75aa95b985e2998ff8c997e474802d4eed0037d6fba8dedc48889e3dc5e06de",
+    "template_et": "0745665eebfb0bc127b5e500580ba027f9f051ab947bfa7a5c0f31eed19d10ff"
+  },
+  "v2": "41c667fab5ade03301f5dd86077282668c0d0896ea6445f0d404d0b29c707bed"
+}

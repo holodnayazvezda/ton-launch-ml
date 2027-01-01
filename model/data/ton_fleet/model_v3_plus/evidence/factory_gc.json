@@ -1,0 +1,91 @@
+{
+  "active_gc": true,
+  "code": "dfee678b6c60c02ee3a946416dd357566c91089b7ee07018bd4d29d9b3c29909",
+  "cycles": 8,
+  "helpers": {
+    "factory_cells.py": "dc9a5ced9629fde9a35991098d96619008dade6e403948d1098314f0d5fcbadf",
+    "stream.py": "ce33975851b74fc9d0466e4d8bab25471a0c57f04bb79fdb0eece25ec9ba03cc",
+    "stream_check.py": "c900a239a84ed76ba8a066bfe351609dac1fbf6b1f7faaf58e8109744fb6de32"
+  },
+  "instrumented": true,
+  "normal_policy": true,
+  "observed": {
+    "stream": {
+      "events": [
+        {
+          "cpu": 30.895,
+          "gc_ms": {},
+          "reason": "local_timeout",
+          "row_count": 62,
+          "wall": 42.40763
+        },
+        {
+          "cpu": 45.249,
+          "gc_ms": {
+            "0": 0.4265
+          },
+          "reason": "local_timeout",
+          "row_count": 83,
+          "wall": 64.58583
+        },
+        {
+          "cpu": 41.534,
+          "gc_ms": {
+            "0": 0.24588
+          },
+          "reason": "local_timeout",
+          "row_count": 89,
+          "wall": 46.45221
+        }
+      ],
+      "generation_stats": {
+        "0": {
+          "max_ms": 0.4265,
+          "n": 141,
+          "p50_ms": 0.07787,
+          "p95_ms": 0.14921,
+          "p99_ms": 0.24588
+        },
+        "1": {
+          "max_ms": 0.13104,
+          "n": 12,
+          "p50_ms": 0.06854,
+          "p95_ms": 0.13104,
+          "p99_ms": 0.13104
+        }
+      },
+      "joint": {
+        "gen2_and_timeout": 0
+      },
+      "source": "ce33975851b74fc9d0466e4d8bab25471a0c57f04bb79fdb0eece25ec9ba03cc",
+      "status": {
+        "local_timeout": 3,
+        "ready": 317
+      },
+      "wall": {
+        "max_ms": 64.58583,
+        "n": 320,
+        "p50_ms": 21.88754,
+        "p95_ms": 27.23646,
+        "p99_ms": 32.03417,
+        "wall_over_40ms": 3
+      }
+    }
+  },
+  "python": "3.13.5",
+  "revision": {
+    "bounded_view.py": "71d73b1d41d87406ea4a6b6e3f93266dc7eacd80dc28539b9495be78277dfdf2",
+    "cash_curve.py": "f0d0a676c1b507e24ef04134445142743552db7359f28e772aa197b3252ea9c5",
+    "cash_view.py": "3d8e1a4e85852de0fab81fe2a8cf15aae7ce0a904ddbd8d84ab2fb85b4855e79",
+    "local_api.py": "d19d6c8ad98d469725b2247cacd634e2f32f3f6f325149be609f627ddfd403fb",
+    "payoff_view.py": "638c6dfc2a4a0d23348905bd6ea966ee5923719312b6f3c7333c992f1e070878",
+    "route_core.py": "44399313e0c0a4d53736d6afa64ef16ab3aa251536f3ad54d77058c32022a406",
+    "route_view.py": "7ea56af78d68081223afc8eb4cc2582a55c1b54153ad29f7e094b72c592925f9"
+  },
+  "threshold": [
+    2000,
+    10,
+    10
+  ],
+  "wide_sources": 40
+}

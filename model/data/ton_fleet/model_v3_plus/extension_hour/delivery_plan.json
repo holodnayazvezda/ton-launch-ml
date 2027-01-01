@@ -1,0 +1,14 @@
+{
+  "code": "9a35da983a3c1957988ff1b0ac59b42a609cdc378aee2248db58a738131bfd87",
+  "execution_allowed": false,
+  "issued": 1798779530845008000,
+  "rule": "Separate sixth hour. All sealed supported launches. A delivery needs a session running at the on-chain deployment until the intended entry, >=2 timely reads, no conflict and full equality to the independently sealed reference. Include separate eligible-only counts for age80. No live trading or clock synchronisation claim.",
+  "sessions": "hour6a and hour6b, if any. Report every gap.",
+  "sources": {
+    "ton_v3_plus.field": "bca2eff0abb758597c41087dd25da13631124ae30586c5118e9f68fd27ece59b",
+    "ton_v3_plus.paired_field": "7c1b46e3c3e0cf992fc3b2632b0a4349e3ff3a1641f92f44caa62056732290fd",
+    "ton_v3_plus.second_forward": "1c3ac5eb326bb0cdaca7741bf4aada10da2215431309b141b740fe25e34a4ea5"
+  },
+  "study": "b7762d0589c10e6cb92e096caa831aa24ac6468087358b28e75edd7b809b0611",
+  "training": false
+}

@@ -1,0 +1,372 @@
+{
+  "active": 2,
+  "archive_state": {
+    "20270101T074500Z_20270101T084500Z": {
+      "excluded": 0,
+      "prefixes": 2,
+      "state": "sealed",
+      "unknown": 0
+    }
+  },
+  "checks": {
+    "integer_strict": 16
+  },
+  "counts": {
+    "confirmed_same15": 2,
+    "confirmed_same80": 2,
+    "eligible": 2,
+    "eligible_confirmed_same80": 2,
+    "eligible_opportunity80": 2,
+    "opportunity15": 2,
+    "opportunity80": 2,
+    "total": 2
+  },
+  "delivery_sha256": "e7d6535509b1e180d24e4180a04800286f905273a636917aa0ab8afa5f01f9c0",
+  "mode": "closed",
+  "monitoring": {
+    "gaps_ns": [
+      [
+        1798789500000000000,
+        1798789614801190000
+      ],
+      [
+        1798790508704467125,
+        1798790536995017000
+      ]
+    ],
+    "inside_seconds": 3456.908260125,
+    "timing15": {
+      "max_drift_ns": 18598542,
+      "max_ns": 20067083,
+      "other_tokens": 0,
+      "over_budget": 0,
+      "scores": 6
+    },
+    "timing80": {
+      "max_drift_ns": 18645375,
+      "max_ns": 13311875,
+      "other_tokens": 0,
+      "over_budget": 0,
+      "scores": 6
+    },
+    "unmonitored_seconds": 143.091739875
+  },
+  "n": 2,
+  "observed_sessions": 2,
+  "orders_sent": 0,
+  "portable_open_and_return_order": [
+    "age15.json",
+    "age15.json",
+    "15",
+    "15",
+    "age80.json",
+    "age80.json",
+    "80",
+    "80",
+    "after.json",
+    "comparison.json",
+    "delivery.json",
+    "after.json"
+  ],
+  "public_projection_verified": true,
+  "raw_positive_brier": 0.0013605767479910721,
+  "samples": [
+    {
+      "age15": {
+        "masked_positive_nt": [],
+        "pnl_nt": [
+          -22707667,
+          -45669303,
+          -74371349,
+          -131775440
+        ],
+        "status": [
+          "strict",
+          "strict",
+          "strict",
+          "strict"
+        ],
+        "verification": [
+          "integer_strict",
+          "integer_strict",
+          "integer_strict",
+          "integer_strict"
+        ]
+      },
+      "age80": {
+        "masked_positive_nt": [],
+        "pnl_nt": [
+          -22413757,
+          -44201130,
+          -71438433,
+          -125923285
+        ],
+        "status": [
+          "strict",
+          "strict",
+          "strict",
+          "strict"
+        ],
+        "verification": [
+          "integer_strict",
+          "integer_strict",
+          "integer_strict",
+          "integer_strict"
+        ]
+      },
+      "decision": "skip",
+      "delivery15": [
+        {
+          "confirmed_age_ns": 17368165833,
+          "confirmed_local_ns": 12088084,
+          "conflict": false,
+          "cross": null,
+          "delivered": true,
+          "in_window": true,
+          "matches_archive": true,
+          "n": 3,
+          "pages_vs_first": [
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 2,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            },
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 3,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            }
+          ],
+          "strict_chain_and_prior_agree": true,
+          "valid": 3
+        }
+      ],
+      "delivery80": [
+        {
+          "confirmed_age_ns": 83124765583,
+          "confirmed_local_ns": 7280125,
+          "conflict": false,
+          "cross": "matched",
+          "delivered": true,
+          "in_window": true,
+          "matches_archive": true,
+          "n": 3,
+          "pages_vs_first": [
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 2,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            },
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 3,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            }
+          ],
+          "strict_chain_and_prior_agree": true,
+          "valid": 3
+        }
+      ],
+      "external_20_80": {
+        "executed_buys": 0,
+        "net_nt": 0
+      },
+      "external_85_245": {
+        "executed_buys": 0,
+        "net_nt": 0
+      },
+      "reason80": null,
+      "utc": "2027-01-01T07:52:50Z"
+    },
+    {
+      "age15": {
+        "masked_positive_nt": [],
+        "pnl_nt": [
+          -22707667,
+          -45669303,
+          -74371349,
+          -131775440
+        ],
+        "status": [
+          "strict",
+          "strict",
+          "strict",
+          "strict"
+        ],
+        "verification": [
+          "integer_strict",
+          "integer_strict",
+          "integer_strict",
+          "integer_strict"
+        ]
+      },
+      "age80": {
+        "masked_positive_nt": [],
+        "pnl_nt": [
+          -23556568,
+          -49915078,
+          -82866070,
+          -148777565
+        ],
+        "status": [
+          "strict",
+          "strict",
+          "strict",
+          "strict"
+        ],
+        "verification": [
+          "integer_strict",
+          "integer_strict",
+          "integer_strict",
+          "integer_strict"
+        ]
+      },
+      "decision": "skip",
+      "delivery15": [
+        {
+          "confirmed_age_ns": 17388652333,
+          "confirmed_local_ns": 6470750,
+          "conflict": false,
+          "cross": null,
+          "delivered": true,
+          "in_window": true,
+          "matches_archive": true,
+          "n": 3,
+          "pages_vs_first": [
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 2,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            },
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 3,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": false,
+              "transactions_identical_in_lt_order": true
+            }
+          ],
+          "strict_chain_and_prior_agree": true,
+          "valid": 3
+        }
+      ],
+      "delivery80": [
+        {
+          "confirmed_age_ns": 83206166750,
+          "confirmed_local_ns": 11198208,
+          "conflict": false,
+          "cross": "matched",
+          "delivered": true,
+          "in_window": true,
+          "matches_archive": true,
+          "n": 3,
+          "pages_vs_first": [
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 2,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            },
+            {
+              "changed_auxiliary_objects": [],
+              "changed_tx_path_count": 0,
+              "changed_tx_paths": [],
+              "read_number": 3,
+              "same_features": true,
+              "same_forecast": true,
+              "same_inflated_bytes": true,
+              "same_json": true,
+              "same_ordered_identities": true,
+              "same_sequence": true,
+              "same_wire": true,
+              "transactions_identical_in_lt_order": true
+            }
+          ],
+          "strict_chain_and_prior_agree": true,
+          "valid": 3
+        }
+      ],
+      "external_20_80": {
+        "executed_buys": 0,
+        "net_nt": 0
+      },
+      "external_85_245": {
+        "executed_buys": 0,
+        "net_nt": 0
+      },
+      "reason80": null,
+      "utc": "2027-01-01T08:27:25Z"
+    }
+  ],
+  "sealed_before_settlement_ns": {
+    "20270101T074500Z_20270101T084500Z": 1320784000
+  },
+  "sizes_nt": [
+    100000000,
+    500000000,
+    1000000000,
+    2000000000
+  ],
+  "survey_sha256": "e13470fdf9bc4ada563f8ca6f2f5e5514ffcc1aaa046888faec1698e8f917c21",
+  "verified_against_delivery_file": true
+}

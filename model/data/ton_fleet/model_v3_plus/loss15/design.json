@@ -1,0 +1,48 @@
+{
+  "arms": [
+    "v3",
+    "logistic",
+    "geometry",
+    "split",
+    "blend"
+  ],
+  "clock": [
+    15,
+    20,
+    80
+  ],
+  "code": "2e77c1d84ceb3e3536ff0bdebbd1f0d076c1820549c7863169ce0aa5ebf3ff62",
+  "confirmation": "Two prospective, disjoint, separately reported cohorts. Use support inputs at [0,15) matched to post-label archives. Any small number of cases is diagnostic only. No outcomes used to tune weights or inclusion.",
+  "cutoff": 1798502400,
+  "design": "Risk calibration with V3 cash summary only, never V3+ promotions. Pooled logistic regression as log odds correction with fixed ridge penalty. Intercept, risk, ordinary miss, write-off and positive logits, class size, fee. Extra fixed state measurements represent the floor, depth, immediate and worst static loss, single sale threshold and indicators. No issuer identifier. Direct and two-stage arms. The latter fits write-off and known loss given no write-off separately. Enforce zero ordinary known loss if the loss threshold is below the conditional lower bound. Keep write-off component there. This is an experimental assumption, report violations, including resolved outcomes. Fallback to V3 when no history.",
+  "execution_allowed": false,
+  "future": {
+    "extra": "20270101T074500Z_20270101T084500Z",
+    "first": "20270101T064500Z_20270101T074500Z",
+    "rule": "Two distinct hours, no updates. Report the first and extra separately.",
+    "start": 1798785900
+  },
+  "history": "f97234dd2deb05282ad810d275d220982e11fbcd45f782ff923358358acc2b7a",
+  "l2": 4.0,
+  "label_delay": 1025,
+  "late": "2ae44edf1b55128a1c84bcc30b782902b262ab1a50ec8e1fcc9a6f1cbabe669b",
+  "n": 7735,
+  "primary": "Half original V3, half split. Brier on all historical cuts with one unit weight per launch, plus late 502 unchanged and corrected, vs V3. No tuning. Report unblended, direct without mechanical features and direct with mechanical features. Aggregate loss, AP, log score, calibration, issuer and week resampling, by amount, fee 300bp, December, leave-out-ten, equal issuer, selected. No automatic promotion, even on a win.",
+  "promotion": false,
+  "references": [
+    "https://www.stat.ethz.ch/CRAN/web/packages/predRupdate/vignettes/predRupdate_technical.html",
+    "https://doi.org/10.1111/j.1467-9868.2007.00587.x"
+  ],
+  "revisions": "0df867f86dc547833e888fc1eede8bfe35462f7db338af06c2dc82df34ff2a3c",
+  "scope": "Conditional age-15 reduction in squared error of Pr(net <= -20% stake) for each stake including conservative write-offs. Known payouts can be a miss, ordinary liquidation or another recorded resolution. No change to policy. Older and late outcomes and ancillary studies have already been examined. No independent inference from their reuse.",
+  "sizes": [
+    100000000,
+    500000000,
+    1000000000,
+    2000000000
+  ],
+  "states": "b469d7bb8375dd39e195c483b04e7b68760e013a1d64e9901856d811b58544ce",
+  "support": "22d97bbe18a5c8def06a129c40da2048edc08d0460a0c62140856acd1a61404a",
+  "time_ns": 1798783273789742000,
+  "validation": "Train daily using only earlier out-of-fold predictions with t+1025<=the original daily training cutoff (the preceding UTC midnight). Refit once before Dec 29 on eligible older predictions only. No hidden warm-up or adaptive use of late outcomes. Scaled, clipped logits to [-11.513,11.513] using p in [1e-5,1-1e-5]."
+}

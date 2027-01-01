@@ -1,0 +1,70 @@
+{
+  "code": "ca954fb2689ffda7bb51cbb634e589df7e9d3a062102101df5ff4ea21af45796",
+  "execution_allowed": false,
+  "features": "b10b224a9c5e4957103e9122dca40b410709688e6639f3a84dfb374fb2753d7c",
+  "late": "2ae44edf1b55128a1c84bcc30b782902b262ab1a50ec8e1fcc9a6f1cbabe669b",
+  "plan": "0df867f86dc547833e888fc1eede8bfe35462f7db338af06c2dc82df34ff2a3c",
+  "receipt": {
+    "after_release": 0,
+    "archive": "2ae44edf1b55128a1c84bcc30b782902b262ab1a50ec8e1fcc9a6f1cbabe669b",
+    "boundary": "252dc93996d169530ae1c7d388e333b32e60aee081009d1ed6487320ca342dc4",
+    "builder": "a24660a446b8d134894131719c4d41766897a36fc4d4531892802bfaccc10879",
+    "bytes": 821079,
+    "clock": [
+      0,
+      15
+    ],
+    "counts": {
+      "closed": 1,
+      "eligible": 502,
+      "frozen_prefixes": 503
+    },
+    "cutoff": 1798502400,
+    "max_abs_error": {
+      "law": 0.0,
+      "plus": 0.0,
+      "risk": 0.0,
+      "roi": 0.0,
+      "v3": 0.0
+    },
+    "max_age": 14,
+    "model": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4",
+    "prefix_hashes": "94a17414d5eb39c460b2ff7a8d4e72fd7c5b95a349c81392ad89d76ce61bafb7",
+    "profiles": 2008,
+    "release": false,
+    "schema": {
+      "genesis": [
+        467,
+        "<f4"
+      ],
+      "id": [
+        0,
+        "<i8"
+      ],
+      "j": [
+        0,
+        "<i8"
+      ],
+      "returns": [
+        356,
+        "<f4"
+      ],
+      "stress20": [
+        0,
+        "<f8"
+      ],
+      "x127": [
+        127,
+        "<f8"
+      ],
+      "x168": [
+        168,
+        "<f8"
+      ]
+    },
+    "sha256": "b10b224a9c5e4957103e9122dca40b410709688e6639f3a84dfb374fb2753d7c",
+    "trading": false,
+    "training": false
+  },
+  "training": false
+}

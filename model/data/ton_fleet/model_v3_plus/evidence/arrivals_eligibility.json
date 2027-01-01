@@ -1,0 +1,30 @@
+{
+  "gap_after_last_train_exit_seconds": 2861,
+  "late": {
+    "creators": 314,
+    "funnel": {
+      "admit": 606,
+      "closed": 1,
+      "other_fee": 45,
+      "reached_before_80": 8
+    },
+    "last_exit": 1798758424,
+    "launches": 606,
+    "max_t0": 1798758179,
+    "min_t0": 1798416757
+  },
+  "recent": {
+    "creators": 524,
+    "funnel": {
+      "admit": 847,
+      "closed": 5,
+      "other_fee": 152,
+      "reached_before_80": 23
+    },
+    "last_exit": 1798413896,
+    "launches": 847,
+    "max_t0": 1798413651,
+    "min_t0": 1797536746
+  },
+  "unique_creators": 774
+}

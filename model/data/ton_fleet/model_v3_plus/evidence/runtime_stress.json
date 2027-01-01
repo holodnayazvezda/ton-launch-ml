@@ -1,0 +1,89 @@
+{
+  "change_two_minus_one_probability": {
+    "max": 0.013224656547377395,
+    "median": 7.090997440591801e-05,
+    "min": 3.9525706940112676e-05,
+    "n": 222
+  },
+  "complete": [
+    245,
+    245,
+    245
+  ],
+  "cycles": 3,
+  "full_collections_by_stage": {
+    "age15_read1": 0,
+    "age15_read2": 0,
+    "age80_read1": 0,
+    "age80_read2": 0,
+    "factory": 0
+  },
+  "gc_thresholds": [
+    2000,
+    10,
+    10
+  ],
+  "incompatible": {
+    "100000000_above_available_mass": 1
+  },
+  "joint_per_cycle": 245,
+  "measures_gc_overhead": true,
+  "not_independent_validation": true,
+  "outcomes": {
+    "15_same_decline": 3,
+    "15_same_forecast": 732,
+    "80_same_decline": 78,
+    "80_same_forecast": 657,
+    "factory_ready": 735
+  },
+  "over_budget_or_gc_over_15ms": [],
+  "provenance": {
+    "code": "8e5f4c0d3a24dd3b089f1b902e90a245153136ff2b27dd93e0e43c8b57660b16",
+    "extra": "11513814318eec82d50494a23d597e0be04b7529e4302103638fe666133f650b",
+    "protocol": "2dcc2e0918bec29e8b1916a0681ad87bc56644a6e2e765b1efa595de287a4665"
+  },
+  "receipt_clock": "archive replay",
+  "seed": 310151,
+  "stats": {
+    "age15_read1": {
+      "max_ms": 30.41088,
+      "n": 735,
+      "p50_ms": 10.92617,
+      "p95_ms": 13.09233,
+      "p99_ms": 16.56263,
+      "wall_over_40ms": 0
+    },
+    "age15_read2": {
+      "max_ms": 25.8285,
+      "n": 735,
+      "p50_ms": 10.55829,
+      "p95_ms": 12.80067,
+      "p99_ms": 15.30692,
+      "wall_over_40ms": 0
+    },
+    "age80_read1": {
+      "max_ms": 16.13546,
+      "n": 735,
+      "p50_ms": 3.41329,
+      "p95_ms": 5.10096,
+      "p99_ms": 10.28379,
+      "wall_over_40ms": 0
+    },
+    "age80_read2": {
+      "max_ms": 13.23983,
+      "n": 735,
+      "p50_ms": 2.90738,
+      "p95_ms": 4.65225,
+      "p99_ms": 10.32371,
+      "wall_over_40ms": 0
+    },
+    "factory": {
+      "max_ms": 27.58663,
+      "n": 735,
+      "p50_ms": 2.65762,
+      "p95_ms": 21.43858,
+      "p99_ms": 23.50625,
+      "wall_over_40ms": 0
+    }
+  }
+}

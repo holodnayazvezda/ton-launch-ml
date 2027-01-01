@@ -1,0 +1,604 @@
+{
+  "after": "9a433b85a264b934acb09f1aa156b336d97ffa725fcefffaf378ccc4ba01e16c",
+  "clock": "Local acknowledgement clock, independent from the recorded block timestamps. Does not verify network-to-chain clock offset or a trade.",
+  "code": "bca2eff0abb758597c41087dd25da13631124ae30586c5118e9f68fd27ece59b",
+  "counts": {
+    "opportunity": 5,
+    "same": 5,
+    "scored": 5,
+    "timely": 5,
+    "twice": 5,
+    "twice_same": 5,
+    "twice_same_inside": 5
+  },
+  "excluded_by_index": 0,
+  "execution_allowed": false,
+  "index_unknown": 0,
+  "intervals": {
+    "end_exclusive": "2027-01-01T07:45:00Z",
+    "gaps_ns": [
+      [
+        1798771500000000000,
+        1798771899751175000
+      ],
+      [
+        1798772543734216000,
+        1798772696078667000
+      ],
+      [
+        1798779855934695000,
+        1798780661316806000
+      ],
+      [
+        1798787101282572000,
+        1798787124091317000
+      ]
+    ],
+    "inside_seconds": 16619.713518,
+    "seconds": 18000,
+    "start": "2027-01-01T02:45:00Z",
+    "unmonitored_seconds": 1380.286482
+  },
+  "live_validated": false,
+  "measurement": "Calendar denominator includes every sealed launch. Opportunity requires monitor running from deployment through activation +20s. Delivery requires two matching on-time reads by +20, no later conflict and agreement with full archived prefix, action and six outputs per size within 1e-12.",
+  "monitor_all_latency": {
+    "max_ms": 22.861708,
+    "n": 15,
+    "over_budget": 0,
+    "p50_ms": 12.753791,
+    "p95_ms": 22.861708,
+    "p99_ms": 22.861708
+  },
+  "monitor_all_requests": 3287,
+  "observed_without_current_reference": [],
+  "pairs": [
+    {
+      "archived_action": "skip",
+      "comparisons": [
+        {
+          "ack": {
+            "age_seconds": 17.3853185,
+            "n": 102,
+            "over_budget": false,
+            "policy": "skip",
+            "server_ms": 7.079709,
+            "state": "consistent",
+            "timely": true
+          },
+          "available_values": 24,
+          "confirmed_by_20": true,
+          "conflict": false,
+          "file": "000102.json",
+          "first_by_20": true,
+          "matched": true,
+          "max_gap": 0.0,
+          "reads": 3,
+          "same_action": true,
+          "same_eligibility": true,
+          "same_prefix": true,
+          "same_t0": true,
+          "session": "trial01"
+        }
+      ],
+      "factory_utc": 1798772385,
+      "states": {
+        "opportunity": true,
+        "same": true,
+        "scored": true,
+        "timely": true,
+        "twice": true,
+        "twice_same": true,
+        "twice_same_inside": true
+      },
+      "t0": 1798772385,
+      "token": "25ced9b1988c90ad0a43f0204abec97e88de8fe3ccec43f2a01155f5580ee5f9"
+    },
+    {
+      "archived_action": "skip",
+      "comparisons": [
+        {
+          "ack": {
+            "age_seconds": 17.37485,
+            "n": 315,
+            "over_budget": false,
+            "policy": "skip",
+            "server_ms": 11.733959,
+            "state": "consistent",
+            "timely": true
+          },
+          "available_values": 24,
+          "confirmed_by_20": true,
+          "conflict": false,
+          "file": "000315.json",
+          "first_by_20": true,
+          "matched": true,
+          "max_gap": 0.0,
+          "reads": 3,
+          "same_action": true,
+          "same_eligibility": true,
+          "same_prefix": true,
+          "same_t0": true,
+          "session": "trial02"
+        }
+      ],
+      "factory_utc": 1798774283,
+      "states": {
+        "opportunity": true,
+        "same": true,
+        "scored": true,
+        "timely": true,
+        "twice": true,
+        "twice_same": true,
+        "twice_same_inside": true
+      },
+      "t0": 1798774283,
+      "token": "a3aef9ad3d48629d3f921e9a7678aaf4d6a12a38f7c1ed6641c69411af5758a0"
+    },
+    {
+      "archived_action": "skip",
+      "comparisons": [
+        {
+          "ack": {
+            "age_seconds": 17.6903515,
+            "n": 137,
+            "over_budget": false,
+            "policy": "skip",
+            "server_ms": 14.205459,
+            "state": "consistent",
+            "timely": true
+          },
+          "available_values": 24,
+          "confirmed_by_20": true,
+          "conflict": false,
+          "file": "000137.json",
+          "first_by_20": true,
+          "matched": true,
+          "max_gap": 0.0,
+          "reads": 3,
+          "same_action": true,
+          "same_eligibility": true,
+          "same_prefix": true,
+          "same_t0": true,
+          "session": "trial03"
+        }
+      ],
+      "factory_utc": 1798781324,
+      "states": {
+        "opportunity": true,
+        "same": true,
+        "scored": true,
+        "timely": true,
+        "twice": true,
+        "twice_same": true,
+        "twice_same_inside": true
+      },
+      "t0": 1798781324,
+      "token": "437ecc957665518209575c18385351c1c0a7f241d6a26e8a1d664b86363aa8ac"
+    },
+    {
+      "archived_action": "skip",
+      "comparisons": [
+        {
+          "ack": {
+            "age_seconds": 17.375786,
+            "n": 685,
+            "over_budget": false,
+            "policy": "skip",
+            "server_ms": 16.191042,
+            "state": "consistent",
+            "timely": true
+          },
+          "available_values": 24,
+          "confirmed_by_20": true,
+          "conflict": false,
+          "file": "000685.json",
+          "first_by_20": true,
+          "matched": true,
+          "max_gap": 0.0,
+          "reads": 3,
+          "same_action": true,
+          "same_eligibility": true,
+          "same_prefix": true,
+          "same_t0": true,
+          "session": "trial03"
+        }
+      ],
+      "factory_utc": 1798784102,
+      "states": {
+        "opportunity": true,
+        "same": true,
+        "scored": true,
+        "timely": true,
+        "twice": true,
+        "twice_same": true,
+        "twice_same_inside": true
+      },
+      "t0": 1798784102,
+      "token": "3a63e51b17b51391721d2050f6c1f05864d64b7ffa68c78606e0fa060b3ab65a"
+    },
+    {
+      "archived_action": "skip",
+      "comparisons": [
+        {
+          "ack": {
+            "age_seconds": 17.295473,
+            "n": 153,
+            "over_budget": false,
+            "policy": "skip",
+            "server_ms": 6.515166,
+            "state": "consistent",
+            "timely": true
+          },
+          "available_values": 24,
+          "confirmed_by_20": true,
+          "conflict": false,
+          "file": "000153.json",
+          "first_by_20": true,
+          "matched": true,
+          "max_gap": 0.0,
+          "reads": 3,
+          "same_action": true,
+          "same_eligibility": true,
+          "same_prefix": true,
+          "same_t0": true,
+          "session": "trial04"
+        }
+      ],
+      "factory_utc": 1798787878,
+      "states": {
+        "opportunity": true,
+        "same": true,
+        "scored": true,
+        "timely": true,
+        "twice": true,
+        "twice_same": true,
+        "twice_same_inside": true
+      },
+      "t0": 1798787878,
+      "token": "ceb3fc55b261f69ddacee15908776513b3ef33c591f9d9925285ed33b559e19d"
+    }
+  ],
+  "partial": false,
+  "plan": "56f6944f95c13bd99000ce637e615bfca470d5ebfe72342ad01f0100ef632fb8",
+  "reference": {
+    "active": 5,
+    "actual": {
+      "failed": 0.0,
+      "gain": 0.0,
+      "positive": 0.0,
+      "risk": 0.25,
+      "robust": 0.0,
+      "roi": -0.11231623835
+    },
+    "after_weights": 5,
+    "any_nominal20": 0,
+    "any_positive": 0,
+    "available_issuer_origin": 0,
+    "candidate": {
+      "loss": {
+        "failed": 0.001742160867256083,
+        "gain": 7.264300985032427e-06,
+        "positive": 0.0005952725160828576,
+        "risk": 0.0049141842278946435,
+        "robust": 1.485326370665606e-06,
+        "roi": 7.871790828344321e-05
+      },
+      "mean": {
+        "failed": 0.03731219639100417,
+        "gain": 0.0021252390245983916,
+        "positive": 0.01974886737009917,
+        "risk": 0.21927884375153073,
+        "robust": 0.000895795723097903,
+        "roi": -0.10622515731688423
+      }
+    },
+    "fees": {
+      "300": 5
+    },
+    "flagged": 0,
+    "issuers": 5,
+    "n": 5,
+    "plus": {
+      "gains": 0,
+      "loss": {
+        "failed": 0.0016366254159017595,
+        "gain": 5.160925534240534e-05,
+        "positive": 0.0005952725160828576,
+        "risk": 0.007640514876653936,
+        "robust": 1.6837379086379077e-05,
+        "roi": 0.00010761766699700474
+      },
+      "losses": 0,
+      "mean": {
+        "failed": 0.03543339873827896,
+        "gain": 0.005582753840313227,
+        "positive": 0.01974886737009917,
+        "risk": 0.2181064902488527,
+        "robust": 0.00316628705975936,
+        "roi": -0.11217155725864247
+      },
+      "positive": 0,
+      "selected": 0,
+      "unknowns": 0
+    },
+    "trades": 2,
+    "unknown": 0,
+    "v3": {
+      "gains": 0,
+      "loss": {
+        "failed": 0.0016366254159017595,
+        "gain": 5.160925534240534e-05,
+        "positive": 0.0005249074777483818,
+        "risk": 0.007640514876653936,
+        "robust": 1.6837379086379077e-05,
+        "roi": 0.00010761766699700474
+      },
+      "losses": 0,
+      "mean": {
+        "failed": 0.03543339873827896,
+        "gain": 0.005582753840313227,
+        "positive": 0.01974512281290458,
+        "risk": 0.2181064902488527,
+        "robust": 0.00316628705975936,
+        "roi": -0.11217155725864247
+      },
+      "positive": 0,
+      "selected": 0,
+      "unknowns": 0
+    }
+  },
+  "slots": 5,
+  "training": false,
+  "trials": {
+    "trial01": {
+      "duration_s": 643.983041,
+      "end_ns": 1798772543734216000,
+      "reason": "finished",
+      "start_ns": 1798771899751175000,
+      "status": {
+        "consistent": 2,
+        "observed": 1
+      },
+      "summary": {
+        "activations": 1,
+        "changed": 0,
+        "clock_and_budget": 1,
+        "errors": {},
+        "factory": 1,
+        "latency": {
+          "max_ms": 14.1185,
+          "n": 3,
+          "over_budget": 0,
+          "p50_ms": 7.079709,
+          "p95_ms": 14.1185,
+          "p99_ms": 14.1185
+        },
+        "parsed_launches": 1,
+        "pending": 0,
+        "published": 3,
+        "raw_rejected": 0,
+        "requests": 131,
+        "responses": {
+          "200": 131
+        },
+        "scored": 1,
+        "skipped": 0,
+        "two_consistent_by_20": 1,
+        "wire_bytes": 53339
+      },
+      "summary_sha256": "fd504b00b086e159163ee0282dee6990997c0a9c02152ccd5b3124f3ddf72178"
+    },
+    "trial02": {
+      "duration_s": 7159.856028,
+      "end_ns": 1798779855934695000,
+      "reason": "finished",
+      "start_ns": 1798772696078667000,
+      "status": {
+        "consistent": 2,
+        "observed": 1
+      },
+      "summary": {
+        "activations": 1,
+        "changed": 0,
+        "clock_and_budget": 1,
+        "errors": {
+          "transport": 7
+        },
+        "factory": 1,
+        "latency": {
+          "max_ms": 22.861708,
+          "n": 3,
+          "over_budget": 0,
+          "p50_ms": 12.728875,
+          "p95_ms": 22.861708,
+          "p99_ms": 22.861708
+        },
+        "parsed_launches": 1,
+        "pending": 0,
+        "published": 3,
+        "raw_rejected": 0,
+        "requests": 1399,
+        "responses": {
+          "200": 1392,
+          "429": 7
+        },
+        "scored": 1,
+        "skipped": 0,
+        "two_consistent_by_20": 1,
+        "wire_bytes": 100221
+      },
+      "summary_sha256": "2848bd6a24619505993178c9f490be4131e48fbfbc60bf68a31b39e1a07c8610"
+    },
+    "trial03": {
+      "duration_s": 6439.965766,
+      "end_ns": 1798787101282572000,
+      "reason": "finished",
+      "start_ns": 1798780661316806000,
+      "status": {
+        "consistent": 4,
+        "observed": 2
+      },
+      "summary": {
+        "activations": 2,
+        "changed": 0,
+        "clock_and_budget": 2,
+        "errors": {
+          "transport": 4
+        },
+        "factory": 2,
+        "latency": {
+          "max_ms": 18.410083,
+          "n": 6,
+          "over_budget": 0,
+          "p50_ms": 14.205459,
+          "p95_ms": 18.410083,
+          "p99_ms": 18.410083
+        },
+        "parsed_launches": 2,
+        "pending": 0,
+        "published": 6,
+        "raw_rejected": 0,
+        "requests": 1269,
+        "responses": {
+          "200": 1265,
+          "429": 3,
+          "None": 1
+        },
+        "scored": 2,
+        "skipped": 0,
+        "two_consistent_by_20": 2,
+        "wire_bytes": 144556
+      },
+      "summary_sha256": "b351035fe055ccac631656cc13627ec65bcc67515363f2ecf86b66cd509d575e"
+    },
+    "trial04": {
+      "duration_s": 2487.881482,
+      "end_ns": 1798789611972799000,
+      "reason": "finished",
+      "start_ns": 1798787124091317000,
+      "status": {
+        "consistent": 2,
+        "observed": 1
+      },
+      "summary": {
+        "activations": 1,
+        "changed": 0,
+        "clock_and_budget": 1,
+        "errors": {
+          "transport": 3
+        },
+        "factory": 1,
+        "latency": {
+          "max_ms": 12.753791,
+          "n": 3,
+          "over_budget": 0,
+          "p50_ms": 6.515166,
+          "p95_ms": 12.753791,
+          "p99_ms": 12.753791
+        },
+        "parsed_launches": 1,
+        "pending": 0,
+        "published": 3,
+        "raw_rejected": 0,
+        "requests": 488,
+        "responses": {
+          "200": 485,
+          "429": 3
+        },
+        "scored": 1,
+        "skipped": 0,
+        "two_consistent_by_20": 1,
+        "wire_bytes": 66405
+      },
+      "summary_sha256": "99fa5ef4040a93ad24a2d31dead86be38cda96f4e95826639225ecc4ea9a7d46"
+    }
+  },
+  "twice_same": {
+    "active": 5,
+    "actual": {
+      "failed": 0.0,
+      "gain": 0.0,
+      "positive": 0.0,
+      "risk": 0.25,
+      "robust": 0.0,
+      "roi": -0.11231623835
+    },
+    "after_weights": 5,
+    "any_nominal20": 0,
+    "any_positive": 0,
+    "available_issuer_origin": 0,
+    "candidate": {
+      "loss": {
+        "failed": 0.001742160867256083,
+        "gain": 7.264300985032427e-06,
+        "positive": 0.0005952725160828576,
+        "risk": 0.0049141842278946435,
+        "robust": 1.485326370665606e-06,
+        "roi": 7.871790828344321e-05
+      },
+      "mean": {
+        "failed": 0.03731219639100417,
+        "gain": 0.0021252390245983916,
+        "positive": 0.01974886737009917,
+        "risk": 0.21927884375153073,
+        "robust": 0.000895795723097903,
+        "roi": -0.10622515731688423
+      }
+    },
+    "fees": {
+      "300": 5
+    },
+    "flagged": 0,
+    "issuers": 5,
+    "n": 5,
+    "plus": {
+      "gains": 0,
+      "loss": {
+        "failed": 0.0016366254159017595,
+        "gain": 5.160925534240534e-05,
+        "positive": 0.0005952725160828576,
+        "risk": 0.007640514876653936,
+        "robust": 1.6837379086379077e-05,
+        "roi": 0.00010761766699700474
+      },
+      "losses": 0,
+      "mean": {
+        "failed": 0.03543339873827896,
+        "gain": 0.005582753840313227,
+        "positive": 0.01974886737009917,
+        "risk": 0.2181064902488527,
+        "robust": 0.00316628705975936,
+        "roi": -0.11217155725864247
+      },
+      "positive": 0,
+      "selected": 0,
+      "unknowns": 0
+    },
+    "trades": 2,
+    "unknown": 0,
+    "v3": {
+      "gains": 0,
+      "loss": {
+        "failed": 0.0016366254159017595,
+        "gain": 5.160925534240534e-05,
+        "positive": 0.0005249074777483818,
+        "risk": 0.007640514876653936,
+        "robust": 1.6837379086379077e-05,
+        "roi": 0.00010761766699700474
+      },
+      "losses": 0,
+      "mean": {
+        "failed": 0.03543339873827896,
+        "gain": 0.005582753840313227,
+        "positive": 0.01974512281290458,
+        "risk": 0.2181064902488527,
+        "robust": 0.00316628705975936,
+        "roi": -0.11217155725864247
+      },
+      "positive": 0,
+      "selected": 0,
+      "unknowns": 0
+    }
+  },
+  "version": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4"
+}

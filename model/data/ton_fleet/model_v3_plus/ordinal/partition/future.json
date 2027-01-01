@@ -1,0 +1,274 @@
+{
+  "execution_allowed": false,
+  "modes": {
+    "conditional": {
+      "changed": 12,
+      "comparison": {
+        "constant": {
+          "ci95": [
+            -0.0015417845827187364,
+            -0.0015277499806212959
+          ],
+          "delta": -0.0015369374899476867,
+          "reduction_pct": 84.22312034835902
+        },
+        "ordinal": {
+          "ci95": [
+            -0.0008790355301350503,
+            -0.0007850520083864808
+          ],
+          "delta": -0.0008464910853189743,
+          "reduction_pct": 74.62055696194906
+        },
+        "separate": {
+          "ci95": [
+            -1.9871769931087066e-07,
+            -1.4523767562051038e-07
+          ],
+          "delta": -1.801175040429693e-07,
+          "reduction_pct": 0.06252278467262506
+        }
+      },
+      "issuers": 3,
+      "losses": {
+        "loss20": {
+          "constant": 0.004944695064969742,
+          "ordinal": 0.0030712669230565973,
+          "projected": 0.0006347594282354886,
+          "separate": 0.000622287606161882
+        },
+        "loss_known_joint": {
+          "constant": 0.003834980753826983,
+          "ordinal": 0.003359164615601084,
+          "projected": 0.0007601991480551571,
+          "separate": 0.0007640491594979987
+        },
+        "miss": {
+          "constant": 0.0002005968538625846,
+          "ordinal": 7.00996885471277e-05,
+          "projected": 6.0572253037758175e-05,
+          "separate": 6.0572253037758175e-05
+        },
+        "nominal20": {
+          "constant": 1.564446867212531e-05,
+          "ordinal": 3.054498524350959e-06,
+          "projected": 1.516682495307944e-06,
+          "separate": 1.516682495307944e-06
+        },
+        "positive": {
+          "constant": 0.0008235943618725526,
+          "ordinal": 0.0002000146185751835,
+          "projected": 0.0001862396076178252,
+          "separate": 0.0001862396076178252
+        },
+        "unresolved": {
+          "constant": 0.0011295306381274475,
+          "ordinal": 0.00010276336925481793,
+          "projected": 8.413008220377773e-05,
+          "separate": 9.383259785880068e-05
+        }
+      },
+      "max_normal_violation": 1.7184604433895245e-17,
+      "max_probability_move": 0.0008274081170246382,
+      "mean_brier": {
+        "constant": 0.0018248403568885726,
+        "ordinal": 0.0011343939522598602,
+        "projected": 0.0002879028669408858,
+        "separate": 0.0002880829844449288
+      },
+      "observed": {
+        "loss20": 3,
+        "loss_known_joint": 3,
+        "miss": 0,
+        "nominal20": 0,
+        "positive": 0,
+        "unresolved": 0
+      },
+      "rows": 12,
+      "tokens": 3,
+      "uncorrected_logical_conflicts": 0,
+      "unique_positive": 0
+    },
+    "ordinary": {
+      "changed": 12,
+      "comparison": {
+        "constant": {
+          "ci95": [
+            -0.0015417845827187364,
+            -0.0015277499806212959
+          ],
+          "delta": -0.0015369374899476867,
+          "reduction_pct": 84.22312034835902
+        },
+        "ordinal": {
+          "ci95": [
+            -0.0008790355301350503,
+            -0.0007850520083864808
+          ],
+          "delta": -0.0008464910853189743,
+          "reduction_pct": 74.62055696194906
+        },
+        "separate": {
+          "ci95": [
+            -1.9871769931087066e-07,
+            -1.4523767562051038e-07
+          ],
+          "delta": -1.801175040429693e-07,
+          "reduction_pct": 0.06252278467262506
+        }
+      },
+      "issuers": 3,
+      "losses": {
+        "loss20": {
+          "constant": 0.004944695064969742,
+          "ordinal": 0.0030712669230565973,
+          "projected": 0.0006347594282354886,
+          "separate": 0.000622287606161882
+        },
+        "loss_known_joint": {
+          "constant": 0.003834980753826983,
+          "ordinal": 0.003359164615601084,
+          "projected": 0.0007601991480551571,
+          "separate": 0.0007640491594979987
+        },
+        "miss": {
+          "constant": 0.0002005968538625846,
+          "ordinal": 7.00996885471277e-05,
+          "projected": 6.0572253037758175e-05,
+          "separate": 6.0572253037758175e-05
+        },
+        "nominal20": {
+          "constant": 1.564446867212531e-05,
+          "ordinal": 3.054498524350959e-06,
+          "projected": 1.516682495307944e-06,
+          "separate": 1.516682495307944e-06
+        },
+        "positive": {
+          "constant": 0.0008235943618725526,
+          "ordinal": 0.0002000146185751835,
+          "projected": 0.0001862396076178252,
+          "separate": 0.0001862396076178252
+        },
+        "unresolved": {
+          "constant": 0.0011295306381274475,
+          "ordinal": 0.00010276336925481793,
+          "projected": 8.413008220377773e-05,
+          "separate": 9.383259785880068e-05
+        }
+      },
+      "max_normal_violation": 1.7184604433895245e-17,
+      "max_probability_move": 0.0008274081170246382,
+      "mean_brier": {
+        "constant": 0.0018248403568885726,
+        "ordinal": 0.0011343939522598602,
+        "projected": 0.0002879028669408858,
+        "separate": 0.0002880829844449288
+      },
+      "observed": {
+        "loss20": 3,
+        "loss_known_joint": 3,
+        "miss": 0,
+        "nominal20": 0,
+        "positive": 0,
+        "unresolved": 0
+      },
+      "rows": 12,
+      "tokens": 3,
+      "uncorrected_logical_conflicts": 0,
+      "unique_positive": 0
+    },
+    "pre_entry": {
+      "changed": 12,
+      "comparison": {
+        "constant": {
+          "ci95": [
+            -0.0015417845827187364,
+            -0.0015277499806212959
+          ],
+          "delta": -0.0015369374899476867,
+          "reduction_pct": 84.22312034835902
+        },
+        "ordinal": {
+          "ci95": [
+            -0.0008790355301350503,
+            -0.0007850520083864808
+          ],
+          "delta": -0.0008464910853189743,
+          "reduction_pct": 74.62055696194906
+        },
+        "separate": {
+          "ci95": [
+            -1.9871769931087066e-07,
+            -1.4523767562051038e-07
+          ],
+          "delta": -1.801175040429693e-07,
+          "reduction_pct": 0.06252278467262506
+        }
+      },
+      "issuers": 3,
+      "losses": {
+        "loss20": {
+          "constant": 0.004944695064969742,
+          "ordinal": 0.0030712669230565973,
+          "projected": 0.0006347594282354886,
+          "separate": 0.000622287606161882
+        },
+        "loss_known_joint": {
+          "constant": 0.003834980753826983,
+          "ordinal": 0.003359164615601084,
+          "projected": 0.0007601991480551571,
+          "separate": 0.0007640491594979987
+        },
+        "miss": {
+          "constant": 0.0002005968538625846,
+          "ordinal": 7.00996885471277e-05,
+          "projected": 6.0572253037758175e-05,
+          "separate": 6.0572253037758175e-05
+        },
+        "nominal20": {
+          "constant": 1.564446867212531e-05,
+          "ordinal": 3.054498524350959e-06,
+          "projected": 1.516682495307944e-06,
+          "separate": 1.516682495307944e-06
+        },
+        "positive": {
+          "constant": 0.0008235943618725526,
+          "ordinal": 0.0002000146185751835,
+          "projected": 0.0001862396076178252,
+          "separate": 0.0001862396076178252
+        },
+        "unresolved": {
+          "constant": 0.0011295306381274475,
+          "ordinal": 0.00010276336925481793,
+          "projected": 8.413008220377773e-05,
+          "separate": 9.383259785880068e-05
+        }
+      },
+      "max_normal_violation": 1.7184604433895245e-17,
+      "max_probability_move": 0.0008274081170246382,
+      "mean_brier": {
+        "constant": 0.0018248403568885726,
+        "ordinal": 0.0011343939522598602,
+        "projected": 0.0002879028669408858,
+        "separate": 0.0002880829844449288
+      },
+      "observed": {
+        "loss20": 3,
+        "loss_known_joint": 3,
+        "miss": 0,
+        "nominal20": 0,
+        "positive": 0,
+        "unresolved": 0
+      },
+      "rows": 12,
+      "tokens": 3,
+      "uncorrected_logical_conflicts": 0,
+      "unique_positive": 0
+    }
+  },
+  "n": 3,
+  "n_all": 3,
+  "rule": "b8be1c2da9f1f385fe5889df87e05cae37a335b7236ed670013391bb762dee3e",
+  "scope": "Paired retrospective simulation on the same four post-fit hours. Not a second data source.",
+  "smoke": false
+}

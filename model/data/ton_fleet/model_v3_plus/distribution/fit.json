@@ -1,0 +1,20 @@
+{
+  "backoff_leaves": 153,
+  "cases": 847,
+  "code": "356a584eb14a88356586bad36dd892f672267a67315446a80802df89d3db294b",
+  "execution_allowed": false,
+  "features": "94cae8e4de810a9444ebde6d81cb2feb45ecd2332bd7ba90f6abc6308b5c26a6",
+  "issuer_count": 524,
+  "native_routes_checked": 81312,
+  "numpy": "2.3.5",
+  "payload": "aae10d9c997c500c16fda70c80bd1253afa1fcbc931e2398402d0b3a248a718c",
+  "plan": "6e885d0cfdf2be3432131855212c6da930ec6c09160fefacad04049e77207645",
+  "promotion": false,
+  "serving": "dd6f49c370249517a4f0b4f86dcac2eab46aa65f80ec940ea00b9c9da8089927",
+  "sha256": "505fc4d45891f87d9f757a74bb6cb21df96e17b4c975dc83f43301eb96315849",
+  "sklearn": "1.7.2",
+  "source": "93ce9d6abaf8dcfc72e006ef0f9da5621945f31de026b9ef03b28fe3b03749bb",
+  "time_ns": 1798775200240471000,
+  "time_utc": "2027-01-01T03:46:40Z",
+  "train_end_latest_plus245": "2026-12-27T23:24:56Z"
+}

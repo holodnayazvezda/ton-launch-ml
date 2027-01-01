@@ -1,0 +1,129 @@
+{
+  "arms": {
+    "burst": [
+      "burst",
+      8,
+      "joint",
+      31011
+    ],
+    "combined": [
+      "all",
+      8,
+      "joint",
+      31011
+    ],
+    "control": [
+      "base",
+      8,
+      "joint",
+      31011
+    ],
+    "eager": [
+      "instant",
+      8,
+      "joint",
+      31011
+    ],
+    "focused": [
+      "focused",
+      10,
+      "binary",
+      31012
+    ],
+    "genesis": [
+      "wallet",
+      8,
+      "joint",
+      31011
+    ],
+    "history": [
+      "repeats",
+      8,
+      "joint",
+      31011
+    ],
+    "returns": [
+      "compact",
+      10,
+      "money",
+      31013
+    ],
+    "smooth": [
+      "all",
+      24,
+      "joint",
+      31014
+    ]
+  },
+  "base": "2e2b79a4585b45b4645583f8f3659ec0978a9da9904297b43259e54aa998d5b8",
+  "clock": [
+    15,
+    20,
+    80,
+    1025
+  ],
+  "clock_safety": "All supervised training examples mature by each cutoff. Unlabelled activation history may include earlier same-day launches aged >=120 seconds. Exclude current launch, no future rows.",
+  "created_ns": 1798769283991782000,
+  "depth": 17,
+  "development": "Old rolling OOF through November 2026 inclusive. All published data has been studied.",
+  "estimator": "ExtraTreesRegressor multi-output all four sizes",
+  "execution_allowed": false,
+  "features": 36,
+  "gate": "Per head require lower Brier or capped ROI MSE overall, December and after removing 10 most favorable issuers. Both paired 95% upper bounds by week and by issuer strictly below zero. For probabilities require log loss not worse, and for growth AP not worse. Report marked-launch metrics separately. Require no gain from substituting forced unknown cash penalties. Shadow only if any primary check fails. Report earlier 439 separately.",
+  "max_inference_ns": 40000000,
+  "metric_scope": "Internal evidence only. No claim about future returns or live data arrival. No selection using any test result. Include stress impact on unknowns, 3% launches and concentration by issuer.",
+  "name": "TON V3+ research",
+  "network": "No fitting while downloading. Cache first account transactions only before earliest activation. No target data in features. Never use raw addresses as trainable categories.",
+  "outputs": [
+    "roi",
+    "risk",
+    "gain",
+    "failed",
+    "positive",
+    "robust"
+  ],
+  "platform": "Uranus v3.1",
+  "policy": "No wallet, real orders, changed threshold, costs or primary horizon. Freeze V3 watch unless gain counts and positives at least baseline, adverse losses, unknown, drawdown and December not worse. Report counterfactual portfolio including halts even if score improves. Separate warning for forced unknown labels, never substitute those labels to improve an accuracy metric.",
+  "preload": "Wallet facts and prior launches only after 120 seconds. Eager is an upper comparison only, not eligible for export.",
+  "screen": "Same fixed model settings on every fourth cutoff prior to December, using first cut per block. Maintain one unit of weight per launch across all available stakes. Rank by equal-weight relative losses per head. At most three finalists plus one ablation. Refit finalists on every cut. Freeze head weights using only pre-December forecasts. Also test a regularized one-parameter per-head logit adjustment to the V3 probabilities on past matured OOF scores, a mean-reverting context error correction and an availability diagnostic. Compare all against the identical V3.",
+  "selection": "Select one model or a pair from the finalists per head by the lowest pre-December proper loss. Preset convex weights 0.1, 0.25, 0.5, 0.75. Prefer zero if no gain. Control and eager excluded from selection. At most two exported treesets. Disclose how many tried.",
+  "sizes_nanoton": [
+    100000000,
+    500000000,
+    1000000000,
+    2000000000
+  ],
+  "source": "b258bd9296d7b54d95f878fb4e436caeb478655c72342884f95fce0ec6139e0f",
+  "trading_signal": false,
+  "trees": 96,
+  "unseen": "Reserve Jan 1 after the candidate freeze for chronological paired outcomes. Use complete windows. Late access is separate from transaction timestamp. Never train on this audit.",
+  "validation": "Use December 2026 for a single locked comparison per selected family. No tuning on December or the prior later 439. Further variants are explicitly exploratory and not promoted on these data.",
+  "version": 1,
+  "wallet_plan": "9dc1dc636380f638ba85af8a849e1612f3eddbfa3c7d8693cbd97bef5e79e020",
+  "weights": {
+    "binary": [
+      0.4,
+      1.0,
+      2.0,
+      2.0,
+      1.0,
+      1.0
+    ],
+    "joint": [
+      2.0,
+      1.0,
+      1.5,
+      0.8,
+      1.0,
+      1.0
+    ],
+    "money": [
+      4.0,
+      1.5,
+      1.0,
+      0.25,
+      1.5,
+      0.25
+    ]
+  }
+}

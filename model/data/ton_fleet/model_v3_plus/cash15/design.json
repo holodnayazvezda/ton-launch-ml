@@ -1,0 +1,44 @@
+{
+  "clock": [
+    15,
+    20,
+    80,
+    1025
+  ],
+  "code": "d6e5daaee1975430946737b3d2b3ace7892a717f98b314f0fe3aee960c1a8db7",
+  "controls": [
+    "fee (empirical outcomes per same fee+stake, shrunk by 12 to stake alone)",
+    "nominal (7-event conditional mixture without reweighting)",
+    "v3 (reweight with V3 positive and loss20)"
+  ],
+  "density": "Fit separately by stake. Within each of seven observed nominal states, the distribution of ordinary outcomes for this fee is shrunk by 12 observations towards all fees for this state. Every state must be supported. Average with the seven current predictions. No distributional assumption on unknowns beyond the recorded full write-off. Match total stressed loss20 mass and strictly positive mass to V3 and V3+, preserving relative weights within each of the three economic cells. If their sum exceeds one, project onto the simplex edge. No use of the ROI point in this construction. No trade selection.",
+  "execution_allowed": false,
+  "fit_on": "Matured Uranus v3.1 ordinary payout per stake (including incomplete cross-size profiles). Net natural lower endpoint less 10M nanoton, unknown pays -stake-16967256, refusal pays -388735. Upper cap 100%. Exact signed nanoton atoms retain the ordinary status. No truncation at -100%.",
+  "future": {
+    "end": 1798789500,
+    "rule": "Freeze data, serving code and parameters by start. Same source as primary test. This is chronological replay, no real-time delivery claim.",
+    "slots": [
+      "20270101T044500Z_20270101T054500Z",
+      "20270101T054500Z_20270101T064500Z",
+      "20270101T064500Z_20270101T074500Z"
+    ],
+    "start": 1798778700
+  },
+  "inputs": "Given V3 per-stake nominal 7-event probability vector (not its real label), fee bps and V3 ordinary loss and V3+ positive stressed probabilities. Nominal and ordinary are distinct simulators. A nominal hit does not logically ensure ordinary positive. Selected V3+ positive model used earlier data to choose its weights, so development comparisons are descriptive.",
+  "primary": "Compare average CRPS for plus vs fee on all labels. Also display each control, capped mean MSE vs deployed V3, Brier for >=20% NET, unknown and actual cash refusal. Every arm and score reported, including negative results. No promotion. Report positive-mean simulations descriptively, not as trading policies.",
+  "promotion": false,
+  "reference": "https://arxiv.org/abs/2406.00998",
+  "scope": "154 historical rolling cutoffs, every available stake weighted to one vote per launch. Same historical 7735 and 502 late launches already studied. No trading rule or retuning. Later January windows fixed below. No use of reserve.",
+  "source": "01d148ee608e2d5e815d78ad042e9e86dcc248d421b5abdb0be4dad7a0254c38",
+  "stake": [
+    100000000,
+    500000000,
+    1000000000,
+    2000000000
+  ],
+  "strength": 12,
+  "time_ns": 1798777356048464000,
+  "training_on_january": false,
+  "uncertainty": "95% paired bootstrap on launch differences grouped by issuer and 7-day block, 4000 draws. December, 3% launches, known only, original V3 watch stakes, and post-cutoff replay measured separately.",
+  "version": "bd5db34cf7332864274ece9d212ed1a9704defe6f0cc63f90de2de13e1c86bd4"
+}

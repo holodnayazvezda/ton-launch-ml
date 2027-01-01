@@ -1,0 +1,40 @@
+{
+  "all_compact_sha256_sequence": "3fc51295d1e9c9f111d7780aa58947a7690fbe9dd9cbc528102b7c55daba498c",
+  "archive": {
+    "deployments": 19258,
+    "pages": 660,
+    "source_hashes": 660,
+    "transactions": 19258
+  },
+  "code": {
+    "archive.py": "b39a86a6ce07a51b696a2ef4a20446084ca8a29e5b6f06b4ac99c80296e01285",
+    "factory_cells.py": "dc9a5ced9629fde9a35991098d96619008dade6e403948d1098314f0d5fcbadf",
+    "speed.py": "b0f003752796d690cb9b064aed18443c083b981a29b0e383b9a79a28ec92b8df",
+    "stream.py": "ce33975851b74fc9d0466e4d8bab25471a0c57f04bb79fdb0eece25ec9ba03cc",
+    "stream_replay.py": "b19808aec36e68ae2a29ebe951c2537916796f830bccf02fbd09b41480823f8f"
+  },
+  "extra": {
+    "aborted": 39,
+    "bad_body": 39,
+    "bad_pin": 39,
+    "beyond": 39,
+    "chain": 35,
+    "duplicate_field": 39,
+    "duplicate_message": 35,
+    "duplicate_tx": 39,
+    "emulated": 39,
+    "not_final": 39,
+    "pin": 39,
+    "reordered_ok": 39,
+    "timestamp": 39,
+    "trail": 39
+  },
+  "extra_status": {
+    "factory_out_of_range": 39,
+    "invalid_factory": 421,
+    "ok": 39,
+    "page_checksum_mismatch": 39
+  },
+  "original": "d0f8e7555c5c2899bc974759f43958f0cb486ffd3a2106442c0fe2f6c7e78e82",
+  "unequal_results": 0
+}

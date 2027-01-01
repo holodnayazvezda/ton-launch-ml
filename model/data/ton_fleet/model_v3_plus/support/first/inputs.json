@@ -1,0 +1,26 @@
+{
+  "cash": "36ea15af3a9015c1d75568973391b05e5e00191f0f8f6fe1c1346954794953c8",
+  "code": "8a16940d9ab5ce420a32dd2a2b94c76711612fea26cd37919a219e25bc3ac63a",
+  "execution_allowed": false,
+  "ids": [
+    2
+  ],
+  "parent": "9a433b85a264b934acb09f1aa156b336d97ffa725fcefffaf378ccc4ba01e16c",
+  "promotion": false,
+  "sample": "first",
+  "slots": [
+    "20270101T064500Z_20270101T074500Z"
+  ],
+  "states": [
+    [
+      1076923076923076923,
+      623076923076,
+      800000000000000000,
+      1750000000000,
+      300,
+      0,
+      0
+    ]
+  ],
+  "time": "22d97bbe18a5c8def06a129c40da2048edc08d0460a0c62140856acd1a61404a"
+}

@@ -1,0 +1,36 @@
+{
+  "arms": [
+    "production eight-variable control",
+    "eight + external probability",
+    "eight + three probabilities",
+    "three probabilities alone"
+  ],
+  "clock": [
+    80,
+    85,
+    245
+  ],
+  "code": "937a9b731797abc7413741ca5cb3b2aa6be908094ed37f7dcb1facefba24a71c",
+  "execution_allowed": false,
+  "fee_bps": 300,
+  "fit": "Train a 3-type Poisson count process only on the June-November historical source of 1053 launches with the same +80 eligibility. Remove a row only if transaction interpretation was previously marked incomplete. Use the existing frozen count formula, age intervals, intensity prior and penalty. No test or December row enters the process fit. Score conditional probabilities of an external buy, creator buy and sale in [85,245) given [0,80). Train the 24 separate economic probability heads on 847 recent launches and project each stake independently onto the six-state simplex, retaining the original training and evaluation cohorts. Each arm uses L2 strength 10 on standardized features clipped at 5. No stake pooling.",
+  "forecast": "cc9e84677003397c47d874a5fb818c5525b85a71cc0b2a198c39a0d9a8bb8c7c",
+  "future": {
+    "end": 1798789500,
+    "parent": "9db9a3dd685fa6ee771548418702c548752aaa4a1c977539b33d3610ae7becfb",
+    "rule": "Lock all fits before start. Replay only these two windows. Include every eligible launch even when empty. Same data source as previous protocols. No tuning.",
+    "slots": [
+      "20270101T054500Z_20270101T064500Z",
+      "20270101T064500Z_20270101T074500Z"
+    ],
+    "start": 1798782300
+  },
+  "grid": "b8be1c2da9f1f385fe5889df87e05cae37a335b7236ed670013391bb762dee3e",
+  "primary": "Compare average of the four stake-specific Brier losses for net positive outcome between 8+3 and 8 on the 606 later launches, resampling whole issuers (4000 draws). Keep payouts, failures and writeoffs in the denominator, plus explicit unknown and miss probabilities.",
+  "promotion": false,
+  "question": "Does the ordering of trades add value beyond the 8 current features for the probability of a net positive outcome? Event-count study already inspected. This is post hoc and does not change policy.",
+  "reused": "b735606b31b071984070ca9a381420a786159297d25adcc73a2e11f507d2ca58",
+  "sample": "ef4699ec9f6e9a4a28559583a0d2b220050477ac0997cc3e7a24ad574ce433c3",
+  "secondary": "Compare mean of all 24 losses, per-event and at 1 TON, AP, loss conditional on original upper group, deletion of ten best issuers and one day at a time. Show top group selected solely by q90 of 1 TON positivity in training and arithmetic net, no trading. A supplemental frozen two-hour sample uses the same study as demand. New inputs unavailable or empty must not be forced into the reference. No refitting or threshold search.",
+  "time_ns": 1798781050305218000
+}

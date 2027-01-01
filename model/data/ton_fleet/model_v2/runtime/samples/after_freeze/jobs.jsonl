@@ -1,0 +1,4 @@
+{"id":"after_freeze-001","readings":[{"factory":"001-factory.bin","prefix":"001-prefix.bin","sha256":["77d369e2b0fd4ee012165849f38b87d526bfd821b8416e2b73d03569e7b66ae6","d78f784d9bc740f32bde2f599b4e0d18e197c035273f6765311be4328df936c8"]}]}
+{"id":"after_freeze-002","readings":[{"factory":"002-factory.bin","prefix":"002-prefix.bin","sha256":["0c36f505dda13439ddae842fe7fd737386966b6af8506dfc233ef29e10ee4ab9","56a49fc10cf6534dfe871edd2920510291bcaac7698429020044e007430814be"]}]}
+{"id":"after_freeze-003","readings":[{"factory":"003-factory.bin","prefix":"003-prefix.bin","sha256":["68b87d0f239bdc7948195eba12ec2b3104ee54ec0b3d4562c8e09a520e4824c6","a568218d7d9782b0e2cf2e6ea5667a0b105ed6f668a9561c3cfc9ef78b52c952"]}]}
+{"id":"after_freeze-004","readings":[{"factory":"004-factory.bin","prefix":"004-prefix.bin","sha256":["a17f049df1f7f2d317444f48c33b61147e77e4abf0aa0562399b6d08e3680ed5","47ae061f9eddf3750b585f12ee91544c0718e82838553c32b81f737f500b0fe3"]}]}

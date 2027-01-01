@@ -1,0 +1,113 @@
+{
+  "engine_sha256": "a30c9af339935e8479a453da02194fe12aefe281a57ec55eba5b335432d234f6",
+  "execution_allowed": false,
+  "late": {
+    "QP_checks": 158,
+    "fee_sensitivity": {
+      "component_delta_MSE_after_minus_before": {
+        "loss20": -0.00038701413379078897,
+        "nominal20": 9.868808965654563e-07,
+        "nominal_miss": 1.3264774671714608e-05,
+        "robust20": -4.1864070159623734e-07,
+        "roi": 7.8093335367721e-06,
+        "stressed_positive": -4.884339072294686e-07
+      },
+      "mean_reduction_percent": 0.233669652242674,
+      "mean_six_after": 0.02603428326337153,
+      "mean_six_before": 0.026095259966587278,
+      "worsened_by_1e_10": {
+        "loss20": 20,
+        "nominal20": 28,
+        "nominal_miss": 8,
+        "robust20": 0,
+        "roi": 15,
+        "stressed_positive": 133
+      },
+      "worst_pythagorean_slack": -1.973247953923618e-16
+    },
+    "max_absolute_difference": 2.220446049250313e-16,
+    "max_directional_gain": 1.1449174941446927e-16,
+    "max_halfspace_excess": 2.220446049250313e-16,
+    "max_interval_difference": 2.220446049250313e-16,
+    "profiles": 2008,
+    "published_truth": {
+      "component_delta_MSE_after_minus_before": {
+        "loss20": -0.0003870141337907057,
+        "nominal20": 9.868808965654563e-07,
+        "nominal_miss": 1.3264774671714608e-05,
+        "robust20": -4.1864070159623734e-07,
+        "roi": -1.3145248943906285e-05,
+        "stressed_positive": -4.884339072294686e-07
+      },
+      "mean_reduction_percent": 0.2220398665593093,
+      "mean_six_after": 0.02897046708219412,
+      "mean_six_before": 0.029034936215823315,
+      "worsened_by_1e_10": {
+        "loss20": 20,
+        "nominal20": 28,
+        "nominal_miss": 8,
+        "robust20": 0,
+        "roi": 14,
+        "stressed_positive": 133
+      },
+      "worst_pythagorean_slack": -1.973247953923618e-16
+    },
+    "unchanged": 1850
+  },
+  "oof": {
+    "QP_checks": 2254,
+    "fee_sensitivity": {
+      "component_delta_MSE_after_minus_before": {
+        "loss20": -0.00029252941271250277,
+        "nominal20": -1.928017973218052e-05,
+        "nominal_miss": 2.2435987622068665e-05,
+        "robust20": -3.814875920786498e-05,
+        "roi": 1.3508661510064357e-05,
+        "stressed_positive": 2.048903372062899e-05
+      },
+      "mean_reduction_percent": 0.12193112742111545,
+      "mean_six_after": 0.04007272753912223,
+      "mean_six_before": 0.04012164831725539,
+      "worsened_by_1e_10": {
+        "loss20": 301,
+        "nominal20": 336,
+        "nominal_miss": 127,
+        "robust20": 13,
+        "roi": 187,
+        "stressed_positive": 1991
+      },
+      "worst_pythagorean_slack": -5.902062048996921e-16
+    },
+    "max_absolute_difference": 3.885780586188048e-16,
+    "max_directional_gain": 4.727121472036799e-16,
+    "max_halfspace_excess": 1.942890293094024e-16,
+    "max_interval_difference": 3.3306690738754696e-16,
+    "profiles": 30937,
+    "published_truth": {
+      "component_delta_MSE_after_minus_before": {
+        "loss20": -0.0002812169912334156,
+        "nominal20": -1.928017973218052e-05,
+        "nominal_miss": 2.2435987622068665e-05,
+        "robust20": -3.814875920786498e-05,
+        "roi": -1.9734540797157474e-05,
+        "stressed_positive": 2.047266269904896e-05
+      },
+      "mean_reduction_percent": 0.12824906232621336,
+      "mean_six_after": 0.040944708845181116,
+      "mean_six_before": 0.040997287481955906,
+      "worsened_by_1e_10": {
+        "loss20": 304,
+        "nominal20": 336,
+        "nominal_miss": 127,
+        "robust20": 13,
+        "roi": 181,
+        "stressed_positive": 1990
+      },
+      "worst_pythagorean_slack": -5.902062048996921e-16
+    },
+    "unchanged": 28683
+  },
+  "pins_sha256": "c1c8acaff1131a65e2201eb5173ad7a1e14795f7091658825fd415a83aca5b0a",
+  "scope": "OOF and previously archived 502 active late launches only. Distances are dimensionless. Mean score reductions follow from projection geometry and do not establish profit.",
+  "training": false
+}

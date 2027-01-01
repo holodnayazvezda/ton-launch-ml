@@ -1,0 +1,5 @@
+# Python 3.13.5 was used for the fully offline refit.
+numpy==2.3.5
+scipy==1.16.2
+threadpoolctl==3.6.0
+scikit-learn==1.7.2

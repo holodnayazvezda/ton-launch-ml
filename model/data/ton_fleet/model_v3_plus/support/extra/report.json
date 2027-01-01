@@ -1,0 +1,809 @@
+{
+  "execution_allowed": false,
+  "inputs": "824a699b6dac14287d8547ac40bca34e0a2b7ad8608290789be956d73ee03b17",
+  "metrics": {
+    "100000000": {
+      "actual_mean": -0.22707667,
+      "arms": {
+        "base": {
+          "ap_risk": 1.0,
+          "crps": 0.004010350789642628,
+          "gap_mass": 0.05568723355233684,
+          "mean": -0.24853978433664814,
+          "minimum_mass": 0.03573675623174903,
+          "mse": 0.00046077352208680325,
+          "risk": 0.8688721771117519,
+          "risk_error": 0.017497283797307132,
+          "signed_error": -0.021463114336648145
+        },
+        "clipped": {
+          "ap_risk": 1.0,
+          "crps": 0.0036238956771865484,
+          "gap_mass": 0.05568723355233684,
+          "mean": -0.2444207963507128,
+          "minimum_mass": 0.03573675623174903,
+          "mse": 0.00030092242733110856,
+          "risk": 0.8688721771117519,
+          "risk_error": 0.017497283797307132,
+          "signed_error": -0.01734412635071278,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -9.63644161638334,
+            "delta": -0.00038645511245608,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00038645511245608,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 2,
+            "change_pct": -34.69190113870757,
+            "delta": -0.00015985109475569466,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00015985109475569466,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": 1.0,
+          "crps": 0.003937333701570601,
+          "gap_mass": 0.05568723355233684,
+          "mean": -0.24853978433664814,
+          "minimum_mass": 0.04035354552462335,
+          "mse": 0.00046077352208680325,
+          "risk": 0.8688721771117519,
+          "risk_error": 0.017497283797307132,
+          "signed_error": -0.021463114336648145,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -1.820715740393719,
+            "delta": -7.301708807202698e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -7.301708807202698e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        }
+      },
+      "cash20": 2,
+      "conditional_excludes_loss20": 0,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 2,
+      "risk_rate": 1.0,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "1000000000": {
+      "actual_mean": -0.074371349,
+      "arms": {
+        "base": {
+          "ap_risk": null,
+          "crps": 0.0021541401483920267,
+          "gap_mass": 0.0570082405333602,
+          "mean": -0.07791087623361681,
+          "minimum_mass": 0.012875124841618273,
+          "mse": 2.9024122812249213e-05,
+          "risk": 0.018428933885586,
+          "risk_error": 0.0003431400467689178,
+          "signed_error": -0.003539527233616807
+        },
+        "clipped": {
+          "ap_risk": null,
+          "crps": 0.0020000194342709547,
+          "gap_mass": 0.0570082405333602,
+          "mean": -0.07521034692401626,
+          "minimum_mass": 0.012875124841618273,
+          "mse": 8.172153100706868e-06,
+          "risk": 0.012875124841618273,
+          "risk_error": 0.0001671287532656748,
+          "signed_error": -0.0008389979240162673,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -7.154627995588703,
+            "delta": -0.00015412071412107195,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00015412071412107195,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 1,
+            "change_pct": -71.84358282394695,
+            "delta": -2.0851969711542345e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -2.0851969711542345e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          },
+          "vs_risk_error": {
+            "better_profiles": 2,
+            "change_pct": -51.29430247521503,
+            "delta": -0.000176011293503243,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.000176011293503243,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": null,
+          "crps": 0.002076315632364562,
+          "gap_mass": 0.0570082405333602,
+          "mean": -0.07791087623361681,
+          "minimum_mass": 0.01584540681790665,
+          "mse": 2.9024122812249213e-05,
+          "risk": 0.01584540681790665,
+          "risk_error": 0.0002511229357625332,
+          "signed_error": -0.003539527233616807,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -3.612787964866493,
+            "delta": -7.782451602746446e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -7.782451602746446e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 2,
+            "change_pct": -26.816197023005028,
+            "delta": -9.20171110063846e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -9.20171110063846e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        }
+      },
+      "cash20": 0,
+      "conditional_excludes_loss20": 2,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 2,
+      "risk_rate": 0.0,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "2000000000": {
+      "actual_mean": -0.06588772,
+      "arms": {
+        "base": {
+          "ap_risk": null,
+          "crps": 0.002311361593555163,
+          "gap_mass": 0.06069732176747632,
+          "mean": -0.07054498110208093,
+          "minimum_mass": 0.01365043867805556,
+          "mse": 4.620432917371944e-05,
+          "risk": 0.018129614020218614,
+          "risk_error": 0.00033187921071462846,
+          "signed_error": -0.00465726110208093
+        },
+        "clipped": {
+          "ap_risk": null,
+          "crps": 0.0021212293899360996,
+          "gap_mass": 0.06069732176747632,
+          "mean": -0.06745863424198753,
+          "minimum_mass": 0.01365043867805556,
+          "mse": 1.4284987461908565e-05,
+          "risk": 0.01365043867805556,
+          "risk_error": 0.00018766419365137725,
+          "signed_error": -0.0015709142419875269,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -8.225982648029396,
+            "delta": -0.00019013220361906343,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00019013220361906343,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 1,
+            "change_pct": -69.08301079710573,
+            "delta": -3.191934171181087e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -3.191934171181087e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          },
+          "vs_risk_error": {
+            "better_profiles": 2,
+            "change_pct": -43.45406774733376,
+            "delta": -0.0001442150170632512,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.0001442150170632512,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": null,
+          "crps": 0.0022148366656258526,
+          "gap_mass": 0.06069732176747632,
+          "mean": -0.07054498110208093,
+          "minimum_mass": 0.017040170876439997,
+          "mse": 4.620432917371944e-05,
+          "risk": 0.017040170876439997,
+          "risk_error": 0.0002905410912726914,
+          "signed_error": -0.00465726110208093,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -4.176106767476528,
+            "delta": -9.652492792931039e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -9.652492792931039e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 1,
+            "change_pct": -12.4557724941326,
+            "delta": -4.133811944193706e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -4.133811944193706e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          }
+        }
+      },
+      "cash20": 0,
+      "conditional_excludes_loss20": 2,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 2,
+      "risk_rate": 0.0,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "500000000": {
+      "actual_mean": -0.091338606,
+      "arms": {
+        "base": {
+          "ap_risk": null,
+          "crps": 0.0021782645014414865,
+          "gap_mass": 0.05168934146145582,
+          "mean": -0.09404640256364385,
+          "minimum_mass": 0.012816684160704885,
+          "mse": 4.377224436887323e-05,
+          "risk": 0.019118693908043435,
+          "risk_error": 0.0003699790917979396,
+          "signed_error": -0.002707796563643859
+        },
+        "clipped": {
+          "ap_risk": null,
+          "crps": 0.0020503125951154885,
+          "gap_mass": 0.05168934146145582,
+          "mean": -0.09168258852463199,
+          "minimum_mass": 0.012816684160704885,
+          "mse": 2.4050953123190543e-05,
+          "risk": 0.012816684160704885,
+          "risk_error": 0.00016568910482907037,
+          "signed_error": -0.00034398252463197637,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -5.874029817835469,
+            "delta": -0.00012795190632599804,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00012795190632599804,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 1,
+            "change_pct": -45.05432958723643,
+            "delta": -1.972129124568268e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -1.972129124568268e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          },
+          "vs_risk_error": {
+            "better_profiles": 2,
+            "change_pct": -55.21663020904981,
+            "delta": -0.00020428998696886923,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00020428998696886923,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": null,
+          "crps": 0.0021156884082591896,
+          "gap_mass": 0.05168934146145582,
+          "mean": -0.09404640256364385,
+          "minimum_mass": 0.0154193032611793,
+          "mse": 4.377224436887323e-05,
+          "risk": 0.0154193032611793,
+          "risk_error": 0.00023775492654634823,
+          "signed_error": -0.002707796563643859,
+          "vs_crps": {
+            "better_profiles": 2,
+            "change_pct": -2.872749987014278,
+            "delta": -6.25760931822969e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -6.25760931822969e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 2,
+            "change_pct": -35.738280400937974,
+            "delta": -0.0001322241652515914,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.0001322241652515914,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        }
+      },
+      "cash20": 0,
+      "conditional_excludes_loss20": 2,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 2,
+      "risk_rate": 0.0,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "all": {
+      "actual_mean": -0.11466858625000001,
+      "arms": {
+        "base": {
+          "ap_risk": 1.0,
+          "crps": 0.002663529258257826,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.12276051105899745,
+          "minimum_mass": 0.018769750978031935,
+          "mse": 0.00014494355461041128,
+          "risk": 0.23113735473139999,
+          "risk_error": 0.004635570536647154,
+          "signed_error": -0.008091924808997435
+        },
+        "clipped": {
+          "ap_risk": 1.0,
+          "crps": 0.0024488642741272728,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.11969309151033714,
+          "minimum_mass": 0.018769750978031935,
+          "mse": 8.685763025422863e-05,
+          "risk": 0.22705360619803266,
+          "risk_error": 0.004504441462263313,
+          "signed_error": -0.0050245052603371376,
+          "vs_crps": {
+            "better_profiles": 8,
+            "change_pct": -8.059419038293669,
+            "delta": -0.00021466498413055335,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00021466498413055335,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 5,
+            "change_pct": -40.074858459425656,
+            "delta": -5.808592435618264e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -5.808592435618264e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 3
+          },
+          "vs_risk_error": {
+            "better_profiles": 6,
+            "change_pct": -2.828758042773405,
+            "delta": -0.00013112907438384084,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00013112907438384084,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": 1.0,
+          "crps": 0.0025860436019550515,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.12276051105899745,
+          "minimum_mass": 0.022164606620037323,
+          "mse": 0.00014494355461041128,
+          "risk": 0.22929426451681945,
+          "risk_error": 0.004569175687722176,
+          "signed_error": -0.008091924808997435,
+          "vs_crps": {
+            "better_profiles": 8,
+            "change_pct": -2.909134790336665,
+            "delta": -7.748565630277468e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -7.748565630277468e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 5,
+            "change_pct": -1.4322907698218423,
+            "delta": -6.639484892497825e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -6.639484892497825e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          }
+        }
+      },
+      "cash20": 2,
+      "conditional_excludes_loss20": 6,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 8,
+      "risk_rate": 0.25,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "fee300": {
+      "actual_mean": -0.11466858625000001,
+      "arms": {
+        "base": {
+          "ap_risk": 1.0,
+          "crps": 0.002663529258257826,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.12276051105899745,
+          "minimum_mass": 0.018769750978031935,
+          "mse": 0.00014494355461041128,
+          "risk": 0.23113735473139999,
+          "risk_error": 0.004635570536647154,
+          "signed_error": -0.008091924808997435
+        },
+        "clipped": {
+          "ap_risk": 1.0,
+          "crps": 0.0024488642741272728,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.11969309151033714,
+          "minimum_mass": 0.018769750978031935,
+          "mse": 8.685763025422863e-05,
+          "risk": 0.22705360619803266,
+          "risk_error": 0.004504441462263313,
+          "signed_error": -0.0050245052603371376,
+          "vs_crps": {
+            "better_profiles": 8,
+            "change_pct": -8.059419038293669,
+            "delta": -0.00021466498413055335,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00021466498413055335,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 5,
+            "change_pct": -40.074858459425656,
+            "delta": -5.808592435618264e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -5.808592435618264e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 3
+          },
+          "vs_risk_error": {
+            "better_profiles": 6,
+            "change_pct": -2.828758042773405,
+            "delta": -0.00013112907438384084,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00013112907438384084,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": 1.0,
+          "crps": 0.0025860436019550515,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.12276051105899745,
+          "minimum_mass": 0.022164606620037323,
+          "mse": 0.00014494355461041128,
+          "risk": 0.22929426451681945,
+          "risk_error": 0.004569175687722176,
+          "signed_error": -0.008091924808997435,
+          "vs_crps": {
+            "better_profiles": 8,
+            "change_pct": -2.909134790336665,
+            "delta": -7.748565630277468e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -7.748565630277468e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 5,
+            "change_pct": -1.4322907698218423,
+            "delta": -6.639484892497825e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -6.639484892497825e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          }
+        }
+      },
+      "cash20": 2,
+      "conditional_excludes_loss20": 6,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 8,
+      "risk_rate": 0.25,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "known": {
+      "actual_mean": -0.11466858625000001,
+      "arms": {
+        "base": {
+          "ap_risk": 1.0,
+          "crps": 0.002663529258257826,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.12276051105899745,
+          "minimum_mass": 0.018769750978031935,
+          "mse": 0.00014494355461041128,
+          "risk": 0.23113735473139999,
+          "risk_error": 0.004635570536647154,
+          "signed_error": -0.008091924808997435
+        },
+        "clipped": {
+          "ap_risk": 1.0,
+          "crps": 0.0024488642741272728,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.11969309151033714,
+          "minimum_mass": 0.018769750978031935,
+          "mse": 8.685763025422863e-05,
+          "risk": 0.22705360619803266,
+          "risk_error": 0.004504441462263313,
+          "signed_error": -0.0050245052603371376,
+          "vs_crps": {
+            "better_profiles": 8,
+            "change_pct": -8.059419038293669,
+            "delta": -0.00021466498413055335,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00021466498413055335,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 5,
+            "change_pct": -40.074858459425656,
+            "delta": -5.808592435618264e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -5.808592435618264e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 3
+          },
+          "vs_risk_error": {
+            "better_profiles": 6,
+            "change_pct": -2.828758042773405,
+            "delta": -0.00013112907438384084,
+            "drop_10_delta": null,
+            "equal_creator_delta": -0.00013112907438384084,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          }
+        },
+        "projected": {
+          "ap_risk": 1.0,
+          "crps": 0.0025860436019550515,
+          "gap_mass": 0.0562705343286573,
+          "mean": -0.12276051105899745,
+          "minimum_mass": 0.022164606620037323,
+          "mse": 0.00014494355461041128,
+          "risk": 0.22929426451681945,
+          "risk_error": 0.004569175687722176,
+          "signed_error": -0.008091924808997435,
+          "vs_crps": {
+            "better_profiles": 8,
+            "change_pct": -2.909134790336665,
+            "delta": -7.748565630277468e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -7.748565630277468e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_mse": {
+            "better_profiles": 0,
+            "change_pct": 0.0,
+            "delta": 0.0,
+            "drop_10_delta": null,
+            "equal_creator_delta": 0.0,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 0
+          },
+          "vs_risk_error": {
+            "better_profiles": 5,
+            "change_pct": -1.4322907698218423,
+            "delta": -6.639484892497825e-05,
+            "drop_10_delta": null,
+            "equal_creator_delta": -6.639484892497825e-05,
+            "issuer_ci95": null,
+            "omit_one_day": null,
+            "week_ci95": null,
+            "worse_profiles": 1
+          }
+        }
+      },
+      "cash20": 2,
+      "conditional_excludes_loss20": 6,
+      "groups": 2,
+      "inside_gap": 0,
+      "n": 2,
+      "profiles": 8,
+      "risk_rate": 0.25,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "unknown": {
+      "n": 0,
+      "profiles": 0
+    },
+    "watch": {
+      "n": 0,
+      "profiles": 0
+    }
+  },
+  "promotion": false,
+  "protocol": "22d97bbe18a5c8def06a129c40da2048edc08d0460a0c62140856acd1a61404a",
+  "sample": "extra",
+  "total": 2
+}

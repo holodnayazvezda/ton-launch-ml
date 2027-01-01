@@ -1,0 +1,520 @@
+{
+  "code": "26ef3754fa9c68a9884276539de38a6fcc4d3c633d6f82b13d50cda1b705e21b",
+  "execution_allowed": false,
+  "explanation": "Hypothetical net mean and required win fraction assume conditional magnitudes fixed. No order placement or selected rule. Same launches across models.",
+  "freeze": "2b92a087a56e411453f4321170e434e98f6eeb0b8ccbef4a77d3c1d28479e7fc",
+  "outcomes": "3c7e830cef4a6807183df31175b75c45d8ddc7812a43fe1d6de651cbbcd4f78a",
+  "promotion": false,
+  "results": {
+    "by_size": {
+      "100000000": {
+        "actual_mean": -0.25222190533003297,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 3,
+        "average_prediction": -0.2598299271173388,
+        "crps": {
+          "difference": -0.0008355632225694967,
+          "model": 0.03612962436173683,
+          "reduction_pct": 2.260405741655813,
+          "reference": 0.03696518758430633
+        },
+        "ex_unknown_crps": {
+          "difference": 0.0019559455103836196,
+          "model": 0.016751739432524598,
+          "reduction_pct": -13.219604981498613,
+          "reference": 0.01479579392214098
+        },
+        "highest_prediction": -0.21324838169831423,
+        "known_n": 588,
+        "mean_on_known": -0.22413668120748304,
+        "mean_required_win_fraction": 0.5044214776775768,
+        "median_effective_positive": 4.6911710356366,
+        "mse": {
+          "difference": -0.0009723666450558918,
+          "model": 0.02505148108881491,
+          "reduction_pct": 3.7364445680733414,
+          "reference": 0.026023847733870804
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.2545484163515755,
+            "n": 603,
+            "prior_mse": 0.02478541954972018,
+            "undefined_conditional": 0,
+            "updated_mse": 0.024052523403515297
+          },
+          "given_win": {
+            "actual": 0.21540681000000003,
+            "n": 3,
+            "prior_mse": 0.03115142724927124,
+            "undefined_conditional": 0,
+            "updated_mse": 0.01186466377162577
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.2545484163515755,
+            "n": 603,
+            "prior_mse": 0.024563274181341938,
+            "undefined_conditional": 0,
+            "updated_mse": 0.024052523403515297
+          },
+          "given_win": {
+            "actual": 0.21540681000000003,
+            "n": 3,
+            "prior_mse": 0.012076406984423083,
+            "undefined_conditional": 0,
+            "updated_mse": 0.01186466377162577
+          }
+        },
+        "undefined_win_floor": 6,
+        "unknown": 18
+      },
+      "1000000000": {
+        "actual_mean": -0.10101306247524752,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 12,
+        "average_prediction": -0.10698002562424361,
+        "crps": {
+          "difference": -0.0007576974712980237,
+          "model": 0.03487974299394024,
+          "reduction_pct": 2.1261276382547787,
+          "reference": 0.035637440465238264
+        },
+        "ex_unknown_crps": {
+          "difference": 0.0015955430766970045,
+          "model": 0.015048714443813423,
+          "reduction_pct": -11.859977347772373,
+          "reference": 0.013453171367116417
+        },
+        "highest_prediction": -0.0749028199721279,
+        "known_n": 588,
+        "mean_on_known": -0.0729736483877551,
+        "mean_required_win_fraction": 0.5308579200822015,
+        "median_effective_positive": 11.638855746256127,
+        "mse": {
+          "difference": -0.0007056163217376738,
+          "model": 0.02471128241937024,
+          "reduction_pct": 2.776170015567038,
+          "reference": 0.025416898741107915
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.10561621280639731,
+            "n": 594,
+            "prior_mse": 0.024013027908523638,
+            "undefined_conditional": 0,
+            "updated_mse": 0.023652370678155954
+          },
+          "given_win": {
+            "actual": 0.12684287891666665,
+            "n": 12,
+            "prior_mse": 0.022668873486682794,
+            "undefined_conditional": 0,
+            "updated_mse": 0.020494182460000936
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.10561621280639731,
+            "n": 594,
+            "prior_mse": 0.023948892715884042,
+            "undefined_conditional": 0,
+            "updated_mse": 0.023652370678155954
+          },
+          "given_win": {
+            "actual": 0.12684287891666665,
+            "n": 12,
+            "prior_mse": 0.021951778543483475,
+            "undefined_conditional": 0,
+            "updated_mse": 0.020494182460000936
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 18
+      },
+      "2000000000": {
+        "actual_mean": -0.09263274812211221,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 13,
+        "average_prediction": -0.09756838658290598,
+        "crps": {
+          "difference": -0.0007109923217403105,
+          "model": 0.03484749584678462,
+          "reduction_pct": 1.9995009865735691,
+          "reference": 0.03555848816852492
+        },
+        "ex_unknown_crps": {
+          "difference": 0.0013038166892524804,
+          "model": 0.014677636568363102,
+          "reduction_pct": -9.749022351415014,
+          "reference": 0.013373819879110623
+        },
+        "highest_prediction": -0.06706981792400901,
+        "known_n": 588,
+        "mean_on_known": -0.0645964966972789,
+        "mean_required_win_fraction": 0.4837343927104322,
+        "median_effective_positive": 12.152932686086071,
+        "mse": {
+          "difference": -0.0006849550290611023,
+          "model": 0.024703650306194248,
+          "reduction_pct": 2.6978836372313584,
+          "reference": 0.02538860533525535
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.09739909485160202,
+            "n": 593,
+            "prior_mse": 0.024015510974598923,
+            "undefined_conditional": 0,
+            "updated_mse": 0.02365421286217704
+          },
+          "given_win": {
+            "actual": 0.12478599115384617,
+            "n": 13,
+            "prior_mse": 0.02117523237758045,
+            "undefined_conditional": 0,
+            "updated_mse": 0.021884279644450326
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.09739909485160202,
+            "n": 593,
+            "prior_mse": 0.0239936119650285,
+            "undefined_conditional": 0,
+            "updated_mse": 0.02365421286217704
+          },
+          "given_win": {
+            "actual": 0.12478599115384617,
+            "n": 13,
+            "prior_mse": 0.02072903785824391,
+            "undefined_conditional": 0,
+            "updated_mse": 0.021884279644450326
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 18
+      },
+      "500000000": {
+        "actual_mean": -0.11780552602970298,
+        "actual_mean_if_positive_predicted": null,
+        "actual_positive": 12,
+        "average_prediction": -0.12200018953951514,
+        "crps": {
+          "difference": -0.000704684080846241,
+          "model": 0.035060678269236624,
+          "reduction_pct": 1.9702976135081822,
+          "reference": 0.03576536235008286
+        },
+        "ex_unknown_crps": {
+          "difference": 0.0010782396796529155,
+          "model": 0.014647723941870439,
+          "reduction_pct": -7.946062347079281,
+          "reference": 0.013569484262217523
+        },
+        "highest_prediction": -0.0917049858479082,
+        "known_n": 588,
+        "mean_on_known": -0.08976076115306124,
+        "mean_required_win_fraction": 0.5568930128989298,
+        "median_effective_positive": 10.130504560386896,
+        "mse": {
+          "difference": -0.0006413769123857665,
+          "model": 0.02482720093235654,
+          "reduction_pct": 2.518306739762352,
+          "reference": 0.025468577844742307
+        },
+        "positive_forecasts": 0,
+        "side_mse_vs_forest": {
+          "given_nonwin": {
+            "actual": -0.12241056326599327,
+            "n": 594,
+            "prior_mse": 0.024061028812375453,
+            "undefined_conditional": 0,
+            "updated_mse": 0.023760136071614972
+          },
+          "given_win": {
+            "actual": 0.11014381716666667,
+            "n": 12,
+            "prior_mse": 0.02262802439567543,
+            "undefined_conditional": 0,
+            "updated_mse": 0.020892312570243515
+          }
+        },
+        "side_mse_vs_uniform_within_state": {
+          "given_nonwin": {
+            "actual": -0.12241056326599327,
+            "n": 594,
+            "prior_mse": 0.024044536635783518,
+            "undefined_conditional": 0,
+            "updated_mse": 0.023760136071614972
+          },
+          "given_win": {
+            "actual": 0.11014381716666667,
+            "n": 12,
+            "prior_mse": 0.022704666871266595,
+            "undefined_conditional": 0,
+            "updated_mse": 0.020892312570243515
+          }
+        },
+        "undefined_win_floor": 0,
+        "unknown": 18
+      }
+    },
+    "comparisons_vs_forest": {
+      "all": {
+        "delta_ci95_by_creator": [
+          -0.0022825239256455726,
+          0.0008627259269118457
+        ],
+        "difference": -0.0007522342741135181,
+        "leave_day_out_delta": {
+          "2026-12-28": -0.0003911343453434796,
+          "2026-12-29": -0.0008712127758405501,
+          "2026-12-30": -0.0007925947691232457,
+          "2026-12-31": -0.0009369618487228739
+        },
+        "model": 0.03522938536792458,
+        "per_day": {
+          "2026-12-28": {
+            "delta": -0.0018797503782322096,
+            "n": 147
+          },
+          "2026-12-29": {
+            "delta": -0.0004030246456679429,
+            "n": 154
+          },
+          "2026-12-30": {
+            "delta": -0.000681923004526435,
+            "n": 221
+          },
+          "2026-12-31": {
+            "delta": 0.00039571565381605077,
+            "n": 84
+          }
+        },
+        "reduction_pct": 2.0906070421428797,
+        "reference": 0.035981619642038096
+      },
+      "loss": {
+        "delta_ci95_by_creator": [
+          -0.002267342964153841,
+          0.0008672714842638875
+        ],
+        "difference": -0.0007445209403450111,
+        "leave_day_out_delta": {
+          "2026-12-28": -0.00040546464901512394,
+          "2026-12-29": -0.0008474985875067065,
+          "2026-12-30": -0.0007821689984620039,
+          "2026-12-31": -0.0009257210147287087
+        },
+        "model": 0.033182976896558594,
+        "per_day": {
+          "2026-12-28": {
+            "delta": -0.0018032069112322111,
+            "n": 147
+          },
+          "2026-12-29": {
+            "delta": -0.0004422748590652307,
+            "n": 154
+          },
+          "2026-12-30": {
+            "delta": -0.0006789349567475348,
+            "n": 221
+          },
+          "2026-12-31": {
+            "delta": 0.0003815080933251072,
+            "n": 84
+          }
+        },
+        "reduction_pct": 2.1944469466156113,
+        "reference": 0.0339274978369036
+      },
+      "mild_gain": {
+        "delta_ci95_by_creator": [
+          -5.053219568733905e-05,
+          2.5166103462961105e-05
+        ],
+        "difference": -7.552536215826452e-06,
+        "leave_day_out_delta": {
+          "2026-12-28": 1.4542364403549957e-05,
+          "2026-12-29": -2.2929597091661792e-05,
+          "2026-12-30": -1.1151079695654544e-05,
+          "2026-12-31": -1.1011709833991933e-05
+        },
+        "model": 0.0013828554870723702,
+        "per_day": {
+          "2026-12-28": {
+            "delta": -7.654273610898136e-05,
+            "n": 147
+          },
+          "2026-12-29": {
+            "delta": 3.758013596519675e-05,
+            "n": 154
+          },
+          "2026-12-30": {
+            "delta": -1.2835803799268348e-06,
+            "n": 221
+          },
+          "2026-12-31": {
+            "delta": 1.3943756982773321e-05,
+            "n": 84
+          }
+        },
+        "reduction_pct": 0.543188480599061,
+        "reference": 0.0013904080232881968
+      },
+      "tail_gain": {
+        "delta_ci95_by_creator": [
+          -2.6314631315836014e-06,
+          3.2191150230065766e-06
+        ],
+        "difference": -1.607975527559774e-07,
+        "leave_day_out_delta": {
+          "2026-12-28": -2.120607319748591e-07,
+          "2026-12-29": -7.845912422571387e-07,
+          "2026-12-30": 7.253090343290256e-07,
+          "2026-12-31": -2.2912416024972173e-07
+        },
+        "model": 0.0006635529842936069,
+        "per_day": {
+          "2026-12-28": {
+            "delta": -7.308911133469521e-10,
+            "n": 147
+          },
+          "2026-12-29": {
+            "delta": 1.6700774320136652e-06,
+            "n": 154
+          },
+          "2026-12-30": {
+            "delta": -1.7044673990352818e-06,
+            "n": 221
+          },
+          "2026-12-31": {
+            "delta": 2.638035080980064e-07,
+            "n": 84
+          }
+        },
+        "reduction_pct": 0.02422694196717611,
+        "reference": 0.000663713781846363
+      }
+    },
+    "crps_vs_uniform_states": {
+      "delta_ci95_by_creator": [
+        -0.0015791686813549355,
+        -0.0003046421363458759
+      ],
+      "difference": -0.0009898211454760508,
+      "leave_day_out_delta": {
+        "2026-12-28": -0.0008802945966054776,
+        "2026-12-29": -0.0010097485532552493,
+        "2026-12-30": -0.001185496878866732,
+        "2026-12-31": -0.000924553598081383
+      },
+      "model": 0.03522938536792458,
+      "per_day": {
+        "2026-12-28": {
+          "delta": -0.0013318122062351884,
+          "n": 147
+        },
+        "2026-12-29": {
+          "delta": -0.0009313329096565863,
+          "n": 154
+        },
+        "2026-12-30": {
+          "delta": -0.0006489380805194344,
+          "n": 221
+        },
+        "2026-12-31": {
+          "delta": -0.0013954123328572014,
+          "n": 84
+        }
+      },
+      "reduction_pct": 2.7328625907633346,
+      "reference": 0.036219206513400624
+    },
+    "forecast_checksum": "d6319eff2ad99853baffbabf91f45d13b69aa7a9c481b573883994e9e3d6bc54",
+    "issuers": 314,
+    "leave_one_issuer_delta_range": [
+      -0.0010623939024687757,
+      -0.00015098119431768362
+    ],
+    "max_marginal_or_mean_error": 4.884981308350689e-15,
+    "max_mean": -0.06706981792400901,
+    "mse_vs_forest": {
+      "delta_ci95_by_creator": [
+        -0.00221408762590622,
+        0.0007879623025404226
+      ],
+      "difference": -0.0007510787270601087,
+      "leave_day_out_delta": {
+        "2026-12-28": -0.0003354253531636994,
+        "2026-12-29": -0.000866830338074833,
+        "2026-12-30": -0.0008564854014265385,
+        "2026-12-31": -0.0009385952037051688
+      },
+      "model": 0.02482340368668398,
+      "per_day": {
+        "2026-12-28": {
+          "delta": -0.0020489351802468574,
+          "n": 147
+        },
+        "2026-12-29": {
+          "delta": -0.00041134023239351616,
+          "n": 154
+        },
+        "2026-12-30": {
+          "delta": -0.0005674517151547896,
+          "n": 221
+        },
+        "2026-12-31": {
+          "delta": 0.0004142022349484777,
+          "n": 84
+        }
+      },
+      "reduction_pct": 2.9368286517363567,
+      "reference": 0.025574482413744094
+    },
+    "mse_vs_uniform_states": {
+      "delta_ci95_by_creator": [
+        -0.0006105395676407313,
+        -8.621970678130939e-05
+      ],
+      "difference": -0.0003186245434013021,
+      "leave_day_out_delta": {
+        "2026-12-28": -0.00029354696023099747,
+        "2026-12-29": -0.00040808624903435525,
+        "2026-12-30": -0.00023567461027176434,
+        "2026-12-31": -0.0003243901449030296
+      },
+      "model": 0.02482340368668398,
+      "per_day": {
+        "2026-12-28": {
+          "delta": -0.000396928017382049,
+          "n": 147
+        },
+        "2026-12-29": {
+          "delta": -5.604862816662641e-05,
+          "n": 154
+        },
+        "2026-12-30": {
+          "delta": -0.0004631300830161076,
+          "n": 221
+        },
+        "2026-12-31": {
+          "delta": -0.00028279544835485207,
+          "n": 84
+        }
+      },
+      "reduction_pct": 1.2672984871603665,
+      "reference": 0.025142028230085284
+    },
+    "n": 606,
+    "positive_forecasts": 0
+  },
+  "sample": "record",
+  "training": false
+}

@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "20261231T200000Z_20261231T203000Z": 1
+  },
+  "execution_allowed": false,
+  "group": "post_freeze",
+  "jobs": "8c9d4680a15ec12c79deded74bc7d42398c05be0b056846d5d090e541f31fe2e",
+  "model": "2e2b79a4585b45b4645583f8f3659ec0978a9da9904297b43259e54aa998d5b8",
+  "n": 1,
+  "reference": "ed40ddd73bb37226f73f5be7ace51e03431d444739bda0d1fcc0cd82cf5f296c",
+  "scores": {
+    "active": 1,
+    "after_lock": 1,
+    "any_nominal20": 0,
+    "any_positive": 0,
+    "n": 1,
+    "trades_first15": 1,
+    "v2": {
+      "avg_risk": 0.24458097206168802,
+      "brier": 0.002747363741949481,
+      "brier_growth": 6.047345990184956e-06,
+      "brier_miss": 0.003985855820606183,
+      "loss20": 0.25,
+      "mse": 5.927672960835405e-05,
+      "nominal20": 0,
+      "profitable": 0,
+      "roi": -0.11807224017813457,
+      "selected": 0,
+      "target": -0.11438042400000001
+    },
+    "v3": {
+      "avg_risk": 0.24458097206168802,
+      "brier": 0.002747363741949481,
+      "brier_growth": 6.047345990184956e-06,
+      "brier_miss": 0.004262890439858735,
+      "loss20": 0.25,
+      "mse": 5.927672960835405e-05,
+      "nominal20": 0,
+      "profitable": 0,
+      "roi": -0.11807224017813457,
+      "selected": 0,
+      "target": -0.11438042400000001
+    }
+  },
+  "windows": {
+    "20261231T200000Z_20261231T203000Z": {
+      "excluded": 0,
+      "n": 1,
+      "pin": "a7eac37eb27257f345400b61f65e611697d83d8dd6d6cb19e5e20b7e8bcfa44b",
+      "state": "complete"
+    }
+  }
+}

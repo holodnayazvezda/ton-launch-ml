@@ -1,0 +1,2481 @@
+{
+  "execution_allowed": false,
+  "folds": 154,
+  "late15": {
+    "by_stake_nt": {
+      "100000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.3946958,
+          "mean_capped": -0.25063214609561757,
+          "mean_prediction": -0.23778390764884605,
+          "mean_raw": -0.25063214609561757,
+          "mse_capped": 0.028260438860337935,
+          "mse_raw": 0.028260438860337935
+        },
+        "n": 502,
+        "no_upper_for_known": 32,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -2.022389264075173e-06,
+          "delta_without_one_day": {
+            "best": -2.3879658607501604e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -1.2952518117734759e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -2.810068987304583e-06,
+            "better": 237,
+            "blocks": 237,
+            "worst": -1.7782106091054848e-06
+          },
+          "jeffreys": {
+            "brier": 5.199121966211459e-06,
+            "expected_hits": 1.1446394768542418,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.00228276183978702,
+            "max_p": 0.0022801583204267767,
+            "mean": 0.0022801583204267767
+          },
+          "nested": {
+            "brier": 3.176732702136287e-06,
+            "expected_hits": 0.5972754557974784,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0011913865869703866,
+            "max_p": 0.014663671348814472,
+            "mean": 0.0011897917446164908
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 32,
+          "miss": 29,
+          "strict": 427,
+          "unknown": 14
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "1000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.54625449,
+          "mean_capped": -0.10677484596414344,
+          "mean_prediction": -0.09598229713003778,
+          "mean_raw": -0.10677484596414344,
+          "mse_capped": 0.025211061614295892,
+          "mse_raw": 0.025211061614295892
+        },
+        "n": 502,
+        "no_upper_for_known": 33,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -3.7801453882041383e-06,
+          "delta_without_one_day": {
+            "best": -3.964410369658482e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -3.1755384719736998e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.1689220823702596e-06,
+            "better": 237,
+            "blocks": 237,
+            "worst": -3.6123805452657612e-06
+          },
+          "jeffreys": {
+            "brier": 6.442913337266676e-06,
+            "expected_hits": 1.2742213044226467,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0025415163694349828,
+            "max_p": 0.002538289451041129,
+            "mean": 0.002538289451041129
+          },
+          "nested": {
+            "brier": 2.6627679490625375e-06,
+            "expected_hits": 0.5552420773053371,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0011073959344146892,
+            "max_p": 0.012366066188704125,
+            "mean": 0.0011060599149508709
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 33,
+          "miss": 29,
+          "strict": 426,
+          "unknown": 14
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "2000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.5534687575,
+          "mean_capped": -0.09880371757768924,
+          "mean_prediction": -0.08910591556057489,
+          "mean_raw": -0.09880371757768924,
+          "mse_capped": 0.025116495753482196,
+          "mse_raw": 0.025116495753482196
+        },
+        "n": 502,
+        "no_upper_for_known": 33,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -3.3912363489490995e-06,
+          "delta_without_one_day": {
+            "best": -3.578374007523357e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -2.8282742403048686e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -3.750556212061015e-06,
+            "better": 237,
+            "blocks": 237,
+            "worst": -3.2444772773463857e-06
+          },
+          "jeffreys": {
+            "brier": 6.013509173449994e-06,
+            "expected_hits": 1.2310273618998453,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0024552574200155013,
+            "max_p": 0.002452245740836345,
+            "mean": 0.0024522457408363454
+          },
+          "nested": {
+            "brier": 2.6222728245008946e-06,
+            "expected_hits": 0.5577659449308399,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0011124030856146396,
+            "max_p": 0.011715616053318919,
+            "mean": 0.0011110875397028683
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 33,
+          "miss": 29,
+          "strict": 426,
+          "unknown": 14
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "500000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.529923756,
+          "mean_capped": -0.12275711582868526,
+          "mean_prediction": -0.11011371389757903,
+          "mean_raw": -0.12275711582868526,
+          "mse_capped": 0.02548840055020928,
+          "mse_raw": 0.02548840055020928
+        },
+        "n": 502,
+        "no_upper_for_known": 33,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -4.134075704633348e-06,
+          "delta_without_one_day": {
+            "best": -4.333391271343628e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -3.487692215944552e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.576717217796413e-06,
+            "better": 237,
+            "blocks": 237,
+            "worst": -3.950566279197406e-06
+          },
+          "jeffreys": {
+            "brier": 6.8871245412149664e-06,
+            "expected_hits": 1.3174152469454483,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.002627782760102698,
+            "max_p": 0.002624333161245913,
+            "mean": 0.002624333161245913
+          },
+          "nested": {
+            "brier": 2.7530488365816184e-06,
+            "expected_hits": 0.5594414421588932,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0011158067189633197,
+            "max_p": 0.01310388128063829,
+            "mean": 0.0011144251835834527
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 33,
+          "miss": 29,
+          "strict": 426,
+          "unknown": 14
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      }
+    },
+    "dates_utc": [
+      "2026-12-29",
+      "2027-01-01"
+    ],
+    "profiles": 2008,
+    "tokens": 502,
+    "unique_any_nominal_known_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "unique_any_stressed_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "watch_simulation": {
+      "actual_raw_replay": {
+        "accepted": 0,
+        "end_nt": 10000000000,
+        "halt": false,
+        "max_drawdown": 0.0,
+        "skipped": {},
+        "status": {}
+      },
+      "artificial_cap_replay": {
+        "accepted": 0,
+        "end_nt": 10000000000,
+        "halt": false,
+        "max_drawdown": 0.0,
+        "skipped": {},
+        "status": {}
+      },
+      "raw_accepted_over100": 0,
+      "raw_excess_nt": 0,
+      "raw_hit_days": 0,
+      "raw_hit_issuers": 0,
+      "raw_hits_pnl_nt": 0,
+      "raw_largest_excess_nt": 0,
+      "same_attempts": true,
+      "starting_nt": 10000000000,
+      "uncapped_minus_capped_nt": 0,
+      "watch": 0,
+      "watch_hits": 0
+    }
+  },
+  "late15_fee300": {
+    "by_stake_nt": {
+      "100000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.3946958,
+          "mean_capped": -0.25272731539112053,
+          "mean_prediction": -0.2407830625236522,
+          "mean_raw": -0.25272731539112053,
+          "mse_capped": 0.027827885176704797,
+          "mse_raw": 0.027827885176704797
+        },
+        "n": 473,
+        "no_upper_for_known": 30,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -2.009849614362693e-06,
+          "delta_without_one_day": {
+            "best": -2.430683115752825e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -1.1096350317284414e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -2.8503343626847024e-06,
+            "better": 229,
+            "blocks": 229,
+            "worst": -1.747375454346897e-06
+          },
+          "jeffreys": {
+            "brier": 5.199121966211459e-06,
+            "expected_hits": 1.0785148855618654,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.00228276183978702,
+            "max_p": 0.0022801583204267767,
+            "mean": 0.0022801583204267767
+          },
+          "nested": {
+            "brier": 3.1892723518487667e-06,
+            "expected_hits": 0.5605045884692968,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0011866004293416188,
+            "max_p": 0.014663671348814472,
+            "mean": 0.0011849991299562302
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 30,
+          "miss": 29,
+          "strict": 401,
+          "unknown": 13
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "1000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.54625449,
+          "mean_capped": -0.10941148179492602,
+          "mean_prediction": -0.09892387670902127,
+          "mean_raw": -0.10941148179492602,
+          "mse_capped": 0.024619478882258374,
+          "mse_raw": 0.024619478882258374
+        },
+        "n": 473,
+        "no_upper_for_known": 31,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -3.917820156550061e-06,
+          "delta_without_one_day": {
+            "best": -4.203219290590662e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -3.1777529578064798e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.350814200366544e-06,
+            "better": 229,
+            "blocks": 229,
+            "worst": -3.755164869868626e-06
+          },
+          "jeffreys": {
+            "brier": 6.442913337266676e-06,
+            "expected_hits": 1.200610910342454,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0025415163694349828,
+            "max_p": 0.002538289451041129,
+            "mean": 0.002538289451041129
+          },
+          "nested": {
+            "brier": 2.5250931807166144e-06,
+            "expected_hits": 0.506598239843484,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.001072299274402735,
+            "max_p": 0.012366066188704125,
+            "mean": 0.0010710322195422494
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 31,
+          "miss": 29,
+          "strict": 400,
+          "unknown": 13
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "2000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.5534687575,
+          "mean_capped": -0.10147067777061311,
+          "mean_prediction": -0.09201858843906983,
+          "mean_raw": -0.10147067777061311,
+          "mse_capped": 0.02452203899964981,
+          "mse_raw": 0.02452203899964981
+        },
+        "n": 473,
+        "no_upper_for_known": 31,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -3.5142508587523095e-06,
+          "delta_without_one_day": {
+            "best": -3.7951454934350468e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -2.81877346542957e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -3.9139041624590245e-06,
+            "better": 229,
+            "blocks": 229,
+            "worst": -3.372273130570176e-06
+          },
+          "jeffreys": {
+            "brier": 6.013509173449994e-06,
+            "expected_hits": 1.159912235415591,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0024552574200155013,
+            "max_p": 0.002452245740836345,
+            "mean": 0.0024522457408363446
+          },
+          "nested": {
+            "brier": 2.4992583146976847e-06,
+            "expected_hits": 0.5104722522543462,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0010804764529756148,
+            "max_p": 0.011715616053318919,
+            "mean": 0.0010792225206222965
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 31,
+          "miss": 29,
+          "strict": 400,
+          "unknown": 13
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "500000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.529923756,
+          "mean_capped": -0.12533392370824525,
+          "mean_prediction": -0.1130867471363303,
+          "mean_raw": -0.12533392370824525,
+          "mse_capped": 0.024907307584043324,
+          "mse_raw": 0.024907307584043324
+        },
+        "n": 473,
+        "no_upper_for_known": 31,
+        "nominal20_label": 1,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -4.2576772918965935e-06,
+          "delta_without_one_day": {
+            "best": -4.554476488778885e-06,
+            "better": 4,
+            "blocks": 4,
+            "worst": -3.468630205224219e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.7464794907898524e-06,
+            "better": 229,
+            "blocks": 229,
+            "worst": -4.076494661751609e-06
+          },
+          "jeffreys": {
+            "brier": 6.8871245412149664e-06,
+            "expected_hits": 1.2413095852693168,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.002627782760102698,
+            "max_p": 0.002624333161245913,
+            "mean": 0.002624333161245913
+          },
+          "nested": {
+            "brier": 2.629447249318373e-06,
+            "expected_hits": 0.5116735496603964,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0010830819056945168,
+            "max_p": 0.01310388128063829,
+            "mean": 0.00108176226143847
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 31,
+          "miss": 29,
+          "strict": 400,
+          "unknown": 13
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      }
+    },
+    "dates_utc": [
+      "2026-12-29",
+      "2027-01-01"
+    ],
+    "profiles": 1892,
+    "tokens": 473,
+    "unique_any_nominal_known_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "unique_any_stressed_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "watch_simulation": {
+      "actual_raw_replay": {
+        "accepted": 0,
+        "end_nt": 10000000000,
+        "halt": false,
+        "max_drawdown": 0.0,
+        "skipped": {},
+        "status": {}
+      },
+      "artificial_cap_replay": {
+        "accepted": 0,
+        "end_nt": 10000000000,
+        "halt": false,
+        "max_drawdown": 0.0,
+        "skipped": {},
+        "status": {}
+      },
+      "raw_accepted_over100": 0,
+      "raw_excess_nt": 0,
+      "raw_hit_days": 0,
+      "raw_hit_issuers": 0,
+      "raw_hits_pnl_nt": 0,
+      "raw_largest_excess_nt": 0,
+      "same_attempts": true,
+      "starting_nt": 10000000000,
+      "uncapped_minus_capped_nt": 0,
+      "watch": 0,
+      "watch_hits": 0
+    }
+  },
+  "oof15": {
+    "by_stake_nt": {
+      "100000000": {
+        "cap": {
+          "excess_nt": 969262050,
+          "fraction_mse_raw_at_hits": 0.1761204078730554,
+          "largest_excess_nt": 114504377,
+          "largest_fraction": 0.11813562390067785,
+          "max_raw": 2.14504377,
+          "mean_capped": -0.20208794354234003,
+          "mean_prediction": -0.19822811277638483,
+          "mean_raw": -0.2008348575048481,
+          "mse_capped": 0.036134431088155075,
+          "mse_raw": 0.03954485666394548
+        },
+        "n": 7735,
+        "no_upper_for_known": 0,
+        "nominal20_label": 134,
+        "nominal_known_lower": {
+          "100": 27,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 99,
+          "1000": 0,
+          "300": 8
+        },
+        "probability": {
+          "delta_brier": -0.00011662107827632591,
+          "delta_without_one_day": {
+            "best": -0.00012628266929187832,
+            "better": 154,
+            "blocks": 154,
+            "worst": -8.426990264888744e-05
+          },
+          "delta_without_one_issuer": {
+            "best": -0.00012318368448081102,
+            "better": 1942,
+            "blocks": 1942,
+            "worst": -7.349511025865044e-05
+          },
+          "jeffreys": {
+            "brier": 0.0032253394059219773,
+            "expected_hits": 10.292264438054278,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.02327583881600298,
+            "max_p": 0.0024938875305623473,
+            "mean": 0.0013306094942539468
+          },
+          "nested": {
+            "brier": 0.003108718327645652,
+            "expected_hits": 21.671497690530625,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.015003840059452085,
+            "max_p": 0.12732593254553048,
+            "mean": 0.002801745014936086
+          },
+          "observed": 25
+        },
+        "status": {
+          "bounded": 1912,
+          "miss": 672,
+          "strict": 5003,
+          "unknown": 148
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 16,
+            "largest": 3
+          },
+          "fee": {
+            "counts": {
+              "25": 25
+            },
+            "distinct": 1,
+            "largest": 25
+          },
+          "issuer": {
+            "distinct": 11,
+            "largest": 6
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 84,
+          "1000": 0,
+          "300": 7
+        },
+        "stressed_lower": {
+          "100": 25,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 8,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "1000000000": {
+        "cap": {
+          "excess_nt": 13647959152,
+          "fraction_mse_raw_at_hits": 0.2128307668807169,
+          "largest_excess_nt": 1292423361,
+          "largest_fraction": 0.09469718853976827,
+          "max_raw": 2.292423361,
+          "mean_capped": -0.06668903308779416,
+          "mean_prediction": -0.06453264424134271,
+          "mean_raw": -0.06492436291039566,
+          "mse_capped": 0.0308393829284253,
+          "mse_raw": 0.03524910386098117
+        },
+        "n": 7734,
+        "no_upper_for_known": 0,
+        "nominal20_label": 146,
+        "nominal_known_lower": {
+          "100": 29,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 103,
+          "1000": 0,
+          "300": 8
+        },
+        "probability": {
+          "delta_brier": -0.0001582890708251536,
+          "delta_without_one_day": {
+            "best": -0.00017088513541637984,
+            "better": 154,
+            "blocks": 154,
+            "worst": -0.00010554246662552198
+          },
+          "delta_without_one_issuer": {
+            "best": -0.00017184410687964908,
+            "better": 1942,
+            "blocks": 1942,
+            "worst": -8.717635061465334e-05
+          },
+          "jeffreys": {
+            "brier": 0.0037413879566385658,
+            "expected_hits": 10.77408134793427,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.027320149077979937,
+            "max_p": 0.002787286063569682,
+            "mean": 0.0013930800811913979
+          },
+          "nested": {
+            "brier": 0.003583098885813412,
+            "expected_hits": 23.73862106316937,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.017461286390191098,
+            "max_p": 0.1392725990329674,
+            "mean": 0.003069384673282825
+          },
+          "observed": 29
+        },
+        "status": {
+          "bounded": 1939,
+          "miss": 683,
+          "strict": 4964,
+          "unknown": 148
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 18,
+            "largest": 4
+          },
+          "fee": {
+            "counts": {
+              "25": 29
+            },
+            "distinct": 1,
+            "largest": 29
+          },
+          "issuer": {
+            "distinct": 11,
+            "largest": 7
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 102,
+          "1000": 0,
+          "300": 8
+        },
+        "stressed_lower": {
+          "100": 29,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 8,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "2000000000": {
+        "cap": {
+          "excess_nt": 25988440085,
+          "fraction_mse_raw_at_hits": 0.2057520145598289,
+          "largest_excess_nt": 2590035046,
+          "largest_fraction": 0.09966104304563149,
+          "max_raw": 2.295017523,
+          "mean_capped": -0.05969098935925782,
+          "mean_prediction": -0.05823121611996059,
+          "mean_raw": -0.058010847124644424,
+          "mse_capped": 0.03046584706803718,
+          "mse_raw": 0.034639822540690084
+        },
+        "n": 7734,
+        "no_upper_for_known": 0,
+        "nominal20_label": 143,
+        "nominal_known_lower": {
+          "100": 28,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 102,
+          "1000": 0,
+          "300": 8
+        },
+        "probability": {
+          "delta_brier": -0.0001438225957660443,
+          "delta_without_one_day": {
+            "best": -0.00015633673883236858,
+            "better": 154,
+            "blocks": 154,
+            "worst": -0.00010288112254177988
+          },
+          "delta_without_one_issuer": {
+            "best": -0.0001598238363236744,
+            "better": 1942,
+            "blocks": 1942,
+            "worst": -8.492041423858359e-05
+          },
+          "jeffreys": {
+            "brier": 0.0036126401900099187,
+            "expected_hits": 10.522835591203195,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.026524644908677383,
+            "max_p": 0.0026894865525672372,
+            "mean": 0.0013605942062584944
+          },
+          "nested": {
+            "brier": 0.003468817594243874,
+            "expected_hits": 23.62468680593701,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.01715277423339786,
+            "max_p": 0.14102061071947947,
+            "mean": 0.0030546530651586515
+          },
+          "observed": 28
+        },
+        "status": {
+          "bounded": 1940,
+          "miss": 691,
+          "strict": 4955,
+          "unknown": 148
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 18,
+            "largest": 3
+          },
+          "fee": {
+            "counts": {
+              "25": 28
+            },
+            "distinct": 1,
+            "largest": 28
+          },
+          "issuer": {
+            "distinct": 11,
+            "largest": 7
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 102,
+          "1000": 0,
+          "300": 8
+        },
+        "stressed_lower": {
+          "100": 28,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 8,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "500000000": {
+        "cap": {
+          "excess_nt": 6606730054,
+          "fraction_mse_raw_at_hits": 0.21007340644144948,
+          "largest_excess_nt": 639205944,
+          "largest_fraction": 0.09675072823854776,
+          "max_raw": 2.278411888,
+          "mean_capped": -0.0800553509358676,
+          "mean_prediction": -0.0779602211821478,
+          "mean_raw": -0.07834686113653995,
+          "mse_capped": 0.03142123653898998,
+          "mse_raw": 0.03573240098606978
+        },
+        "n": 7734,
+        "no_upper_for_known": 0,
+        "nominal20_label": 150,
+        "nominal_known_lower": {
+          "100": 29,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 104,
+          "1000": 0,
+          "300": 8
+        },
+        "probability": {
+          "delta_brier": -0.00016250518336773646,
+          "delta_without_one_day": {
+            "best": -0.00017507881650908477,
+            "better": 154,
+            "blocks": 154,
+            "worst": -0.00011085751312419136
+          },
+          "delta_without_one_issuer": {
+            "best": -0.00017453624543211065,
+            "better": 1942,
+            "blocks": 1942,
+            "worst": -9.282135095534519e-05
+          },
+          "jeffreys": {
+            "brier": 0.0037407564056509,
+            "expected_hits": 11.900317004403888,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.02649749397025048,
+            "max_p": 0.002885085574572127,
+            "mean": 0.0015387014487204408
+          },
+          "nested": {
+            "brier": 0.0035782512222831634,
+            "expected_hits": 24.631782618331492,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.016890622746077378,
+            "max_p": 0.13911092509422,
+            "mean": 0.0031848697463578344
+          },
+          "observed": 29
+        },
+        "status": {
+          "bounded": 1929,
+          "miss": 675,
+          "strict": 4982,
+          "unknown": 148
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 18,
+            "largest": 4
+          },
+          "fee": {
+            "counts": {
+              "25": 29
+            },
+            "distinct": 1,
+            "largest": 29
+          },
+          "issuer": {
+            "distinct": 11,
+            "largest": 7
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 103,
+          "1000": 0,
+          "300": 8
+        },
+        "stressed_lower": {
+          "100": 29,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 8,
+          "1000": 0,
+          "300": 0
+        }
+      }
+    },
+    "dates_utc": [
+      "2026-07-11",
+      "2026-12-27"
+    ],
+    "profiles": 30937,
+    "tokens": 7735,
+    "unique_any_nominal_known_lower": {
+      "100": 29,
+      "1000": 0,
+      "300": 0
+    },
+    "unique_any_stressed_lower": {
+      "100": 29,
+      "1000": 0,
+      "300": 0
+    },
+    "watch_simulation": {
+      "actual_raw_replay": {
+        "accepted": 26,
+        "end_nt": 24170768723,
+        "halt": true,
+        "max_drawdown": 0.10521783774184645,
+        "skipped": {
+          "issuer_limit": 58,
+          "reserved": 9,
+          "unknown_halt": 230
+        },
+        "status": {
+          "known": 23,
+          "refused": 2,
+          "unknown": 1
+        }
+      },
+      "artificial_cap_replay": {
+        "accepted": 26,
+        "end_nt": 19174125601,
+        "halt": true,
+        "max_drawdown": 0.12909715179752956,
+        "skipped": {
+          "issuer_limit": 58,
+          "reserved": 9,
+          "unknown_halt": 230
+        },
+        "status": {
+          "known": 23,
+          "refused": 2,
+          "unknown": 1
+        }
+      },
+      "raw_accepted_over100": 4,
+      "raw_excess_nt": 4996643122,
+      "raw_hit_days": 4,
+      "raw_hit_issuers": 3,
+      "raw_hits_pnl_nt": 12996643122,
+      "raw_largest_excess_nt": 2590035046,
+      "same_attempts": true,
+      "starting_nt": 10000000000,
+      "uncapped_minus_capped_nt": 4996643122,
+      "watch": 323,
+      "watch_hits": 23
+    }
+  },
+  "oof15_fee300": {
+    "by_stake_nt": {
+      "100000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.28672325,
+          "mean_capped": -0.2668789882939068,
+          "mean_prediction": -0.24422378133804942,
+          "mean_raw": -0.2668789882939068,
+          "mse_capped": 0.05038433712033733,
+          "mse_raw": 0.05038433712033733
+        },
+        "n": 1395,
+        "no_upper_for_known": 0,
+        "nominal20_label": 6,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -2.681716678411925e-06,
+          "delta_without_one_day": {
+            "best": -2.8719835446450234e-06,
+            "better": 112,
+            "blocks": 112,
+            "worst": -2.4213907366577495e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -3.307523515603546e-06,
+            "better": 741,
+            "blocks": 741,
+            "worst": -2.619594087113458e-06
+          },
+          "jeffreys": {
+            "brier": 4.463103907167159e-06,
+            "expected_hits": 2.7587855436846134,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0019798590518907825,
+            "max_p": 0.00248950502782388,
+            "mean": 0.0019776240456520528
+          },
+          "nested": {
+            "brier": 1.7813872287552333e-06,
+            "expected_hits": 0.879511326756419,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0006313734510592605,
+            "max_p": 0.029585716301471002,
+            "mean": 0.0006304740693594401
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 107,
+          "miss": 86,
+          "strict": 1137,
+          "unknown": 65
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "1000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.438136944,
+          "mean_capped": -0.12408976541433692,
+          "mean_prediction": -0.106700678042314,
+          "mean_raw": -0.12408976541433692,
+          "mse_capped": 0.044863613948505694,
+          "mse_raw": 0.044863613948505694
+        },
+        "n": 1395,
+        "no_upper_for_known": 0,
+        "nominal20_label": 6,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -3.124230469674186e-06,
+          "delta_without_one_day": {
+            "best": -3.7385295358384e-06,
+            "better": 112,
+            "blocks": 112,
+            "worst": -2.7602999964676037e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.270955439702043e-06,
+            "better": 741,
+            "blocks": 741,
+            "worst": -3.036714035436139e-06
+          },
+          "jeffreys": {
+            "brier": 5.565867517086298e-06,
+            "expected_hits": 3.0348562038862186,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.002178311927787696,
+            "max_p": 0.002782387972273748,
+            "mean": 0.002175524160491913
+          },
+          "nested": {
+            "brier": 2.4416370474121123e-06,
+            "expected_hits": 0.8422794119151729,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0006050244638104492,
+            "max_p": 0.04003039480392973,
+            "mean": 0.0006037845246703749
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 110,
+          "miss": 87,
+          "strict": 1133,
+          "unknown": 65
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "2000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.445192564,
+          "mean_capped": -0.11649481710501793,
+          "mean_prediction": -0.10083521368832357,
+          "mean_raw": -0.11649481710501793,
+          "mse_capped": 0.04450729450497627,
+          "mse_raw": 0.04450729450497627
+        },
+        "n": 1395,
+        "no_upper_for_known": 0,
+        "nominal20_label": 5,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -2.9770761558505785e-06,
+          "delta_without_one_day": {
+            "best": -3.545937264707991e-06,
+            "better": 112,
+            "blocks": 112,
+            "worst": -2.6482830038119463e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.008434334492575e-06,
+            "better": 741,
+            "blocks": 741,
+            "worst": -2.898477958195715e-06
+          },
+          "jeffreys": {
+            "brier": 5.198965877348846e-06,
+            "expected_hits": 2.9362823433810985,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0021074657336929876,
+            "max_p": 0.002684760324123792,
+            "mean": 0.002104861894896845
+          },
+          "nested": {
+            "brier": 2.221889721498267e-06,
+            "expected_hits": 0.8243335455171905,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0005920472514176311,
+            "max_p": 0.0379641175253843,
+            "mean": 0.0005909201043133982
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 112,
+          "miss": 89,
+          "strict": 1129,
+          "unknown": 65
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "500000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.421886504,
+          "mean_capped": -0.1397196233949821,
+          "mean_prediction": -0.12014922430545975,
+          "mean_raw": -0.1397196233949821,
+          "mse_capped": 0.04536344541322085,
+          "mse_raw": 0.04536344541322085
+        },
+        "n": 1395,
+        "no_upper_for_known": 0,
+        "nominal20_label": 6,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -3.482236415930321e-06,
+          "delta_without_one_day": {
+            "best": -4.018179173145559e-06,
+            "better": 112,
+            "blocks": 112,
+            "worst": -3.1037578105211585e-06
+          },
+          "delta_without_one_issuer": {
+            "best": -4.625215960190093e-06,
+            "better": 741,
+            "blocks": 741,
+            "worst": -3.390205770957789e-06
+          },
+          "jeffreys": {
+            "brier": 5.999098884702159e-06,
+            "expected_hits": 3.190538886838383,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0022901295837247076,
+            "max_p": 0.002880015620423704,
+            "mean": 0.002287124650063357
+          },
+          "nested": {
+            "brier": 2.516862468771838e-06,
+            "expected_hits": 0.8858468962043108,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0006362935496380137,
+            "max_p": 0.039966921385753536,
+            "mean": 0.000635015696203807
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 109,
+          "miss": 86,
+          "strict": 1135,
+          "unknown": 65
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      }
+    },
+    "dates_utc": [
+      "2026-07-11",
+      "2026-12-27"
+    ],
+    "profiles": 5580,
+    "tokens": 1395,
+    "unique_any_nominal_known_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "unique_any_stressed_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "watch_simulation": {
+      "actual_raw_replay": {
+        "accepted": 0,
+        "end_nt": 10000000000,
+        "halt": false,
+        "max_drawdown": 0.0,
+        "skipped": {},
+        "status": {}
+      },
+      "artificial_cap_replay": {
+        "accepted": 0,
+        "end_nt": 10000000000,
+        "halt": false,
+        "max_drawdown": 0.0,
+        "skipped": {},
+        "status": {}
+      },
+      "raw_accepted_over100": 0,
+      "raw_excess_nt": 0,
+      "raw_hit_days": 0,
+      "raw_hit_issuers": 0,
+      "raw_hits_pnl_nt": 0,
+      "raw_largest_excess_nt": 0,
+      "same_attempts": true,
+      "starting_nt": 10000000000,
+      "uncapped_minus_capped_nt": 0,
+      "watch": 0,
+      "watch_hits": 0
+    }
+  },
+  "plus15_complete_mature_prior": {
+    "100000000": {
+      "hits": 26,
+      "n": 11621,
+      "nominal20": 144
+    },
+    "1000000000": {
+      "hits": 29,
+      "n": 11621,
+      "nominal20": 160
+    },
+    "2000000000": {
+      "hits": 28,
+      "n": 11621,
+      "nominal20": 157
+    },
+    "500000000": {
+      "hits": 30,
+      "n": 11621,
+      "nominal20": 165
+    }
+  },
+  "plus80_complete_mature_prior": {
+    "100000000": {
+      "hits": 0,
+      "n": 847,
+      "nominal20": 2
+    },
+    "1000000000": {
+      "hits": 0,
+      "n": 847,
+      "nominal20": 3
+    },
+    "2000000000": {
+      "hits": 0,
+      "n": 847,
+      "nominal20": 4
+    },
+    "500000000": {
+      "hits": 0,
+      "n": 847,
+      "nominal20": 2
+    }
+  },
+  "promotion": false,
+  "protocol": "d62429288b4c2d61222af9c564380639557b6b398a468b286f13f30004ec8100",
+  "tail_pct_strict": [
+    100,
+    300,
+    1000
+  ],
+  "test80_fee300": {
+    "by_stake_nt": {
+      "100000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.31403705,
+          "mean_capped": -0.252221905330033,
+          "mean_prediction": -0.2598299271173388,
+          "mean_raw": -0.252221905330033,
+          "mse_capped": 0.02505148108881491,
+          "mse_raw": 0.02505148108881491
+        },
+        "n": 606,
+        "no_upper_for_known": 0,
+        "nominal20_label": 3,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -1.5026951174947265e-07,
+          "delta_without_one_day": {
+            "best": -1.7234977957546696e-07,
+            "better": 4,
+            "blocks": 4,
+            "worst": -1.212867744323662e-07
+          },
+          "delta_without_one_issuer": {
+            "best": -1.7022324958271542e-07,
+            "better": 314,
+            "blocks": 314,
+            "worst": -1.3334991937505032e-07
+          },
+          "jeffreys": {
+            "brier": 3.4765485938056244e-07,
+            "expected_hits": 0.35731132075471694,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0005897965372977466,
+            "max_p": 0.0005896226415094339,
+            "mean": 0.0005896226415094339
+          },
+          "nested": {
+            "brier": 1.9738534763108982e-07,
+            "expected_hits": 0.16395803828685393,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.00027065662380765877,
+            "max_p": 0.0035191504193700343,
+            "mean": 0.0002705578189552045
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "1000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.465451323,
+          "mean_capped": -0.10101306247524752,
+          "mean_prediction": -0.10698002562424361,
+          "mean_raw": -0.10101306247524752,
+          "mse_capped": 0.02471128241937024,
+          "mse_raw": 0.02471128241937024
+        },
+        "n": 606,
+        "no_upper_for_known": 0,
+        "nominal20_label": 3,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -1.657808796735403e-07,
+          "delta_without_one_day": {
+            "best": -1.850930499431674e-07,
+            "better": 4,
+            "blocks": 4,
+            "worst": -1.451339616903322e-07
+          },
+          "delta_without_one_issuer": {
+            "best": -1.844958191849787e-07,
+            "better": 314,
+            "blocks": 314,
+            "worst": -1.5037204739598828e-07
+          },
+          "jeffreys": {
+            "brier": 3.4765485938056244e-07,
+            "expected_hits": 0.35731132075471694,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0005897965372977466,
+            "max_p": 0.0005896226415094339,
+            "mean": 0.0005896226415094339
+          },
+          "nested": {
+            "brier": 1.8187397970702214e-07,
+            "expected_hits": 0.1645113641104825,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0002715619328466063,
+            "max_p": 0.0034027343066936307,
+            "mean": 0.0002714708978720833
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "2000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.4725072325,
+          "mean_capped": -0.09263274812211221,
+          "mean_prediction": -0.09756838658290598,
+          "mean_raw": -0.09263274812211221,
+          "mse_capped": 0.024703650306194248,
+          "mse_raw": 0.024703650306194248
+        },
+        "n": 606,
+        "no_upper_for_known": 0,
+        "nominal20_label": 3,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -1.7995910229180095e-07,
+          "delta_without_one_day": {
+            "best": -1.9005825954089844e-07,
+            "better": 4,
+            "blocks": 4,
+            "worst": -1.6498941001897084e-07
+          },
+          "delta_without_one_issuer": {
+            "best": -1.904767028564018e-07,
+            "better": 314,
+            "blocks": 314,
+            "worst": -1.6742384094624526e-07
+          },
+          "jeffreys": {
+            "brier": 3.4765485938056244e-07,
+            "expected_hits": 0.35731132075471694,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0005897965372977466,
+            "max_p": 0.0005896226415094339,
+            "mean": 0.0005896226415094339
+          },
+          "nested": {
+            "brier": 1.676957570887615e-07,
+            "expected_hits": 0.18634675755037927,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0003075868088330756,
+            "max_p": 0.002559853212014729,
+            "mean": 0.00030750290024815063
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 14,
+          "miss": 6,
+          "strict": 568,
+          "unknown": 18
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "500000000": {
+        "cap": {
+          "excess_nt": 0,
+          "fraction_mse_raw_at_hits": 0.0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.449200598,
+          "mean_capped": -0.11780552602970297,
+          "mean_prediction": -0.12200018953951511,
+          "mean_raw": -0.11780552602970297,
+          "mse_capped": 0.024827200932356536,
+          "mse_raw": 0.024827200932356536
+        },
+        "n": 606,
+        "no_upper_for_known": 0,
+        "nominal20_label": 3,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": {
+          "delta_brier": -1.496220593818632e-07,
+          "delta_without_one_day": {
+            "best": -1.7202930082584636e-07,
+            "better": 4,
+            "blocks": 4,
+            "worst": -1.2064391796498228e-07
+          },
+          "delta_without_one_issuer": {
+            "best": -1.6957365333309403e-07,
+            "better": 314,
+            "blocks": 314,
+            "worst": -1.326404146105452e-07
+          },
+          "jeffreys": {
+            "brier": 3.4765485938056244e-07,
+            "expected_hits": 0.35731132075471694,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.0005897965372977466,
+            "max_p": 0.0005896226415094339,
+            "mean": 0.0005896226415094339
+          },
+          "nested": {
+            "brier": 1.9803279999869927e-07,
+            "expected_hits": 0.16554017832880344,
+            "infinite_log_loss_terms": 0,
+            "log_loss": 0.00027326773973422613,
+            "max_p": 0.0035191504193700343,
+            "mean": 0.000273168611103636
+          },
+          "observed": 0
+        },
+        "status": {
+          "bounded": 13,
+          "miss": 6,
+          "strict": 569,
+          "unknown": 18
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      }
+    },
+    "dates_utc": [
+      "2026-12-28",
+      "2026-12-31"
+    ],
+    "profiles": 2424,
+    "tokens": 606,
+    "unique_any_nominal_known_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "unique_any_stressed_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "watch_simulation": null
+  },
+  "train80_fee300": {
+    "by_stake_nt": {
+      "100000000": {
+        "cap": {
+          "excess_nt": 0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.54173146,
+          "mean_capped": -0.265210937012987,
+          "mean_raw": -0.265210937012987
+        },
+        "n": 847,
+        "no_upper_for_known": 0,
+        "nominal20_label": 2,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": null,
+        "status": {
+          "bounded": 41,
+          "miss": 11,
+          "strict": 767,
+          "unknown": 28
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "1000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.691255676,
+          "mean_capped": -0.11532176994687131,
+          "mean_raw": -0.11532176994687131
+        },
+        "n": 847,
+        "no_upper_for_known": 0,
+        "nominal20_label": 3,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 2,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": null,
+        "status": {
+          "bounded": 43,
+          "miss": 12,
+          "strict": 764,
+          "unknown": 28
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 2,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "2000000000": {
+        "cap": {
+          "excess_nt": 0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.697707961,
+          "mean_capped": -0.10699501305253836,
+          "mean_raw": -0.10699501305253836
+        },
+        "n": 847,
+        "no_upper_for_known": 0,
+        "nominal20_label": 4,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 2,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": null,
+        "status": {
+          "bounded": 43,
+          "miss": 12,
+          "strict": 764,
+          "unknown": 28
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 2,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      },
+      "500000000": {
+        "cap": {
+          "excess_nt": 0,
+          "largest_excess_nt": 0,
+          "largest_fraction": null,
+          "max_raw": 0.675307948,
+          "mean_capped": -0.13172966460448643,
+          "mean_raw": -0.13172966460448643
+        },
+        "n": 847,
+        "no_upper_for_known": 0,
+        "nominal20_label": 2,
+        "nominal_known_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "nominal_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "probability": null,
+        "status": {
+          "bounded": 43,
+          "miss": 11,
+          "strict": 765,
+          "unknown": 28
+        },
+        "stressed_equal_100": 0,
+        "stressed_hit_concentration": {
+          "day": {
+            "distinct": 0,
+            "largest": 0
+          },
+          "fee": {
+            "counts": {},
+            "distinct": 0,
+            "largest": 0
+          },
+          "issuer": {
+            "distinct": 0,
+            "largest": 0
+          }
+        },
+        "stressed_known_upper_observed": {
+          "100": 1,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_lower": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        },
+        "stressed_strict_only": {
+          "100": 0,
+          "1000": 0,
+          "300": 0
+        }
+      }
+    },
+    "dates_utc": [
+      "2026-12-17",
+      "2026-12-27"
+    ],
+    "profiles": 3388,
+    "tokens": 847,
+    "unique_any_nominal_known_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "unique_any_stressed_lower": {
+      "100": 0,
+      "1000": 0,
+      "300": 0
+    },
+    "watch_simulation": null
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Historical 15-second primary models. Count supported pre-entry settlement corrections, then re-fit once.",
+  "date": "2027-01-01",
+  "known": "734 unknown ordinary stakes, of which 588 already have an estimated conditional law. The unresolved unsupported-call population includes 34 launches with first unexpected operation before the proposed entry, of which 33 have only claims among non-trade opcodes and no claim after entry. No authority to convert all 588. Reused data. No claim of independent unseen labels.",
+  "rule": "Within the exact 14329 launch input database, use original paired orders and amounts. Accept replacement ONLY for ordinary unknown profiles if authentic state changes, payout owner and amount, fee ledger and unchanged quote/rank opportunities have been verified. Require all fee withdrawals on [0,80] strictly before 20s, no other unknown operation, ordinary outcomes known under the cleared ledger and matching the published conditional status, lower and upper. Do not waive failed cases or add post-entry claims. Preserve the already conditioned outcomes for miss, nominal and robust predictions. Cash updates only ROI, loss20 and positive flags of original ordinary unknowns.",
+  "fit": "Same frozen 154 folds, base predictions, causal inputs and blending parameters. Two updated ExtraTrees, with original sample sizes, same predictions recombined using the historical recipe. Primary comparison holds revised labels fixed across both predictions: historical Brier for net positive. Also MSE return, Brier for loss20, subgroup tests, grouped intervals, coverage and simulated attempts. October and later signals have already been inspected.",
+  "scope": "Pure offline sensitivity. Never rewrite V3 or any already locked outcomes. Counts on partially overlapping late-December archived fee-only sample are not to be added to the 14329 cohort. No promotion or data from January or post-cutoff sources.",
+  "execution_allowed": false,
+  "promotion": false
+}

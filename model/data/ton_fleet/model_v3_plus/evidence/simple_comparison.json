@@ -1,0 +1,2056 @@
+{
+  "cash15": {
+    "100000000": {
+      "Brier_gain": {
+        "historical": -1.8661127454888335e-06,
+        "same_sample": -2.9074073839897765e-05,
+        "zero": -2.5105882858802216e-05
+      },
+      "history": {
+        "by_fee": {
+          "10": {
+            "evaluation_n": 9,
+            "n": 155,
+            "p": 0.007236730942794384,
+            "positive": 1
+          },
+          "25": {
+            "evaluation_n": 3,
+            "n": 2822,
+            "p": 0.051590872994864735,
+            "positive": 146
+          },
+          "100": {
+            "evaluation_n": 17,
+            "n": 6629,
+            "p": 0.0068074889425458005,
+            "positive": 45
+          },
+          "300": {
+            "evaluation_n": 473,
+            "n": 1947,
+            "p": 0.005211094470365831,
+            "positive": 10
+          }
+        },
+        "conflicts": 0,
+        "n": 11624,
+        "positive": 202
+      },
+      "model": {
+        "AP": 0.030303030303030304,
+        "brier": 0.0020171377553687623,
+        "distinct": 263,
+        "mean": 0.007358859818901914
+      },
+      "n": 502,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 7.546527474802493e-05,
+                "same_sample": 7.402319011961828e-05,
+                "zero": 0.00011166103874019149
+              },
+              "forecast_brier": 0.006023308286413183,
+              "n": 163,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -3.904905127481914e-05,
+                "same_sample": -9.08669690553688e-05,
+                "zero": -9.08669690553688e-05
+              },
+              "forecast_brier": 9.08669690553688e-05,
+              "n": 339,
+              "positive": 0
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -3.152235248844875e-05,
+                "same_sample": -8.202953507292138e-05,
+                "zero": -8.202953507292138e-05
+              },
+              "forecast_brier": 8.202953507292138e-05,
+              "n": 230,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 2.3210854684219736e-05,
+                "same_sample": 9.511651777271719e-06,
+                "zero": 2.302808776343066e-05
+              },
+              "forecast_brier": 0.0036534425004718634,
+              "n": 272,
+              "positive": 1
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -3.9634388792805175e-05,
+                "same_sample": -9.63906074912706e-05,
+                "zero": -9.63906074912706e-05
+              },
+              "forecast_brier": 9.63906074912706e-05,
+              "n": 101,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 7.646595186628323e-06,
+                "same_sample": -1.3370242953953358e-05,
+                "zero": -7.151376155861179e-06
+              },
+              "forecast_brier": 0.002500916962190774,
+              "n": 401,
+              "positive": 1
+            }
+          },
+          "2027-01-01": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0002480517552183942,
+                "same_sample": -0.0002752072607974716,
+                "zero": -0.0002752072607974716
+              },
+              "forecast_brier": 0.0002752072607974716,
+              "n": 8,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 2.120699278363499e-06,
+                "same_sample": -2.5153414183633118e-05,
+                "zero": -2.1055658114856306e-05
+              },
+              "forecast_brier": 0.002045347156090565,
+              "n": 494,
+              "positive": 1
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": 2.3210854684219736e-05,
+            "min_gain": -3.904905127481914e-05,
+            "remaining_wins": 3,
+            "strict_sign_reversals": 3,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 9.511651777271719e-06,
+            "min_gain": -9.08669690553688e-05,
+            "remaining_wins": 1,
+            "strict_sign_reversals": 1,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 2.302808776343066e-05,
+            "min_gain": -9.08669690553688e-05,
+            "remaining_wins": 1,
+            "strict_sign_reversals": 1,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -1.8661127454888335e-06,
+                "same_sample": -2.9074073839897765e-05,
+                "zero": -2.5105882858802216e-05
+              },
+              "forecast_brier": 0.0020171377553687623,
+              "n": 502,
+              "positive": 1
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": -6.096080153365046e-05,
+            "min_gain": -6.096080153365046e-05,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.00010499552814450054,
+            "min_gain": -0.00010499552814450054,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": -0.00010499552814450054,
+            "min_gain": -0.00010499552814450054,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 1
+      },
+      "positive": 1,
+      "positive_influence": {
+        "largest_share_of_net_gain": null,
+        "nonpositive_gain": -6.083936567402167e-05,
+        "positive_gain": 5.897325292853271e-05
+      },
+      "prevalence": 0.00199203187250996,
+      "references": {
+        "historical": {
+          "AP": 0.00199203187250996,
+          "brier": 0.0020152716426232735,
+          "distinct": 4,
+          "mean": 0.005578641820669443
+        },
+        "same_sample": {
+          "AP": 0.00199203187250996,
+          "brier": 0.0019880636815288646,
+          "distinct": 1,
+          "mean": 0.00199203187250996
+        },
+        "zero": {
+          "AP": 0.00199203187250996,
+          "brier": 0.00199203187250996,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": -0.0009259857113157466,
+        "same_sample": -0.01462431717355206,
+        "zero": -0.012603153195118733
+      },
+      "status": {
+        "miss": 29,
+        "resolved": 459,
+        "unknown": 14
+      }
+    },
+    "1000000000": {
+      "Brier_gain": {
+        "historical": -0.000668906963805338,
+        "same_sample": -0.0006973617854320428,
+        "zero": -0.00021721067671948147
+      },
+      "history": {
+        "by_fee": {
+          "10": {
+            "evaluation_n": 9,
+            "n": 155,
+            "p": 0.033241441061780765,
+            "positive": 5
+          },
+          "25": {
+            "evaluation_n": 3,
+            "n": 2822,
+            "p": 0.08346906162925807,
+            "positive": 236
+          },
+          "100": {
+            "evaluation_n": 17,
+            "n": 6629,
+            "p": 0.03712563178095428,
+            "positive": 246
+          },
+          "300": {
+            "evaluation_n": 473,
+            "n": 1947,
+            "p": 0.02427326220383736,
+            "positive": 47
+          }
+        },
+        "conflicts": 0,
+        "n": 11623,
+        "positive": 534
+      },
+      "model": {
+        "AP": 0.02185085646719116,
+        "brier": 0.022129561274329045,
+        "distinct": 278,
+        "mean": 0.03329724210025422
+      },
+      "n": 502,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0009873151525824839,
+                "same_sample": -0.0010459589080769396,
+                "zero": -0.0007072182704917843
+              },
+              "forecast_brier": 0.019112126245951908,
+              "n": 163,
+              "positive": 3
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0005158080411779807,
+                "same_sample": -0.0005385066138495487,
+                "zero": 1.8397694327373232e-05
+              },
+              "forecast_brier": 0.023580422364669677,
+              "n": 339,
+              "positive": 8
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.00036649735273656253,
+                "same_sample": -0.000329453509739671,
+                "zero": 0.0003510757908274341
+              },
+              "forecast_brier": 0.025735880730911695,
+              "n": 230,
+              "positive": 6
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0009246209731649663,
+                "same_sample": -0.0010356579276079893,
+                "zero": -0.0006977470279540092
+              },
+              "forecast_brier": 0.01908009996913048,
+              "n": 272,
+              "positive": 5
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0007744874131640385,
+                "same_sample": -0.0009609875024245706,
+                "zero": -0.0005688690826618006
+              },
+              "forecast_brier": 0.020370849280681603,
+              "n": 101,
+              "positive": 2
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0006423143817972897,
+                "same_sample": -0.0006323665706562814,
+                "zero": -0.0001286383600108236
+              },
+              "forecast_brier": 0.02257252863432504,
+              "n": 401,
+              "positive": 9
+            }
+          },
+          "2027-01-01": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0015426632625447395,
+                "same_sample": -0.0021318545205609787,
+                "zero": -0.0021318545205609787
+              },
+              "forecast_brier": 0.0021318545205609787,
+              "n": 8,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0006547570642306128,
+                "same_sample": -0.00068203278300355,
+                "zero": -0.0001862042986815679
+              },
+              "forecast_brier": 0.02245341077641436,
+              "n": 494,
+              "positive": 11
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": -0.0005158080411779807,
+            "min_gain": -0.0009246209731649663,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.0005385066138495487,
+            "min_gain": -0.0010356579276079893,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 1.8397694327373232e-05,
+            "min_gain": -0.0006977470279540092,
+            "remaining_wins": 1,
+            "strict_sign_reversals": 1,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.000668906963805338,
+                "same_sample": -0.0006973617854320428,
+                "zero": -0.00021721067671948147
+              },
+              "forecast_brier": 0.022129561274329045,
+              "n": 502,
+              "positive": 11
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 11,
+        "reversal": {
+          "historical": {
+            "max_gain": -0.000560203899369071,
+            "min_gain": -0.000796942451602247,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.0006481594212455512,
+            "min_gain": -0.000838472582212535,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": -0.00024975463401362766,
+            "min_gain": -0.00044006779498061144,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 11
+      },
+      "positive": 11,
+      "positive_influence": {
+        "largest_share_of_net_gain": null,
+        "nonpositive_gain": -0.0008334462381455345,
+        "positive_gain": 0.00016453927434019515
+      },
+      "prevalence": 0.021912350597609563,
+      "references": {
+        "historical": {
+          "AP": 0.024465773270554148,
+          "brier": 0.021460654310523707,
+          "distinct": 4,
+          "mean": 0.025223045651663535
+        },
+        "same_sample": {
+          "AP": 0.021912350597609563,
+          "brier": 0.021432199488897002,
+          "distinct": 1,
+          "mean": 0.021912350597609563
+        },
+        "zero": {
+          "AP": 0.021912350597609563,
+          "brier": 0.021912350597609563,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": -0.031168992059916967,
+        "same_sample": -0.03253804098796831,
+        "zero": -0.009912705428470892
+      },
+      "status": {
+        "miss": 29,
+        "resolved": 459,
+        "unknown": 14
+      }
+    },
+    "2000000000": {
+      "Brier_gain": {
+        "historical": -0.0008237796794110346,
+        "same_sample": -0.0008678888657565678,
+        "zero": -0.00038773775704400645
+      },
+      "history": {
+        "by_fee": {
+          "10": {
+            "evaluation_n": 9,
+            "n": 155,
+            "p": 0.03372430768786839,
+            "positive": 5
+          },
+          "25": {
+            "evaluation_n": 3,
+            "n": 2822,
+            "p": 0.09126039498372407,
+            "positive": 258
+          },
+          "100": {
+            "evaluation_n": 17,
+            "n": 6629,
+            "p": 0.04496792040112543,
+            "positive": 298
+          },
+          "300": {
+            "evaluation_n": 473,
+            "n": 1947,
+            "p": 0.026356283503764177,
+            "positive": 51
+          }
+        },
+        "conflicts": 0,
+        "n": 11621,
+        "positive": 612
+      },
+      "model": {
+        "AP": 0.025740380173453415,
+        "brier": 0.02230008835465357,
+        "distinct": 280,
+        "mean": 0.03817089047546662
+      },
+      "n": 502,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.000999924199855031,
+                "same_sample": -0.0011038682102260146,
+                "zero": -0.0007651275726408592
+              },
+              "forecast_brier": 0.019170035548100983,
+              "n": 163,
+              "positive": 3
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0007390848214984293,
+                "same_sample": -0.0007631832453321753,
+                "zero": -0.00020627893715525342
+              },
+              "forecast_brier": 0.023805098996152303,
+              "n": 339,
+              "positive": 8
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0005493063100914103,
+                "same_sample": -0.0004789303871988587,
+                "zero": 0.00020159891336824637
+              },
+              "forecast_brier": 0.025885357608370883,
+              "n": 230,
+              "positive": 6
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0010558711314092376,
+                "same_sample": -0.0012239848118259927,
+                "zero": -0.0008860739121720126
+              },
+              "forecast_brier": 0.019268426853348484,
+              "n": 272,
+              "positive": 5
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.001111181484630127,
+                "same_sample": -0.0013699313614457566,
+                "zero": -0.0009778129416829866
+              },
+              "forecast_brier": 0.02077979313970279,
+              "n": 101,
+              "positive": 2
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0007513916935578437,
+                "same_sample": -0.0007428435396382473,
+                "zero": -0.00023911532899278942
+              },
+              "forecast_brier": 0.022683005603307004,
+              "n": 401,
+              "positive": 9
+            }
+          },
+          "2027-01-01": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0014974966524124486,
+                "same_sample": -0.0021921503325432403,
+                "zero": -0.0021921503325432403
+              },
+              "forecast_brier": 0.0021921503325432403,
+              "n": 8,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0008128692830871205,
+                "same_sample": -0.0008543449850826022,
+                "zero": -0.00035851650076062017
+              },
+              "forecast_brier": 0.022625722978493412,
+              "n": 494,
+              "positive": 11
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": -0.0007390848214984293,
+            "min_gain": -0.0010558711314092376,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.0007428435396382473,
+            "min_gain": -0.0012239848118259927,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": -0.00020627893715525342,
+            "min_gain": -0.0008860739121720126,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0008237796794110346,
+                "same_sample": -0.0008678888657565678,
+                "zero": -0.00038773775704400645
+              },
+              "forecast_brier": 0.02230008835465357,
+              "n": 502,
+              "positive": 11
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 11,
+        "reversal": {
+          "historical": {
+            "max_gain": -0.0006933674096903202,
+            "min_gain": -0.0010095871448474528,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.0008239209920127485,
+            "min_gain": -0.0010749078368681025,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": -0.000425516204780825,
+            "min_gain": -0.000676503049636179,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 11
+      },
+      "positive": 11,
+      "positive_influence": {
+        "largest_share_of_net_gain": null,
+        "nonpositive_gain": -0.0010675272878545245,
+        "positive_gain": 0.00024374760844349236
+      },
+      "prevalence": 0.021912350597609563,
+      "references": {
+        "historical": {
+          "AP": 0.024465773270554148,
+          "brier": 0.021476308675242535,
+          "distinct": 4,
+          "mean": 0.027506527287333816
+        },
+        "same_sample": {
+          "AP": 0.021912350597609563,
+          "brier": 0.021432199488897002,
+          "distinct": 1,
+          "mean": 0.021912350597609563
+        },
+        "zero": {
+          "AP": 0.021912350597609563,
+          "brier": 0.021912350597609563,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": -0.03835760101365415,
+        "same_sample": -0.04049462427811856,
+        "zero": -0.017694941276008347
+      },
+      "status": {
+        "miss": 29,
+        "resolved": 459,
+        "unknown": 14
+      }
+    },
+    "500000000": {
+      "Brier_gain": {
+        "historical": -0.0004235644928377545,
+        "same_sample": -0.00047084062979047686,
+        "zero": -0.00021687640700036176
+      },
+      "history": {
+        "by_fee": {
+          "10": {
+            "evaluation_n": 9,
+            "n": 155,
+            "p": 0.02080172443549621,
+            "positive": 3
+          },
+          "25": {
+            "evaluation_n": 3,
+            "n": 2822,
+            "p": 0.07709029215974872,
+            "positive": 218
+          },
+          "100": {
+            "evaluation_n": 17,
+            "n": 6629,
+            "p": 0.029584985390864006,
+            "positive": 196
+          },
+          "300": {
+            "evaluation_n": 473,
+            "n": 1947,
+            "p": 0.021681412955961137,
+            "positive": 42
+          }
+        },
+        "conflicts": 0,
+        "n": 11623,
+        "positive": 459
+      },
+      "model": {
+        "AP": 0.02113538489139577,
+        "brier": 0.016153131387080043,
+        "distinct": 278,
+        "mean": 0.024812589662259174
+      },
+      "n": 502,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0004941216318464919,
+                "same_sample": -0.0005172861870653515,
+                "zero": -0.00017854554948019616
+              },
+              "forecast_brier": 0.01858345352494032,
+              "n": 163,
+              "positive": 3
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0003896387888306114,
+                "same_sample": -0.00045284762369697876,
+                "zero": -0.00023530687831536945
+              },
+              "forecast_brier": 0.014984569415188526,
+              "n": 339,
+              "positive": 5
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.00032983239239516016,
+                "same_sample": -0.0003339847848220466,
+                "zero": -3.1527317903332075e-05
+              },
+              "forecast_brier": 0.01742283166572942,
+              "n": 230,
+              "positive": 4
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0005028232542414243,
+                "same_sample": -0.0005898683919418387,
+                "zero": -0.00037360541616329214
+              },
+              "forecast_brier": 0.015079487769104468,
+              "n": 272,
+              "positive": 4
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0004766503160470153,
+                "same_sample": -0.0006987490311492726,
+                "zero": -0.0006007194262085801
+              },
+              "forecast_brier": 0.010501709525218481,
+              "n": 101,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.0004101937493361761,
+                "same_sample": -0.0004249222144210134,
+                "zero": -0.00012019774131450528
+              },
+              "forecast_brier": 0.017576556843558893,
+              "n": 401,
+              "positive": 7
+            }
+          },
+          "2027-01-01": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0010105521552426855,
+                "same_sample": -0.001480635823009605,
+                "zero": -0.001480635823009605
+              },
+              "forecast_brier": 0.001480635823009605,
+              "n": 8,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": -0.00041405861976237524,
+                "same_sample": -0.00045866705587156373,
+                "zero": -0.00019641066746985125
+              },
+              "forecast_brier": 0.01639074265127552,
+              "n": 494,
+              "positive": 8
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": -0.0003896387888306114,
+            "min_gain": -0.0005028232542414243,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.0004249222144210134,
+            "min_gain": -0.0005898683919418387,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": -0.00012019774131450528,
+            "min_gain": -0.00037360541616329214,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -0.0004235644928377545,
+                "same_sample": -0.00047084062979047686,
+                "zero": -0.00021687640700036176
+              },
+              "forecast_brier": 0.016153131387080043,
+              "n": 502,
+              "positive": 8
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 8,
+        "reversal": {
+          "historical": {
+            "max_gain": -0.00034307279085183523,
+            "min_gain": -0.0005572079814231013,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": -0.0004311190238997231,
+            "min_gain": -0.0006309399462361715,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": -0.0002359006781560806,
+            "min_gain": -0.000435721600492529,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 8
+      },
+      "positive": 8,
+      "positive_influence": {
+        "largest_share_of_net_gain": null,
+        "nonpositive_gain": -0.0003746091165215896,
+        "positive_gain": -4.89553763161685e-05
+      },
+      "prevalence": 0.01593625498007968,
+      "references": {
+        "historical": {
+          "AP": 0.020448782961460445,
+          "brier": 0.015729566894242288,
+          "distinct": 4,
+          "mean": 0.022264421267356612
+        },
+        "same_sample": {
+          "AP": 0.01593625498007968,
+          "brier": 0.015682290757289566,
+          "distinct": 1,
+          "mean": 0.01593625498007968
+        },
+        "zero": {
+          "AP": 0.01593625498007968,
+          "brier": 0.01593625498007968,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": -0.02692791833911201,
+        "same_sample": -0.030023715098613124,
+        "zero": -0.013608994539272778
+      },
+      "status": {
+        "miss": 29,
+        "resolved": 459,
+        "unknown": 14
+      }
+    }
+  },
+  "day": "UTC at token launch",
+  "goal": "Strict net profit under published full write-off convention. No model selection or refits.",
+  "grid80": {
+    "100000000": {
+      "Brier_gain": {
+        "historical": 0.00013042076170564736,
+        "same_sample": 0.00012586966389455806,
+        "zero": 0.00015037706512973075
+      },
+      "history": {
+        "n": 847,
+        "p": 0.0070838252656434475,
+        "positive": 6
+      },
+      "model": {
+        "AP": 0.0945479641131815,
+        "brier": 0.00480011798437522,
+        "distinct": 307,
+        "mean": 0.004187724611881861
+      },
+      "n": 606,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-28": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.00037644975426024893,
+                "same_sample": 0.0003339182671234422,
+                "zero": 0.0005190263239516144
+              },
+              "forecast_brier": 0.013086415852919133,
+              "n": 147,
+              "positive": 2
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 5.16271627829315e-05,
+                "same_sample": 2.7566410915591186e-05,
+                "zero": 3.2312923415532026e-05
+              },
+              "forecast_brier": 0.002146336314057235,
+              "n": 459,
+              "positive": 1
+            }
+          },
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.00014351604511641126,
+                "same_sample": 0.00014316756886367365,
+                "zero": 0.0001853331954448853
+              },
+              "forecast_brier": 0.006308173298061609,
+              "n": 154,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.000125959094348883,
+                "same_sample": 0.00011888856603535589,
+                "zero": 0.00013846723311970038
+              },
+              "forecast_brier": 0.0042863115279422465,
+              "n": 452,
+              "positive": 2
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 9.139117548980934e-06,
+                "same_sample": -4.1041462845187526e-05,
+                "zero": -4.1041462845187526e-05
+              },
+              "forecast_brier": 4.1041462845187526e-05,
+              "n": 221,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.000200039575624149,
+                "same_sample": 0.0001995377698202072,
+                "zero": 0.00026025627209715074
+              },
+              "forecast_brier": 0.0075319515201106415,
+              "n": 385,
+              "positive": 3
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": -5.051764391506217e-06,
+                "same_sample": -5.523234478567468e-05,
+                "zero": -5.523234478567468e-05
+              },
+              "forecast_brier": 5.523234478567468e-05,
+              "n": 84,
+              "positive": 0
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0001522209383189822,
+                "same_sample": 0.00015043417455990176,
+                "zero": 0.0001834636368402559
+              },
+              "forecast_brier": 0.005563662799941353,
+              "n": 522,
+              "positive": 3
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.000200039575624149,
+            "min_gain": 5.16271627829315e-05,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.0001995377698202072,
+            "min_gain": 2.7566410915591186e-05,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.00026025627209715074,
+            "min_gain": 3.2312923415532026e-05,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.00013042076170564736,
+                "same_sample": 0.00012586966389455806,
+                "zero": 0.00015037706512973075
+              },
+              "forecast_brier": 0.00480011798437522,
+              "n": 606,
+              "positive": 3
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 3,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.00014127137720662758,
+            "min_gain": 2.4043592854614427e-05,
+            "remaining_wins": 3,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.0001269977898945081,
+            "min_gain": 9.77000554249494e-06,
+            "remaining_wins": 3,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.00013792600518034923,
+            "min_gain": 2.069822082833607e-05,
+            "remaining_wins": 3,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 3
+      },
+      "positive": 3,
+      "positive_influence": {
+        "largest_share_of_net_gain": 0.8159501858071464,
+        "nonpositive_gain": -4.0425208395435475e-06,
+        "positive_gain": 0.00013446328254519072
+      },
+      "prevalence": 0.0049504950495049506,
+      "references": {
+        "historical": {
+          "AP": 0.0049504950495049506,
+          "brier": 0.004930538746080867,
+          "distinct": 1,
+          "mean": 0.007083825265643448
+        },
+        "same_sample": {
+          "AP": 0.0049504950495049506,
+          "brier": 0.004925987648269778,
+          "distinct": 1,
+          "mean": 0.0049504950495049506
+        },
+        "zero": {
+          "AP": 0.0049504950495049506,
+          "brier": 0.0049504950495049506,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": 0.026451624948554464,
+        "same_sample": 0.025552167987828556,
+        "zero": 0.030376167156205613
+      },
+      "status": {
+        "bounded": 13,
+        "miss": 6,
+        "strict": 569,
+        "unknown": 18
+      }
+    },
+    "1000000000": {
+      "Brier_gain": {
+        "historical": 0.0011207861464545416,
+        "same_sample": 0.0009450680293816953,
+        "zero": 0.0013371864491444653
+      },
+      "history": {
+        "n": 847,
+        "p": 0.03305785123966942,
+        "positive": 28
+      },
+      "model": {
+        "AP": 0.13782018948448096,
+        "brier": 0.018464793748875337,
+        "distinct": 310,
+        "mean": 0.025660268594076042
+      },
+      "n": 606,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-28": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.002331658819782062,
+                "same_sample": 0.0018752418502105059,
+                "zero": 0.0048369707594612815
+              },
+              "forecast_brier": 0.04958479794802171,
+              "n": 147,
+              "positive": 8
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.000732990322970568,
+                "same_sample": 0.00014039629355375345,
+                "zero": 0.00021634049355280516
+              },
+              "forecast_brier": 0.008498256456338263,
+              "n": 459,
+              "positive": 4
+            }
+          },
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0006064800989060946,
+                "same_sample": 0.00020364155074179685,
+                "zero": 0.00037230405706664173
+              },
+              "forecast_brier": 0.012614708929946346,
+              "n": 154,
+              "positive": 2
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.001296014313097154,
+                "same_sample": 0.0011764628879207643,
+                "zero": 0.0016659295650293879
+              },
+              "forecast_brier": 0.020457964240280346,
+              "n": 452,
+              "positive": 10
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.000993365934818918,
+                "same_sample": 0.00017923587954480832,
+                "zero": 0.00019971048080194911
+              },
+              "forecast_brier": 0.004325176397026106,
+              "n": 221,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0011939286575492793,
+                "same_sample": 0.0011738006691911704,
+                "zero": 0.0019901271998034147
+              },
+              "forecast_brier": 0.026581301371625156,
+              "n": 385,
+              "positive": 11
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0002798898978210729,
+                "same_sample": -0.00016756329058950463,
+                "zero": -2.5839934580435334e-05
+              },
+              "forecast_brier": 0.01193060183934234,
+              "n": 84,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0012561027841656788,
+                "same_sample": 0.0011124612574765873,
+                "zero": 0.0015565240281346822
+              },
+              "forecast_brier": 0.01951627290673122,
+              "n": 522,
+              "positive": 11
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.001296014313097154,
+            "min_gain": 0.000732990322970568,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.0011764628879207643,
+            "min_gain": 0.00014039629355375345,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.0019901271998034147,
+            "min_gain": 0.00021634049355280516,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0011207861464545416,
+                "same_sample": 0.0009450680293816953,
+                "zero": 0.0013371864491444653
+              },
+              "forecast_brier": 0.018464793748875337,
+              "n": 606,
+              "positive": 12
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 12,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.0011762098152478043,
+            "min_gain": 0.0007624070354744876,
+            "remaining_wins": 12,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.0009549134557095204,
+            "min_gain": 0.0005411106759362037,
+            "remaining_wins": 12,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.001285491968106213,
+            "min_gain": 0.0008716891883328963,
+            "remaining_wins": 12,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 12
+      },
+      "positive": 12,
+      "positive_influence": {
+        "largest_share_of_net_gain": 0.32087941980367635,
+        "nonpositive_gain": 1.978579316858296e-06,
+        "positive_gain": 0.0011188075671376843
+      },
+      "prevalence": 0.019801980198019802,
+      "references": {
+        "historical": {
+          "AP": 0.019801980198019802,
+          "brier": 0.01958557989532988,
+          "distinct": 1,
+          "mean": 0.03305785123966942
+        },
+        "same_sample": {
+          "AP": 0.019801980198019802,
+          "brier": 0.019409861778257032,
+          "distinct": 1,
+          "mean": 0.019801980198019802
+        },
+        "zero": {
+          "AP": 0.019801980198019802,
+          "brier": 0.019801980198019802,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": 0.057225068261664735,
+        "same_sample": 0.048690095796579125,
+        "zero": 0.0675279156817955
+      },
+      "status": {
+        "bounded": 13,
+        "miss": 6,
+        "strict": 569,
+        "unknown": 18
+      }
+    },
+    "2000000000": {
+      "Brier_gain": {
+        "historical": 0.001073421835962332,
+        "same_sample": 0.0009387294236201764,
+        "zero": 0.0013989239579250898
+      },
+      "history": {
+        "n": 847,
+        "p": 0.03305785123966942,
+        "positive": 28
+      },
+      "model": {
+        "AP": 0.13167491083072097,
+        "brier": 0.020053221256596362,
+        "distinct": 310,
+        "mean": 0.025660268594076042
+      },
+      "n": 606,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-28": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0021364018663243764,
+                "same_sample": 0.001343042338766004,
+                "zero": 0.005091480489536518
+              },
+              "forecast_brier": 0.05613300930638185,
+              "n": 147,
+              "positive": 9
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.000732990322970568,
+                "same_sample": 0.00014039629355375345,
+                "zero": 0.00021634049355280516
+              },
+              "forecast_brier": 0.008498256456338263,
+              "n": 459,
+              "positive": 4
+            }
+          },
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0006064800989060946,
+                "same_sample": 0.00020364155074179685,
+                "zero": 0.00037230405706664173
+              },
+              "forecast_brier": 0.012614708929946346,
+              "n": 154,
+              "positive": 2
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.001232512604782375,
+                "same_sample": 0.001156446855464812,
+                "zero": 0.0017487015347662435
+              },
+              "forecast_brier": 0.022587581651074464,
+              "n": 452,
+              "positive": 11
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.000993365934818918,
+                "same_sample": 0.00017923587954480832,
+                "zero": 0.00019971048080194911
+              },
+              "forecast_brier": 0.004325176397026106,
+              "n": 221,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0011193760025927056,
+                "same_sample": 0.0011158076057646744,
+                "zero": 0.0020873036421957744
+              },
+              "forecast_brier": 0.029081527526635394,
+              "n": 385,
+              "positive": 12
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0002798898978210729,
+                "same_sample": -0.00016756329058950463,
+                "zero": -2.5839934580435334e-05
+              },
+              "forecast_brier": 0.01193060183934234,
+              "n": 84,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0012011166306057502,
+                "same_sample": 0.001099724911957551,
+                "zero": 0.0016281963084432173
+              },
+              "forecast_brier": 0.02136030943868322,
+              "n": 522,
+              "positive": 12
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.001232512604782375,
+            "min_gain": 0.000732990322970568,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.001156446855464812,
+            "min_gain": 0.00014039629355375345,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.0020873036421957744,
+            "min_gain": 0.00021634049355280516,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.001073421835962332,
+                "same_sample": 0.0009387294236201764,
+                "zero": 0.0013989239579250898
+              },
+              "forecast_brier": 0.020053221256596362,
+              "n": 606,
+              "positive": 13
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 13,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.0011287672166390775,
+            "min_gain": 0.0007149644368657573,
+            "remaining_wins": 13,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.0009539157720656194,
+            "min_gain": 0.0005401129922922993,
+            "remaining_wins": 13,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.0013473315223559018,
+            "min_gain": 0.0009335287425825817,
+            "remaining_wins": 13,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 13
+      },
+      "positive": 13,
+      "positive_influence": {
+        "largest_share_of_net_gain": 0.3350380962540357,
+        "nonpositive_gain": 7.52688739660234e-07,
+        "positive_gain": 0.0010726691472226703
+      },
+      "prevalence": 0.02145214521452145,
+      "references": {
+        "historical": {
+          "AP": 0.02145214521452145,
+          "brier": 0.021126643092558694,
+          "distinct": 1,
+          "mean": 0.03305785123966942
+        },
+        "same_sample": {
+          "AP": 0.02145214521452145,
+          "brier": 0.020991950680216535,
+          "distinct": 1,
+          "mean": 0.02145214521452145
+        },
+        "zero": {
+          "AP": 0.02145214521452145,
+          "brier": 0.02145214521452145,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": 0.05080891608096583,
+        "same_sample": 0.04471854178396395,
+        "zero": 0.06521137834635415
+      },
+      "status": {
+        "bounded": 14,
+        "miss": 6,
+        "strict": 568,
+        "unknown": 18
+      }
+    },
+    "500000000": {
+      "Brier_gain": {
+        "historical": 0.0010709177665327585,
+        "same_sample": 0.0009522255455514175,
+        "zero": 0.0013443439653141875
+      },
+      "history": {
+        "n": 847,
+        "p": 0.030696576151121605,
+        "positive": 26
+      },
+      "model": {
+        "AP": 0.15045925101436067,
+        "brier": 0.018457636232705615,
+        "distinct": 310,
+        "mean": 0.02266084112373092
+      },
+      "n": 606,
+      "omit_day": {
+        "breakdown": {
+          "2026-12-28": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.002180141147304554,
+                "same_sample": 0.001617256385468134,
+                "zero": 0.00457898529471891
+              },
+              "forecast_brier": 0.04984278341276408,
+              "n": 147,
+              "positive": 8
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0007156762916450572,
+                "same_sample": 0.00023246888204172568,
+                "zero": 0.0003084130820407774
+              },
+              "forecast_brier": 0.008406183867850291,
+              "n": 459,
+              "positive": 4
+            }
+          },
+          "2026-12-29": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0004974890311909824,
+                "same_sample": 0.00018386040372743266,
+                "zero": 0.00035252291005227754
+              },
+              "forecast_brier": 0.01263449007696071,
+              "n": 154,
+              "positive": 2
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0012662895037952211,
+                "same_sample": 0.001192798621193026,
+                "zero": 0.0016822652983016495
+              },
+              "forecast_brier": 0.020441628507008085,
+              "n": 452,
+              "positive": 10
+            }
+          },
+          "2026-12-30": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0010755364234822,
+                "same_sample": 0.000390579104064372,
+                "zero": 0.00041105370532151277
+              },
+              "forecast_brier": 0.004113833172506542,
+              "n": 221,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0010682665374786675,
+                "same_sample": 0.0010637502852431924,
+                "zero": 0.0018800768158554367
+              },
+              "forecast_brier": 0.026691351755573134,
+              "n": 385,
+              "positive": 11
+            }
+          },
+          "2026-12-31": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.00016891139847741848,
+                "same_sample": -0.00018422088419226684,
+                "zero": -4.249752818319755e-05
+              },
+              "forecast_brier": 0.011947259432945102,
+              "n": 84,
+              "positive": 1
+            },
+            "without_group": {
+              "Brier_gain": {
+                "historical": 0.0012160682165646523,
+                "same_sample": 0.0011234510901614175,
+                "zero": 0.0015675138608195124
+              },
+              "forecast_brier": 0.01950528307404639,
+              "n": 522,
+              "positive": 11
+            }
+          }
+        },
+        "groups": 4,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.0012662895037952211,
+            "min_gain": 0.0007156762916450572,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.001192798621193026,
+            "min_gain": 0.00023246888204172568,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.0018800768158554367,
+            "min_gain": 0.0003084130820407774,
+            "remaining_wins": 4,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 4
+      },
+      "omit_iso_week": {
+        "breakdown": {
+          "2026-W53": {
+            "on_group": {
+              "Brier_gain": {
+                "historical": 0.0010709177665327585,
+                "same_sample": 0.0009522255455514175,
+                "zero": 0.0013443439653141875
+              },
+              "forecast_brier": 0.018457636232705615,
+              "n": 606,
+              "positive": 12
+            },
+            "without_group": null
+          }
+        },
+        "groups": 1,
+        "reversal": {
+          "historical": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": null,
+            "min_gain": null,
+            "remaining_wins": 0,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 0
+      },
+      "omit_positive": {
+        "groups": 12,
+        "reversal": {
+          "historical": {
+            "max_gain": 0.001129087840362638,
+            "min_gain": 0.0007188883341044949,
+            "remaining_wins": 12,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "same_sample": {
+            "max_gain": 0.0009724686733323974,
+            "min_gain": 0.0005622691670742544,
+            "remaining_wins": 12,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          },
+          "zero": {
+            "max_gain": 0.00130304718572909,
+            "min_gain": 0.000892847679470947,
+            "remaining_wins": 12,
+            "strict_sign_reversals": 0,
+            "ties": 0
+          }
+        },
+        "valid": 12
+      },
+      "positive": 12,
+      "positive_influence": {
+        "largest_share_of_net_gain": 0.3298252469482832,
+        "nonpositive_gain": -3.8547674430348166e-05,
+        "positive_gain": 0.0011094654409631057
+      },
+      "prevalence": 0.019801980198019802,
+      "references": {
+        "historical": {
+          "AP": 0.019801980198019802,
+          "brier": 0.019528553999238373,
+          "distinct": 1,
+          "mean": 0.030696576151121605
+        },
+        "same_sample": {
+          "AP": 0.019801980198019802,
+          "brier": 0.019409861778257032,
+          "distinct": 1,
+          "mean": 0.019801980198019802
+        },
+        "zero": {
+          "AP": 0.019801980198019802,
+          "brier": 0.019801980198019802,
+          "distinct": 1,
+          "mean": 0.0
+        }
+      },
+      "skill": {
+        "historical": 0.054838559300116385,
+        "same_sample": 0.04905885247560615,
+        "zero": 0.0678893702483665
+      },
+      "status": {
+        "bounded": 13,
+        "miss": 6,
+        "strict": 569,
+        "unknown": 18
+      }
+    }
+  },
+  "historical": "Brier(reference) minus Brier(model), positive favours model. Historical rates fixed in all deletions.",
+  "iso_week": "ISO week in UTC, unidentifiable when deletion would leave no observations",
+  "sklearn": "1.7.2",
+  "stakes": "nTON"
+}

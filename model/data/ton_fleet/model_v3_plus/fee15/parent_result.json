@@ -1,0 +1,660 @@
+{
+  "edited": "807743f74a3fb1c36fbd64917ef9d90471659885263d339818adcf11c0d6439d",
+  "execution_allowed": false,
+  "folds": 154,
+  "head_comparison": {
+    "all": {
+      "heads": {
+        "failed": {
+          "candidate": 0.07244604119863914,
+          "candidate_mean": 0.09074919976047567,
+          "outcome_mean": 0.08842921784098255,
+          "reduction_pct": 0.0,
+          "v3": 0.07244604119863914,
+          "v3_mean": 0.09074919976047567
+        },
+        "gain": {
+          "candidate": 0.015289840410338757,
+          "candidate_mean": 0.01929648386158677,
+          "outcome_mean": 0.018519715578539108,
+          "reduction_pct": 0.0,
+          "v3": 0.015289840410338757,
+          "v3_mean": 0.01929648386158677
+        },
+        "positive": {
+          "candidate": 0.039758525163336306,
+          "candidate_mean": 0.042090873830360864,
+          "outcome_mean": 0.04715578539107951,
+          "reduction_pct": 0.0010858006442959756,
+          "v3": 0.039758956866346125,
+          "v3_mean": 0.04208291102312564
+        },
+        "risk": {
+          "candidate": 0.07425462366227188,
+          "candidate_mean": 0.15355105794046067,
+          "outcome_mean": 0.14941822882999353,
+          "reduction_pct": -0.002223720156857567,
+          "v3": 0.0742529724839557,
+          "v3_mean": 0.15501864982281782
+        },
+        "robust": {
+          "candidate": 0.010724027092490734,
+          "candidate_mean": 0.012807533664461385,
+          "outcome_mean": 0.012281835811247576,
+          "reduction_pct": 0.0,
+          "v3": 0.010724027092490734,
+          "v3_mean": 0.012807533664461385
+        },
+        "roi": {
+          "candidate": 0.028875160658321398,
+          "candidate_mean": -0.09761021136033728,
+          "outcome_mean": -0.09805770918498709,
+          "reduction_pct": 0.30482755863854294,
+          "v3": 0.028963449233517444,
+          "v3_mean": -0.09974136875794251
+        }
+      },
+      "issuers": 1942,
+      "n": 7735,
+      "rows": 30937
+    },
+    "december": {
+      "heads": {
+        "failed": {
+          "candidate": 0.05643647582870541,
+          "candidate_mean": 0.08172228451626422,
+          "outcome_mean": 0.065185546875,
+          "reduction_pct": 0.0,
+          "v3": 0.05643647582870541,
+          "v3_mean": 0.08172228451626422
+        },
+        "gain": {
+          "candidate": 0.006952182870531323,
+          "candidate_mean": 0.008520945955991656,
+          "outcome_mean": 0.006591796875,
+          "reduction_pct": 0.0,
+          "v3": 0.006952182870531323,
+          "v3_mean": 0.008520945955991656
+        },
+        "positive": {
+          "candidate": 0.02838159467479291,
+          "candidate_mean": 0.02317030580053804,
+          "outcome_mean": 0.029052734375,
+          "reduction_pct": 0.011488378834711988,
+          "v3": 0.02838485563453989,
+          "v3_mean": 0.023110157056432122
+        },
+        "risk": {
+          "candidate": 0.08879347162000606,
+          "candidate_mean": 0.2685901734796162,
+          "outcome_mean": 0.27734375,
+          "reduction_pct": -0.027423463579201446,
+          "v3": 0.08876912805050555,
+          "v3_mean": 0.2791038142309197
+        },
+        "robust": {
+          "candidate": 0.0029014680001539796,
+          "candidate_mean": 0.0051145941815745315,
+          "outcome_mean": 0.0029296875,
+          "reduction_pct": 0.0,
+          "v3": 0.0029014680001539796,
+          "v3_mean": 0.0051145941815745315
+        },
+        "roi": {
+          "candidate": 0.038739988580369755,
+          "candidate_mean": -0.14092498705835463,
+          "outcome_mean": -0.14608097996032715,
+          "reduction_pct": 1.646673445732194,
+          "v3": 0.039388590033093016,
+          "v3_mean": -0.1559600909088907
+        }
+      },
+      "issuers": 589,
+      "n": 1024,
+      "rows": 4096
+    },
+    "fee300": {
+      "heads": {
+        "failed": {
+          "candidate": 0.054796068449366096,
+          "candidate_mean": 0.08047115162583862,
+          "outcome_mean": 0.06379928315412187,
+          "reduction_pct": 0.0,
+          "v3": 0.054796068449366096,
+          "v3_mean": 0.08047115162583862
+        },
+        "gain": {
+          "candidate": 0.004010627426677511,
+          "candidate_mean": 0.0038474940365381505,
+          "outcome_mean": 0.004121863799283154,
+          "reduction_pct": 0.0,
+          "v3": 0.004010627426677511,
+          "v3_mean": 0.0038474940365381505
+        },
+        "positive": {
+          "candidate": 0.02058327648004451,
+          "candidate_mean": 0.015580567155353725,
+          "outcome_mean": 0.02114695340501792,
+          "reduction_pct": 0.0003164390095733438,
+          "v3": 0.020583341613766848,
+          "v3_mean": 0.015547359929646972
+        },
+        "risk": {
+          "candidate": 0.07895550396350703,
+          "candidate_mean": 0.27214250982963295,
+          "outcome_mean": 0.2860215053763441,
+          "reduction_pct": 0.07084158788899231,
+          "v3": 0.07901147694839182,
+          "v3_mean": 0.2797411659358927
+        },
+        "robust": {
+          "candidate": 0.0007411066013959237,
+          "candidate_mean": 0.0022533747156529196,
+          "outcome_mean": 0.0007168458781362007,
+          "reduction_pct": 0.0,
+          "v3": 0.0007411066013959237,
+          "v3_mean": 0.0022533747156529196
+        },
+        "roi": {
+          "candidate": 0.0364686968633604,
+          "candidate_mean": -0.1321189217252188,
+          "outcome_mean": -0.14908284264973118,
+          "reduction_pct": 1.7069436062068122,
+          "v3": 0.0371020072030879,
+          "v3_mean": -0.14297722434353669
+        }
+      },
+      "issuers": 741,
+      "n": 1395,
+      "rows": 5580
+    }
+  },
+  "identical_watch_launches": 322,
+  "identical_watch_stakes": 322,
+  "original_gap": 0.0,
+  "paired": {
+    "positive": {
+      "ci95": {
+        "issuer": [
+          -1.5866262900155999e-06,
+          3.102870960576008e-07
+        ],
+        "week": [
+          -1.3692036310375787e-06,
+          7.258917687834301e-08
+        ]
+      },
+      "groups": {
+        "all": {
+          "delta": -4.3170300981415085e-07,
+          "mean": 0.039758525163336306,
+          "n": 7735,
+          "old": 0.039758956866346125
+        },
+        "december": {
+          "delta": -3.2609597469848216e-06,
+          "mean": 0.028381594674792905,
+          "n": 1024,
+          "old": 0.028384855634539893
+        },
+        "drop10": {
+          "delta": 2.931388338576686e-07,
+          "mean": 0.03872949455316421,
+          "n": 7679,
+          "old": 0.03872920141433036
+        },
+        "omit_august": {
+          "delta": -7.010755366181938e-07,
+          "mean": 0.0409726178424064,
+          "n": 4763,
+          "old": 0.04097331891794302
+        }
+      },
+      "monthly_delta": {
+        "2026-07": 0.0,
+        "2026-08": 0.0,
+        "2026-09": 0.0,
+        "2026-10": 0.0,
+        "2026-11": 0.0,
+        "2026-12": -3.2609597469848216e-06
+      },
+      "passed": false
+    },
+    "risk": {
+      "ci95": {
+        "issuer": [
+          -0.0001457271269164602,
+          0.00015542475187103715
+        ],
+        "week": [
+          -0.0002486559493056085,
+          0.00033736027205664895
+        ]
+      },
+      "groups": {
+        "all": {
+          "delta": 1.6511783161849031e-06,
+          "mean": 0.07425462366227188,
+          "n": 7735,
+          "old": 0.07425297248395571
+        },
+        "december": {
+          "delta": 2.4343569500511725e-05,
+          "mean": 0.08879347162000605,
+          "n": 1024,
+          "old": 0.08876912805050555
+        },
+        "drop10": {
+          "delta": 0.00012991972379771405,
+          "mean": 0.07306546742937989,
+          "n": 7549,
+          "old": 0.0729355477055822
+        },
+        "omit_august": {
+          "delta": 1.3592626472637358e-05,
+          "mean": 0.07722861818685667,
+          "n": 4763,
+          "old": 0.07721502556038404
+        }
+      },
+      "monthly_delta": {
+        "2026-07": 0.0,
+        "2026-08": -1.7486479008573903e-05,
+        "2026-09": 1.3165738681066249e-05,
+        "2026-10": 1.4439089543477266e-05,
+        "2026-11": 6.103761365679963e-05,
+        "2026-12": 2.4343569500511725e-05
+      },
+      "passed": false
+    },
+    "roi": {
+      "ci95": {
+        "issuer": [
+          -0.0001758261204905561,
+          -1.2281249058461581e-06
+        ],
+        "week": [
+          -0.00041161648230531045,
+          0.00018269981788451083
+        ]
+      },
+      "groups": {
+        "all": {
+          "delta": -8.828857519604432e-05,
+          "mean": 0.028875160658321398,
+          "n": 7735,
+          "old": 0.028963449233517444
+        },
+        "december": {
+          "delta": -0.0006486014527232641,
+          "mean": 0.038739988580369755,
+          "n": 1024,
+          "old": 0.039388590033093016
+        },
+        "drop10": {
+          "delta": -9.582567906971026e-06,
+          "mean": 0.02898700418842032,
+          "n": 7553,
+          "old": 0.028996586756327294
+        },
+        "omit_august": {
+          "delta": -0.0001390574857054799,
+          "mean": 0.026139991382327938,
+          "n": 4763,
+          "old": 0.026279048868033415
+        }
+      },
+      "monthly_delta": {
+        "2026-07": 0.0,
+        "2026-08": -6.925075614469186e-06,
+        "2026-09": -1.1600433312787605e-06,
+        "2026-10": 2.6203533335437083e-06,
+        "2026-11": 1.5896693046056964e-06,
+        "2026-12": -0.0006486014527232641
+      },
+      "passed": false
+    }
+  },
+  "policies": {
+    "baseline": {
+      "avg_capped_roi": 0.10447610360681114,
+      "avg_forecast_risk": 0.14470205797501318,
+      "avg_forecast_roi": 0.11666517541341753,
+      "december_reset": {
+        "attempts": 4,
+        "end_ton": 9.48203653,
+        "halted": false,
+        "max_drawdown_ton": 0.51796347,
+        "positive": 0,
+        "skips": {
+          "issuer_limit": 5,
+          "reserved": 4
+        },
+        "start_ton": 10
+      },
+      "eligible": 7072,
+      "incoherent": 1,
+      "issuers": 57,
+      "loss20": 53,
+      "months": {
+        "2026-07": {
+          "avg_capped_roi": 0.26649991373333337,
+          "avg_forecast_risk": 0.13491085547665785,
+          "avg_forecast_roi": 0.03472006713145108,
+          "issuers": 2,
+          "loss20": 1,
+          "nominal20": 7,
+          "positive": 10,
+          "refused": 3,
+          "robust20": 3,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            2,
+            13
+          ],
+          "two_largest": 15,
+          "unknown": 0
+        },
+        "2026-08": {
+          "avg_capped_roi": 0.07119840064492752,
+          "avg_forecast_risk": 0.1822041884903747,
+          "avg_forecast_roi": 0.11985975598332302,
+          "issuers": 27,
+          "loss20": 45,
+          "nominal20": 59,
+          "positive": 76,
+          "refused": 12,
+          "robust20": 46,
+          "selected": 207,
+          "stakes": [
+            0,
+            0,
+            3,
+            204
+          ],
+          "two_largest": 112,
+          "unknown": 2
+        },
+        "2026-09": {
+          "avg_capped_roi": 0.27463249930000005,
+          "avg_forecast_risk": 0.11679934170901313,
+          "avg_forecast_roi": 0.12673436390868395,
+          "issuers": 5,
+          "loss20": 0,
+          "nominal20": 6,
+          "positive": 8,
+          "refused": 4,
+          "robust20": 5,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            4,
+            11
+          ],
+          "two_largest": 9,
+          "unknown": 0
+        },
+        "2026-10": {
+          "avg_capped_roi": 0.08347154802702704,
+          "avg_forecast_risk": 0.04661897979987933,
+          "avg_forecast_roi": 0.10227056894437579,
+          "issuers": 18,
+          "loss20": 5,
+          "nominal20": 9,
+          "positive": 13,
+          "refused": 6,
+          "robust20": 3,
+          "selected": 37,
+          "stakes": [
+            0,
+            1,
+            25,
+            11
+          ],
+          "two_largest": 14,
+          "unknown": 0
+        },
+        "2026-11": {
+          "avg_capped_roi": 0.1789987717777778,
+          "avg_forecast_risk": 0.05403640537897501,
+          "avg_forecast_roi": 0.13861903756210364,
+          "issuers": 6,
+          "loss20": 0,
+          "nominal20": 11,
+          "positive": 17,
+          "refused": 5,
+          "robust20": 8,
+          "selected": 36,
+          "stakes": [
+            0,
+            0,
+            23,
+            13
+          ],
+          "two_largest": 21,
+          "unknown": 0
+        },
+        "2026-12": {
+          "avg_capped_roi": 0.10448640576923077,
+          "avg_forecast_risk": 0.12127937726138421,
+          "avg_forecast_roi": 0.1289053308620255,
+          "issuers": 3,
+          "loss20": 2,
+          "nominal20": 2,
+          "positive": 3,
+          "refused": 1,
+          "robust20": 2,
+          "selected": 13,
+          "stakes": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "two_largest": 12,
+          "unknown": 0
+        }
+      },
+      "nominal20": 94,
+      "positive": 127,
+      "refused": 31,
+      "robust20": 67,
+      "selected": 323,
+      "simulation": {
+        "attempts": 26,
+        "end_ton": 24.170768723,
+        "halted": true,
+        "max_drawdown_ton": 2.842251588,
+        "positive": 10,
+        "skips": {
+          "issuer_limit": 58,
+          "reserved": 9,
+          "unknown_halt": 230
+        },
+        "start_ton": 10
+      },
+      "stakes": [
+        0,
+        1,
+        60,
+        262
+      ],
+      "two_largest": 112,
+      "unknown": 2
+    },
+    "updated": {
+      "avg_capped_roi": 0.1047943879752322,
+      "avg_forecast_risk": 0.1452182235370718,
+      "avg_forecast_roi": 0.11653463381463806,
+      "december_reset": {
+        "attempts": 5,
+        "end_ton": 9.35026109,
+        "halted": false,
+        "max_drawdown_ton": 0.64973891,
+        "positive": 0,
+        "skips": {
+          "issuer_limit": 5,
+          "reserved": 4
+        },
+        "start_ton": 10
+      },
+      "eligible": 7072,
+      "incoherent": 1,
+      "issuers": 58,
+      "loss20": 53,
+      "months": {
+        "2026-07": {
+          "avg_capped_roi": 0.26649991373333337,
+          "avg_forecast_risk": 0.13491085547665785,
+          "avg_forecast_roi": 0.03472006713145108,
+          "issuers": 2,
+          "loss20": 1,
+          "nominal20": 7,
+          "positive": 10,
+          "refused": 3,
+          "robust20": 3,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            2,
+            13
+          ],
+          "two_largest": 15,
+          "unknown": 0
+        },
+        "2026-08": {
+          "avg_capped_roi": 0.07236292477912622,
+          "avg_forecast_risk": 0.1828825618900763,
+          "avg_forecast_roi": 0.12041780982142807,
+          "issuers": 27,
+          "loss20": 45,
+          "nominal20": 59,
+          "positive": 76,
+          "refused": 12,
+          "robust20": 46,
+          "selected": 206,
+          "stakes": [
+            0,
+            0,
+            3,
+            203
+          ],
+          "two_largest": 112,
+          "unknown": 2
+        },
+        "2026-09": {
+          "avg_capped_roi": 0.27463249930000005,
+          "avg_forecast_risk": 0.11699717353781039,
+          "avg_forecast_roi": 0.12650129674144564,
+          "issuers": 5,
+          "loss20": 0,
+          "nominal20": 6,
+          "positive": 8,
+          "refused": 4,
+          "robust20": 5,
+          "selected": 15,
+          "stakes": [
+            0,
+            0,
+            4,
+            11
+          ],
+          "two_largest": 9,
+          "unknown": 0
+        },
+        "2026-10": {
+          "avg_capped_roi": 0.08347154802702704,
+          "avg_forecast_risk": 0.04662573392044472,
+          "avg_forecast_roi": 0.10195837544331682,
+          "issuers": 18,
+          "loss20": 5,
+          "nominal20": 9,
+          "positive": 13,
+          "refused": 6,
+          "robust20": 3,
+          "selected": 37,
+          "stakes": [
+            0,
+            1,
+            25,
+            11
+          ],
+          "two_largest": 14,
+          "unknown": 0
+        },
+        "2026-11": {
+          "avg_capped_roi": 0.1789987717777778,
+          "avg_forecast_risk": 0.05422104135169281,
+          "avg_forecast_roi": 0.13804624816472486,
+          "issuers": 6,
+          "loss20": 0,
+          "nominal20": 11,
+          "positive": 17,
+          "refused": 5,
+          "robust20": 8,
+          "selected": 36,
+          "stakes": [
+            0,
+            0,
+            23,
+            13
+          ],
+          "two_largest": 21,
+          "unknown": 0
+        },
+        "2026-12": {
+          "avg_capped_roi": 0.09231682535714285,
+          "avg_forecast_risk": 0.12685345529886125,
+          "avg_forecast_roi": 0.11958375824911742,
+          "issuers": 4,
+          "loss20": 2,
+          "nominal20": 2,
+          "positive": 3,
+          "refused": 1,
+          "robust20": 2,
+          "selected": 14,
+          "stakes": [
+            0,
+            0,
+            3,
+            11
+          ],
+          "two_largest": 12,
+          "unknown": 0
+        }
+      },
+      "nominal20": 94,
+      "positive": 127,
+      "refused": 31,
+      "robust20": 67,
+      "selected": 323,
+      "simulation": {
+        "attempts": 26,
+        "end_ton": 24.170768723,
+        "halted": true,
+        "max_drawdown_ton": 2.842251588,
+        "positive": 10,
+        "skips": {
+          "issuer_limit": 58,
+          "reserved": 9,
+          "unknown_halt": 230
+        },
+        "start_ton": 10
+      },
+      "stakes": [
+        0,
+        1,
+        60,
+        262
+      ],
+      "two_largest": 112,
+      "unknown": 2
+    }
+  },
+  "promotion": false,
+  "rule": "ef815966f6abcc38c709498e40905d33b9515f5744fd70aa2e06a844ba034428"
+}

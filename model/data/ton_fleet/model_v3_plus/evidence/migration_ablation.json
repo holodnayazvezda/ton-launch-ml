@@ -1,0 +1,2054 @@
+{
+  "archive_launches": 14329,
+  "cases": [
+    {
+      "cohort": "oos",
+      "commitments": {
+        "fills": 46,
+        "matched_code_hash": 33,
+        "matched_data_hash": 33,
+        "missing_code_hash": 82,
+        "missing_data_hash": 82,
+        "observed": 58
+      },
+      "evidence_through": 20,
+      "historical_high": true,
+      "old_reason": "graduation",
+      "prior_conditional": {
+        "100000000": "unknown",
+        "500000000": "unknown",
+        "1000000000": "unknown",
+        "2000000000": "unknown"
+      },
+      "profiles": {
+        "100000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 2,
+          "premium_bps": [
+            750.8666183759738,
+            750.8666183759738
+          ],
+          "ranks": 2,
+          "status": "miss"
+        },
+        "500000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 2,
+          "premium_bps": [
+            752.9049436066604,
+            752.9049436066604
+          ],
+          "ranks": 2,
+          "status": "miss"
+        },
+        "1000000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 2,
+          "premium_bps": [
+            755.452947866102,
+            755.452947866102
+          ],
+          "ranks": 2,
+          "status": "miss"
+        },
+        "2000000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 2,
+          "premium_bps": [
+            760.5489726719328,
+            760.5489726719328
+          ],
+          "ranks": 2,
+          "status": "miss"
+        }
+      },
+      "source": "aug_nov",
+      "trigger_age": 7
+    },
+    {
+      "cohort": "no_test",
+      "commitments": {
+        "fills": 17,
+        "matched_code_hash": 21,
+        "matched_data_hash": 21,
+        "missing_code_hash": 24,
+        "missing_data_hash": 24,
+        "observed": 23
+      },
+      "evidence_through": 20,
+      "historical_high": true,
+      "old_reason": "graduation",
+      "prior_conditional": {
+        "100000000": "unknown",
+        "500000000": "unknown",
+        "1000000000": "unknown",
+        "2000000000": "unknown"
+      },
+      "profiles": {
+        "100000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 4,
+          "premium_bps": [
+            894.2146456140621,
+            926.5430885662051
+          ],
+          "ranks": 4,
+          "status": "miss"
+        },
+        "500000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 4,
+          "premium_bps": [
+            896.2197563096463,
+            928.5511720660122
+          ],
+          "ranks": 4,
+          "status": "miss"
+        },
+        "1000000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 4,
+          "premium_bps": [
+            898.7262437032762,
+            931.0613757585795
+          ],
+          "ranks": 4,
+          "status": "miss"
+        },
+        "2000000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 4,
+          "premium_bps": [
+            903.7392349944872,
+            936.0817996965909
+          ],
+          "ranks": 4,
+          "status": "miss"
+        }
+      },
+      "source": "jun_jul",
+      "trigger_age": 16
+    },
+    {
+      "cohort": "oos",
+      "historical_high": true,
+      "old_reason": "unsupported_call",
+      "prior_conditional": {
+        "100000000": "unknown",
+        "500000000": "unknown",
+        "1000000000": "unknown",
+        "2000000000": "unknown"
+      },
+      "profiles": {
+        "100000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 3,
+          "premium_bps": [
+            1895.3342,
+            2452.4391
+          ],
+          "ranks": 3,
+          "status": "miss"
+        },
+        "500000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 3,
+          "premium_bps": [
+            1897.537,
+            2454.6929
+          ],
+          "ranks": 3,
+          "status": "miss"
+        },
+        "1000000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 3,
+          "premium_bps": [
+            1900.2905,
+            2457.5102
+          ],
+          "ranks": 3,
+          "status": "miss"
+        },
+        "2000000000": {
+          "high": 0,
+          "low": 0,
+          "misses": 3,
+          "premium_bps": [
+            1905.7977,
+            2463.1449
+          ],
+          "ranks": 3,
+          "status": "miss"
+        }
+      },
+      "sensitivity_only": true,
+      "source": "native",
+      "trigger_age": 17
+    },
+    {
+      "cohort": "oos",
+      "commitments": {
+        "fills": 9,
+        "matched_code_hash": 16,
+        "matched_data_hash": 16,
+        "missing_code_hash": 2,
+        "missing_data_hash": 2,
+        "observed": 9
+      },
+      "evidence_through": 80,
+      "historical_high": true,
+      "old_reason": "graduation",
+      "prior_conditional": {
+        "100000000": "unknown",
+        "500000000": "unknown",
+        "1000000000": "unknown",
+        "2000000000": "unknown"
+      },
+      "profiles": {
+        "100000000": {
+          "high": -5999849,
+          "low": -6725889,
+          "misses": 0,
+          "premium_bps": [
+            285.28057312936727,
+            285.28057312936727
+          ],
+          "ranks": 1,
+          "status": "bounded"
+        },
+        "500000000": {
+          "reason": "migration_possible",
+          "status": "unknown"
+        },
+        "1000000000": {
+          "reason": "migration_possible",
+          "status": "unknown"
+        },
+        "2000000000": {
+          "reason": "migration_possible",
+          "status": "unknown"
+        }
+      },
+      "source": "aug_nov",
+      "trigger_age": 19,
+      "watch": 109
+    },
+    {
+      "cohort": "oos",
+      "commitments": {
+        "fills": 8,
+        "matched_code_hash": 11,
+        "matched_data_hash": 11,
+        "missing_code_hash": 6,
+        "missing_data_hash": 6,
+        "observed": 9
+      },
+      "evidence_through": 80,
+      "historical_high": true,
+      "old_reason": "graduation",
+      "prior_conditional": {
+        "100000000": "unknown",
+        "500000000": "unknown",
+        "1000000000": "unknown",
+        "2000000000": "unknown"
+      },
+      "profiles": {
+        "100000000": {
+          "high": -3933529,
+          "low": -3933529,
+          "misses": 0,
+          "premium_bps": [
+            100.37014952289924,
+            100.37014952289924
+          ],
+          "ranks": 1,
+          "status": "strict"
+        },
+        "500000000": {
+          "high": 8195775,
+          "low": 8195775,
+          "misses": 0,
+          "premium_bps": [
+            101.85026200446367,
+            101.85026200446367
+          ],
+          "ranks": 1,
+          "status": "strict"
+        },
+        "1000000000": {
+          "high": 23344778,
+          "low": 23344778,
+          "misses": 0,
+          "premium_bps": [
+            103.70049441586815,
+            103.70049441586815
+          ],
+          "ranks": 1,
+          "status": "strict"
+        },
+        "2000000000": {
+          "high": 53600741,
+          "low": 53600741,
+          "misses": 0,
+          "premium_bps": [
+            107.40097454018604,
+            107.40097454018604
+          ],
+          "ranks": 1,
+          "status": "strict"
+        }
+      },
+      "source": "aug_nov",
+      "trigger_age": 70,
+      "watch": 93
+    }
+  ],
+  "estimates": {
+    "fixed_only": {
+      "scores": {
+        "100000000": {
+          "changed_profiles": 2,
+          "failed_after": 676,
+          "failed_before": 675,
+          "launches": 7735,
+          "loss20_after": 3246,
+          "loss20_before": 3248,
+          "positive_after": 184,
+          "positive_before": 184,
+          "profiles": 7735,
+          "roi_after": -0.20180402337685843,
+          "roi_before": -0.20208794354234003,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -1.0907431916007404e-08,
+              "old": 0.07156935251530493,
+              "rescored": 0.07156934160787301
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.014645804610324492,
+              "rescored": 0.014645804610324492
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -8.359884109038207e-05,
+              "old": 0.15621228242155655,
+              "rescored": 0.15612868358046617
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010066995990284811,
+              "rescored": 0.010066995990284811
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.00031845729919853516,
+              "old": 0.03613443108815508,
+              "rescored": 0.03581597378895655
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.019585514145456253,
+              "rescored": 0.019585514145456253
+            }
+          }
+        },
+        "1000000000": {
+          "changed_profiles": 2,
+          "failed_after": 687,
+          "failed_before": 686,
+          "launches": 7734,
+          "loss20_after": 481,
+          "loss20_before": 483,
+          "positive_after": 425,
+          "positive_before": 424,
+          "profiles": 7734,
+          "roi_after": -0.06642437177993277,
+          "roi_before": -0.06668903308779417,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -2.014891658658202e-06,
+              "old": 0.07275420573999358,
+              "rescored": 0.07275219084833492
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01542075253428118,
+              "rescored": 0.01542075253428118
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.00012960284773879532,
+              "old": 0.0489114315591965,
+              "rescored": 0.048781828711457705
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010836046964328933,
+              "rescored": 0.010836046964328933
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.0002956457572741364,
+              "old": 0.0308393829284253,
+              "rescored": 0.030543737171151164
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 1.3740306400909785e-05,
+              "old": 0.04620786827354767,
+              "rescored": 0.04622160857994858
+            }
+          }
+        },
+        "2000000000": {
+          "changed_profiles": 2,
+          "failed_after": 695,
+          "failed_before": 694,
+          "launches": 7734,
+          "loss20_after": 450,
+          "loss20_before": 452,
+          "positive_after": 468,
+          "positive_before": 467,
+          "profiles": 7734,
+          "roi_after": -0.05942740347110163,
+          "roi_before": -0.05969098935925782,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -3.0255905801856997e-06,
+              "old": 0.0734588617583826,
+              "rescored": 0.07345583616780241
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015077786392096228,
+              "rescored": 0.015077786392096228
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.00013160101110611805,
+              "old": 0.04633767403691675,
+              "rescored": 0.04620607302581063
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010854052137613554,
+              "rescored": 0.010854052137613554
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.00029339400039544647,
+              "old": 0.030465847068037177,
+              "rescored": 0.03017245306764173
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 5.401740697325019e-06,
+              "old": 0.0514325440891911,
+              "rescored": 0.05143794582988843
+            }
+          }
+        },
+        "500000000": {
+          "changed_profiles": 2,
+          "failed_after": 679,
+          "failed_before": 678,
+          "launches": 7734,
+          "loss20_after": 542,
+          "loss20_before": 544,
+          "positive_after": 377,
+          "positive_before": 377,
+          "profiles": 7734,
+          "roi_after": -0.079788544224722,
+          "roi_before": -0.0800553509358676,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -8.837875820483232e-07,
+              "old": 0.07199938463271914,
+              "rescored": 0.07199850084513709
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.016021032240097217,
+              "rescored": 0.016021032240097217
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.000127559429387962,
+              "old": 0.05420442761338968,
+              "rescored": 0.05407686818400172
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01114325804454866,
+              "rescored": 0.01114325804454866
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.0002977464889347657,
+              "old": 0.03142123653898998,
+              "rescored": 0.031123490050055217
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0409847001168904,
+              "rescored": 0.0409847001168904
+            }
+          }
+        },
+        "after_warmup": {
+          "changed_profiles": 8,
+          "failed_after": 2495,
+          "failed_before": 2491,
+          "launches": 7072,
+          "loss20_after": 4366,
+          "loss20_before": 4374,
+          "positive_after": 1384,
+          "positive_before": 1382,
+          "profiles": 28285,
+          "roi_after": -0.10255984373985437,
+          "roi_before": -0.1028548476071479,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": -1.622690603109156e-06,
+              "old": 0.0722295364679051,
+              "rescored": 0.07222791377730199
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01668330232571764,
+              "rescored": 0.01668330232571764
+            },
+            "risk20_brier": {
+              "changed_values": 8,
+              "delta": -0.00012914777669072175,
+              "old": 0.07710300050654746,
+              "rescored": 0.07697385272985674
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.011692918628525714,
+              "rescored": 0.011692918628525714
+            },
+            "roi_mse": {
+              "changed_values": 8,
+              "delta": -0.00032952743355976755,
+              "old": 0.03458658150371007,
+              "rescored": 0.034257054070150304
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 5.2334768190567815e-06,
+              "old": 0.040848494262581726,
+              "rescored": 0.04085372773940078
+            }
+          }
+        },
+        "all": {
+          "changed_profiles": 8,
+          "failed_after": 2737,
+          "failed_before": 2733,
+          "launches": 7735,
+          "loss20_after": 4719,
+          "loss20_before": 4727,
+          "positive_after": 1454,
+          "positive_before": 1452,
+          "profiles": 30937,
+          "roi_after": -0.1018548162151099,
+          "roi_before": -0.10212453403663543,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": -1.4836028371517651e-06,
+              "old": 0.07244604119863914,
+              "rescored": 0.07244455759580198
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015289840410338757,
+              "rescored": 0.015289840410338757
+            },
+            "risk20_brier": {
+              "changed_values": 8,
+              "delta": -0.00011807796726008568,
+              "old": 0.07646797271130189,
+              "rescored": 0.0763498947440418
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010724027092490734,
+              "rescored": 0.010724027092490734
+            },
+            "roi_mse": {
+              "changed_values": 8,
+              "delta": -0.0003012822249689323,
+              "old": 0.032213144692852906,
+              "rescored": 0.031911862467883974
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 4.784893091712428e-06,
+              "old": 0.03954817638480578,
+              "rescored": 0.039552961277897494
+            }
+          }
+        },
+        "december": {
+          "changed_profiles": 0,
+          "failed_after": 267,
+          "failed_before": 267,
+          "launches": 1024,
+          "loss20_after": 1233,
+          "loss20_before": 1233,
+          "positive_after": 112,
+          "positive_before": 112,
+          "profiles": 4096,
+          "roi_after": -0.1749227751604004,
+          "roi_before": -0.1749227751604004,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.05643647582870541,
+              "rescored": 0.05643647582870541
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.006952182870531323,
+              "rescored": 0.006952182870531323
+            },
+            "risk20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.10395405269174395,
+              "rescored": 0.10395405269174395
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0029014680001539796,
+              "rescored": 0.0029014680001539796
+            },
+            "roi_mse": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.062164315480924,
+              "rescored": 0.062164315480924
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.026792680805717096,
+              "rescored": 0.026792680805717096
+            }
+          }
+        },
+        "watch": {
+          "changed_profiles": 1,
+          "failed_after": 31,
+          "failed_before": 31,
+          "launches": 323,
+          "loss20_after": 52,
+          "loss20_before": 53,
+          "positive_after": 128,
+          "positive_before": 127,
+          "profiles": 323,
+          "roi_after": 0.10766583734829722,
+          "roi_before": 0.10447610360681114,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.08842211490291055,
+              "rescored": 0.08842211490291055
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.21225626773515624,
+              "rescored": 0.21225626773515624
+            },
+            "risk20_brier": {
+              "changed_values": 1,
+              "delta": -0.001914754006794278,
+              "old": 0.1283318247470473,
+              "rescored": 0.12641707074025302
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.16802893008123077,
+              "rescored": 0.16802893008123077
+            },
+            "roi_mse": {
+              "changed_values": 1,
+              "delta": -0.003964750917665405,
+              "old": 0.19150461029984978,
+              "rescored": 0.18753985938218437
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 0.00012934075093842812,
+              "old": 0.23729081241962544,
+              "rescored": 0.23742015317056386
+            }
+          }
+        }
+      },
+      "transitions": {
+        "conditional_unknown_remaining": 134,
+        "miss": 8,
+        "oof_conditional_unknown_remaining": 68,
+        "oof_miss": 4,
+        "oof_ordinary_unknown_remaining": 584,
+        "oof_strict": 4,
+        "ordinary_unknown_remaining": 722,
+        "strict": 4
+      }
+    },
+    "with_bounds": {
+      "scores": {
+        "100000000": {
+          "changed_profiles": 3,
+          "failed_after": 676,
+          "failed_before": 675,
+          "launches": 7735,
+          "loss20_after": 3245,
+          "loss20_before": 3248,
+          "positive_after": 184,
+          "positive_before": 184,
+          "profiles": 7735,
+          "roi_after": -0.20167442884938594,
+          "roi_before": -0.20208794354234003,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -1.0907431916007404e-08,
+              "old": 0.07156935251530493,
+              "rescored": 0.07156934160787301
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.014645804610324492,
+              "rescored": 0.014645804610324492
+            },
+            "risk20_brier": {
+              "changed_values": 3,
+              "delta": -0.0001509764388692436,
+              "old": 0.15621228242155655,
+              "rescored": 0.1560613059826873
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010066995990284811,
+              "rescored": 0.010066995990284811
+            },
+            "roi_mse": {
+              "changed_values": 3,
+              "delta": -0.00047743030889426524,
+              "old": 0.03613443108815508,
+              "rescored": 0.03565700077926082
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.019585514145456253,
+              "rescored": 0.019585514145456253
+            }
+          }
+        },
+        "1000000000": {
+          "changed_profiles": 2,
+          "failed_after": 687,
+          "failed_before": 686,
+          "launches": 7734,
+          "loss20_after": 481,
+          "loss20_before": 483,
+          "positive_after": 425,
+          "positive_before": 424,
+          "profiles": 7734,
+          "roi_after": -0.06642437177993277,
+          "roi_before": -0.06668903308779417,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -2.014891658658202e-06,
+              "old": 0.07275420573999358,
+              "rescored": 0.07275219084833492
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01542075253428118,
+              "rescored": 0.01542075253428118
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.00012960284773879532,
+              "old": 0.0489114315591965,
+              "rescored": 0.048781828711457705
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010836046964328933,
+              "rescored": 0.010836046964328933
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.0002956457572741364,
+              "old": 0.0308393829284253,
+              "rescored": 0.030543737171151164
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 1.3740306400909785e-05,
+              "old": 0.04620786827354767,
+              "rescored": 0.04622160857994858
+            }
+          }
+        },
+        "2000000000": {
+          "changed_profiles": 2,
+          "failed_after": 695,
+          "failed_before": 694,
+          "launches": 7734,
+          "loss20_after": 450,
+          "loss20_before": 452,
+          "positive_after": 468,
+          "positive_before": 467,
+          "profiles": 7734,
+          "roi_after": -0.05942740347110163,
+          "roi_before": -0.05969098935925782,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -3.0255905801856997e-06,
+              "old": 0.0734588617583826,
+              "rescored": 0.07345583616780241
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015077786392096228,
+              "rescored": 0.015077786392096228
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.00013160101110611805,
+              "old": 0.04633767403691675,
+              "rescored": 0.04620607302581063
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010854052137613554,
+              "rescored": 0.010854052137613554
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.00029339400039544647,
+              "old": 0.030465847068037177,
+              "rescored": 0.03017245306764173
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 5.401740697325019e-06,
+              "old": 0.0514325440891911,
+              "rescored": 0.05143794582988843
+            }
+          }
+        },
+        "500000000": {
+          "changed_profiles": 2,
+          "failed_after": 679,
+          "failed_before": 678,
+          "launches": 7734,
+          "loss20_after": 542,
+          "loss20_before": 544,
+          "positive_after": 377,
+          "positive_before": 377,
+          "profiles": 7734,
+          "roi_after": -0.079788544224722,
+          "roi_before": -0.0800553509358676,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -8.837875820483232e-07,
+              "old": 0.07199938463271914,
+              "rescored": 0.07199850084513709
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.016021032240097217,
+              "rescored": 0.016021032240097217
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.000127559429387962,
+              "old": 0.05420442761338968,
+              "rescored": 0.05407686818400172
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01114325804454866,
+              "rescored": 0.01114325804454866
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.0002977464889347657,
+              "old": 0.03142123653898998,
+              "rescored": 0.031123490050055217
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0409847001168904,
+              "rescored": 0.0409847001168904
+            }
+          }
+        },
+        "after_warmup": {
+          "changed_profiles": 9,
+          "failed_after": 2495,
+          "failed_before": 2491,
+          "launches": 7072,
+          "loss20_after": 4365,
+          "loss20_before": 4374,
+          "positive_after": 1384,
+          "positive_before": 1382,
+          "profiles": 28285,
+          "roi_after": -0.10252440773624859,
+          "roi_before": -0.1028548476071479,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": -1.622690603109156e-06,
+              "old": 0.0722295364679051,
+              "rescored": 0.07222791377730199
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01668330232571764,
+              "rescored": 0.01668330232571764
+            },
+            "risk20_brier": {
+              "changed_values": 9,
+              "delta": -0.0001475713385833688,
+              "old": 0.07710300050654746,
+              "rescored": 0.07695542916796409
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.011692918628525714,
+              "rescored": 0.011692918628525714
+            },
+            "roi_mse": {
+              "changed_values": 9,
+              "delta": -0.0003729966158984438,
+              "old": 0.03458658150371007,
+              "rescored": 0.03421358488781163
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 5.2334768190567815e-06,
+              "old": 0.040848494262581726,
+              "rescored": 0.04085372773940078
+            }
+          }
+        },
+        "all": {
+          "changed_profiles": 9,
+          "failed_after": 2737,
+          "failed_before": 2733,
+          "launches": 7735,
+          "loss20_after": 4718,
+          "loss20_before": 4727,
+          "positive_after": 1454,
+          "positive_before": 1452,
+          "profiles": 30937,
+          "roi_after": -0.10182241758324176,
+          "roi_before": -0.10212453403663543,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": -1.4836028371517651e-06,
+              "old": 0.07244604119863914,
+              "rescored": 0.07244455759580198
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015289840410338757,
+              "rescored": 0.015289840410338757
+            },
+            "risk20_brier": {
+              "changed_values": 9,
+              "delta": -0.0001349223667047872,
+              "old": 0.07646797271130189,
+              "rescored": 0.0763330503445971
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010724027092490734,
+              "rescored": 0.010724027092490734
+            },
+            "roi_mse": {
+              "changed_values": 9,
+              "delta": -0.00034102547739287004,
+              "old": 0.032213144692852906,
+              "rescored": 0.031872119215460036
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 4.784893091712428e-06,
+              "old": 0.03954817638480578,
+              "rescored": 0.039552961277897494
+            }
+          }
+        },
+        "december": {
+          "changed_profiles": 0,
+          "failed_after": 267,
+          "failed_before": 267,
+          "launches": 1024,
+          "loss20_after": 1233,
+          "loss20_before": 1233,
+          "positive_after": 112,
+          "positive_before": 112,
+          "profiles": 4096,
+          "roi_after": -0.1749227751604004,
+          "roi_before": -0.1749227751604004,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.05643647582870541,
+              "rescored": 0.05643647582870541
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.006952182870531323,
+              "rescored": 0.006952182870531323
+            },
+            "risk20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.10395405269174395,
+              "rescored": 0.10395405269174395
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0029014680001539796,
+              "rescored": 0.0029014680001539796
+            },
+            "roi_mse": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.062164315480924,
+              "rescored": 0.062164315480924
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.026792680805717096,
+              "rescored": 0.026792680805717096
+            }
+          }
+        },
+        "watch": {
+          "changed_profiles": 1,
+          "failed_after": 31,
+          "failed_before": 31,
+          "launches": 323,
+          "loss20_after": 52,
+          "loss20_before": 53,
+          "positive_after": 128,
+          "positive_before": 127,
+          "profiles": 323,
+          "roi_after": 0.10766583734829722,
+          "roi_before": 0.10447610360681114,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.08842211490291055,
+              "rescored": 0.08842211490291055
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.21225626773515624,
+              "rescored": 0.21225626773515624
+            },
+            "risk20_brier": {
+              "changed_values": 1,
+              "delta": -0.001914754006794278,
+              "old": 0.1283318247470473,
+              "rescored": 0.12641707074025302
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.16802893008123077,
+              "rescored": 0.16802893008123077
+            },
+            "roi_mse": {
+              "changed_values": 1,
+              "delta": -0.003964750917665405,
+              "old": 0.19150461029984978,
+              "rescored": 0.18753985938218437
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 0.00012934075093842812,
+              "old": 0.23729081241962544,
+              "rescored": 0.23742015317056386
+            }
+          }
+        }
+      },
+      "transitions": {
+        "bounded": 1,
+        "conditional_unknown_remaining": 133,
+        "miss": 8,
+        "oof_bounded": 1,
+        "oof_conditional_unknown_remaining": 67,
+        "oof_miss": 4,
+        "oof_ordinary_unknown_remaining": 583,
+        "oof_strict": 4,
+        "ordinary_unknown_remaining": 721,
+        "strict": 4
+      }
+    },
+    "with_bounds_high": {
+      "scores": {
+        "100000000": {
+          "changed_profiles": 3,
+          "failed_after": 676,
+          "failed_before": 675,
+          "launches": 7735,
+          "loss20_after": 3245,
+          "loss20_before": 3248,
+          "positive_after": 184,
+          "positive_before": 184,
+          "profiles": 7735,
+          "roi_after": -0.201673490206852,
+          "roi_before": -0.20208794354234003,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -1.0907431916007404e-08,
+              "old": 0.07156935251530493,
+              "rescored": 0.07156934160787301
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.014645804610324492,
+              "rescored": 0.014645804610324492
+            },
+            "risk20_brier": {
+              "changed_values": 3,
+              "delta": -0.0001509764388692436,
+              "old": 0.15621228242155655,
+              "rescored": 0.1560613059826873
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010066995990284811,
+              "rescored": 0.010066995990284811
+            },
+            "roi_mse": {
+              "changed_values": 3,
+              "delta": -0.0004776340143379937,
+              "old": 0.03613443108815508,
+              "rescored": 0.03565679707381709
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.019585514145456253,
+              "rescored": 0.019585514145456253
+            }
+          }
+        },
+        "1000000000": {
+          "changed_profiles": 2,
+          "failed_after": 687,
+          "failed_before": 686,
+          "launches": 7734,
+          "loss20_after": 481,
+          "loss20_before": 483,
+          "positive_after": 425,
+          "positive_before": 424,
+          "profiles": 7734,
+          "roi_after": -0.06642437177993277,
+          "roi_before": -0.06668903308779417,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -2.014891658658202e-06,
+              "old": 0.07275420573999358,
+              "rescored": 0.07275219084833492
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01542075253428118,
+              "rescored": 0.01542075253428118
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.00012960284773879532,
+              "old": 0.0489114315591965,
+              "rescored": 0.048781828711457705
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010836046964328933,
+              "rescored": 0.010836046964328933
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.0002956457572741364,
+              "old": 0.0308393829284253,
+              "rescored": 0.030543737171151164
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 1.3740306400909785e-05,
+              "old": 0.04620786827354767,
+              "rescored": 0.04622160857994858
+            }
+          }
+        },
+        "2000000000": {
+          "changed_profiles": 2,
+          "failed_after": 695,
+          "failed_before": 694,
+          "launches": 7734,
+          "loss20_after": 450,
+          "loss20_before": 452,
+          "positive_after": 468,
+          "positive_before": 467,
+          "profiles": 7734,
+          "roi_after": -0.05942740347110163,
+          "roi_before": -0.05969098935925782,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -3.0255905801856997e-06,
+              "old": 0.0734588617583826,
+              "rescored": 0.07345583616780241
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015077786392096228,
+              "rescored": 0.015077786392096228
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.00013160101110611805,
+              "old": 0.04633767403691675,
+              "rescored": 0.04620607302581063
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010854052137613554,
+              "rescored": 0.010854052137613554
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.00029339400039544647,
+              "old": 0.030465847068037177,
+              "rescored": 0.03017245306764173
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 5.401740697325019e-06,
+              "old": 0.0514325440891911,
+              "rescored": 0.05143794582988843
+            }
+          }
+        },
+        "500000000": {
+          "changed_profiles": 2,
+          "failed_after": 679,
+          "failed_before": 678,
+          "launches": 7734,
+          "loss20_after": 542,
+          "loss20_before": 544,
+          "positive_after": 377,
+          "positive_before": 377,
+          "profiles": 7734,
+          "roi_after": -0.079788544224722,
+          "roi_before": -0.0800553509358676,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 1,
+              "delta": -8.837875820483232e-07,
+              "old": 0.07199938463271914,
+              "rescored": 0.07199850084513709
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.016021032240097217,
+              "rescored": 0.016021032240097217
+            },
+            "risk20_brier": {
+              "changed_values": 2,
+              "delta": -0.000127559429387962,
+              "old": 0.05420442761338968,
+              "rescored": 0.05407686818400172
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01114325804454866,
+              "rescored": 0.01114325804454866
+            },
+            "roi_mse": {
+              "changed_values": 2,
+              "delta": -0.0002977464889347657,
+              "old": 0.03142123653898998,
+              "rescored": 0.031123490050055217
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0409847001168904,
+              "rescored": 0.0409847001168904
+            }
+          }
+        },
+        "after_warmup": {
+          "changed_profiles": 9,
+          "failed_after": 2495,
+          "failed_before": 2491,
+          "launches": 7072,
+          "loss20_after": 4365,
+          "loss20_before": 4374,
+          "positive_after": 1384,
+          "positive_before": 1382,
+          "profiles": 28285,
+          "roi_after": -0.10252415107618072,
+          "roi_before": -0.1028548476071479,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": -1.622690603109156e-06,
+              "old": 0.0722295364679051,
+              "rescored": 0.07222791377730199
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01668330232571764,
+              "rescored": 0.01668330232571764
+            },
+            "risk20_brier": {
+              "changed_values": 9,
+              "delta": -0.0001475713385833688,
+              "old": 0.07710300050654746,
+              "rescored": 0.07695542916796409
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.011692918628525714,
+              "rescored": 0.011692918628525714
+            },
+            "roi_mse": {
+              "changed_values": 9,
+              "delta": -0.0003730523166057126,
+              "old": 0.03458658150371007,
+              "rescored": 0.03421352918710436
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 5.2334768190567815e-06,
+              "old": 0.040848494262581726,
+              "rescored": 0.04085372773940078
+            }
+          }
+        },
+        "all": {
+          "changed_profiles": 9,
+          "failed_after": 2737,
+          "failed_before": 2733,
+          "launches": 7735,
+          "loss20_after": 4718,
+          "loss20_before": 4727,
+          "positive_after": 1454,
+          "positive_before": 1452,
+          "profiles": 30937,
+          "roi_after": -0.10182218292260828,
+          "roi_before": -0.10212453403663543,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": -1.4836028371517651e-06,
+              "old": 0.07244604119863914,
+              "rescored": 0.07244455759580198
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015289840410338757,
+              "rescored": 0.015289840410338757
+            },
+            "risk20_brier": {
+              "changed_values": 9,
+              "delta": -0.0001349223667047872,
+              "old": 0.07646797271130189,
+              "rescored": 0.0763330503445971
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010724027092490734,
+              "rescored": 0.010724027092490734
+            },
+            "roi_mse": {
+              "changed_values": 9,
+              "delta": -0.00034107640375379694,
+              "old": 0.032213144692852906,
+              "rescored": 0.03187206828909911
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 4.784893091712428e-06,
+              "old": 0.03954817638480578,
+              "rescored": 0.039552961277897494
+            }
+          }
+        },
+        "december": {
+          "changed_profiles": 0,
+          "failed_after": 267,
+          "failed_before": 267,
+          "launches": 1024,
+          "loss20_after": 1233,
+          "loss20_before": 1233,
+          "positive_after": 112,
+          "positive_before": 112,
+          "profiles": 4096,
+          "roi_after": -0.1749227751604004,
+          "roi_before": -0.1749227751604004,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.05643647582870541,
+              "rescored": 0.05643647582870541
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.006952182870531323,
+              "rescored": 0.006952182870531323
+            },
+            "risk20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.10395405269174395,
+              "rescored": 0.10395405269174395
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0029014680001539796,
+              "rescored": 0.0029014680001539796
+            },
+            "roi_mse": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.062164315480924,
+              "rescored": 0.062164315480924
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.026792680805717096,
+              "rescored": 0.026792680805717096
+            }
+          }
+        },
+        "watch": {
+          "changed_profiles": 1,
+          "failed_after": 31,
+          "failed_before": 31,
+          "launches": 323,
+          "loss20_after": 52,
+          "loss20_before": 53,
+          "positive_after": 128,
+          "positive_before": 127,
+          "profiles": 323,
+          "roi_after": 0.10766583734829722,
+          "roi_before": 0.10447610360681114,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.08842211490291055,
+              "rescored": 0.08842211490291055
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.21225626773515624,
+              "rescored": 0.21225626773515624
+            },
+            "risk20_brier": {
+              "changed_values": 1,
+              "delta": -0.001914754006794278,
+              "old": 0.1283318247470473,
+              "rescored": 0.12641707074025302
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.16802893008123077,
+              "rescored": 0.16802893008123077
+            },
+            "roi_mse": {
+              "changed_values": 1,
+              "delta": -0.003964750917665405,
+              "old": 0.19150461029984978,
+              "rescored": 0.18753985938218437
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 0.00012934075093842812,
+              "old": 0.23729081241962544,
+              "rescored": 0.23742015317056386
+            }
+          }
+        }
+      },
+      "transitions": {
+        "bounded": 1,
+        "conditional_unknown_remaining": 133,
+        "miss": 8,
+        "oof_bounded": 1,
+        "oof_conditional_unknown_remaining": 67,
+        "oof_miss": 4,
+        "oof_ordinary_unknown_remaining": 583,
+        "oof_strict": 4,
+        "ordinary_unknown_remaining": 721,
+        "strict": 4
+      }
+    },
+    "with_separate_claim": {
+      "scores": {
+        "100000000": {
+          "changed_profiles": 4,
+          "failed_after": 677,
+          "failed_before": 675,
+          "launches": 7735,
+          "loss20_after": 3244,
+          "loss20_before": 3248,
+          "positive_after": 184,
+          "positive_before": 184,
+          "profiles": 7735,
+          "roi_after": -0.2015237132436975,
+          "roi_before": -0.20208794354234003,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 2,
+              "delta": 6.654048949684965e-05,
+              "old": 0.07156935251530493,
+              "rescored": 0.07163589300480178
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.014645804610324492,
+              "rescored": 0.014645804610324492
+            },
+            "risk20_brier": {
+              "changed_values": 4,
+              "delta": -4.138863296856976e-05,
+              "old": 0.15621228242155655,
+              "rescored": 0.15617089378858798
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010066995990284811,
+              "rescored": 0.010066995990284811
+            },
+            "roi_mse": {
+              "changed_values": 4,
+              "delta": -0.0005659630961357687,
+              "old": 0.03613443108815508,
+              "rescored": 0.03556846799201931
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.019585514145456253,
+              "rescored": 0.019585514145456253
+            }
+          }
+        },
+        "1000000000": {
+          "changed_profiles": 3,
+          "failed_after": 688,
+          "failed_before": 686,
+          "launches": 7734,
+          "loss20_after": 480,
+          "loss20_before": 483,
+          "positive_after": 425,
+          "positive_before": 424,
+          "profiles": 7734,
+          "roi_after": -0.06629292899211275,
+          "roi_before": -0.06668903308779417,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 2,
+              "delta": 6.792918956591287e-05,
+              "old": 0.07275420573999358,
+              "rescored": 0.0728221349295595
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01542075253428118,
+              "rescored": 0.01542075253428118
+            },
+            "risk20_brier": {
+              "changed_values": 3,
+              "delta": -0.0001416087217378098,
+              "old": 0.0489114315591965,
+              "rescored": 0.04876982283745869
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010836046964328933,
+              "rescored": 0.010836046964328933
+            },
+            "roi_mse": {
+              "changed_values": 3,
+              "delta": -0.00038031200158462897,
+              "old": 0.0308393829284253,
+              "rescored": 0.03045907092684067
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 1.3740306400909785e-05,
+              "old": 0.04620786827354767,
+              "rescored": 0.04622160857994858
+            }
+          }
+        },
+        "2000000000": {
+          "changed_profiles": 3,
+          "failed_after": 696,
+          "failed_before": 694,
+          "launches": 7734,
+          "loss20_after": 449,
+          "loss20_before": 452,
+          "positive_after": 468,
+          "positive_before": 467,
+          "profiles": 7734,
+          "roi_after": -0.05929703247801913,
+          "roi_before": -0.05969098935925782,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 2,
+              "delta": 6.647947703156132e-05,
+              "old": 0.0734588617583826,
+              "rescored": 0.07352534123541415
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015077786392096228,
+              "rescored": 0.015077786392096228
+            },
+            "risk20_brier": {
+              "changed_values": 3,
+              "delta": -0.00014493238164429295,
+              "old": 0.04633767403691675,
+              "rescored": 0.04619274165527246
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010854052137613554,
+              "rescored": 0.010854052137613554
+            },
+            "roi_mse": {
+              "changed_values": 3,
+              "delta": -0.00037788838988475973,
+              "old": 0.030465847068037177,
+              "rescored": 0.030087958678152418
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 5.401740697325019e-06,
+              "old": 0.0514325440891911,
+              "rescored": 0.05143794582988843
+            }
+          }
+        },
+        "500000000": {
+          "changed_profiles": 3,
+          "failed_after": 680,
+          "failed_before": 678,
+          "launches": 7734,
+          "loss20_after": 541,
+          "loss20_before": 544,
+          "positive_after": 377,
+          "positive_before": 377,
+          "profiles": 7734,
+          "roi_after": -0.07965495784742695,
+          "roi_before": -0.0800553509358676,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 2,
+              "delta": 6.91447181298821e-05,
+              "old": 0.07199938463271914,
+              "rescored": 0.07206852935084902
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.016021032240097217,
+              "rescored": 0.016021032240097217
+            },
+            "risk20_brier": {
+              "changed_values": 3,
+              "delta": -0.00013818925983537927,
+              "old": 0.05420442761338968,
+              "rescored": 0.0540662383535543
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01114325804454866,
+              "rescored": 0.01114325804454866
+            },
+            "roi_mse": {
+              "changed_values": 3,
+              "delta": -0.00038306150030262623,
+              "old": 0.03142123653898998,
+              "rescored": 0.031038175038687357
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0409847001168904,
+              "rescored": 0.0409847001168904
+            }
+          }
+        },
+        "after_warmup": {
+          "changed_profiles": 13,
+          "failed_after": 2499,
+          "failed_before": 2491,
+          "launches": 7072,
+          "loss20_after": 4361,
+          "loss20_before": 4374,
+          "positive_after": 1384,
+          "positive_before": 1382,
+          "profiles": 28285,
+          "roi_after": -0.10237509318472499,
+          "roi_before": -0.1028548476071479,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 8,
+              "delta": 7.384659798288784e-05,
+              "old": 0.0722295364679051,
+              "rescored": 0.07230338306588799
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.01668330232571764,
+              "rescored": 0.01668330232571764
+            },
+            "risk20_brier": {
+              "changed_values": 13,
+              "delta": -0.00012743939851300734,
+              "old": 0.07710300050654746,
+              "rescored": 0.07697556110803445
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.011692918628525714,
+              "rescored": 0.011692918628525714
+            },
+            "roi_mse": {
+              "changed_values": 13,
+              "delta": -0.0004667789882485465,
+              "old": 0.03458658150371007,
+              "rescored": 0.034119802515461525
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 5.2334768190567815e-06,
+              "old": 0.040848494262581726,
+              "rescored": 0.04085372773940078
+            }
+          }
+        },
+        "all": {
+          "changed_profiles": 13,
+          "failed_after": 2741,
+          "failed_before": 2733,
+          "launches": 7735,
+          "loss20_after": 4714,
+          "loss20_before": 4727,
+          "positive_after": 1454,
+          "positive_before": 1452,
+          "profiles": 30937,
+          "roi_after": -0.10168590142184875,
+          "roi_before": -0.10212453403663543,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 8,
+              "delta": 6.751688958434032e-05,
+              "old": 0.07244604119863914,
+              "rescored": 0.07251355808822348
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.015289840410338757,
+              "rescored": 0.015289840410338757
+            },
+            "risk20_brier": {
+              "changed_values": 13,
+              "delta": -0.00011651602149757856,
+              "old": 0.07646797271130189,
+              "rescored": 0.07635145668980431
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.010724027092490734,
+              "rescored": 0.010724027092490734
+            },
+            "roi_mse": {
+              "changed_values": 13,
+              "delta": -0.00042676936068439253,
+              "old": 0.032213144692852906,
+              "rescored": 0.031786375332168514
+            },
+            "stressed_positive_brier": {
+              "changed_values": 2,
+              "delta": 4.784893091712428e-06,
+              "old": 0.03954817638480578,
+              "rescored": 0.039552961277897494
+            }
+          }
+        },
+        "december": {
+          "changed_profiles": 4,
+          "failed_after": 271,
+          "failed_before": 267,
+          "launches": 1024,
+          "loss20_after": 1229,
+          "loss20_before": 1233,
+          "positive_after": 112,
+          "positive_before": 112,
+          "profiles": 4096,
+          "roi_after": -0.17389157153894044,
+          "roi_before": -0.1749227751604004,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 4,
+              "delta": 0.0005212097742969823,
+              "old": 0.05643647582870541,
+              "rescored": 0.05695768560300239
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.006952182870531323,
+              "rescored": 0.006952182870531323
+            },
+            "risk20_brier": {
+              "changed_values": 4,
+              "delta": 0.00013903621111101272,
+              "old": 0.10395405269174395,
+              "rescored": 0.10409308890285496
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.0029014680001539796,
+              "rescored": 0.0029014680001539796
+            },
+            "roi_mse": {
+              "changed_values": 4,
+              "delta": -0.0006476845090429145,
+              "old": 0.062164315480924,
+              "rescored": 0.061516630971881085
+            },
+            "stressed_positive_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.026792680805717096,
+              "rescored": 0.026792680805717096
+            }
+          }
+        },
+        "watch": {
+          "changed_profiles": 1,
+          "failed_after": 31,
+          "failed_before": 31,
+          "launches": 323,
+          "loss20_after": 52,
+          "loss20_before": 53,
+          "positive_after": 128,
+          "positive_before": 127,
+          "profiles": 323,
+          "roi_after": 0.10766583734829722,
+          "roi_before": 0.10447610360681114,
+          "scores": {
+            "failed_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.08842211490291055,
+              "rescored": 0.08842211490291055
+            },
+            "nominal_gain20_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.21225626773515624,
+              "rescored": 0.21225626773515624
+            },
+            "risk20_brier": {
+              "changed_values": 1,
+              "delta": -0.001914754006794278,
+              "old": 0.1283318247470473,
+              "rescored": 0.12641707074025302
+            },
+            "robust_brier": {
+              "changed_values": 0,
+              "delta": 0.0,
+              "old": 0.16802893008123077,
+              "rescored": 0.16802893008123077
+            },
+            "roi_mse": {
+              "changed_values": 1,
+              "delta": -0.003964750917665405,
+              "old": 0.19150461029984978,
+              "rescored": 0.18753985938218437
+            },
+            "stressed_positive_brier": {
+              "changed_values": 1,
+              "delta": 0.00012934075093842812,
+              "old": 0.23729081241962544,
+              "rescored": 0.23742015317056386
+            }
+          }
+        }
+      },
+      "transitions": {
+        "bounded": 1,
+        "conditional_unknown_remaining": 129,
+        "miss": 12,
+        "oof_bounded": 1,
+        "oof_conditional_unknown_remaining": 63,
+        "oof_miss": 8,
+        "oof_ordinary_unknown_remaining": 579,
+        "oof_strict": 4,
+        "ordinary_unknown_remaining": 717,
+        "strict": 4
+      }
+    }
+  },
+  "execution_allowed": false,
+  "matrix": "eee85d772bf643fe9471350fce61299520a99f0759ffd62e46f568fa12a9330f",
+  "predictions": "01d148ee608e2d5e815d78ad042e9e86dcc248d421b5abdb0be4dad7a0254c38",
+  "refit": false,
+  "research_only": true,
+  "schema": "ton-v3-supply-ablation-v1",
+  "summary": {
+    "conditional_unknown_by_cause": {
+      "graduation": 16,
+      "ordinary_order": 4,
+      "referrer": 14,
+      "rounding": 64,
+      "unsupported_call": 48
+    },
+    "launches_by_first_error": {
+      "graduation": 4,
+      "ordinary_order": 1,
+      "referrer": 4,
+      "rounding": 16,
+      "unsupported_call": 159
+    },
+    "launches_by_source": {
+      "aug_nov": 55,
+      "jun_jul": 65,
+      "native": 64
+    },
+    "ordinary_unknown_by_cause": {
+      "graduation": 16,
+      "ordinary_order": 4,
+      "referrer": 14,
+      "rounding": 64,
+      "unsupported_call": 636
+    },
+    "screen": {
+      "near_or_high_request": 5,
+      "observed_over": 5,
+      "other_first_error": 180,
+      "screened": 184
+    }
+  }
+}

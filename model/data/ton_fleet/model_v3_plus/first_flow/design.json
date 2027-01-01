@@ -1,0 +1,38 @@
+{
+  "clock": [
+    15,
+    20,
+    80
+  ],
+  "code": "24817cd8a1453233cca31e81384353ceb1786f60cee5b83e1fecd79d6d50192f",
+  "earlier": "cc9e84677003397c47d874a5fb818c5525b85a71cc0b2a198c39a0d9a8bb8c7c",
+  "execution_allowed": false,
+  "flow": "79f864ed3bb5cb1d922d8eb004b3a10e8c67f3fe231dfd40e8997b1852f5d34c",
+  "flow_estimates": "a07b22639e14e8eee709e77c7d8faa021bd8e3bd52544c88bf99c6ce78496d16",
+  "future": {
+    "end": 1798789500,
+    "parent": "9db9a3dd685fa6ee771548418702c548752aaa4a1c977539b33d3610ae7becfb",
+    "rule": "Lock all fits before start. Replay only these two windows. Include every eligible launch even when empty. Same data source as previous protocols. No tuning.",
+    "slots": [
+      "20270101T054500Z_20270101T064500Z",
+      "20270101T064500Z_20270101T074500Z"
+    ],
+    "start": 1798782300
+  },
+  "knots": [
+    15,
+    20,
+    30,
+    45,
+    60,
+    80
+  ],
+  "known": "A favorable +80 order flow result and early retained control scores were already seen on overlapping dates. This is a new transformation on the same archive, not an independent trial.",
+  "method": "Same discrete count specification as the age-80 study, beginning at +15 and ending before +80. Fit three types of intensity from 875 histories to predict at least one external buy. Compare a fixed half blend vs 17-feature ridge and also show the unblended process. Use only [0,15) events and marginalize the 5s delivery gap.",
+  "paired": "6deda245a1790825ca1be5657e1e9aad6b95d6e4fb8c16d120a80d2222a9ce9c",
+  "primary": "Compare average Brier for external demand of half vs 17-feature ridge on the 615 later launches with paired intervals by issuer, only historical research. Use a separate supplemental frozen future comparison on the same last two windows as the demand study.",
+  "promotion": false,
+  "secondary": "Learn THREE early intensities from 1077 older histories, fixed before the 875 December launches used for training predictors of positive net payout and 20% drawdown incl. unknown outcomes for 1 TON. Compare addition of all three intensities to each of the 17-feature and retained controls, using original ridge settings. Include a paired comparison on the 465 later rows matching V3, with original and corrected labels. No post-selection, no trade, no adoption based on this study.",
+  "time_ns": 1798781362055344000,
+  "training": "Uranus v3.1 fee 3% launches only, no conditioning on subsequent +80 eligibility. Training period December 13–27, with 875 tokens, evaluation December 28–31 on 615, excluding only the existing masked risk and profit outcomes. Earlier June-November 1077 launches for intensity features alone."
+}

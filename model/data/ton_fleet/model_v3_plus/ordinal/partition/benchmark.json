@@ -1,0 +1,16 @@
+{
+  "code": "fa345cf4742ad365db52e3ad834a14d0cd41058b6a54a2fc3c6d098cdc3d1845",
+  "execution_allowed": false,
+  "measured": {
+    "max_ms": 10.551458,
+    "n": 1240,
+    "over_budget": 0,
+    "p50_ms": 0.916666,
+    "p95_ms": 2.672042,
+    "p99_ms": 9.584292
+  },
+  "network": false,
+  "pages": "Normalized gzip pages. One finalized deployment and its token transactions in [0,80).",
+  "pairs": 248,
+  "withheld": 0
+}

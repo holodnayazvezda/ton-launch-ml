@@ -1,0 +1,1028 @@
+{
+  "execution_allowed": false,
+  "input": "3c7e830cef4a6807183df31175b75c45d8ddc7812a43fe1d6de651cbbcd4f78a",
+  "metrics": {
+    "arms": {
+      "forest": {
+        "by_size": {
+          "100000000": {
+            "loss20": {
+              "actual_count": 569,
+              "ap": 0.964980180554,
+              "bias": -0.004170374298,
+              "brier": 0.055013361335,
+              "expected_count": 566.472753175647
+            },
+            "loss_known_joint": {
+              "actual_count": 551,
+              "ap": 0.947902340832,
+              "bias": 0.001354492404,
+              "brier": 0.077300577755,
+              "expected_count": 551.820822396665
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.11741286793,
+              "bias": 0.001270441469,
+              "brier": 0.009648465943,
+              "expected_count": 6.769887530089
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.085189669088,
+              "bias": -0.003465189643,
+              "brier": 0.004862378531,
+              "expected_count": 0.900095076216
+            },
+            "positive": {
+              "actual_count": 3,
+              "ap": 0.103024970672,
+              "bias": -0.000609286924,
+              "brier": 0.004762315379,
+              "expected_count": 2.630772124315
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          },
+          "1000000000": {
+            "loss20": {
+              "actual_count": 23,
+              "ap": 0.200677524678,
+              "bias": 0.009218683194,
+              "brier": 0.032855855767,
+              "expected_count": 28.586522015317
+            },
+            "loss_known_joint": {
+              "actual_count": 5,
+              "ap": 0.117122241087,
+              "bias": 0.014743549895,
+              "brier": 0.008023738907,
+              "expected_count": 13.934591236335
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.119562021119,
+              "bias": 0.001804347238,
+              "brier": 0.009630128782,
+              "expected_count": 7.093434426101
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.144211844695,
+              "bias": -0.002910594884,
+              "brier": 0.004852759563,
+              "expected_count": 1.236179500122
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.140541396799,
+              "bias": 0.007747185603,
+              "brier": 0.018586553234,
+              "expected_count": 16.694794475519
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          },
+          "2000000000": {
+            "loss20": {
+              "actual_count": 22,
+              "ap": 0.193538539519,
+              "bias": 0.007127607467,
+              "brier": 0.031607809037,
+              "expected_count": 26.31933012506
+            },
+            "loss_known_joint": {
+              "actual_count": 4,
+              "ap": 0.110062741313,
+              "bias": 0.012652474168,
+              "brier": 0.006469637378,
+              "expected_count": 11.667399346078
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.119562021119,
+              "bias": 0.001804347238,
+              "brier": 0.009630128782,
+              "expected_count": 7.093434426101
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.160096618357,
+              "bias": -0.002083455308,
+              "brier": 0.004834011902,
+              "expected_count": 1.737426083635
+            },
+            "positive": {
+              "actual_count": 13,
+              "ap": 0.131529081274,
+              "bias": 0.006097020587,
+              "brier": 0.020175547094,
+              "expected_count": 16.694794475519
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          },
+          "500000000": {
+            "loss20": {
+              "actual_count": 24,
+              "ap": 0.200973174144,
+              "bias": 0.012532300965,
+              "brier": 0.034053099024,
+              "expected_count": 31.594574384749
+            },
+            "loss_known_joint": {
+              "actual_count": 6,
+              "ap": 0.145615079365,
+              "bias": 0.018057167666,
+              "brier": 0.009386464058,
+              "expected_count": 16.942643605766
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.11741286793,
+              "bias": 0.001270441469,
+              "brier": 0.009648465943,
+              "expected_count": 6.769887530089
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.085189669088,
+              "bias": -0.003465189643,
+              "brier": 0.004862378531,
+              "expected_count": 0.900095076216
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.147895997057,
+              "bias": 0.004408267804,
+              "brier": 0.018518817828,
+              "expected_count": 14.671410289393
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          }
+        },
+        "fields": {
+          "loss20": 0.038382531291,
+          "loss_known_joint": 0.025295104524,
+          "miss": 0.009639297363,
+          "nominal20": 0.004852882132,
+          "positive": 0.015510808384,
+          "unresolved": 0.026477954048
+        },
+        "mean_brier": 0.020026429624
+      },
+      "gap": {
+        "by_size": {
+          "100000000": {
+            "loss20": {
+              "actual_count": 569,
+              "ap": 0.966001366768,
+              "bias": -0.006205570182,
+              "brier": 0.054081591293,
+              "expected_count": 565.23942446954
+            },
+            "loss_known_joint": {
+              "actual_count": 551,
+              "ap": 0.947706947797,
+              "bias": -0.000315019911,
+              "brier": 0.076848549249,
+              "expected_count": 550.80909793394
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.156310023153,
+              "bias": 0.003359634351,
+              "brier": 0.009210393365,
+              "expected_count": 8.035938416922
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.062626262626,
+              "bias": -0.003541145068,
+              "brier": 0.004878258171,
+              "expected_count": 0.854066088877
+            },
+            "positive": {
+              "actual_count": 3,
+              "ap": 0.090372474747,
+              "bias": -0.000799647413,
+              "brier": 0.004792236808,
+              "expected_count": 2.515413667784
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.260773548503,
+              "bias": -0.005890550271,
+              "brier": 0.026413971426,
+              "expected_count": 14.4303265356
+            }
+          },
+          "1000000000": {
+            "loss20": {
+              "actual_count": 23,
+              "ap": 0.201054416143,
+              "bias": 0.008740521837,
+              "brier": 0.032803593995,
+              "expected_count": 28.296756233279
+            },
+            "loss_known_joint": {
+              "actual_count": 5,
+              "ap": 0.113974153476,
+              "bias": 0.014631072108,
+              "brier": 0.008066354925,
+              "expected_count": 13.866429697679
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.168825218128,
+              "bias": 0.004334440105,
+              "brier": 0.009208899253,
+              "expected_count": 8.62667070379
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.083770365709,
+              "bias": -0.003001153803,
+              "brier": 0.004870239859,
+              "expected_count": 1.181300795307
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.143638779201,
+              "bias": 0.007183262016,
+              "brier": 0.018704658843,
+              "expected_count": 16.353056781615
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.260773548503,
+              "bias": -0.005890550271,
+              "brier": 0.026413971426,
+              "expected_count": 14.4303265356
+            }
+          },
+          "2000000000": {
+            "loss20": {
+              "actual_count": 22,
+              "ap": 0.198426585753,
+              "bias": 0.006703565496,
+              "brier": 0.031521862479,
+              "expected_count": 26.062360690669
+            },
+            "loss_known_joint": {
+              "actual_count": 4,
+              "ap": 0.111607142857,
+              "bias": 0.012594115767,
+              "brier": 0.006489134385,
+              "expected_count": 11.632034155069
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.168825218128,
+              "bias": 0.004334440105,
+              "brier": 0.009208899253,
+              "expected_count": 8.62667070379
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.098952224568,
+              "bias": -0.002176567615,
+              "brier": 0.004851643615,
+              "expected_count": 1.681000025424
+            },
+            "positive": {
+              "actual_count": 13,
+              "ap": 0.13438820349,
+              "bias": 0.005533096999,
+              "brier": 0.020293281682,
+              "expected_count": 16.353056781615
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.260773548503,
+              "bias": -0.005890550271,
+              "brier": 0.026413971426,
+              "expected_count": 14.4303265356
+            }
+          },
+          "500000000": {
+            "loss20": {
+              "actual_count": 24,
+              "ap": 0.207009239677,
+              "bias": 0.011887781239,
+              "brier": 0.033989276357,
+              "expected_count": 31.203995431014
+            },
+            "loss_known_joint": {
+              "actual_count": 6,
+              "ap": 0.137357707296,
+              "bias": 0.017778331511,
+              "brier": 0.009441881697,
+              "expected_count": 16.773668895414
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.156310023153,
+              "bias": 0.003359634351,
+              "brier": 0.009210393365,
+              "expected_count": 8.035938416922
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.062626262626,
+              "bias": -0.003541145068,
+              "brier": 0.004878258171,
+              "expected_count": 0.854066088877
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.162609368737,
+              "bias": 0.003849402813,
+              "brier": 0.018639053557,
+              "expected_count": 14.33273810496
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.260773548503,
+              "bias": -0.005890550271,
+              "brier": 0.026413971426,
+              "expected_count": 14.4303265356
+            }
+          }
+        },
+        "fields": {
+          "loss20": 0.038099081031,
+          "loss_known_joint": 0.025211480064,
+          "miss": 0.009209646309,
+          "nominal20": 0.004869599954,
+          "positive": 0.015607307723,
+          "unresolved": 0.026413971426
+        },
+        "mean_brier": 0.019901847751
+      },
+      "grid": {
+        "by_size": {
+          "100000000": {
+            "loss20": {
+              "actual_count": 569,
+              "ap": 0.969987761298,
+              "bias": -0.002510442221,
+              "brier": 0.053422884136,
+              "expected_count": 567.478672013867
+            },
+            "loss_known_joint": {
+              "actual_count": 551,
+              "ap": 0.948966644579,
+              "bias": -0.004760987287,
+              "brier": 0.076776716837,
+              "expected_count": 548.114841704232
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.232668307139,
+              "bias": 0.001846219296,
+              "brier": 0.00950996132,
+              "expected_count": 7.118808893205
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.091487455197,
+              "bias": -0.003327148136,
+              "brier": 0.004896241027,
+              "expected_count": 0.983748229721
+            },
+            "positive": {
+              "actual_count": 3,
+              "ap": 0.094547964113,
+              "bias": -0.000762770438,
+              "brier": 0.004800117984,
+              "expected_count": 2.5377611148
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.235939021915,
+              "bias": 0.002250545065,
+              "brier": 0.025403419321,
+              "expected_count": 19.363830309635
+            }
+          },
+          "1000000000": {
+            "loss20": {
+              "actual_count": 23,
+              "ap": 0.199644090493,
+              "bias": 0.008109414127,
+              "brier": 0.032699203751,
+              "expected_count": 27.91430496092
+            },
+            "loss_known_joint": {
+              "actual_count": 5,
+              "ap": 0.175248150542,
+              "bias": 0.007042512987,
+              "brier": 0.007602562894,
+              "expected_count": 9.267762870198
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.158408558502,
+              "bias": 0.002292854067,
+              "brier": 0.009461476553,
+              "expected_count": 7.38946956442
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.103893097643,
+              "bias": -0.002778727867,
+              "brier": 0.004882918618,
+              "expected_count": 1.316090912884
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.137820189484,
+              "bias": 0.005858288396,
+              "brier": 0.018464793749,
+              "expected_count": 15.55012276801
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.242754581063,
+              "bias": 0.00106690114,
+              "brier": 0.025431568231,
+              "expected_count": 18.646542090722
+            }
+          },
+          "2000000000": {
+            "loss20": {
+              "actual_count": 22,
+              "ap": 0.197393152199,
+              "bias": 0.006108269677,
+              "brier": 0.03134210708,
+              "expected_count": 25.701611424323
+            },
+            "loss_known_joint": {
+              "actual_count": 4,
+              "ap": 0.168849206349,
+              "bias": 0.006247521904,
+              "brier": 0.006222358868,
+              "expected_count": 7.785998273799
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.158408558502,
+              "bias": 0.002292854067,
+              "brier": 0.009461476553,
+              "expected_count": 7.38946956442
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.092720600785,
+              "bias": -0.001875466047,
+              "brier": 0.004874342095,
+              "expected_count": 1.863467575504
+            },
+            "positive": {
+              "actual_count": 13,
+              "ap": 0.131674910831,
+              "bias": 0.00420812338,
+              "brier": 0.020053221257,
+              "expected_count": 15.55012276801
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.231203398624,
+              "bias": -0.000139252227,
+              "brier": 0.025481415613,
+              "expected_count": 17.915613150524
+            }
+          },
+          "500000000": {
+            "loss20": {
+              "actual_count": 24,
+              "ap": 0.222544132391,
+              "bias": 0.009724428872,
+              "brier": 0.033870297709,
+              "expected_count": 29.893003896458
+            },
+            "loss_known_joint": {
+              "actual_count": 6,
+              "ap": 0.251091269841,
+              "bias": 0.010524936463,
+              "brier": 0.008672722213,
+              "expected_count": 12.378111496544
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.232668307139,
+              "bias": 0.001910976047,
+              "brier": 0.0095115615,
+              "expected_count": 7.15805148432
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.091430260047,
+              "bias": -0.003311483383,
+              "brier": 0.004896264335,
+              "expected_count": 0.993241069973
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.150459251014,
+              "bias": 0.002858860926,
+              "brier": 0.018457636233,
+              "expected_count": 13.732469720981
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.223621008307,
+              "bias": -0.000800507591,
+              "brier": 0.025540596024,
+              "expected_count": 17.514892399914
+            }
+          }
+        },
+        "fields": {
+          "loss20": 0.037833623169,
+          "loss_known_joint": 0.024818590203,
+          "miss": 0.009486118981,
+          "nominal20": 0.004887441519,
+          "positive": 0.015443942306,
+          "unresolved": 0.025464249797
+        },
+        "mean_brier": 0.019655660996
+      },
+      "roles": {
+        "by_size": {
+          "100000000": {
+            "loss20": {
+              "actual_count": 569,
+              "ap": 0.956295144403,
+              "bias": -0.001480063578,
+              "brier": 0.053779214418,
+              "expected_count": 568.103081471772
+            },
+            "loss_known_joint": {
+              "actual_count": 551,
+              "ap": 0.947491378997,
+              "bias": 0.004460323902,
+              "brier": 0.076579460285,
+              "expected_count": 553.702956284782
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.216113524352,
+              "bias": 0.001133294888,
+              "brier": 0.009554425625,
+              "expected_count": 6.686776702387
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.233296823658,
+              "bias": -0.003181201931,
+              "brier": 0.00478104072,
+              "expected_count": 1.072191629717
+            },
+            "positive": {
+              "actual_count": 3,
+              "ap": 0.19708994709,
+              "bias": -1.175399e-05,
+              "brier": 0.004629337755,
+              "expected_count": 2.992877082245
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.26887333924,
+              "bias": -0.00594038748,
+              "brier": 0.026356351609,
+              "expected_count": 14.400125186991
+            }
+          },
+          "1000000000": {
+            "loss20": {
+              "actual_count": 23,
+              "ap": 0.197033628618,
+              "bias": 0.009642169511,
+              "brier": 0.032867496375,
+              "expected_count": 28.843154723689
+            },
+            "loss_known_joint": {
+              "actual_count": 5,
+              "ap": 0.128294483294,
+              "bias": 0.015582556991,
+              "brier": 0.008048699453,
+              "expected_count": 14.443029536699
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.22534383813,
+              "bias": 0.001784869881,
+              "brier": 0.009519441864,
+              "expected_count": 7.08163114772
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.223130065099,
+              "bias": -0.002697936898,
+              "brier": 0.004780003428,
+              "expected_count": 1.365050239749
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.144117962655,
+              "bias": 0.007240612832,
+              "brier": 0.018109986138,
+              "expected_count": 16.387811375977
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.26887333924,
+              "bias": -0.00594038748,
+              "brier": 0.026356351609,
+              "expected_count": 14.400125186991
+            }
+          },
+          "2000000000": {
+            "loss20": {
+              "actual_count": 22,
+              "ap": 0.191117852955,
+              "bias": 0.007461454135,
+              "brier": 0.031690643996,
+              "expected_count": 26.521641205785
+            },
+            "loss_known_joint": {
+              "actual_count": 4,
+              "ap": 0.108080808081,
+              "bias": 0.013401841615,
+              "brier": 0.006604009891,
+              "expected_count": 12.121516018794
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.22534383813,
+              "bias": 0.001784869881,
+              "brier": 0.009519441864,
+              "expected_count": 7.08163114772
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.238095238095,
+              "bias": -0.00185668086,
+              "brier": 0.004754936099,
+              "expected_count": 1.874851398591
+            },
+            "positive": {
+              "actual_count": 13,
+              "ap": 0.134750178587,
+              "bias": 0.005590447815,
+              "brier": 0.019713775978,
+              "expected_count": 16.387811375977
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.26887333924,
+              "bias": -0.00594038748,
+              "brier": 0.026356351609,
+              "expected_count": 14.400125186991
+            }
+          },
+          "500000000": {
+            "loss20": {
+              "actual_count": 24,
+              "ap": 0.198673852623,
+              "bias": 0.012584242973,
+              "brier": 0.034052090704,
+              "expected_count": 31.626051241696
+            },
+            "loss_known_joint": {
+              "actual_count": 6,
+              "ap": 0.159636632431,
+              "bias": 0.018524630453,
+              "brier": 0.009438750297,
+              "expected_count": 17.225926054706
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.216113524352,
+              "bias": 0.001133294888,
+              "brier": 0.009554425625,
+              "expected_count": 6.686776702387
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.233296823658,
+              "bias": -0.003181201931,
+              "brier": 0.00478104072,
+              "expected_count": 1.072191629717
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.145225833451,
+              "bias": 0.004338924546,
+              "brier": 0.018052981759,
+              "expected_count": 14.629388275173
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.26887333924,
+              "bias": -0.00594038748,
+              "brier": 0.026356351609,
+              "expected_count": 14.400125186991
+            }
+          }
+        },
+        "fields": {
+          "loss20": 0.038097361373,
+          "loss_known_joint": 0.025167729982,
+          "miss": 0.009536933745,
+          "nominal20": 0.004774255242,
+          "positive": 0.015126520407,
+          "unresolved": 0.026356351609
+        },
+        "mean_brier": 0.019843192059
+      },
+      "roles_and_gap": {
+        "by_size": {
+          "100000000": {
+            "loss20": {
+              "actual_count": 569,
+              "ap": 0.964980180554,
+              "bias": -0.004170374298,
+              "brier": 0.055013361335,
+              "expected_count": 566.472753175647
+            },
+            "loss_known_joint": {
+              "actual_count": 551,
+              "ap": 0.947902340832,
+              "bias": 0.001354492404,
+              "brier": 0.077300577755,
+              "expected_count": 551.820822396665
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.11741286793,
+              "bias": 0.001270441469,
+              "brier": 0.009648465943,
+              "expected_count": 6.769887530089
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.085189669088,
+              "bias": -0.003465189643,
+              "brier": 0.004862378531,
+              "expected_count": 0.900095076216
+            },
+            "positive": {
+              "actual_count": 3,
+              "ap": 0.103024970672,
+              "bias": -0.000609286924,
+              "brier": 0.004762315379,
+              "expected_count": 2.630772124315
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          },
+          "1000000000": {
+            "loss20": {
+              "actual_count": 23,
+              "ap": 0.200677524678,
+              "bias": 0.009218683194,
+              "brier": 0.032855855767,
+              "expected_count": 28.586522015317
+            },
+            "loss_known_joint": {
+              "actual_count": 5,
+              "ap": 0.117122241087,
+              "bias": 0.014743549895,
+              "brier": 0.008023738907,
+              "expected_count": 13.934591236335
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.119562021119,
+              "bias": 0.001804347238,
+              "brier": 0.009630128782,
+              "expected_count": 7.093434426101
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.144211844695,
+              "bias": -0.002910594884,
+              "brier": 0.004852759563,
+              "expected_count": 1.236179500122
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.140541396799,
+              "bias": 0.007747185603,
+              "brier": 0.018586553234,
+              "expected_count": 16.694794475519
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          },
+          "2000000000": {
+            "loss20": {
+              "actual_count": 22,
+              "ap": 0.193538539519,
+              "bias": 0.007127607467,
+              "brier": 0.031607809037,
+              "expected_count": 26.31933012506
+            },
+            "loss_known_joint": {
+              "actual_count": 4,
+              "ap": 0.110062741313,
+              "bias": 0.012652474168,
+              "brier": 0.006469637378,
+              "expected_count": 11.667399346078
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.119562021119,
+              "bias": 0.001804347238,
+              "brier": 0.009630128782,
+              "expected_count": 7.093434426101
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.160096618357,
+              "bias": -0.002083455308,
+              "brier": 0.004834011902,
+              "expected_count": 1.737426083635
+            },
+            "positive": {
+              "actual_count": 13,
+              "ap": 0.131529081274,
+              "bias": 0.006097020587,
+              "brier": 0.020175547094,
+              "expected_count": 16.694794475519
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          },
+          "500000000": {
+            "loss20": {
+              "actual_count": 24,
+              "ap": 0.200973174144,
+              "bias": 0.012532300965,
+              "brier": 0.034053099024,
+              "expected_count": 31.594574384749
+            },
+            "loss_known_joint": {
+              "actual_count": 6,
+              "ap": 0.145615079365,
+              "bias": 0.018057167666,
+              "brier": 0.009386464058,
+              "expected_count": 16.942643605766
+            },
+            "miss": {
+              "actual_count": 6,
+              "ap": 0.11741286793,
+              "bias": 0.001270441469,
+              "brier": 0.009648465943,
+              "expected_count": 6.769887530089
+            },
+            "nominal20": {
+              "actual_count": 3,
+              "ap": 0.085189669088,
+              "bias": -0.003465189643,
+              "brier": 0.004862378531,
+              "expected_count": 0.900095076216
+            },
+            "positive": {
+              "actual_count": 12,
+              "ap": 0.147895997057,
+              "bias": 0.004408267804,
+              "brier": 0.018518817828,
+              "expected_count": 14.671410289393
+            },
+            "unresolved": {
+              "actual_count": 18,
+              "ap": 0.234612440168,
+              "bias": -0.005524866701,
+              "brier": 0.026477954048,
+              "expected_count": 14.651930778983
+            }
+          }
+        },
+        "fields": {
+          "loss20": 0.038382531291,
+          "loss_known_joint": 0.025295104524,
+          "miss": 0.009639297363,
+          "nominal20": 0.004852882132,
+          "positive": 0.015510808384,
+          "unresolved": 0.026477954048
+        },
+        "mean_brier": 0.020026429624
+      }
+    },
+    "fallback": {
+      "gap": 0,
+      "roles": 0,
+      "roles_and_gap": 606
+    },
+    "gap": {
+      "forest": {
+        "actual_count": 8,
+        "ap": 0.088265085772,
+        "bias": 0.005578126519,
+        "brier": 0.012782414244,
+        "expected_count": 11.380344670703
+      },
+      "process": {
+        "actual_count": 8,
+        "ap": 0.199612598831,
+        "bias": 0.010194730376,
+        "brier": 0.012641726429,
+        "expected_count": 14.178006607647
+      }
+    },
+    "mismatches": {
+      "miss_at_gap": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "miss_no_gap": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "n": 606,
+    "paired_miss": {
+      "difference": -0.000276472672,
+      "issuer": [
+        -0.001451621896,
+        0.000576422852
+      ],
+      "leave_one_day": {
+        "2026-12-28": -0.000413812362,
+        "2026-12-29": 0.000301974605,
+        "2026-12-30": -0.000624515466,
+        "2026-12-31": -0.000399887953
+      },
+      "omit_best_ten": 0.000484543353,
+      "utc_six_hour": [
+        -0.001561716716,
+        0.00058853598
+      ]
+    },
+    "test_group_support": [
+      503,
+      34,
+      61,
+      5,
+      0,
+      3
+    ],
+    "train_group_support": [
+      623,
+      72,
+      132,
+      8,
+      0,
+      12
+    ]
+  },
+  "operator": "2818e20a84e32e2b63e2896482140dd290282e562740628edbbf7a8ee14c6910",
+  "promotion": false,
+  "sample": "record",
+  "total": 606,
+  "training": false
+}
