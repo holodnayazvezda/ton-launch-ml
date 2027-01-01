@@ -9,26 +9,26 @@
 Откройте терминал в корне клонированного репозитория или распакованного архива. Для следующих команд достаточно Python 3.11 или новее. Сеть и установка пакетов не требуются.
 
 ```sh
-python3 module --mvp
-python3 module --validate
-python3 module --recorded
-python3 module --demo
-python3 module --case 1 --explain
-python3 module --cash --target-pct 10
-python3 module --grid --explain
-python3 module --distribution --target-pct 10
-python3 module --report
-python3 module --field --explain
+python3 model --mvp
+python3 model --validate
+python3 model --recorded
+python3 model --demo
+python3 model --case 1 --explain
+python3 model --cash --target-pct 10
+python3 model --grid --explain
+python3 model --distribution --target-pct 10
+python3 model --report
+python3 model --field --explain
 ```
 
-На macOS откройте [TON-V3-Plus.command](../../launch/TON-V3-Plus.command), на Linux запустите `./launch/ton-v3-plus.sh`. Оба файла передают аргументы в `python3 module`. Без аргументов запускается `--mvp`. Скрипты ищут Python в `module/.venv`, окружении в корне, активированном окружении и системных каталогах. Если в Finder виден только системный Python 3.9, можно указать интерпретатор явно, например `TON_PYTHON=/opt/homebrew/bin/python3 ./launch/TON-V3-Plus.command`. Если запуск двойным щелчком недоступен, используйте `python3 module`.
+На macOS откройте [TON-V3-Plus.command](../../launch/TON-V3-Plus.command), на Linux запустите `./launch/ton-v3-plus.sh`. Оба файла передают аргументы в `python3 model`. Без аргументов запускается `--mvp`. Скрипты ищут Python в `model/.venv`, окружении в корне, активированном окружении и системных каталогах. Если в Finder виден только системный Python 3.9, можно указать интерпретатор явно, например `TON_PYTHON=/opt/homebrew/bin/python3 ./launch/TON-V3-Plus.command`. Если запуск двойным щелчком недоступен, используйте `python3 model`.
 
-Для подробного показа запустите `python3 module --mvp --explain`. Под таблицей примера на 1 TON вы увидите веса V3 и двух дополнительных ансамблей. Строка с лучшей оценкой доходности объясняет решение о пропуске. С `--json` расчёт можно проверить для всех четырёх сумм в поле `positive_breakdown`.
+Для подробного показа запустите `python3 model --mvp --explain`. Под таблицей примера на 1 TON вы увидите веса V3 и двух дополнительных ансамблей. Строка с лучшей оценкой доходности объясняет решение о пропуске. С `--json` расчёт можно проверить для всех четырёх сумм в поле `positive_breakdown`.
 
 1. `--demo` вычисляет прогнозы заново по встроенным архивным примерам. Встречаются пропуски и расхождения чтений. Это штатные варианты ответа.
 2. `--case 1` показывает первый исторический сигнал наблюдения. Остальные номера до 323 включительно идут по времени. Сохранены прогнозы из соответствующего временного среза. Итоговый набор деревьев, который видел этот период при обучении, для этого примера не применяется.
 3. `--report` показывает ошибки V3 и проверяемого кандидата. Правый столбец указывает, какой прогноз попал в рабочий ответ. Правило отбора проверяется отдельно.
-4. `--json` выводит результат для программы. Например, `python3 module --case 1 --json`. Полная таблица измерений находится в `RESULTS.md` комплекта.
+4. `--json` выводит результат для программы. Например, `python3 model --case 1 --json`. Полная таблица измерений находится в `RESULTS.md` комплекта.
 5. `--recorded` открывает журнал реального запуска и показывает, когда удалось получить и записать прогноз. Это готовая запись для автономного показа. Пересчёт по сырым ответам доступен через `--replay`.
 6. `--explain` добавляет расчёт необходимого встречного спроса для каждого размера позиции. Его можно совмещать с `--demo`, `--case`, `--files` или `--bench`.
 7. `--grid` показывает вероятность чистого плюса, отказа, неопределённой выплаты и других исходов при четырёх суммах. Команда `--grid --report` показывает, как часто прогноз сбывался в декабре.
@@ -38,7 +38,7 @@ python3 module --field --explain
 
 С `--field --explain` модель пересчитывает каждый новый запуск по сохранённым признакам. Сначала она оценивает все срезы на 15-й секунде. Затем читает продолжение до 80-й секунды только для запусков из окна повторного наблюдения. Последними она открывает сохранённые прогнозы и выплаты и проверяет совпадение. Строка консоли показывает вероятность чистого плюса и финансовый результат условной попытки на 1 TON. `--field --explain --json` возвращает `launches.original` и `launches.extension`. Каждый элемент содержит время UTC, хеш токена, решение и поля `age15` и `age80`. Поле `confirmed` указывает, удалось ли своевременно подтвердить соответствующий прогноз при наблюдении. Значение `age80: null` означает выход за пределы выборки второго среза. Результат в `by_nanoton` для каждой доступной суммы указан в нанотонах в `simulated_pnl_nanoton`. Для случая `unknown` учтено полное списание, для `bounded` взята нижняя граница. Ставки и два времени входа образуют альтернативные сценарии.
 
-Проверить прогнозы, временные срезы и соответствие четырёх сумм у сравниваемых моделей можно командой `python3 module/tests/check.py`. Она работает без интернета.
+Проверить прогнозы, временные срезы и соответствие четырёх сумм у сравниваемых моделей можно командой `python3 model/tests/check.py`. Она работает без интернета.
 
 ### Что показать на защите
 
@@ -50,7 +50,7 @@ python3 module --field --explain
 
 ### Как проверить числа на многих токенах
 
-Запустите `python3 module --report --explain`. В конце отчёта две таблицы для 1 TON. Каждая строка задаёт диапазон прогнозов чистого плюса. Числитель показывает, сколько попыток оказалось положительными в симуляции. Знаменатель показывает, сколько прогнозов попало в диапазон. Соседние столбцы показывают среднюю вероятность, фактическую частоту и среднюю ограниченную доходность. «Нет примеров» означает, что точность для этой группы неизвестна.
+Запустите `python3 model --report --explain`. В конце отчёта две таблицы для 1 TON. Каждая строка задаёт диапазон прогнозов чистого плюса. Числитель показывает, сколько попыток оказалось положительными в симуляции. Знаменатель показывает, сколько прогнозов попало в диапазон. Соседние столбцы показывают среднюю вероятность, фактическую частоту и среднюю ограниченную доходность. «Нет примеров» означает, что точность для этой группы неизвестна.
 
 Для обработки в коде добавьте `--json`. В `reliability.age15` и `reliability.age80` ключом служит строка с суммой в нанотонах. `bins` содержит только показываемые оценки, `displayed` — их сводку. `hidden_inconsistent` считает скрытые значения, `all` сохраняет сводку по всем рассчитанным вариантам, `ece` даёт взвешенную среднюю абсолютную разницу между прогнозом и частотой по видимым группам. Разбиение на интервалы влияет на ECE. В пустых группах доля и ошибка равны `null`. Это описательная статистика без повторного обучения.
 
@@ -76,16 +76,16 @@ python3 module --field --explain
 ### Как прочитать противоречивый прогноз
 
 ```sh
-python3 module --joint
-python3 module --joint --case 1 --json
-python3 module --joint --report
+python3 model --joint
+python3 model --joint --case 1 --json
+python3 model --joint --report
 ```
 
 Без аргументов `--joint` пересчитывает первый срез демонстрационного запуска из `--mvp`. Оценки шанса чистого плюса для 0,1 TON и устойчивого роста не согласуются. Если получилось заработать минимум 20% при всех моделируемых задержках, должен остаться и плюс с расходами. В исходной записи первый шанс равен 0,189%, второй 0,270%. Ближайшее совместимое решение даёт для обоих около 0,230%. Для остальных трёх размеров на этом запуске изменений нет.
 
 Звёздочка означает, что одна или несколько оценок изменены. В JSON `raw` содержит исходные числа, `joint` — согласованные. Поле `positive_interval_if_others_fixed` показывает допустимые границы для одной только вероятности плюса при фиксированных остальных пяти оценках. Если там `null`, исправлять лишь её недостаточно. Границы отражают логику симулятора, их нельзя читать как статистический доверительный интервал.
 
-Команда также принимает `--files FACTORY PREFIX15`. Если истёк лимит расчёта или базовая модель отказала, дополнительный прогноз не отображается. Решение `original_policy` остаётся исходным решением V3. Метод не выбирает сумму или момент сделки и не меняет записанные ответы. При повторном обучении проверку запускает `python3 module/tests/check.py --refit`.
+Команда также принимает `--files FACTORY PREFIX15`. Если истёк лимит расчёта или базовая модель отказала, дополнительный прогноз не отображается. Решение `original_policy` остаётся исходным решением V3. Метод не выбирает сумму или момент сделки и не меняет записанные ответы. При повторном обучении проверку запускает `python3 model/tests/check.py --refit`.
 
 ### Выбор порога в режиме `--cash`
 
@@ -97,7 +97,7 @@ python3 module --joint --report
 
 - `quantiles_nanoton` и `p_reach_net` содержат первый вариант денежных оценок. В поле `depth` лежат уточнённые значения, которые видны в терминале. Среднее и вероятность чистых +20% совпадают.
 - `depth.ordinary_exit` задаёт дополнительный сценарий при полном выходе на прежней кривой либо отказе или списании. Когда одна из обычных оценок попадает в недостижимый промежуток, программа показывает уточнение. При миграции цена другой площадки неизвестна.
-- Условная проекция сохраняет среднее, но может менять оценку риска. Вероятность неопределённой выплаты `p_writeoff` не следует заменять показателем `mass_at_minimum`. Условия и численные результаты проверяются командой `python3 module --cash --report`.
+- Условная проекция сохраняет среднее, но может менять оценку риска. Вероятность неопределённой выплаты `p_writeoff` не следует заменять показателем `mass_at_minimum`. Условия и численные результаты проверяются командой `python3 model --cash --report`.
 
 ## Повторная оценка на 80-й секунде
 
@@ -139,17 +139,17 @@ python3 module --joint --report
 Проверенная среда использует Python 3.13.5. Для чтения сырых страниц дополнительно нужен пакет `pytoniq-core==0.2.1`. При установке зависимостей pip может обращаться в сеть.
 
 ```sh
-python3 -m venv module/.venv
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python module --bench 5
-module/.venv/bin/python module --dual --bench 50
-module/.venv/bin/python module --cash --bench 5
-module/.venv/bin/python module --replay module/src/data/ton_fleet/model_v3_plus/onair/trial01 --explain
-sample=module/src/data/ton_fleet/model_v3_plus/example_dual
-module/.venv/bin/python module --files "$sample/factory.bin" "$sample/first.bin" --json
-module/.venv/bin/python module --cash --target-pct 10 --files "$sample/factory.bin" "$sample/first.bin" --json
-module/.venv/bin/python module --grid --explain --files "$sample/factory.bin" "$sample/second.bin" --json
-module/.venv/bin/python module --distribution --target-pct 5 --files "$sample/factory.bin" "$sample/second.bin" --json
+python3 -m venv model/.venv
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python model --bench 5
+model/.venv/bin/python model --dual --bench 50
+model/.venv/bin/python model --cash --bench 5
+model/.venv/bin/python model --replay model/src/data/ton_fleet/model_v3_plus/onair/trial01 --explain
+sample=model/src/data/ton_fleet/model_v3_plus/example_dual
+model/.venv/bin/python model --files "$sample/factory.bin" "$sample/first.bin" --json
+model/.venv/bin/python model --cash --target-pct 10 --files "$sample/factory.bin" "$sample/first.bin" --json
+model/.venv/bin/python model --grid --explain --files "$sample/factory.bin" "$sample/second.bin" --json
+model/.venv/bin/python model --distribution --target-pct 5 --files "$sample/factory.bin" "$sample/second.bin" --json
 ```
 
 Эти команды работают с файлами из распакованного архива. Режим `--replay` проверяет полный журнал одного сеанса. Четыре команды с `--files` используют отдельный запуск с хешем, начинающимся на `437ecc957665`. Содержимое страниц `first.bin` и `second.bin` у этого токена совпало, так как между срезами у контракта не было новых операций. Одну раннюю страницу нельзя автоматически считать подтверждением покрытия 80 секунд для другого запуска.
@@ -162,17 +162,17 @@ module/.venv/bin/python module --distribution --target-pct 5 --files "$sample/fa
 
 ## Наблюдение с записью доказательств
 
-Если источник данных уже работает в вашем Python-процессе, используйте `ton_v3_plus.local_api.Session` из каталога `module/src`. Загрузите модели один раз. Метод `forecast` принимает страницы в памяти и требует явно указать, до какого момента собраны операции. Команда `../.venv/bin/python -m ton_v3_plus.local_demo` из каталога `module/src` показывает на одном архивном токене оба прогноза. Условия и обработка ошибок описаны в `API.md`.
+Если источник данных уже работает в вашем Python-процессе, используйте `ton_v3_plus.local_api.Session` из каталога `model/src`. Загрузите модели один раз. Метод `forecast` принимает страницы в памяти и требует явно указать, до какого момента собраны операции. Команда `../.venv/bin/python -m ton_v3_plus.local_demo` из каталога `model/src` показывает на одном архивном токене оба прогноза. Условия и обработка ошибок описаны в `API.md`.
 
 На macOS и Linux следующая команда запрашивает публичные страницы TON и создаёт **новый** каталог. Для остановки нажмите Ctrl+C. Длительность можно выбрать от 30 до 7200 секунд. Код наблюдения не запрашивает ключи и не размещает ордеров.
 
 ```sh
-module/.venv/bin/python module --observe ../session-01 --seconds 600
-module/.venv/bin/python module --replay ../session-01
-module/.venv/bin/python module --observe ../session-02 --dual --seconds 600
-module/.venv/bin/python module --replay ../session-02
-module/.venv/bin/python module --replay ../session-02 --explain
-module/.venv/bin/python module --replay ../session-02 --explain --json > ../results-02.json
+model/.venv/bin/python model --observe ../session-01 --seconds 600
+model/.venv/bin/python model --replay ../session-01
+model/.venv/bin/python model --observe ../session-02 --dual --seconds 600
+model/.venv/bin/python model --replay ../session-02
+model/.venv/bin/python model --replay ../session-02 --explain
+model/.venv/bin/python model --replay ../session-02 --explain --json > ../results-02.json
 ```
 
 Наблюдатель проверяет Factory, запрашивает подтверждение активации и пытается прочитать тот же отрезок первых 15 секунд в моменты +15, +17, +19. Он соблюдает паузы и увеличивает ожидание при временных ошибках. Время сдачи ответа фиксируется после локальной записи и повторного чтения файла прогноза. Если индексатор задержал транзакцию, локальная скорость инференса этого не исправит. Задержка часов самого Mac относительно UTC отдельно не доказана.
@@ -195,11 +195,11 @@ module/.venv/bin/python module --replay ../session-02 --explain --json > ../resu
 4. В дальнейшем `--check-demand` заново проверит исходный журнал и архив результатов локально. Храните обе папки. Ничего из них не требуется отправлять в GitHub.
 
 ```sh
-module/.venv/bin/python module --observe ../session-02 --dual --seconds 600
-module/.venv/bin/python module --replay ../session-02 --explain
-module/.venv/bin/python module --capture-demand ../session-02 ../outcomes-02
-module/.venv/bin/python module --check-demand ../session-02 ../outcomes-02
-module/.venv/bin/python module --check-demand ../session-02 ../outcomes-02 --json > ../demand-02.json
+model/.venv/bin/python model --observe ../session-02 --dual --seconds 600
+model/.venv/bin/python model --replay ../session-02 --explain
+model/.venv/bin/python model --capture-demand ../session-02 ../outcomes-02
+model/.venv/bin/python model --check-demand ../session-02 ../outcomes-02
+model/.venv/bin/python model --check-demand ../session-02 ../outcomes-02 --json > ../demand-02.json
 ```
 
 Сценарий рассчитан на macOS и Linux с установленным `requirements.txt`. Папка для новых результатов должна отсутствовать и находиться за пределами исходного журнала. По последней подходящей активации выжидаем 1 025 секунд. Это выбранный запас для индексации. При раннем вызове команда выведет время повторной попытки в UTC, завершится с кодом 3 и не будет делать запросы. Если подходящих запусков нет, создаётся пустой отчёт без сетевых обращений.
@@ -215,10 +215,10 @@ module/.venv/bin/python module --check-demand ../session-02 ../outcomes-02 --jso
 В архив включены матрицы признаков, зафиксированные веса, контрольные прогнозы и календарь разбиений. Для проверки выберите Python 3.13.5 с теми же версиями библиотек.
 
 ```sh
-python3 -m venv module/.venv
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -IB module/tools/audit_pipeline.py
-module/.venv/bin/python -IB module/tests/check.py --refit
+python3 -m venv model/.venv
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -IB model/tools/audit_pipeline.py
+model/.venv/bin/python -IB model/tests/check.py --refit
 ```
 
 `audit_pipeline.py` печатает размеры матриц, число срезов, итоги отбора и Brier по исходной и принятой версиям. Эта же проверка включена в `check.py --refit`. [Длительные команды walk](PIPELINE.md#что-воспроизводится-из-репозитория) повторяют обучение ансамблей на каждом срезе отдельно.
@@ -226,7 +226,7 @@ module/.venv/bin/python -IB module/tests/check.py --refit
 Чтобы повторить отдельные этапы, выполните нужные команды из каталога исходников модели.
 
 ```sh
-cd module/src
+cd model/src
 ../.venv/bin/python -m ton_v3_plus.reproduce backtest
 ../.venv/bin/python -m ton_v3_plus.reproduce refit
 ../.venv/bin/python -m ton_v3_plus.grid_replay --refit
@@ -257,7 +257,7 @@ cd module/src
 
 `parent_fee` повторяет переобучение V3 с уточнёнными выплатами. `resolution` фиксирует одинаковые исходы у обеих моделей и заново оценивает распределение на 154 датах и на 502 поздних запусках. Ключ `--full` дополнительно меняет обученные прогнозы. `flow_fit` проверяет, помогли ли сведения о покупателях и создателях, известные до запуска. Эти эксперименты не изменяют рабочие веса.
 
-`grid_replay --refit` воспроизводит 24 регрессии рабочей сетки, по шесть событий для каждой из четырёх сумм, и три контрольные регрессии для 1 TON. Поэтому проверка сообщает о 27 моделях. `distribution_replay` заново строит 96 деревьев, проверяет их структуру и сравнивает ошибки на 606 запусках. Для проверки только сохранённых прогнозов опустите `--refit`. Зависимости из `module/requirements.txt` нужны для расчёта распределений и повторного обучения.
+`grid_replay --refit` воспроизводит 24 регрессии рабочей сетки, по шесть событий для каждой из четырёх сумм, и три контрольные регрессии для 1 TON. Поэтому проверка сообщает о 27 моделях. `distribution_replay` заново строит 96 деревьев, проверяет их структуру и сравнивает ошибки на 606 запусках. Для проверки только сохранённых прогнозов опустите `--refit`. Зависимости из `model/requirements.txt` нужны для расчёта распределений и повторного обучения.
 
 Снимок известных участников фиксирован на 29 декабря 2026 года, 00:00 UTC. Для нового участника используются признаки отсутствия истории. Офлайн-сборка не пополняет справочник автоматически. Для независимого восстановления истории из сырых данных нужен отдельный исследовательский архив. В ZIP нет ключей проекта и полученных при досборе сырых ответов по кошелькам. Хеши адресов служат для сопоставления записей и не гарантируют анонимности.
 

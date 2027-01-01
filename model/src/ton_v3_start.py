@@ -15,7 +15,7 @@ def main():
         return 2
     base = Path(__file__).resolve().parent
     if not (base / "ton_v3/__init__.py").is_file():
-        print("Проверьте наличие module/src/ton_v3.", file=sys.stderr)
+        print("Проверьте наличие model/src/ton_v3.", file=sys.stderr)
         return 2
     sys.path.insert(0, str(base))
     sys.addaudithook(block_network)

@@ -9,10 +9,10 @@
 Выполните команды из корня репозитория. Для встроенных примеров достаточно Python 3.11 или новее.
 
 ```sh
-python3 -B module/src/ton_v3_start.py
-python3 -B module/src/ton_v3_start.py --case 1 --profit
-python3 -B module/src/ton_v3_start.py --case 26
-python3 -B module/src/ton_v3_start.py --report
+python3 -B model/src/ton_v3_start.py
+python3 -B model/src/ton_v3_start.py --case 1 --profit
+python3 -B model/src/ton_v3_start.py --case 26
+python3 -B model/src/ton_v3_start.py --report
 ```
 
 Первая попытка показывает прогноз до сделки и её исход в симуляции. Попытка 26 показывает, почему портфель остановился. Все попытки доступны через `--paper`. Флаг `--profit` добавляет исследовательскую оценку шанса любого плюса после расходов. Её устойчивость пока не подтверждена. Она не участвует в отборе.
@@ -26,19 +26,19 @@ python3 -B module/src/ton_v3_start.py --report
 Для работы с исходными страницами нужен pytoniq-core. Подготовка окружения в распакованном каталоге проверена с Python 3.13.5. Установка зависимостей может использовать сеть.
 
 ```sh
-python3 -m venv module/.venv
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -B module/src/ton_v3_start.py --check-raw
-module/.venv/bin/python -B module/src/ton_v3_start.py --validate
-module/.venv/bin/python -B module/src/ton_v3_start.py --bench --profit --repeat 10
+python3 -m venv model/.venv
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -B model/src/ton_v3_start.py --check-raw
+model/.venv/bin/python -B model/src/ton_v3_start.py --validate
+model/.venv/bin/python -B model/src/ton_v3_start.py --bench --profit --repeat 10
 ```
 
 Проверка `--validate` заново вычисляет 91 прогноз по ранним транзакциям и сопоставляет с сохранёнными исходами. Здесь не требуется доступ к TON Center. Замер `--bench` включает чтение файлов, проверку, декодирование и модель на все суммы. Для проверки одного запуска и обработки нескольких используйте следующие команды из папки распакованного архива.
 
 ```sh
-d=module/src/data/ton_fleet/model_v3/validation/archival
-module/.venv/bin/python -B module/src/ton_v3_start.py --files "$d/001-factory.bin" "$d/001-prefix.bin" --profit
-module/.venv/bin/python -B module/src/ton_v3_start.py --batch "$d/jobs.jsonl" --log forecasts.jsonl
+d=model/src/data/ton_fleet/model_v3/validation/archival
+model/.venv/bin/python -B model/src/ton_v3_start.py --files "$d/001-factory.bin" "$d/001-prefix.bin" --profit
+model/.venv/bin/python -B model/src/ton_v3_start.py --batch "$d/jobs.jsonl" --log forecasts.jsonl
 ```
 
 Журнал создаётся только под новым именем. Для постоянного процесса используйте `--stdin` и передавайте по одному JSON-объекту на строку. Пример для файлов в текущей папке приведён ниже.
@@ -49,7 +49,7 @@ module/.venv/bin/python -B module/src/ton_v3_start.py --batch "$d/jobs.jsonl" --
 
 Входные файлы содержат JSON с массивом `transactions`. Первый файл содержит транзакцию фабрики, второй — все транзакции контракта от активации до начала 15-й секунды, без будущих данных. Допускается от одного до трёх чтений одного запуска. В каждом чтении можно передать `sha256` из двух строк в порядке factory, prefix. Для `--batch` пути считаются от каталога файла заданий. Для `--stdin` они считаются от рабочей папки. Пример с контрольными суммами находится в `jobs.jsonl`. Повреждённая строка получает статус `invalid`, обработка продолжается. Код возврата 1 сообщает о таких ошибках или непройденном тесте скорости, 2 — о проблеме запуска либо комплекта.
 
-В Python добавьте папку `module/src` в путь импорта или запускайте из неё. Создайте сессию один раз на рабочий процесс. Для собственных входов используйте этот интерфейс с проверкой времени.
+В Python добавьте папку `model/src` в путь импорта или запускайте из неё. Создайте сессию один раз на рабочий процесс. Для собственных входов используйте этот интерфейс с проверкой времени.
 
 ```python
 from pathlib import Path
@@ -67,12 +67,12 @@ print(row["v3"]["by_nanoton"])
 ## Проверка обучения
 
 ```sh
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -B module/src/ton_v3_start.py --backtest
-module/.venv/bin/python -B module/src/ton_v3_start.py --refit
-module/.venv/bin/python -B module/src/ton_v3_start.py --rebuild-profit
-module/.venv/bin/python -B module/src/ton_v3_start.py --walk
-(cd module/src && ../.venv/bin/python -B -m unittest -q test_ton_v2 test_ton_v3)
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -B model/src/ton_v3_start.py --backtest
+model/.venv/bin/python -B model/src/ton_v3_start.py --refit
+model/.venv/bin/python -B model/src/ton_v3_start.py --rebuild-profit
+model/.venv/bin/python -B model/src/ton_v3_start.py --walk
+(cd model/src && ../.venv/bin/python -B -m unittest -q test_ton_v2 test_ton_v3)
 ```
 
 `--backtest` проверяет метрики и политику на сохранённых прогнозах. `--refit` обучает оба конечных леса заново и сравнивает с переносимыми весами. `--walk` повторяет также все 154 временных среза для обоих лесов. На тестовой машине это заняло около восьми минут. Используются подготовленные матрицы и замороженные прогнозы V2. Первичная база блокчейна в архив не входит. Веса на диске не перезаписываются. Для сравнения см. [описание V2](TON_V2.md).

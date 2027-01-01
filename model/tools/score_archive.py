@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(ROOT), str(ROOT / "module/src")]
+sys.path[:0] = [str(ROOT), str(ROOT / "model/src")]
 sys.dont_write_bytecode = True
 
 from collector.core import demo, store
@@ -78,7 +78,7 @@ if __name__ == "__main__":
     except ArchiveError as exc:
         print(str(exc), file=sys.stderr)
     except ImportError:
-        print("Установите зависимости из module/requirements.txt.", file=sys.stderr)
+        print("Установите зависимости из model/requirements.txt.", file=sys.stderr)
     except (
         OSError,
         sqlite3.Error,

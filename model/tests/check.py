@@ -12,7 +12,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "module/src"
+SRC = ROOT / "model/src"
 DATA = SRC / "data/ton_fleet/model_v3_plus"
 SIZES = {"100000000", "500000000", "1000000000", "2000000000"}
 REPLAY = (
@@ -122,7 +122,7 @@ def run(args, folder=ROOT, *, portable=True):
 
 
 def predict(*args):
-    out = json.loads(run(["module", *args, "--json"]))
+    out = json.loads(run(["model", *args, "--json"]))
     require(out["execution_allowed"] is False, args)
     return out
 
@@ -199,7 +199,7 @@ def verify_followups():
 
 
 def quick():
-    for suite in ("collector/tests", "module/tests"):
+    for suite in ("collector/tests", "model/tests"):
         run(["-m", "unittest", "discover", "-s", suite, "-t", ".", "-q"])
     release = read(DATA / "runtime/release.json")
     require(
@@ -379,7 +379,7 @@ def full():
         prediction = json.loads(
             run(
                 [
-                    "module",
+                    "model",
                     "--files",
                     str(base / "factory.json"),
                     str(base / "first.json"),
@@ -396,7 +396,7 @@ def full():
         archived = json.loads(
             run(
                 [
-                    "module/tools/score_archive.py",
+                    "model/tools/score_archive.py",
                     "--db",
                     str(base / "demo.sqlite3"),
                     "--account",
@@ -427,9 +427,9 @@ def full():
             ),
             "SQLite and file forecasts disagree",
         )
-    run(["-m", "unittest", "-q", "module.tests.pipeline_cases"], portable=False)
+    run(["-m", "unittest", "-q", "model.tests.pipeline_cases"], portable=False)
     run(["-m", "unittest", "-q", "test_ton_v2", "test_ton_v3"], SRC, portable=False)
-    audit = json.loads(run(["module/tools/audit_pipeline.py"], portable=False))
+    audit = json.loads(run(["model/tools/audit_pipeline.py"], portable=False))
     require(
         audit["folds"] == 154
         and audit["fit_tokens"] == 11621
@@ -445,7 +445,7 @@ def full():
     run(["ton_v3_start.py", "--refit", "--json"], SRC, portable=False)
     run(["ton_v3_start.py", "--backtest", "--json"], SRC, portable=False)
     run(["-m", "ton_v3_plus.local_demo"], SRC, portable=False)
-    performance = json.loads(run(["module", "--bench", "2", "--dual", "--json"], portable=False))
+    performance = json.loads(run(["model", "--bench", "2", "--dual", "--json"], portable=False))
     require(
         not performance["execution_allowed"]
         and performance["network_requests"] == 0
@@ -462,7 +462,7 @@ def full():
     example = DATA / "onair/trial01"
     reviewed = json.loads(
         run(
-            ["module", "--replay", str(example), "--explain", "--json"],
+            ["model", "--replay", str(example), "--explain", "--json"],
             portable=False,
         )
     )
@@ -493,7 +493,7 @@ def main():
     parser.add_argument(
         "--refit",
         action="store_true",
-        help="Запустить также тесты, контрольные сравнения и повторное обучение. Установите module/requirements.txt.",
+        help="Запустить также тесты, контрольные сравнения и повторное обучение. Установите model/requirements.txt.",
     )
     args = parser.parse_args()
     if sys.version_info < (3, 11):  # noqa: UP036

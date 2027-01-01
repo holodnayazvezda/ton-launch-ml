@@ -13,7 +13,7 @@ def main():
     sys.dont_write_bytecode = True
     base = Path(__file__).resolve().parent / "src"
     if base.resolve() != base or not (base / "ton_v3_plus/__init__.py").is_file():
-        print("Не найден исходный код в module/src/ton_v3_plus.", file=sys.stderr)
+        print("Не найден исходный код в model/src/ton_v3_plus.", file=sys.stderr)
         return 2
     sys.path.insert(0, str(base))
     from ton_v2.release import Reject
@@ -41,7 +41,7 @@ if __name__ == "__main__":
         raise SystemExit(main())
     except ImportError as exc:
         print(
-            f"Модуль {exc.name} не загружен. Проверьте module/requirements.txt.",
+            f"Модуль {exc.name} не загружен. Проверьте model/requirements.txt.",
             file=sys.stderr,
         )
         raise SystemExit(2) from None

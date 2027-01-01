@@ -8,7 +8,7 @@
 
 ## Один токен от входа до ответа
 
-Из корня репозитория запустите `python3 -ISB module --mvp --explain`. У этого примера активация контракта произошла 1 января 2027 в 05:28:44 UTC. Разберём сумму 1 TON.
+Из корня репозитория запустите `python3 -ISB model --mvp --explain`. У этого примера активация контракта произошла 1 января 2027 в 05:28:44 UTC. Разберём сумму 1 TON.
 
 | Время UTC | Что происходит | Какие сведения доступны |
 |---|---|---|
@@ -23,7 +23,7 @@
 
 Для этой же суммы в [Python API](API.md) есть **две оценки доходности**. Значение `policy_capped_roi` равно примерно −7,17% и участвует в отборе. Значение `mean_capped_roi` равно примерно −8,02% и получается из распределения выплат `cash15`. Колонка «Итог TON» в демонстрации показывает восстановленный результат симуляции. При `skip` баланс гипотетического портфеля от этого запуска не меняется.
 
-[Код примера](../src/ton_v3_plus/exhibit.py) сначала передаёт моделям подготовленные входы из [input.json](../src/data/ton_fleet/model_v3_plus/example_dual/input.json), сверяет прогнозы с записью и лишь затем читает [observed.json](../src/data/ton_fleet/model_v3_plus/example_dual/observed.json). Для сравнения `python3 -ISB module --case 1 --explain` покажет исторический `watch` для 2 TON. Примеры `--case` заранее отобраны из `watch`. Частоту срабатывания по ним оценивать нельзя.
+[Код примера](../src/ton_v3_plus/exhibit.py) сначала передаёт моделям подготовленные входы из [input.json](../src/data/ton_fleet/model_v3_plus/example_dual/input.json), сверяет прогнозы с записью и лишь затем читает [observed.json](../src/data/ton_fleet/model_v3_plus/example_dual/observed.json). Для сравнения `python3 -ISB model --case 1 --explain` покажет исторический `watch` для 2 TON. Примеры `--case` заранее отобраны из `watch`. Частоту срабатывания по ним оценивать нельзя.
 
 ## Два пути данных
 
@@ -174,10 +174,10 @@ flowchart TD
 Установите пакеты из корня проекта в отдельное окружение. Для полного совпадения с исходным расчётом использовался Python 3.13.5.
 
 ```sh
-python3 -m venv module/.venv
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -IB module/tools/audit_pipeline.py
-module/.venv/bin/python -IB module/tests/check.py --refit
+python3 -m venv model/.venv
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -IB model/tools/audit_pipeline.py
+model/.venv/bin/python -IB model/tests/check.py --refit
 ```
 
 [Аудит](../tools/audit_pipeline.py) проверяет границы 154 срезов, полноту разбиения, соответствие меток и сумм, равный вес запусков и порядок признаков по всем строкам обоих ансамблей. Для каждого исторического запуска он пересчитывает правило по весам его периода. На 30 937 профилях сравнивает с независимым расчётом V2 четыре неизменённых выхода — ROI, риск, номинальный и устойчивый рост. Затем сверяет конкретные пары «токен и сумма» в порядке отбора и заново вычисляет Brier. Расчёт начинается с опубликованных матриц. Аудит по ним не может подтвердить полноту исходного индекса или время доставки каждого ответа.
@@ -187,7 +187,7 @@ module/.venv/bin/python -IB module/tests/check.py --refit
 Для полного повторного обучения на каждом срезе выполните отдельные длительные команды. Они не заменяют опубликованные веса.
 
 ```sh
-cd module/src
+cd model/src
 ../.venv/bin/python -B -m ton_v2.refit --walk
 ../.venv/bin/python -B ton_v3_start.py --walk
 ../.venv/bin/python -B -m ton_v3_plus.reproduce walk

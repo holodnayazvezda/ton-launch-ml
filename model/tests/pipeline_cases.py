@@ -13,8 +13,8 @@ from unittest.mock import patch
 import numpy as np
 
 from collector.core import demo, pages, plan, store
-from module.tools import audit_pipeline as audit
-from module.tools import score_archive
+from model.tools import audit_pipeline as audit
+from model.tools import score_archive
 
 
 class PipelineChecks(unittest.TestCase):

@@ -27,10 +27,10 @@ class RepositoryTests(unittest.TestCase):
         for folder in (
             ROOT,
             ROOT / "collector",
-            ROOT / "module",
-            ROOT / "module/docs",
-            ROOT / "module/docs/history",
-            ROOT / "module/src",
+            ROOT / "model",
+            ROOT / "model/docs",
+            ROOT / "model/docs/history",
+            ROOT / "model/src",
         ):
             for path in folder.glob("*.md"):
                 for link in re.findall(r"\]\(([^)\s]+)\)", path.read_text("utf-8")):
@@ -44,7 +44,7 @@ class RepositoryTests(unittest.TestCase):
                             self.assertIn(fragment, headings(dest))
 
     def test_monthly_metrics(self):
-        report = run_json("module/tools/metrics.py", "--json")
+        report = run_json("model/tools/metrics.py", "--json")
         self.assertFalse(report["execution_allowed"])
         self.assertEqual(
             report["rolling_total"],

@@ -10,7 +10,7 @@ if [ -n "${TON_PYTHON:-}" ]; then
     py=$(command -v "$TON_PYTHON" || :)
 else
     py=""
-    for candidate in "$root/module/.venv/bin/python" "$root/.venv/bin/python" \
+    for candidate in "$root/model/.venv/bin/python" "$root/.venv/bin/python" \
         "${VIRTUAL_ENV:+$VIRTUAL_ENV/bin/python}" "$(command -v python3 || :)" \
         /opt/homebrew/bin/python3 /usr/local/bin/python3 \
         /Library/Frameworks/Python.framework/Versions/Current/bin/python3; do
@@ -25,4 +25,4 @@ if [ ! -f "$py" ] || [ ! -x "$py" ]; then
     echo "Укажите путь к Python 3.11 или новее в TON_PYTHON." >&2
     exit 2
 fi
-exec "$py" -IB "$root/module" "$@"
+exec "$py" -IB "$root/model" "$@"

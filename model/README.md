@@ -11,8 +11,8 @@
 Команды в этом руководстве выполняются из **корня репозитория**. Для первых двух примеров достаточно Python 3.11+. Сеть, ключи и GPU не нужны.
 
 ```sh
-python3 -ISB module --mvp --explain
-python3 -ISB module --case 1 --explain
+python3 -ISB model --mvp --explain
+python3 -ISB model --case 1 --explain
 ```
 
 1. Первая команда повторяет два прогноза для запуска **1 января 2027, 05:28:44 UTC**. Модель сначала видит только начало истории. Файл с исходами она открывает после расчёта. На первом срезе даже лучшая оценка доходности составляет **−6,53%** для 2 TON. Ответ — `skip`.
@@ -20,16 +20,16 @@ python3 -ISB module --case 1 --explain
 
 | Задача | Команда из корня |
 |---|---|
-| Увидеть отбор по месяцам и отдельную позднюю проверку | `python3 module/tools/metrics.py` |
-| Посмотреть каждый доступный день UTC | `python3 module/tools/metrics.py --daily` |
-| Получить прогноз в JSON | `python3 module --mvp --json` |
-| Узнать шанс получить хотя бы +10% после затрат | `python3 module --cash --target-pct 10` |
-| Посмотреть второй срез и спрос | `python3 module --grid --explain` |
-| Сопоставить диапазоны вероятностей с частотой исходов | `python3 module --report --explain` |
-| Повторить расчёт на запусках после фиксации весов | `python3 module --field --explain` |
-| Проверить прогнозы и сборщик без сети | `python3 -ISB module/tests/check.py` |
+| Увидеть отбор по месяцам и отдельную позднюю проверку | `python3 model/tools/metrics.py` |
+| Посмотреть каждый доступный день UTC | `python3 model/tools/metrics.py --daily` |
+| Получить прогноз в JSON | `python3 model --mvp --json` |
+| Узнать шанс получить хотя бы +10% после затрат | `python3 model --cash --target-pct 10` |
+| Посмотреть второй срез и спрос | `python3 model --grid --explain` |
+| Сопоставить диапазоны вероятностей с частотой исходов | `python3 model --report --explain` |
+| Повторить расчёт на запусках после фиксации весов | `python3 model --field --explain` |
+| Проверить прогнозы и сборщик без сети | `python3 -ISB model/tests/check.py` |
 
-На macOS можно открыть [TON-V3-Plus.command](../launch/TON-V3-Plus.command), на Linux — выполнить `./launch/ton-v3-plus.sh`. Аргументы те же, что у `python3 module`. Для показа подойдут [сценарий демонстрации](docs/DEFENSE.md) и [руководство](docs/GUIDE.md).
+На macOS можно открыть [TON-V3-Plus.command](../launch/TON-V3-Plus.command), на Linux — выполнить `./launch/ton-v3-plus.sh`. Аргументы те же, что у `python3 model`. Для показа подойдут [сценарий демонстрации](docs/DEFENSE.md) и [руководство](docs/GUIDE.md).
 
 ## Как работает модель
 
@@ -163,8 +163,8 @@ flowchart LR
 ### Как часто модель выбирала токены
 
 ```sh
-python3 -ISB module/tools/metrics.py
-python3 -ISB module/tools/metrics.py --daily --json
+python3 -ISB model/tools/metrics.py
+python3 -ISB model/tools/metrics.py --daily --json
 ```
 
 Скрипт пересчитывает ранний отбор с историческими весами по периодам и отдельно читает контрольный отчёт поздней выборки. В двух последних колонках показаны исходы всех отмеченных запусков при выбранном размере до портфельных ограничений.
@@ -194,16 +194,16 @@ python3 -ISB module/tools/metrics.py --daily --json
 Для демонстрации и сводки метрик достаточно стандартной библиотеки. Проверка примеров и результатов из корня проекта работает без установки пакетов.
 
 ```sh
-python3 -ISB module/tests/check.py
+python3 -ISB model/tests/check.py
 ```
 
 Для декодирования страниц TON, замера задержки и повторного обучения создайте окружение модели на macOS или Linux. Для исходного расчёта использовался Python 3.13.5. В [requirements.txt](requirements.txt) указаны версии пакетов.
 
 ```sh
-python3 -m venv module/.venv
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -IB module/tools/audit_pipeline.py
-module/.venv/bin/python -IB module/tests/check.py --refit
+python3 -m venv model/.venv
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -IB model/tools/audit_pipeline.py
+model/.venv/bin/python -IB model/tests/check.py --refit
 ```
 
 [Аудит](tools/audit_pipeline.py) проверяет метки, время срезов и порядок признаков. Полная проверка `--refit` включает аудит, тесты, воспроизведение исторических расчётов и обучение по сохранённым матрицам. Она не заменяет опубликованные веса. Для отдельного пересчёта каждого временного среза см. [режим walk](docs/PIPELINE.md#что-воспроизводится-из-репозитория).
@@ -215,15 +215,15 @@ module/.venv/bin/python -IB module/tests/check.py --refit
 Для работы со свежими запусками используйте [режим наблюдения](docs/GUIDE.md#наблюдение-с-записью-доказательств). Первая команда ниже обращается к публичному индексу и пишет страницы в новый каталог. Вторая читает локальную запись.
 
 ```sh
-module/.venv/bin/python module --observe local/session-01 --dual --seconds 600
-module/.venv/bin/python module --replay local/session-01 --explain
+model/.venv/bin/python model --observe local/session-01 --dual --seconds 600
+model/.venv/bin/python model --replay local/session-01 --explain
 ```
 
 
 ### Скорость
 
 ```sh
-module/.venv/bin/python module --dual --bench 50
+model/.venv/bin/python model --dual --bench 50
 ```
 
 Бюджет на один локальный прогноз по четырём суммам — **40 мс**. В [исходном измерении первого среза](src/data/ton_fleet/model_v3_plus/bench.json) на 3 890 вызовах наибольший p99 среди групп составил 12,44 мс. Это измерение на машине разработки. Время сети и первоначальная загрузка весов в него не входят. Для обоих срезов повторите команду на целевой машине и проверьте число опоздавших ответов.

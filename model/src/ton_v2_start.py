@@ -11,7 +11,7 @@ def main():
         return 2
     root = Path(__file__).resolve().parent
     if not (root / "ton_v2/__init__.py").is_file():
-        print("Проверьте наличие module/src/ton_v2.", file=sys.stderr)
+        print("Проверьте наличие model/src/ton_v2.", file=sys.stderr)
         return 2
     sys.path.insert(0, str(root))
     if sys.argv[1:2] == ["followup"]:
@@ -44,7 +44,7 @@ def main():
             runpy.run_module("ton_v2.refit", run_name="__main__")
         except ImportError:
             print(
-                "Для повторного обучения установите зависимости из module/requirements.txt.",
+                "Для повторного обучения установите зависимости из model/requirements.txt.",
                 file=sys.stderr,
             )
             return 2

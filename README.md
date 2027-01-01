@@ -9,33 +9,33 @@
 Нужен **Python 3.11+**. Откройте терминал в корне репозитория. Примеры работают без интернета, API-ключа и установки библиотек.
 
 ```sh
-python3 module
-python3 module --case 1 --explain
+python3 model
+python3 model --case 1 --explain
 ```
 
 В первом примере модель выберет `skip` и покажет, что произошло бы при входе. Во втором она отметит вариант на 2 TON как `watch`. Это сигнал наблюдения. Варианты для разных сумм и моментов входа считаются отдельно.
 
-На **macOS** можно открыть [TON-V3-Plus.command](launch/TON-V3-Plus.command) двойным щелчком. На **Linux** выполните `./launch/ton-v3-plus.sh`. Оба файла запускают тот же пример и принимают те же аргументы, что и `python3 module`.
+На **macOS** можно открыть [TON-V3-Plus.command](launch/TON-V3-Plus.command) двойным щелчком. На **Linux** выполните `./launch/ton-v3-plus.sh`. Оба файла запускают тот же пример и принимают те же аргументы, что и `python3 model`.
 
 ## Что где лежит
 
 | Папка | Содержимое | С чего начать |
 |---|---|---|
-| [module/](module/) | Код и веса модели, данные для проверки, метрики, обучение и тесты | [Как работает модель](module/README.md) · [Пайплайн](module/docs/PIPELINE.md) |
+| [model/](model/) | Код и веса модели, данные для проверки, метрики, обучение и тесты | [Как работает модель](model/README.md) · [Пайплайн](model/docs/PIPELINE.md) |
 | [collector/](collector/) | Сбор истории TON Center, разбиение адресов между машинами и объединение SQLite | [Инструкция по сбору](collector/README.md) |
-| [launch/](launch/) | Запуск модели на macOS и Linux | [Параметры запуска](module/docs/GUIDE.md) |
+| [launch/](launch/) | Запуск модели на macOS и Linux | [Параметры запуска](model/docs/GUIDE.md) |
 
 ## Что попробовать дальше
 
 ```sh
-python3 module/tools/metrics.py
+python3 model/tools/metrics.py
 python3 collector plan
 python3 collector demo --directory local/demo
-python3 module/tests/check.py
+python3 model/tests/check.py
 ```
 
 Команды покажут результаты по месяцам, проверят разбиение адресов, создадут пример SQLite в **новом** каталоге и проверят работу проекта без сети. Сетевой сбор истории начинается только по команде `python3 collector start` с параметрами из [инструкции](collector/README.md#3-сетевой-запуск-и-продолжение).
 
-Для работы с исходными страницами и повторного обучения есть [зависимости модели](module/requirements.txt). Для поиска токенов в архиве Factory достаточно [зависимостей сборщика](collector/requirements.txt).
+Для работы с исходными страницами и повторного обучения есть [зависимости модели](model/requirements.txt). Для поиска токенов в архиве Factory достаточно [зависимостей сборщика](collector/requirements.txt).
 
-[Состав данных](module/docs/DATA.md) · [Результаты и ограничения](module/docs/RESULTS.md) · [Python API](module/docs/API.md) · [Как показать MVP](module/docs/DEFENSE.md)
+[Состав данных](model/docs/DATA.md) · [Результаты и ограничения](model/docs/RESULTS.md) · [Python API](model/docs/API.md) · [Как показать MVP](model/docs/DEFENSE.md)

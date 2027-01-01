@@ -11,11 +11,11 @@
 Выполните команды из корня репозитория с Python 3.11 или новее.
 
 ```sh
-python3 -B module/src/ton_v2_start.py --tour
-python3 -B module/src/ton_v2_start.py --case 1 --explain
-python3 -B module/src/ton_v2_start.py --case 26
-python3 -B module/src/ton_v2_start.py --report
-python3 -B module/src/ton_v2_start.py --backtest
+python3 -B model/src/ton_v2_start.py --tour
+python3 -B model/src/ton_v2_start.py --case 1 --explain
+python3 -B model/src/ton_v2_start.py --case 26
+python3 -B model/src/ton_v2_start.py --report
+python3 -B model/src/ton_v2_start.py --backtest
 ```
 
 | Команда | Что она делает |
@@ -38,13 +38,13 @@ python3 -B module/src/ton_v2_start.py --backtest
 Встроенное окно `later` содержит 99 запусков из публичного архива. Для первой команды нужен установленный пакет чтения транзакций. Для второй достаточно Python.
 
 ```sh
-module/.venv/bin/python -B module/src/ton_v2_start.py --replay later --log forecasts-99.jsonl
-module/.venv/bin/python -B module/src/ton_v2_start.py --inspect forecasts-99.jsonl --against later
+model/.venv/bin/python -B model/src/ton_v2_start.py --replay later --log forecasts-99.jsonl
+model/.venv/bin/python -B model/src/ton_v2_start.py --inspect forecasts-99.jsonl --against later
 ```
 
 Первая команда запишет все прогнозы до открытия файла исходов. Вторая проверит журнал и вернёт JSON. В `matched_evaluation` находятся Brier и MSE. Поле `launches` содержит размер выборки, `watch_last_pass` — количество отмеченных запусков. Для `later` должно получиться 99 запусков, 396 вариантов, 0 отмеченных, Brier около 0,05946. Проверьте строку SHA-256 из первого запуска, добавив ко второй команде `--receipt` и эту строку из 64 знаков. Журнал создаётся только под новым именем. При нескольких проходах `--repeat` журнал содержит последний проход.
 
-Параметр `--against` предназначен только для полной копии встроенного окна с исходными именами заданий, порядком и контрольными суммами страниц. Для произвольных свежих запусков используйте `--inspect` без `--against`. Для сбора и оценки будущих окон с разметкой в полном рабочем проекте есть отдельная команда `module/.venv/bin/python -B module/src/ton_v2_start.py followup --help`. Её исследовательские зависимости и индекс не входят в переносимый архив.
+Параметр `--against` предназначен только для полной копии встроенного окна с исходными именами заданий, порядком и контрольными суммами страниц. Для произвольных свежих запусков используйте `--inspect` без `--against`. Для сбора и оценки будущих окон с разметкой в полном рабочем проекте есть отдельная команда `model/.venv/bin/python -B model/src/ton_v2_start.py followup --help`. Её исследовательские зависимости и индекс не входят в переносимый архив.
 
 ## Как читать результат
 
@@ -60,11 +60,11 @@ module/.venv/bin/python -B module/src/ton_v2_start.py --inspect forecasts-99.jso
 Для разбора страниц создайте окружение модели из корня репозитория.
 
 ```sh
-python3 -m venv module/.venv
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -B module/src/ton_v2_start.py --check-raw
-module/.venv/bin/python -B module/src/ton_v2_start.py --replay
-module/.venv/bin/python -B module/src/ton_v2_start.py --bench --repeat 30
+python3 -m venv model/.venv
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -B model/src/ton_v2_start.py --check-raw
+model/.venv/bin/python -B model/src/ton_v2_start.py --replay
+model/.venv/bin/python -B model/src/ton_v2_start.py --bench --repeat 30
 ```
 
 Для загрузки и разбора сырых страниц нужен `pytoniq-core==0.2.1`. Пример проверен на macOS с Apple Silicon.
@@ -74,9 +74,9 @@ module/.venv/bin/python -B module/src/ton_v2_start.py --bench --repeat 30
 Команда `capture` явно обращается к публичному [TON Center v3](https://docs.ton.org/api/v3/blockchain-data/get-transactions). Она принимает окно фабрики продолжительностью от одной до 60 минут. Правая граница исключается, по умолчанию она равна текущему времени минус две минуты. Можно задать её вручную, например `--end 2026-12-30T14:02:00Z`. Ранние запуски до публикации исходной модели 30 декабря 2026 года в 11:12:23 UTC могут использоваться только в отдельном историческом разборе.
 
 ```sh
-module/.venv/bin/python -B module/src/ton_v2_start.py capture --minutes 30 --out local-window
-module/.venv/bin/python -B module/src/ton_v2_start.py --batch local-window/jobs.jsonl --log local-run.jsonl
-module/.venv/bin/python -B module/src/ton_v2_start.py --inspect local-run.jsonl
+model/.venv/bin/python -B model/src/ton_v2_start.py capture --minutes 30 --out local-window
+model/.venv/bin/python -B model/src/ton_v2_start.py --batch local-window/jobs.jsonl --log local-run.jsonl
+model/.venv/bin/python -B model/src/ton_v2_start.py --inspect local-run.jsonl
 ```
 
 Загрузчик читает фабрику, проверяет активацию и берёт транзакции за интервал `[t₀, t₀ + 15 с)`. Данные остаются на диске. Для окна нужен **новый каталог** в существующей папке. В нём появятся `snapshot.json`, `jobs.jsonl` и пары страниц формата JSON с расширением `.bin`. Если запусков нет, файл заданий пуст. Неполное окно не публикуется. Действуют границы в 100 развёртываний, 256 HTTP-попыток и 120 МБ. При ответе 429 сбор прекращается. Вызовов с ключом, автоматического фона и параллельного обучения нет.
@@ -86,12 +86,12 @@ module/.venv/bin/python -B module/src/ton_v2_start.py --inspect local-run.jsonl
 ## Подключить свои файлы или поток
 
 ```sh
-module/.venv/bin/python -B module/src/ton_v2_start.py --files factory.bin prefix.bin --explain
-module/.venv/bin/python -B module/src/ton_v2_start.py --batch jobs.jsonl --log run-01.jsonl
-module/.venv/bin/python -B module/src/ton_v2_start.py --stdin < jobs.jsonl
+model/.venv/bin/python -B model/src/ton_v2_start.py --files factory.bin prefix.bin --explain
+model/.venv/bin/python -B model/src/ton_v2_start.py --batch jobs.jsonl --log run-01.jsonl
+model/.venv/bin/python -B model/src/ton_v2_start.py --stdin < jobs.jsonl
 ```
 
-Для бюджета 40 мс оставляйте процесс с `--stdin` открытым. Отправляйте одну строку с завершающим переводом строки, читайте один ответ из stdout. Служебные сообщения идут в stderr. После последней строки закройте входной поток, чтобы программа дописала журнал. Старт интерпретатора с нуля в замере занял больше 200 мс. Для измерения обмена между локальными процессами выполните `python3 -B -m ton_v2.pipe_test` в корне проекта или из `module/src/` внутри ZIP. Нужен интерпретатор с установленным пакетом разбора транзакций.
+Для бюджета 40 мс оставляйте процесс с `--stdin` открытым. Отправляйте одну строку с завершающим переводом строки, читайте один ответ из stdout. Служебные сообщения идут в stderr. После последней строки закройте входной поток, чтобы программа дописала журнал. Старт интерпретатора с нуля в замере занял больше 200 мс. Для измерения обмена между локальными процессами выполните `python3 -B -m ton_v2.pipe_test` в корне проекта или из `model/src/` внутри ZIP. Нужен интерпретатор с установленным пакетом разбора транзакций.
 
 Одна строка задания описывает один токен. В каждое чтение входят две страницы транзакций TON Center, для фабрики и для адреса токена. Указывайте только префикс первых 15 секунд, включая активацию. Адреса или свечей недостаточно.
 
@@ -115,7 +115,7 @@ module/.venv/bin/python -B module/src/ton_v2_start.py --stdin < jobs.jsonl
 
 ## Использование в Python
 
-Для импорта перейдите в каталог `module/src`.
+Для импорта перейдите в каталог `model/src`.
 
 ```python
 from ton_v2.api import load
@@ -131,10 +131,10 @@ print(result["local_inference_ns"] / 1_000_000)
 ## Воспроизвести обучение
 
 ```sh
-module/.venv/bin/python -m pip install -r module/requirements.txt
-module/.venv/bin/python -B module/src/ton_v2_start.py refit --walk
+model/.venv/bin/python -m pip install -r model/requirements.txt
+model/.venv/bin/python -B model/src/ton_v2_start.py refit --walk
 ```
 
 Расчёт восстанавливает две новые модели из проверенных матриц. Без `--walk` он сверяет только итоговые коэффициенты, с `--walk` — все 154 временных среза. Параметр `--export new.json` записывает отдельную исследовательскую копию, не подменяя выпуск. Базовый прогноз Levels, расчёт задержек и Lite берутся из предыдущего зафиксированного выпуска. Матрицы содержат признаки и разметку, полный индекс блокчейна в репозиторий не включён.
 
-Для тестов из корня репозитория выполните `(cd module/src && ../.venv/bin/python -B -m unittest test_ton_v2)`.
+Для тестов из корня репозитория выполните `(cd model/src && ../.venv/bin/python -B -m unittest test_ton_v2)`.

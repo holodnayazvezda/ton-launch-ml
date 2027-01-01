@@ -72,14 +72,14 @@ def main(argv):
         report = demo.run(args.directory, stop, log)
     elif args.action == "discover":
         # Only this command uses the canonical decoder from the model.
-        sys.path.insert(0, str(ROOT / "module/src"))
+        sys.path.insert(0, str(ROOT / "model/src"))
         from collector.core.discover import roster
 
         try:
             count = roster(args.config, args.db, args.output, args.seconds)
         except ImportError as exc:
             raise ArchiveError(
-                "Для discover нужны module/src и пакеты из collector/requirements.txt."
+                "Для discover нужны model/src и пакеты из collector/requirements.txt."
             ) from exc
         report = {"deployments": count, "network_requests": 0}
     else:
