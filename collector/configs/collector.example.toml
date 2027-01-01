@@ -7,6 +7,7 @@ shards = 2
 
 # Эти настройки можно менять на каждой машине без переразбиения адресов.
 [worker]
-threads = 4
-requests_per_second = 1.0
+threads = 8
+# Общий лимит для всех потоков, работающих с одним ключом.
+requests_per_second = 10.0
 limit_mib = 512

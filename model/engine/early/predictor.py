@@ -36,6 +36,20 @@ class Predictor(portable.Predictor):
         self.bounded_ns = bounded_view.load()
         self.target = target
 
+    def score_view(self, view):
+        """Use a decoded, validated prefix for the +80 reference distribution."""
+        score = self._checked(view)
+        if score["profiles"] is None:
+            record = release.core.combine(
+                [score], release.predictor.MODEL, source="local_view"
+            )
+            row = self._closed(record)
+        else:
+            row = self._finish([score], [view], "local_view")
+        if row["execution_allowed"] is not False or row["trading_signal"] is not False:
+            raise RuntimeError("Unexpected execution permissions")
+        return row
+
     def _finish(self, rows, views, source):
         row = super()._finish(rows, views, source)
         row["cash15"] = extend(self.payout, row, self.target)

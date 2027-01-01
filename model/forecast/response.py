@@ -1,8 +1,10 @@
-"""Convert engine output to the same public schema for both observation windows."""
+"""Convert engine output to the public profiles and a single offline proposal."""
 
 from __future__ import annotations
 
+from model.engine.common.manifest import FROZEN_UTC
 from model.engine.late.probabilities import SIZES
+from model.engine.pricing.execution import token
 
 from .types import (
     CLOCKS,
@@ -11,11 +13,13 @@ from .types import (
     CurveScenario,
     Demand,
     Depth,
+    ExitEstimates,
     Forecast,
     Grid,
     OrdinaryExit,
     Payoff,
     Profile,
+    Proposal,
     Route,
     SingleBuy,
     SizeSensitivity,
@@ -30,12 +34,14 @@ def unavailable(age: Age, reason: str) -> Forecast:
     )
 
 
-def _early_profile(row, selection, stake_nanoton: int) -> Profile:
+def _early_profile(row, decision, index: int) -> Profile:
+    stake_nanoton = SIZES[index]
     key = str(stake_nanoton)
     cash_profile = row["cash15"]["by_nanoton"][key]
     if cash_profile is None:
         return Profile(stake_nanoton, row["profiles"][key]["status"])
-    policy_profile = selection["by_nanoton"][key]
+    roi, win, _ = map(float, decision.reference[index])
+    loss, writeoff, priced_loss = map(float, decision.adverse[index])
     probability_profile = row["v3_plus"]["by_nanoton"][key]
     return Profile(
         stake_nanoton,
@@ -45,8 +51,13 @@ def _early_profile(row, selection, stake_nanoton: int) -> Profile:
         p_miss=cash_profile["p_ordinary_miss"],
         p_writeoff=cash_profile["p_writeoff"],
         mean_capped_roi=cash_profile["mean_capped_roi"],
-        policy_capped_roi=policy_profile["expected_capped_roi"],
-        policy_coherent=policy_profile["coherent"],
+        p_net20=cash_profile["p_net20"],
+        policy_capped_roi=roi,
+        policy_win_score=win,
+        policy_loss20=loss,
+        policy_writeoff=writeoff,
+        policy_priced_loss20=priced_loss,
+        policy_coherent=bool(decision.coherent[index]),
         marginals_consistent=probability_profile["marginals_consistent"],
         cash=Cash(
             cash_profile["p_net20"],
@@ -158,59 +169,115 @@ def _late_profile(row, stake_nanoton: int) -> Profile:
     )
 
 
-def early_forecast(row) -> Forecast:
-    probability_panel, cash = row["v3_plus"], row["cash15"]
-    policy = probability_panel["policy"]
-    policy_source = probability_panel["policy_source"]
-    policy_panel = row["v3"] if policy_source == "v3" else probability_panel
-    # Forward the original decision, including ties and abstentions. Never
-    # choose a stake from the independently reconstructed cash distribution.
-    if policy_source not in ("v3", "plus") or policy_panel["policy"] != policy:
-        raise RuntimeError("Selection and published policy disagree")
-    diagnostics = probability_panel["diagnostics"] or {}
-    if cash is None:
-        reason = policy["reason"] or row["status"]
-        profiles = unavailable(15, reason).profiles
-    else:
-        profiles = tuple(
-            _early_profile(row, policy_panel, stake_nanoton) for stake_nanoton in SIZES
+def _policy(profiles, proposal, age, activation, cutoff):
+    state = "watch" if proposal is not None else "skip"
+    reason = None
+    if proposal is None:
+        candidates = [p for p in profiles if p.available and p.policy_coherent]
+        if not any(p.available for p in profiles):
+            reason = "no_eligible_stake"
+        elif not candidates:
+            reason = "incoherent_reference"
+        elif not any(p.policy_capped_roi > 0 for p in candidates):
+            reason = "nonpositive_estimate"
+        else:
+            reason = "insufficient_win_score"
+    return dict(
+        policy_state=state,
+        policy_reason=reason,
+        policy_source="opening" if age == 1 else "adaptive_exit",
+        policy_stake_nanoton=proposal.stake_nanoton if proposal else None,
+        policy_weights_precede_launch=activation > FROZEN_UTC,
+        proposal=proposal,
+        model_cutoff_utc=cutoff,
+    )
+
+
+def opening_forecast(launch, prediction, cutoff) -> Forecast:
+    profiles = []
+    proposal = None
+    for index, stake in enumerate(SIZES):
+        if not prediction.eligible[index]:
+            profiles.append(Profile(stake, "unavailable_quote"))
+            continue
+        roi, win, loss, gain, miss, writeoff = map(float, prediction.raw[index])
+        profiles.append(
+            Profile(
+                stake,
+                None,
+                p_positive=win,
+                p_loss20=loss,
+                p_miss=miss,
+                mean_capped_roi=roi,
+                p_writeoff=writeoff,
+                p_net20=gain,
+                policy_capped_roi=roi,
+                policy_win_score=win,
+                policy_coherent=True,
+                policy_loss20=loss,
+                policy_writeoff=writeoff,
+                policy_priced_loss20=loss - writeoff,
+            )
         )
-        reason = (
-            None
-            if any(profile.available for profile in profiles)
-            else "no_available_profile"
+        if prediction.chosen == index:
+            proposal = Proposal(
+                stake,
+                CLOCKS[1][1],
+                CLOCKS[1][2],
+                win,
+                loss,
+                roi,
+                ExitEstimates(win, gain, loss, miss, writeoff),
+            )
+    activation = launch["activation_utc"]
+    return Forecast(
+        CLOCKS[1],
+        tuple(profiles),
+        None,
+        token(launch["account"]),
+        activation,
+        prediction.fee,
+        issuer_history=prediction.repeat,
+        **_policy(profiles, proposal, 1, activation, cutoff),
+    )
+
+
+def exit_forecast(row, decision, cutoff) -> Forecast:
+    panel, cash = row["v3_plus"], row["cash15"]
+    diagnostics = panel["diagnostics"]
+    profiles = tuple(_early_profile(row, decision, i) for i in range(len(SIZES)))
+    proposal = None
+    if decision.chosen >= 0:
+        roi, win, loss = map(float, decision.exit_scores)
+        miss, writeoff, priced_loss, _, small_gain, gain = map(
+            float, decision.distribution
         )
-    stake = policy["stake_nanoton"]
-    if policy["state"] == "watch":
-        if type(stake) is not int or not any(
-            profile.available
-            and profile.stake_nanoton == stake
-            and profile.policy_coherent
-            and profile.policy_capped_roi is not None
-            and profile.policy_capped_roi > 0
-            for profile in profiles
-        ):
-            raise RuntimeError("Missing or unusable watch profile")
-    elif policy["state"] not in ("skip", "abstain") or stake is not None:
-        raise RuntimeError("Unexpected policy state or stake")
+        estimates = ExitEstimates(
+            small_gain + gain, gain, writeoff + priced_loss, miss, writeoff
+        )
+        proposal = Proposal(
+            SIZES[decision.chosen],
+            CLOCKS[15][1],
+            decision.exit_age,
+            win,
+            loss,
+            roi,
+            estimates,
+        )
     return Forecast(
         CLOCKS[15],
         profiles,
-        reason,
+        None,
         row["token_sha256"],
         row["t0"],
-        diagnostics.get("fee_bps"),
+        diagnostics["fee_bps"],
         coverage_warning=diagnostics.get("coverage_warning"),
-        policy_state=policy["state"],
-        policy_reason=policy["reason"],
-        policy_source=policy_source,
-        policy_stake_nanoton=stake,
-        policy_weights_precede_launch=policy_panel["weights_precede_launch"],
-        plus_weights_precede_launch=probability_panel["weights_precede_launch"],
-        cash_weights_precede_launch=cash["weights_precede_launch"] if cash else None,
-        support_precedes_launch=cash.get("support_precedes_launch") if cash else None,
-        depth_precedes_launch=cash.get("depth_precedes_launch") if cash else None,
-        bounded_precedes_launch=cash.get("bounded_precedes_launch") if cash else None,
+        plus_weights_precede_launch=panel["weights_precede_launch"],
+        cash_weights_precede_launch=cash["weights_precede_launch"],
+        support_precedes_launch=cash.get("support_precedes_launch"),
+        depth_precedes_launch=cash.get("depth_precedes_launch"),
+        bounded_precedes_launch=cash.get("bounded_precedes_launch"),
+        **_policy(profiles, proposal, 15, row["t0"], cutoff),
     )
 
 

@@ -4,3 +4,5 @@ model/weights/** -text linguist-generated=true
 *.sh text eol=lf
 *.bin -diff
 *.gz -diff
+*.npz -diff
+model/example.json -text

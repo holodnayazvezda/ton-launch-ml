@@ -33,7 +33,9 @@ def lock(path: Path):
     """Use a process lock separate from SQLite's short-lived transaction locks."""
     path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     file = path.with_suffix(".run.lock")
-    require(not path.is_symlink() and not file.is_symlink(), "Нужны обычные файлы данных.")
+    require(
+        not path.is_symlink() and not file.is_symlink(), "Нужны обычные файлы данных."
+    )
     with file.open("a+b") as stream:
         try:
             if os.name == "nt":
@@ -67,7 +69,10 @@ def init(con, plan: Plan, shard: int, source: str):
             "INSERT OR IGNORE INTO meta(id,plan,shard,source) VALUES(1,?,?,?)",
             (plan.fingerprint, shard, source),
         )
-        require(identity(con, plan)[:2] == (shard, source), "Часть или режим архива не совпадает.")
+        require(
+            identity(con, plan)[:2] == (shard, source),
+            "Часть или режим архива не совпадает.",
+        )
 
 
 def identity(con, plan: Plan):
@@ -91,7 +96,9 @@ def identity(con, plan: Plan):
 @contextmanager
 def reader(path: Path):
     require(path.is_file() and not path.is_symlink(), "Не найден обычный файл архива.")
-    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as con:
+    with closing(
+        sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+    ) as con:
         con.execute("PRAGMA trusted_schema=OFF")
         con.execute("PRAGMA query_only=ON")
         con.setlimit(sqlite3.SQLITE_LIMIT_LENGTH, MAX_WIRE + 65536)
@@ -106,29 +113,37 @@ def save(con, work: Work, page: Page):
     )
 
 
+def _checked_page(work, pos, count, checksum, packed):
+    require(
+        work is not None
+        and type(pos) is int
+        and work.offset == pos
+        and type(count) is int
+        and type(packed) is bytes,
+        "Лишняя страница или пропуск в очереди.",
+    )
+    raw = unpack(packed)
+    require(digest(raw) == checksum, "Контрольная сумма страницы не совпала.")
+    doc = decode(raw)
+    n, last = validate(work, doc)
+    require(n == count, "Изменилось количество транзакций.")
+    return doc["transactions"], Page(packed, checksum, count, last)
+
+
 def verify(con, jobs, consume=None):
     """A short terminal page is required even if there were exactly 128*N rows."""
-    require(con.execute("PRAGMA quick_check").fetchall() == [("ok",)], "Повреждён SQLite.")
+    require(
+        con.execute("PRAGMA quick_check").fetchall() == [("ok",)], "Повреждён SQLite."
+    )
     pending = {j.account: Work(j) for j in jobs}
     for account, pos, count, checksum, packed in con.execute(
         "SELECT account,pos,count,sha256,payload FROM pages ORDER BY account,pos"
     ):
         work = pending.get(account)
-        require(
-            work
-            and type(pos) is int
-            and work.offset == pos
-            and type(count) is int
-            and type(packed) is bytes,
-            "Лишняя страница или пропуск в очереди.",
-        )
-        raw = unpack(packed)
-        require(digest(raw) == checksum, "Контрольная сумма страницы не совпала.")
-        n, last = validate(work, decode(raw))
-        require(n == count, "Изменилось количество транзакций.")
+        _, page = _checked_page(work, pos, count, checksum, packed)
         if consume is not None:
-            consume(work, Page(packed, checksum, count, last))
-        nxt = following(work, count, last)
+            consume(work, page)
+        nxt = following(work, count, page.last)
         if nxt:
             pending[account] = nxt
         else:
@@ -174,15 +189,20 @@ def merge(plan: Plan, inputs: list[Path], target: Path, *, partial=False):
                 with reader(file) as src:
                     shard, mode, wire = identity(src, plan)
                     require(
-                        shard > 0 and shard not in seen, "Часть повторяется или уже объединена."
+                        shard > 0 and shard not in seen,
+                        "Часть повторяется или уже объединена.",
                     )
                     if not seen:
                         source = mode
                         init(dst, plan, 0, source)
-                    require(source == mode, "Нельзя смешивать пример и сетевые результаты.")
+                    require(
+                        source == mode, "Нельзя смешивать пример и сетевые результаты."
+                    )
                     seen.add(shard)
                     with dst:
-                        pending = verify(src, plan.part(shard), lambda w, p: save(dst, w, p))
+                        pending = verify(
+                            src, plan.part(shard), lambda w, p: save(dst, w, p)
+                        )
                         require(
                             partial or not pending,
                             "Незавершённая часть. Для неполной базы задайте --allow-partial.",
@@ -237,19 +257,24 @@ def read_page(plan: Plan, path: Path, account: str) -> ArchivedPage:
         return ArchivedPage(job, source, count, checksum, raw)
 
 
-def check_forecast_window(factory: ArchivedPage, master: ArchivedPage, age: int) -> None:
-    """Check acquisition bounds even when no trades distinguish +15 from +80."""
-    require(type(age) is int and age in (15, 80), "Нужен возраст 15 или 80 секунд.")
-    require(factory.source == master.source, "Нельзя смешивать пример и сетевые результаты.")
-    require(factory.count and master.count, "Пустая страница Factory или master.")
-    require(factory.job.end <= master.job.end, "Период Factory выходит за границу наблюдения.")
-    # Pages are ordered and checked against the plan in read_page.
-    # The model independently verifies that this transaction is the activation.
-    first = decode(master.raw)["transactions"][0]["now"]
-    require(
-        master.job.end == first + age,
-        "Окно master должно заканчиваться ровно через указанный возраст после активации.",
-    )
+def scan_account(plan: Plan, path: Path, account: str, consume) -> tuple[Job, str]:
+    """Visit one complete account in order. Never materialize its entire history."""
+    with reader(path) as con:
+        shard, source, _ = identity(con, plan)
+        jobs = plan.part(shard) if shard else plan.jobs
+        job = next((j for j in jobs if j.account == account), None)
+        require(job is not None, "В этой части нет адреса.")
+        work = Work(job)
+        for record in con.execute(
+            "SELECT pos,count,sha256,payload FROM pages WHERE account=? ORDER BY pos",
+            (account,),
+        ):
+            transactions, page = _checked_page(work, *record)
+            for tx in transactions:
+                consume(tx)
+            work = following(work, page.count, page.last)
+        require(work is None, "Архив не содержит последнюю страницу адреса.")
+        return job, source
 
 
 def export_page(plan: Plan, path: Path, account: str, target: Path):

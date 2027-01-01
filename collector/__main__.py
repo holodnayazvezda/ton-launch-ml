@@ -9,7 +9,6 @@ import signal
 import sqlite3
 import sys
 import threading
-from functools import partial
 from pathlib import Path
 
 if sys.version_info < (3, 11):  # noqa: UP036
@@ -55,6 +54,11 @@ def parse_args(argv):
                 "--directory", type=Path, required=True, help="Local output directory"
             )
         if name == "start":
+            subparser.add_argument(
+                "--multi-key",
+                action="store_true",
+                help="Use TONCENTER_KEYS_1_8 or enter eight slots privately. A dash disables a slot.",
+            )
             subparser.add_argument(
                 "--shard", type=int, required=True, help="One-based shard number"
             )
@@ -119,14 +123,11 @@ def main(argv):
         elif args.action == "start":
             plan.part(args.shard)
             path = args.directory / f"part-{args.shard:03}.sqlite3"
-            key = transport.read_key()
-            # Preserve normal Ctrl+C behavior at the hidden prompt. Once pages
-            # are in flight, finish the active writes and keep resumable state.
-            for sig in (signal.SIGINT, signal.SIGTERM):
-                signal.signal(sig, lambda *_: stop.set())
-            return worker.run(
-                plan, args.shard, path, partial(transport.fetch, key=key), stop, log=log
-            )
+            with transport.clients(plan.threads, args.multi_key) as clients:
+                # Install after hidden input. Ctrl+C stops new jobs and drains the writer.
+                for sig in (signal.SIGINT, signal.SIGTERM):
+                    signal.signal(sig, lambda *_: stop.set())
+                return worker.run(plan, args.shard, path, clients, stop, log=log)
         elif args.action == "merge":
             report = store.merge(
                 plan, args.parts, args.output, partial=args.allow_partial

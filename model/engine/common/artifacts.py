@@ -54,3 +54,14 @@ def read(path, sha=None):
         ).encode()
         require(sha256(raw).hexdigest() == sha, "Unexpected parameter block: " + key)
     return block
+
+
+def arrays(filename: str, expected: str):
+    """Check the same bytes NumPy will read. Never deserialize Python objects."""
+    from io import BytesIO
+
+    import numpy as np
+
+    payload = (DATA / filename).read_bytes()
+    require(sha256(payload).hexdigest() == expected, f"Unexpected weights: {filename}")
+    return np.load(BytesIO(payload), allow_pickle=False)

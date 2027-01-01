@@ -14,15 +14,15 @@ else
         "${VIRTUAL_ENV:+$VIRTUAL_ENV/bin/python}" "$(command -v python3 || :)" \
         /opt/homebrew/bin/python3 /usr/local/bin/python3 \
         /Library/Frameworks/Python.framework/Versions/Current/bin/python3; do
-        if [ -x "$candidate" ] && "$candidate" -ISB -c \
-            'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null; then
+        if [ -x "$candidate" ] && "$candidate" -IB -c \
+            'import importlib.util, sys; sys.exit(sys.version_info < (3, 11) or importlib.util.find_spec("numpy") is None)' 2>/dev/null; then
             py=$candidate
             break
         fi
     done
 fi
 if [ ! -f "$py" ] || [ ! -x "$py" ]; then
-    echo "Укажите путь к Python 3.11 или новее в TON_PYTHON." >&2
+    echo "Нужен Python 3.11+ с NumPy. Установите model/requirements.txt или укажите TON_PYTHON." >&2
     exit 2
 fi
 exec "$py" -IB "$root/model" "$@"

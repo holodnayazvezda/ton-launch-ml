@@ -5,8 +5,8 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from typing import Literal
 
-Age = Literal[15, 80]
-CLOCKS = {15: (15, 20, 80), 80: (80, 85, 245)}
+Age = Literal[1, 15, 80]
+CLOCKS = {1: (1, 6, 66), 15: (15, 20, 80), 80: (80, 85, 245)}
 
 
 @dataclass(frozen=True, slots=True)
@@ -148,6 +148,11 @@ class Profile:
     policy_capped_roi: float | None = None
     policy_coherent: bool | None = None
     marginals_consistent: bool | None = None
+    p_net20: float | None = None
+    policy_win_score: float | None = None
+    policy_loss20: float | None = None
+    policy_writeoff: float | None = None
+    policy_priced_loss20: float | None = None
 
     @property
     def available(self) -> bool:
@@ -155,8 +160,32 @@ class Profile:
 
 
 @dataclass(frozen=True, slots=True)
+class ExitEstimates:
+    """Net outcomes for the selected exit only. The 20% gain is part of the positive mass."""
+
+    p_positive: float
+    p_net20: float
+    p_loss20: float
+    p_miss: float
+    p_writeoff: float
+
+
+@dataclass(frozen=True, slots=True)
+class Proposal:
+    """An offline simulation. Decision scores and cash estimates have different meanings."""
+
+    stake_nanoton: int
+    entry_age_seconds: int
+    exit_age_seconds: int
+    win_score: float
+    loss20_score: float
+    capped_roi: float
+    estimates_at_exit: ExitEstimates
+
+
+@dataclass(frozen=True, slots=True)
 class Forecast:
-    """Clock = observation end, simulated entry, simulated exit in seconds."""
+    """Clock describes the profiles. The selected exit is always in proposal."""
 
     clock: tuple[int, int, int]
     profiles: tuple[Profile, ...]
@@ -180,6 +209,10 @@ class Forecast:
     policy_stake_nanoton: int | None = None
     policy_weights_precede_launch: bool | None = None
     plus_weights_precede_launch: bool | None = None
+    proposal: Proposal | None = None
+    opening: Forecast | None = None
+    issuer_history: bool | None = None
+    model_cutoff_utc: int | None = None
     input_completeness_verified: Literal[False] = field(default=False, init=False)
     trading_signal: Literal[False] = field(default=False, init=False)
     execution_allowed: Literal[False] = field(default=False, init=False)
@@ -191,7 +224,11 @@ class Forecast:
 
     def as_dict(self) -> dict:
         payload = asdict(self)
-        payload["available"] = self.available
-        for item, profile in zip(payload["profiles"], self.profiles, strict=True):
-            item["available"] = profile.available
+        for stage, record in ((self, payload), (self.opening, payload["opening"])):
+            if stage is not None:
+                record["available"] = stage.available
+                for item, profile in zip(
+                    record["profiles"], stage.profiles, strict=True
+                ):
+                    item["available"] = profile.available
         return payload

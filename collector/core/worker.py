@@ -5,6 +5,7 @@ from __future__ import annotations
 import shutil
 import sqlite3
 import time
+from collections import deque
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from contextlib import closing
 from pathlib import Path
@@ -49,7 +50,7 @@ def run(
     plan: Plan,
     shard: int,
     path: Path,
-    request,
+    clients,
     stop: Event,
     *,
     source="toncenter",
@@ -58,26 +59,36 @@ def run(
     monotonic=time.monotonic,
 ):
     jobs = plan.part(shard)
+    require(len(clients) == plan.threads, "Для каждого потока нужен один клиент.")
+    free = deque(range(plan.threads))
+    next_start = {number: 0.0 for number, _ in clients}
     if source == "toncenter":
         require(
             max(job.end for job in jobs) <= now(),
-            "Окно ещё не завершено. Для новых запусков используйте --observe.",
+            "Окно ещё не завершено. Дождитесь его конца.",
         )
     limit = plan.limit_mib * 2**20
     with store.lock(path), closing(sqlite3.connect(path)) as con:
         con.execute("PRAGMA trusted_schema=OFF")
         if con.execute("SELECT count(*) FROM sqlite_master").fetchone()[0]:
             require(
-                store.identity(con, plan)[:2] == (shard, source), "Другая часть или режим архива."
+                store.identity(con, plan)[:2] == (shard, source),
+                "Другая часть или режим архива.",
             )
         store.init(con, plan, shard, source)
         todo, charged, retry, failures, probe = _queue(con, jobs)
         done = len(jobs) - len(todo)
-        log(f"Часть {shard}/{plan.shards} · готово {done}/{len(jobs)} · потоков {plan.threads}")
+        log(
+            f"Часть {shard}/{plan.shards} · готово {done}/{len(jobs)} · потоков {plan.threads}"
+        )
         active = {}
         code = 0
-        next_start = 0.0
+        if source == "toncenter":
+            log(
+                f"Ключей {len(next_start)} · до {plan.requests_per_second:g} запросов/с на ключ"
+            )
         last_log = monotonic()
+        completed_pages = 0
         if probe:
             log(f"Пауза перед повтором {max(0, retry - now()):.1f} с.")
         with ThreadPoolExecutor(max_workers=plan.threads) as pool:
@@ -85,7 +96,9 @@ def run(
                 for future in list(active):
                     if not future.done():
                         continue
-                    work = active.pop(future)
+                    work, slot = active.pop(future)
+                    free.append(slot)
+                    number = clients[slot][0]
                     try:
                         reply = future.result()
                     except ArchiveError as exc:
@@ -102,10 +115,11 @@ def run(
                             if code != KEY_EXIT:
                                 for _ in range(3):
                                     log(
-                                        f"ОШИБКА TONCENTER_API_KEY (HTTP {reply.status}). СБОР ОСТАНОВЛЕН."
+                                        f"ОШИБКА TONCENTER_API_KEY №{number} (HTTP {reply.status}). СБОР ОСТАНОВЛЕН."
                                     )
                             code = KEY_EXIT
                         elif reply.status == 200 and reply.data is not None:
+                            completed_pages += 1
                             data = reply.data
                             store.save(con, work, data)
                             nxt = following(work, data.count, data.last)
@@ -115,30 +129,48 @@ def run(
                                 done += 1
                             if probe == work.job.account:
                                 probe, failures, retry = None, 0, 0
-                                con.execute("UPDATE meta SET probe=NULL,failures=0,retry_at=0")
+                                con.execute(
+                                    "UPDATE meta SET probe=NULL,failures=0,retry_at=0"
+                                )
                                 log("Соединение восстановлено.")
-                        elif reply.status in (0, 408, 425, 429) or 500 <= reply.status < 600:
+                        elif (
+                            reply.status in (0, 408, 425, 429)
+                            or 500 <= reply.status < 600
+                        ):
                             if probe is None or probe == work.job.account:
                                 probe = work.job.account
                                 failures += 1
                                 todo.appendleft(work)
                             else:
                                 todo.append(work)
-                            retry = max(retry, now() + _delay(reply.status, failures, reply.wait))
+                            retry = max(
+                                retry,
+                                now() + _delay(reply.status, failures, reply.wait),
+                            )
                             con.execute(
                                 "UPDATE meta SET probe=?,failures=?,retry_at=?",
                                 (probe, failures, retry),
                             )
-                            cause = f"HTTP {reply.status}" if reply.status else "Сбой сети"
-                            log(f"{cause}. Пауза {retry - now():.1f} с, затем один пробный запрос.")
+                            cause = (
+                                f"HTTP {reply.status}" if reply.status else "Сбой сети"
+                            )
+                            log(
+                                f"{cause}. Пауза {retry - now():.1f} с, затем один пробный запрос."
+                            )
                         else:
                             stop.set()
                             code = code or 2
-                            log(f"Ответ отклонён (HTTP {reply.status}). Позиция сохранена.")
+                            log(
+                                f"Ответ отклонён (HTTP {reply.status}). Позиция сохранена."
+                            )
                 if stop.is_set() and not active:
                     break
                 if monotonic() - last_log >= 30:
-                    log(f"Готово {done}/{len(jobs)} · учтено с резервом {charged:,} байт")
+                    rate = completed_pages / (monotonic() - last_log)
+                    log(
+                        f"Готово {done}/{len(jobs)} · {rate:.2f} стр./с · учтено с резервом {charged:,} байт"
+                    )
+                    completed_pages = 0
                     last_log = monotonic()
                 eligible = (
                     not stop.is_set()
@@ -146,19 +178,27 @@ def run(
                     and len(active) < plan.threads
                     and (not probe or (not active and now() >= retry))
                 )
-                if eligible and monotonic() >= next_start:
+                if eligible:
+                    # One slot per connection. Workers sharing a key share its clock, too.
+                    slot = min(free, key=lambda i: next_start[clients[i][0]])
+                    number, request = clients[slot]
+                    ready = next_start[number]
+                if eligible and monotonic() >= ready:
                     if _space(path, len(active), charged, limit):
                         work = todo.popleft()
                         with con:
                             charged += MAX_WIRE
                             con.execute("UPDATE meta SET wire=?", (charged,))
-                        active[pool.submit(request, work)] = work
-                        next_start = monotonic() + 1 / plan.requests_per_second
+                        free.remove(slot)
+                        active[pool.submit(request, work)] = (work, slot)
+                        next_start[number] = monotonic() + 1 / plan.requests_per_second
                         continue
                     if not active:
                         log("Лимит данных или свободного места. Прогресс сохранён.")
                         return LIMIT_EXIT
-                interval = min(0.25, max(0.01, next_start - monotonic())) if eligible else 0.25
+                interval = (
+                    min(0.25, max(0.001, ready - monotonic())) if eligible else 0.25
+                )
                 if active:
                     wait(active, timeout=interval, return_when=FIRST_COMPLETED)
                 elif todo and not stop.is_set():

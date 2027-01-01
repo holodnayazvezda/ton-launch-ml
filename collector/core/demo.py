@@ -34,7 +34,15 @@ def run(directory: Path, stop: Event, log=print):
     parts = []
     for shard in range(1, plan.shards + 1):
         path = directory / f"part-{shard:03}.sqlite3"
-        code = worker.run(plan, shard, path, replay, stop, source="demo", log=log)
+        code = worker.run(
+            plan,
+            shard,
+            path,
+            [(0, replay)] * plan.threads,
+            stop,
+            source="demo",
+            log=log,
+        )
         require(code == 0, "Офлайн-пример прерван.")
         parts.append(path)
     report = store.merge(plan, parts, output)

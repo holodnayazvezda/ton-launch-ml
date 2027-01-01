@@ -1,2 +1,2 @@
-# Only needed to read raw TON pages or a collector database.
+numpy==2.3.5
 pytoniq-core==0.2.1

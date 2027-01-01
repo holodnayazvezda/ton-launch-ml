@@ -1,80 +1,141 @@
-"""Load both inference engines once for one serial caller."""
+"""One serial, preloaded session for historical replay or successive live snapshots."""
 
 from __future__ import annotations
 
-import re
+import gc
+from dataclasses import dataclass, replace
+from threading import Lock
 from time import perf_counter_ns
+from weakref import WeakSet
 
-from model.engine.early import predictor as early_predictor
-from model.engine.late import calibration as payoff_view
-from model.engine.late import eligibility as second
-from model.engine.late import predictor as late_predictor
-from model.engine.late.probabilities import SIZES
-from model.engine.pricing import execution as market
+from model.engine.baseline import scoring
+from model.engine.chain.verification import Reject
+from model.engine.late import calibration, eligibility, predictor
 
-from .pages import ForecastRequest, adapt_pages
-from .response import early_forecast, late_forecast, unavailable
+from . import pages, response
+from .decision import DecisionModel
 from .types import CLOCKS, Age, Forecast
 
 
+@dataclass(frozen=True, slots=True, eq=False, weakref_slot=True)
+class Pending:
+    """A single-use continuation issued after a skip in this session."""
+
+    opening: Forecast
+    fingerprint: str
+
+
 class Session:
-    """Load both pinned engines once. A call emits four diagnostics, never orders."""
+    """Load weights and the transaction decoder before starting any request timer."""
 
     def __init__(self) -> None:
-        if tuple(market.SIZES) != SIZES:
-            raise RuntimeError("Incompatible stake grids")
-        self._early = early_predictor.Session()
-        self._late = late_predictor.Session(payoff_view.load())
-        self._early._model._adapter = adapt_pages(self._early._model._adapter)
-        self._late.adapter = adapt_pages(self._late.adapter)
+        self._decoder, self._chain = pages.adapt_pages(scoring.adapter())
+        self._model = DecisionModel()
+        self._diagnostic = predictor.Session(calibration.load())
+        self._diagnostic.adapter = self._decoder, self._chain
+        self._pending: WeakSet[Pending] = WeakSet()
+        self._lock = Lock()
+        gc.collect()
 
     def forecast(
         self,
         factory: bytes,
         master: bytes,
         *,
-        age: Age,
         covered_until_utc_exclusive: int,
+        age: Age | None = None,
         expected_pages: tuple[str, str] | None = None,
         expected_token_sha256: str | None = None,
     ) -> Forecast:
-        """Score one finalized prefix [activation, activation+age) from raw JSON or gzip.
-
-        The caller supplies the observation cut from acquisition, never the last
-        transaction time. SHA-256 pins refer to raw bytes in Factory, master order.
-        """
-        started_ns = perf_counter_ns()
-        if type(age) is not int or age not in CLOCKS:
-            raise ValueError("age must be 15 or 80")
-        if type(covered_until_utc_exclusive) is not int:
-            return unavailable(age, "invalid_cutoff")
-        if expected_pages is not None and (
-            type(expected_pages) is not tuple
-            or len(expected_pages) != 2
-            or not all(
-                type(checksum) is str and re.fullmatch("[0-9a-f]{64}", checksum)
-                for checksum in expected_pages
-            )
-        ):
-            return unavailable(age, "invalid_page_pins")
-        request = ForecastRequest(
+        """Replay the two stages on a closed 15 s window or inspect one explicit age."""
+        if age is not None and (type(age) is not int or age not in CLOCKS):
+            raise ValueError("age must be 1, 15 or 80")
+        request = pages.ForecastRequest(
             master, age, covered_until_utc_exclusive, expected_token_sha256
         )
-        engine = self._early if age == 15 else self._late
+        result, _ = self._run(factory, request, expected_pages)
+        return result
+
+    def begin(
+        self,
+        factory: bytes,
+        master: bytes,
+        *,
+        covered_until_utc_exclusive: int,
+        expected_pages: tuple[str, str] | None = None,
+        expected_token_sha256: str | None = None,
+    ) -> tuple[Forecast, Pending | None]:
+        """Only the closed first second is valid here. Keep the handle only for a skip."""
+        request = pages.ForecastRequest(
+            master, 1, covered_until_utc_exclusive, expected_token_sha256
+        )
+        return self._run(factory, request, expected_pages, begin=True)
+
+    def finish(
+        self,
+        pending: Pending,
+        factory: bytes,
+        master: bytes,
+        *,
+        covered_until_utc_exclusive: int,
+        expected_pages: tuple[str, str] | None = None,
+    ) -> Forecast:
+        """Consume the handle and compare the same launch at age 15. Never offer twice."""
+        if type(pending) is not Pending:
+            return response.unavailable(15, "no_pending_launch")
+        request = pages.ForecastRequest(master, 15, covered_until_utc_exclusive, None)
+        result, _ = self._run(factory, request, expected_pages, pending=pending)
+        return result
+
+    def _run(self, factory, request, pins, *, begin=False, pending=None):
+        started = perf_counter_ns()
+        age = request.age or 15
+        if not self._lock.acquire(blocking=False):
+            return response.unavailable(age, "session_busy"), None
         try:
-            row = engine.one(factory, request, expected_pages)
+            if pending is not None:
+                if pending not in self._pending:
+                    return response.unavailable(15, "no_pending_launch"), None
+                self._pending.remove(pending)
+                request.token = pending.opening.token_sha256
+                if request.cutoff_utc != pending.opening.activation_utc + 15:
+                    return response.unavailable(15, "cutoff_mismatch"), None
+
+            continuation = None
+            if age == 80:
+                result = self._report(factory, request, pins)
+            else:
+                view = self._decoder.view(factory, request, pins, self._chain)
+                if pending is not None and pages.identity(view) != pending.fingerprint:
+                    return response.unavailable(15, "changed_first_second"), None
+                result = self._model.evaluate(view, request.age)
+                if pending is not None:
+                    result = replace(result, opening=pending.opening)
+                if begin and result.available and result.policy_state == "skip":
+                    continuation = Pending(result, pages.identity(view))
+
+            if perf_counter_ns() - started > eligibility.LIMIT:
+                return response.unavailable(age, "local_timeout"), None
+            if continuation is not None:
+                self._pending.add(continuation)
+            return result, continuation
+        except Reject:
+            return response.unavailable(age, request.failure_reason), None
+        finally:
+            self._lock.release()
+
+    def _report(self, factory, request, pins):
+        """The optional +80 demand report never opens or changes positions."""
+        try:
+            row = self._diagnostic.one(factory, request, pins)
         except ValueError:
-            return unavailable(age, request.failure_reason)
+            return response.unavailable(80, request.failure_reason)
         if row["over_budget"]:
-            return unavailable(age, "local_timeout")
-        section = row["cash15"] if age == 15 else row
+            return response.unavailable(80, "local_timeout")
         if (
             row["execution_allowed"] is not False
             or row["trading_signal"] is not False
-            or (section and tuple(section["clock"]) != CLOCKS[age])
+            or tuple(row["clock"]) != CLOCKS[80]
         ):
-            raise RuntimeError("Incompatible offline release")
-        result = early_forecast(row) if age == 15 else late_forecast(row)
-        if perf_counter_ns() - started_ns > second.LIMIT:
-            return unavailable(age, "local_timeout")
-        return result
+            raise RuntimeError("Incompatible offline report")
+        return response.late_forecast(row)
