@@ -142,6 +142,8 @@ class SizeSensitivity:
 
 @dataclass(frozen=True, slots=True)
 class Profile:
+    """Keep the +15 selection score separate from the reconstructed cash mean."""
+
     stake_nanoton: int
     reason: str | None
     p_positive: float | None = None
@@ -154,6 +156,9 @@ class Profile:
     payoff: Payoff | None = None
     p_positive_via_reserve: float | None = None
     size_sensitivity: SizeSensitivity | None = None
+    policy_capped_roi: float | None = None
+    policy_coherent: bool | None = None
+    marginals_consistent: bool | None = None
 
     @property
     def available(self) -> bool:
@@ -182,6 +187,10 @@ class Forecast:
     depth_precedes_launch: bool | None = None
     bounded_precedes_launch: bool | None = None
     route: Route | None = None
+    policy_source: str | None = None
+    policy_stake_nanoton: int | None = None
+    policy_weights_precede_launch: bool | None = None
+    plus_weights_precede_launch: bool | None = None
     input_completeness_verified: Literal[False] = field(default=False, init=False)
     trading_signal: Literal[False] = field(default=False, init=False)
     execution_allowed: Literal[False] = field(default=False, init=False)
@@ -276,10 +285,13 @@ def _skip(age: Age, reason: str) -> Forecast:
     return Forecast(_CLOCKS[age], tuple(Profile(k, reason) for k in SIZES), reason)
 
 
-def _early_profile(row, k: int) -> Profile:
-    v = row["cash15"]["by_nanoton"][str(k)]
+def _early_profile(row, selection, k: int) -> Profile:
+    key = str(k)
+    v = row["cash15"]["by_nanoton"][key]
     if v is None:
-        return Profile(k, row["profiles"][str(k)]["status"])
+        return Profile(k, row["profiles"][key]["status"])
+    score = selection["by_nanoton"][key]
+    original = row["v3_plus"]["by_nanoton"][key]
     return Profile(
         k,
         None,
@@ -288,6 +300,9 @@ def _early_profile(row, k: int) -> Profile:
         p_miss=v["p_ordinary_miss"],
         p_writeoff=v["p_writeoff"],
         mean_capped_roi=v["mean_capped_roi"],
+        policy_capped_roi=score["expected_capped_roi"],
+        policy_coherent=score["coherent"],
+        marginals_consistent=original["marginals_consistent"],
         cash=Cash(
             v["p_net20"],
             tuple(v["quantiles_nanoton"]),
@@ -393,13 +408,32 @@ def _late_profile(row, k: int) -> Profile:
 def _early(row) -> Forecast:
     panel, cash = row["v3_plus"], row["cash15"]
     policy = panel["policy"]
+    source = panel["policy_source"]
+    selection = row["v3"] if source == "v3" else panel
+    # Forward the original decision, including ties and abstentions. Never
+    # choose a stake from the independently reconstructed cash distribution.
+    if source not in ("v3", "plus") or selection["policy"] != policy:
+        raise RuntimeError("Selection and published policy disagree")
     info = panel["diagnostics"] or {}
     if cash is None:
         reason = policy["reason"] or row["status"]
         profiles = _skip(15, reason).profiles
     else:
-        profiles = tuple(_early_profile(row, k) for k in SIZES)
+        profiles = tuple(_early_profile(row, selection, k) for k in SIZES)
         reason = None if any(q.available for q in profiles) else "no_available_profile"
+    stake = policy["stake_nanoton"]
+    if policy["state"] == "watch":
+        if type(stake) is not int or not any(
+            q.available
+            and q.stake_nanoton == stake
+            and q.policy_coherent
+            and q.policy_capped_roi is not None
+            and q.policy_capped_roi > 0
+            for q in profiles
+        ):
+            raise RuntimeError("Missing or unusable watch profile")
+    elif policy["state"] not in ("skip", "abstain") or stake is not None:
+        raise RuntimeError("Unexpected policy state or stake")
     return Forecast(
         _CLOCKS[15],
         profiles,
@@ -410,6 +444,10 @@ def _early(row) -> Forecast:
         coverage_warning=info.get("coverage_warning"),
         policy_state=policy["state"],
         policy_reason=policy["reason"],
+        policy_source=source,
+        policy_stake_nanoton=stake,
+        policy_weights_precede_launch=selection["weights_precede_launch"],
+        plus_weights_precede_launch=panel["weights_precede_launch"],
         cash_weights_precede_launch=cash["weights_precede_launch"] if cash else None,
         support_precedes_launch=cash.get("support_precedes_launch") if cash else None,
         depth_precedes_launch=cash.get("depth_precedes_launch") if cash else None,

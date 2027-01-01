@@ -12,7 +12,7 @@ from dataclasses import FrozenInstanceError
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from ton_v2 import release
+from ton_v2 import kernel, release
 from ton_v3_plus import cash_view, cli, payoff_view, second
 
 from . import local_api as api
@@ -58,6 +58,10 @@ class LocalAPI(unittest.TestCase):
         self.assertEqual(result.cash_weights_precede_launch, c["weights_precede_launch"])
         self.assertEqual(result.policy_state, v["policy"]["state"])
         self.assertEqual(result.policy_reason, v["policy"]["reason"])
+        self.assertEqual(result.policy_source, "v3")
+        self.assertEqual(result.policy_stake_nanoton, row["v3"]["policy"]["stake_nanoton"])
+        self.assertEqual(result.policy_weights_precede_launch, row["v3"]["weights_precede_launch"])
+        self.assertEqual(result.plus_weights_precede_launch, v["weights_precede_launch"])
         self.assertEqual(result.coverage_warning, v["diagnostics"]["coverage_warning"])
         self.assertIsNone(result.demand)
         for q in result.profiles:
@@ -70,6 +74,11 @@ class LocalAPI(unittest.TestCase):
             self.assertEqual(q.p_miss, x["p_ordinary_miss"])
             self.assertEqual(q.p_writeoff, x["p_writeoff"])
             self.assertEqual(q.mean_capped_roi, x["mean_capped_roi"])
+            decision = row["v3"]["by_nanoton"][str(q.stake_nanoton)]
+            self.assertEqual(q.policy_capped_roi, decision["expected_capped_roi"])
+            self.assertEqual(q.policy_coherent, decision["coherent"])
+            original = v["by_nanoton"][str(q.stake_nanoton)]
+            self.assertEqual(q.marginals_consistent, original["marginals_consistent"])
             self.assertEqual(q.cash.p_net20, x["p_net20"])
             self.assertEqual(q.cash.quantiles_nanoton, tuple(x["quantiles_nanoton"]))
             self.assertEqual(q.cash.same_fee_hits, x["same_fee_hits"])
@@ -82,11 +91,18 @@ class LocalAPI(unittest.TestCase):
         self.assertEqual(result.payoff_precedes_launch, row["combination_precedes_launch"])
         self.assertEqual(result.group, row["group"])
         self.assertIsNone(result.policy_state)
+        self.assertIsNone(result.policy_source)
+        self.assertIsNone(result.policy_stake_nanoton)
+        self.assertIsNone(result.policy_weights_precede_launch)
+        self.assertIsNone(result.plus_weights_precede_launch)
         for name, value in result.as_dict()["demand"].items():
             self.assertEqual(value, row["demand"][name])
         for q in result.profiles:
             key = str(q.stake_nanoton)
             g, p = row["by_nanoton"][key], row["payoff"][key]
+            self.assertIsNone(q.policy_capped_roi)
+            self.assertIsNone(q.policy_coherent)
+            self.assertIsNone(q.marginals_consistent)
             self.assertTrue(q.available)
             self.assertIsNone(q.cash)
             self.assertEqual(q.p_positive, g["positive"])
@@ -176,12 +192,16 @@ class LocalAPI(unittest.TestCase):
         self.assertEqual(result.reason, reason)
         self.assertIsNone(result.demand)
         self.assertIsNone(result.policy_state)
+        self.assertIsNone(result.policy_stake_nanoton)
+        self.assertIsNone(result.policy_source)
         self.assertEqual(len(result.profiles), 4)
         for v in result.profiles:
             self.assertFalse(v.available)
             self.assertEqual(v.reason, reason)
             self.assertIsNone(v.p_positive)
             self.assertIsNone(v.mean_capped_roi)
+            self.assertIsNone(v.policy_capped_roi)
+            self.assertIsNone(v.policy_coherent)
             self.assertIsNone(v.cash)
             self.assertIsNone(v.grid)
             self.assertIsNone(v.payoff)
@@ -249,6 +269,45 @@ class LocalAPI(unittest.TestCase):
                 self.assertTrue(self.session.forecast(*pages, **cut).available)
             with patch.object(api, "perf_counter_ns", side_effect=[0, second.LIMIT + 1]):
                 self.check_failure(self.session.forecast(*pages, **cut), "local_timeout")
+
+    def test_selection_is_not_the_cash_argmax(self):
+        from copy import deepcopy
+
+        row = deepcopy(self.refs[15, self.inputs[0][-1]])
+        parent, plus, cash = row["v3"], row["v3_plus"], row["cash15"]
+        parent["weights_precede_launch"] = True
+        plus["weights_precede_launch"] = False
+        for i, size in enumerate(api.SIZES):
+            key = str(size)
+            # The best ROI is incoherent. The next two tie. The cash ranking
+            # prefers the largest size, which must not affect the policy.
+            score = parent["by_nanoton"][key]
+            score.update(expected_capped_roi=(0.3, 0.1, 0.1, -0.2)[i], coherent=i != 0)
+            cash["by_nanoton"][key]["mean_capped_roi"] = (-0.2, -0.1, 0.2, 0.4)[i]
+        plus["by_nanoton"][str(api.SIZES[1])]["marginals_consistent"] = False
+        parent["policy"] = kernel.decision(parent["by_nanoton"])
+        plus["policy"] = dict(parent["policy"])
+        result = api._early(row)
+        self.assertEqual(result.policy_state, "watch")
+        self.assertEqual(result.policy_stake_nanoton, 500_000_000)
+        self.assertTrue(result.policy_weights_precede_launch)
+        self.assertFalse(result.plus_weights_precede_launch)
+        selected = result.as_dict()["profiles"][1]
+        self.assertEqual(selected["policy_capped_roi"], 0.1)
+        self.assertEqual(selected["mean_capped_roi"], -0.1)
+        self.assertTrue(selected["policy_coherent"])
+        self.assertFalse(selected["marginals_consistent"])
+        self.assertFalse(result.trading_signal or result.execution_allowed)
+        plus["policy"]["stake_nanoton"] = api.SIZES[-1]
+        with self.assertRaisesRegex(RuntimeError, "policy disagree"):
+            api._early(row)
+        parent["policy"] = dict(plus["policy"])
+        with self.assertRaisesRegex(RuntimeError, "unusable watch"):
+            api._early(row)
+        plus["policy"]["state"] = "skip"
+        parent["policy"] = dict(plus["policy"])
+        with self.assertRaisesRegex(RuntimeError, "state or stake"):
+            api._early(row)
 
     def test_unavailable_profiles_and_zero(self):
         t0 = self.inputs[0][-1]

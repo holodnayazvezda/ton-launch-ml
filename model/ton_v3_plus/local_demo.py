@@ -19,7 +19,16 @@ def main():
             covered_until_utc_exclusive=until,
             expected_pages=pins,
         )
-        print(age, r.reason, r.policy_state, r.policy_reason)
+        print(f"+{age} с", r.reason or "прогноз доступен")
+        if r.policy_state is not None:
+            stake = r.policy_stake_nanoton
+            print(
+                "Правило",
+                r.policy_source,
+                r.policy_state,
+                r.policy_reason,
+                f"{stake / 1e9:g} TON" if stake is not None else "сумма не выбрана",
+            )
         if r.demand is not None:
             print(
                 "Покупка другим адресом",
@@ -32,7 +41,10 @@ def main():
             if not q.available:
                 print(size, q.reason)
                 continue
-            print(size, f"P(плюс) {q.p_positive:.2%}", f"ROI {q.mean_capped_roi:+.2%}")
+            print(size, f"P(плюс) {q.p_positive:.2%}", end=" ")
+            if age == 15:
+                print(f"ROI отбора {q.policy_capped_roi:+.2%}", end=" ")
+            print(f"Средний ROI выплат {q.mean_capped_roi:+.2%}")
         # При необходимости сохраните или передайте результат в своей программе.
         payload = json.dumps(r.as_dict(), ensure_ascii=False, allow_nan=False)
     return payload

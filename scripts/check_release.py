@@ -432,7 +432,8 @@ def full():
             ["scripts/discover.py", "--db", str(base / "demo.sqlite3"), "--output", str(out)],
             portable=False,
         )
-        require(len(out.read_text("utf-8").splitlines()) == 2, "Factory deployment")
+        roster = out.read_text("utf-8").splitlines()
+        require(len(roster) == 2, "Factory deployment")
         prediction = json.loads(
             run(
                 [
@@ -450,7 +451,58 @@ def full():
             and not prediction["execution_allowed"],
             "collector to model",
         )
+        archived = json.loads(
+            run(
+                [
+                    "scripts/score_archive.py",
+                    "--db",
+                    str(base / "demo.sqlite3"),
+                    "--account",
+                    roster[1].split(",")[0],
+                    "--age",
+                    "15",
+                ],
+                portable=False,
+            )
+        )
+        parent = prediction["v3"]
+        require(
+            archived["available"]
+            and archived["network_requests"] == 0
+            and not archived["execution_allowed"]
+            and not archived["input_completeness_verified"]
+            and archived["archive"]["source"] == "demo"
+            and archived["archive"]["master"]["sha256"] == sha(base / "first.json")
+            and archived["token_sha256"] == prediction["token_sha256"]
+            and archived["policy_source"] == "v3"
+            and archived["policy_state"] == parent["policy"]["state"]
+            and archived["policy_stake_nanoton"] == parent["policy"]["stake_nanoton"]
+            and len(archived["profiles"]) == 4
+            and all(
+                p["policy_capped_roi"]
+                == parent["by_nanoton"][str(p["stake_nanoton"])]["expected_capped_roi"]
+                for p in archived["profiles"]
+            ),
+            "SQLite and file forecasts disagree",
+        )
     folder = HERE / "model"
+    run(["-m", "unittest", "-q", "tests.pipeline_cases"], portable=False)
+    run(["-m", "unittest", "-q", "test_ton_v2", "test_ton_v3"], folder, portable=False)
+    audit = json.loads(run(["scripts/audit_pipeline.py"], portable=False))
+    require(
+        audit["folds"] == 154
+        and audit["fit_tokens"] == 11621
+        and audit["oof_launches"] == 7735
+        and audit["oof_profiles"] == 30937
+        and audit["eligible"] == 7072
+        and audit["watch"] == 323
+        and audit["changed_outputs"] == ["positive"]
+        and not audit["execution_allowed"],
+        "chronological training and selection contract",
+    )
+    run(["-m", "ton_v2.refit", "--walk"], folder, portable=False)
+    run(["ton_v3_start.py", "--refit", "--json"], folder, portable=False)
+    run(["ton_v3_start.py", "--backtest", "--json"], folder, portable=False)
     run(["-m", "ton_v3_plus.local_demo"], folder, portable=False)
     performance = json.loads(
         run(["ton_v3_plus_start.py", "--bench", "2", "--dual", "--json"], portable=False)

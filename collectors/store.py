@@ -7,10 +7,11 @@ import sqlite3
 import tempfile
 from collections import deque
 from contextlib import closing, contextmanager
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from .pages import MAX_WIRE, Page, Work, decode, following, unpack, validate
-from .plan import PAGE_SIZE, ArchiveError, Plan, digest, require
+from .plan import PAGE_SIZE, ArchiveError, Job, Plan, digest, require
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta(
@@ -196,10 +197,21 @@ def merge(plan: Plan, inputs: list[Path], target: Path, *, partial=False):
     return result
 
 
-def export_page(plan: Plan, path: Path, account: str, target: Path):
-    """Export a complete single-page response for the model. Never trim history."""
+@dataclass(frozen=True, slots=True)
+class ArchivedPage:
+    """Verified JSON and the acquisition interval from the same SQLite snapshot."""
+
+    job: Job
+    source: str
+    count: int
+    checksum: str
+    raw: bytes = field(repr=False)
+
+
+def read_page(plan: Plan, path: Path, account: str) -> ArchivedPage:
+    """Read exactly one terminal page. Do not silently truncate longer windows."""
     with reader(path) as con:
-        shard, _, _ = identity(con, plan)
+        shard, source, _ = identity(con, plan)
         jobs = plan.part(shard) if shard else plan.jobs
         job = next((j for j in jobs if j.account == account), None)
         require(job is not None, "В этой части нет адреса.")
@@ -208,7 +220,12 @@ def export_page(plan: Plan, path: Path, account: str, target: Path):
             (account,),
         ).fetchall()
         require(
-            len(rows) == 1 and rows[0][0] == 0 and rows[0][1] < PAGE_SIZE,
+            len(rows) == 1
+            and type(rows[0][0]) is int
+            and rows[0][0] == 0
+            and type(rows[0][1]) is int
+            and 0 <= rows[0][1] < PAGE_SIZE
+            and type(rows[0][3]) is bytes,
             "Нужна ровно одна завершённая страница. Проверьте период и состояние сбора.",
         )
         _, count, checksum, packed = rows[0]
@@ -217,7 +234,19 @@ def export_page(plan: Plan, path: Path, account: str, target: Path):
             digest(raw) == checksum and validate(Work(job), decode(raw))[0] == count,
             "Неверная страница.",
         )
-        target.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
-        with target.open("xb") as stream:
-            stream.write(raw)
-    return dict(account=account, start=job.start, end=job.end, transactions=count, sha256=checksum)
+        return ArchivedPage(job, source, count, checksum, raw)
+
+
+def export_page(plan: Plan, path: Path, account: str, target: Path):
+    """Export the exact original bytes, preserving the existing CLI response."""
+    data = read_page(plan, path, account)
+    target.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    with target.open("xb") as stream:
+        stream.write(data.raw)
+    return dict(
+        account=account,
+        start=data.job.start,
+        end=data.job.end,
+        transactions=data.count,
+        sha256=data.checksum,
+    )

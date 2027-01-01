@@ -2,6 +2,8 @@
 
 Одна `Session` хранит обе модели в памяти. Передавайте в неё две страницы TON Center V3 в виде `bytes` — Factory с запуском и историю контракта токена с момента активации. Поддерживаются JSON и gzip. При повторном запросе модель использует только переданные данные и уже загруженные веса. Методов для отправки заявок или подключения кошелька нет.
 
+[Схема пайплайна](PIPELINE.md) · [Чтение SQLite без ручного экспорта](COLLECTION.md#6-передача-страниц-в-модель)
+
 ## Пример на встроенном токене
 
 Создайте окружение из корня релиза и запустите встроенный пример.
@@ -26,12 +28,15 @@ factory, master = factory_file.read_bytes(), master_file.read_bytes()
 
 for age, until in ((15, 1798631013), (80, 1798631078)):
     r = session.forecast(
-        factory, master,
+        factory,
+        master,
         age=age,
         covered_until_utc_exclusive=until,
         expected_pages=pins,
     )
     print(age, r.reason, r.policy_state, r.policy_reason)
+    if r.policy_state == "watch":
+        print("Выбрано для наблюдения", r.policy_stake_nanoton / 1e9, "TON")
     if r.demand is not None:
         print("Покупка другим адресом", f"{r.demand.blended_probability:.2%}")
     if r.route is not None:
@@ -41,18 +46,22 @@ for age, until in ((15, 1798631013), (80, 1798631078)):
         if not q.available:
             print(size, q.reason)
             continue
-        print(size, f"P(плюс) {q.p_positive:.2%}", f"ROI {q.mean_capped_roi:+.2%}")
+        print(size, f"P(плюс) {q.p_positive:.2%}", f"Средний ROI выплат {q.mean_capped_roi:+.2%}")
+        if q.policy_capped_roi is not None:
+            print("ROI отбора", f"{q.policy_capped_roi:+.2%}", "допустим", q.policy_coherent)
         if q.cash and q.cash.depth:
             d = q.cash.depth
             print("q10, q50, q90 в TON", [n / 1e9 for n in d.quantiles_nanoton])
             if d.ordinary_exit and d.ordinary_exit.incompatible_quantiles:
-                print("Уточнение для обычного выхода",
-                      [n / 1e9 for n in d.ordinary_exit.quantiles_nanoton])
+                print(
+                    "Уточнение для обычного выхода",
+                    [n / 1e9 for n in d.ordinary_exit.quantiles_nanoton],
+                )
     # При необходимости сохраните или передайте результат в своей программе.
     payload = json.dumps(r.as_dict(), ensure_ascii=False, allow_nan=False)
 ```
 
-У этого запуска для суммы 1 TON на 15-й секунде прогноз плюса 5,92%, среднего результата −6,76%. Состояние основного правила `skip`, причина `nonpositive_estimate`. На 80-й секунде прогноз новой покупки другим адресом у смеси равен 13,96%, у исходной регрессии 18,06%. Оценка достаточного притока составляет 1,81%. Вероятность плюса в основной сетке 2,01%, альтернативная через приток 1,29%, оценка среднего −9,83%. Размер будущей покупки неизвестен, поэтому спрос сам по себе не означает окупаемости. Пример исторический, веса выпущены позднее.
+У этого запуска для суммы 1 TON на 15-й секунде вероятность чистого плюса составляет 5,92%. Среднее по выплатам равно −6,76%, а ROI отбора V3 равен −15,20%. Состояние основного правила `skip`, причина `nonpositive_estimate`. На 80-й секунде прогноз новой покупки другим адресом у смеси равен 13,96%, у исходной регрессии 18,06%. Оценка достаточного притока составляет 1,81%. Вероятность плюса в основной сетке 2,01%, альтернативная через приток 1,29%, оценка среднего −9,83%. Размер будущей покупки неизвестен, поэтому спрос сам по себе не означает окупаемости. Пример исторический, веса выпущены позднее.
 
 ## Вход и граница наблюдения
 
@@ -82,11 +91,26 @@ for age, until in ((15, 1798631013), (80, 1798631078)):
 | `demand.process_at_least_2`, `_3`, `_5`, `_10` | Хвостовые вероятности количества покупок по одному процессу. Для сравнения с порогом 1 берите `process_probability` |
 | `route.p_sufficient_1ton` | Оценка достаточного чистого притока для сценария 1 TON. `external` и `creator_only` делят покупки на непересекающиеся группы. Условные вероятности достаточного притока находятся в `sufficient_given_external` и `sufficient_given_creator_only` |
 | `p_positive_via_reserve` | Экспериментальная вероятность чистого плюса для суммы профиля. У всех сумм общий промежуточный порог резерва на 1 TON. Основным полем остаётся `p_positive` |
-| `policy_state`, `policy_reason` | Состояние и причина исходного правила +15. Возможны `skip` при доступных прогнозах и `watch` без исполнения |
+| `policy_state`, `policy_reason`, `policy_source` | Состояние, причина и источник отбора на +15. В этом выпуске источник `v3`. Возможен `skip` при доступных прогнозах |
+| `policy_stake_nanoton` | При `watch` — выбранная сумма в нанотонах. При пропуске, отказе или на +80 — `None`. Не отправляет заявку |
+| `profiles[i].policy_capped_roi` | Оценка доходности V3, используемая при выборе размера. У доступных профилей +15 задана даже при `skip` |
+| `profiles[i].policy_coherent` | Допустимо ли сочетание риска и среднего ROI для выбора суммы на +15 |
+| `profiles[i].marginals_consistent` | Совместимы ли отдельные оценки V3+ для показа исходной вероятности плюса. Это отдельная проверка от `policy_coherent` |
+| `policy_weights_precede_launch`, `plus_weights_precede_launch` | Существовали ли веса отбора и диагностического прогноза V3+ на момент активации. `False` указывает на ретроспективный расчёт. На +80 оба поля равны `None` |
 | `coverage_warning` | Предупреждение о раннем запросе комиссии создателем или о состоянии кривой |
 | `cash_weights_precede_launch`, `grid_rule_precedes_launch`, `payoff_precedes_launch`, `demand.training_precedes_launch`, `demand.process_precedes_launch`, `route.weights_precede_launch`, `depth_precedes_launch`, `bounded_precedes_launch`, `support_precedes_launch` | Показывают, существовала ли соответствующая версия до активации токена |
 
-На +15 `Session.forecast` возвращает показатели распределения из `--cash`. Средняя доходность этого распределения может отличаться от оценки V3, определяющей отбор. В обычной таблице `--mvp` отображение вероятности плюса зависит от совместимости всех исходных прогнозов. Прочерк в ней возможен при числовом `Profile.p_positive`. Вычисленное распределение не меняет `policy_state`. Для проверки самого решения используйте `--mvp --explain`.
+На +15 `Session.forecast` возвращает показатели распределения из `--cash`. Средняя доходность этого распределения может отличаться от оценки V3, определяющей отбор. В обычной таблице `--mvp` отображение вероятности плюса зависит от совместимости всех исходных прогнозов. Прочерк в ней возможен при числовом `Profile.p_positive`. Вычисленное распределение не меняет `policy_state`. Подробный пример с двумя оценками доходности приведён в [разборе запуска](PIPELINE.md#один-токен-от-входа-до-ответа).
+
+Сумму, выбранную правилом, можно сопоставить с профилем без повторного ранжирования. В приведённом выше цикле добавьте этот фрагмент сразу после вызова `forecast`.
+
+```python
+if r.available and r.policy_state == "watch":
+    selected = next(p for p in r.profiles if p.stake_nanoton == r.policy_stake_nanoton)
+    print(selected.stake_nanoton / 1e9, "TON", selected.policy_capped_roi)
+```
+
+В JSON из `Session.forecast(...).as_dict()` структура совпадает с объектом прогноза. У CLI `--files --json` решение лежит в `v3_plus.policy`, оценка отбора — в `v3.by_nanoton[k].expected_capped_roi`, где `k` — строка с суммой в нанотонах. Отказ по времени `local_timeout` очищает прогноз и выбор суммы в Python API.
 
 Отказ `page_checksum_mismatch` означает несовпадение контрольных сумм, `token_mismatch` — другой master, `cutoff_mismatch` — несовпадение границы наблюдения. При `invalid_evidence` вход не прошёл проверки. Неподдерживаемый возраст вызывает `ValueError`. При ошибке загрузки выпуска создание сессии прекращается.
 
@@ -162,8 +186,9 @@ session, timings = start()
 
 ```python
 pages = Pages.single(factory_bytes, factory_sha256, limit=query_limit, order="asc")
-request = FactoryRequest(query_start_utc, query_end_exclusive_utc,
-                         factory_asked_ns, factory_received_ns)
+request = FactoryRequest(
+    query_start_utc, query_end_exclusive_utc, factory_asked_ns, factory_received_ns
+)
 batch = Factory(request, pages)
 ```
 

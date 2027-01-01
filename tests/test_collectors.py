@@ -17,6 +17,7 @@ from unittest.mock import MagicMock, patch
 from urllib.parse import parse_qs, urlsplit
 
 from collectors import demo, pages, plan, store, transport, worker
+from scripts.score_archive import check_window
 
 API = "local-test-value"
 A = "0:" + "A" * 64
@@ -230,6 +231,38 @@ class ArchiveTests(unittest.TestCase):
             con.execute("UPDATE pages SET sha256='wrong'")
         with self.assertRaises(plan.ArchiveError):
             self.collect()
+        with self.assertRaises(plan.ArchiveError):
+            store.read_page(self.plan, self.out, A)
+
+    def test_quiet_prefix_does_not_prove_coverage(self):
+        windows = (plan.Job(A, T - 3, T + 15), plan.Job(B, T, T + 15))
+        config = replace(self.plan, jobs=windows)
+        self.assertEqual(self.collect(config=config), 0)
+        factory = store.read_page(config, self.out, A)
+        master = store.read_page(config, self.out, B)
+        check_window(factory, master, 15)
+        self.assertEqual(master.checksum, plan.digest(master.raw))
+        with self.assertRaises(plan.ArchiveError):
+            check_window(factory, master, 80)
+        # Identical bytes can belong to a longer, genuinely observed window.
+        longer = replace(master, job=plan.Job(B, T - 1, T + 80))
+        check_window(factory, longer, 80)
+        with self.assertRaises(plan.ArchiveError):
+            check_window(factory, longer, 15)
+        with self.assertRaises(plan.ArchiveError):
+            check_window(factory, replace(master, source="demo"), 15)
+        with self.assertRaises(plan.ArchiveError):
+            check_window(factory, replace(master, count=0), 15)
+        with self.assertRaises(plan.ArchiveError):
+            check_window(replace(factory, job=plan.Job(A, T, T + 16)), master, 15)
+
+    def test_read_page_rejects_another_plan_or_address(self):
+        self.assertEqual(self.collect(), 0)
+        changed = replace(self.plan, jobs=(plan.Job(A, T, T + 80),))
+        with self.assertRaises(plan.ArchiveError):
+            store.read_page(changed, self.out, A)
+        with self.assertRaises(plan.ArchiveError):
+            store.read_page(self.plan, self.out, B)
 
     def test_limits_and_single_writer(self):
         with patch.object(worker.shutil, "disk_usage", return_value=MagicMock(free=0)):
