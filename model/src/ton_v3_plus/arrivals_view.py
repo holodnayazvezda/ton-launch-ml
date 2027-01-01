@@ -11,8 +11,8 @@ from . import count_view, demand_view, second
 from .sources import HOME
 
 OUT = HOME / "arrivals"
-FIT = "cc9e84677003397c47d874a5fb818c5525b85a71cc0b2a198c39a0d9a8bb8c7c"
-PLAN = "49ad91debcc7c79c2536531079998b2f9e381bf16ae4de93729b7dc959587ac5"
+FIT = "5a70cfd1dd0218cc1defffb288cdba60efe275e5d1ad35cbebbb4ef54fca7b4f"
+PLAN = "cc0a6ab7b982b1346f310927a32fd7f017a3ae7f89b1033ac1aeeb232768e37a"
 REPORT = "60b3c13a70ec7ebd9b394bbb6cbc3d1533d48d690e52ce424877ad98381c3f81"
 
 
@@ -151,27 +151,3 @@ class Session(demand_view.Session):
         if r["over_budget"]:
             r.update(reason="local_timeout", by_nanoton=None, payoff=None, demand=None)
         return r
-
-
-def report():
-    doc = read(OUT / "report.json", REPORT)
-    require(
-        doc["fit"] == FIT
-        and not doc["promotion"]
-        and not doc["execution_allowed"]
-        and doc["sample"] == "record"
-        and doc["metrics"]["n"] == 606,
-        "Unexpected arrivals report",
-    )
-    return doc
-
-
-def describe(doc):
-    stats = doc["metrics"]["models"]
-    yield "Частота покупок и продаж по секундам · прогноз хотя бы одной покупки с другого адреса."
-    yield f"Ошибка Брайера на 606 запусках · исходная модель {stats['ridge']['brier']:.6f}, смесь {stats['half']['brier']:.6f}, модель потока {stats['process']['brier']:.6f}."
-    for label, key in (("Смесь", "half"), ("Поток", "process")):
-        v = stats[key]
-        top = v["high"]
-        yield f"{label} · порог обучения {v['q90']:.2%}, покупки {top['hits']}/{top['n']}, чистый плюс {top['simulated_positive']}/{top['n']}, средний итог при 1 TON {top['simulated_mean_ton']:+.2%}."
-    yield "Один и тот же покупатель может вернуться. Объём покупки и прибыль здесь не предсказываются."

@@ -1,9 +1,6 @@
-# Keep the frozen model byte-for-byte identical across platforms.
 model/src/** -text
+model/weights/** -text linguist-generated=true
 *.command text eol=lf
 *.sh text eol=lf
-*.npz -diff
 *.bin -diff
 *.gz -diff
-# Keep large generated evidence out of code-oriented GitHub diffs.
-model/src/data/** linguist-generated=true

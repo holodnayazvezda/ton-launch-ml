@@ -1,5 +1,3 @@
-"""Ordinary-exit scenario on top of the unchanged depth estimate, no new model fit."""
-
 import math
 
 from ton_v2 import release
@@ -9,8 +7,8 @@ from . import anchor_view, cash_curve
 from .sources import HOME
 
 OUT = HOME / "bounded15"
-METHOD = "ad8a6566d90b69c433f8d7f561eee1107cbc0af42e578c8921b8870495d5d307"
-PLAN = "0acb0218438cc9dcf802616ae9b5e99c1ca193f5dcea26f2db9673a69359b555"
+METHOD = "9f8a57c9e8c8ab6f36f3ed3f0993ad274803f563ca728fe86741b72dc96c67a9"
+PLAN = "5d4f2006ab5d4c8dc99010656ce3bffc5e89c443d9a2af0e1920db187137eafc"
 
 
 def load():
@@ -142,54 +140,3 @@ def attach(bundle, time_ns, row):
         depth["ordinary_exit"] = project(
             cols, depth["shift"], scenario["lower_nt"], depth, item
         )
-
-
-def describe(meta):
-    rows = []
-    for k, v in meta["by_nanoton"].items():
-        q = v and v.get("depth")
-        case = q and q.get("ordinary_exit")
-        if not case:
-            continue
-        amount = int(k)
-        level = meta["net_target_bps"] * amount // 10000
-        if not case["incompatible_quantiles"] and not (
-            -amount - cash_curve.COST < level < case["lower_nt"]
-        ):
-            continue
-        labels = ", ".join(case["incompatible_quantiles"]) or "порог"
-        vals = " / ".join(f"{z / amount:+.2%}" for z in case["quantiles_nanoton"])
-        reach = f"{case['p_reach_net']:.2%}" if v["training_hits"] else "—"
-        rows.append(
-            f"{amount / 1e9:g} TON · {labels} · q10/q50/q90 {vals} · риск от 20% {case['p_loss20']:.2%} · P(цель) {reach}"
-        )
-    if rows:
-        yield "При выходе на той же кривой указанные ниже уровни попали в недостижимый промежуток. Отдельный сценарий с учётом границы даёт следующие оценки."
-        yield from rows
-        yield "При переносе веса на границу риск может измениться. Доля полной потери в этом сценарии отличается от вероятности неопределённой выплаты."
-
-
-REPORT = "b5d8737d3ba4e5a6235170a8d0da8dd26eb356bc927dc4c3cfcb0c5d91107a3e"
-
-
-def report():
-    load()
-    doc = read(OUT / "report.json", REPORT)
-    require(
-        doc["model"] == METHOD
-        and not doc["execution_allowed"]
-        and not doc["promotion"],
-        "Wrong operator",
-    )
-    return doc
-
-
-def overview(doc):
-    yield "При выходе на той же кривой часть выплат между полным списанием и обычной продажей недостижима."
-    for slot in ("rolling", "late"):
-        row = doc[slot]["all"]
-        a = row["arms"]
-        depth, bounded = a["depth"], a["bounded"]
-        risk = bounded["loss_brier"] / depth["loss_brier"] - 1
-        yield f"{row['n']} запусков · профили с несовместимым квантилем {depth['invalid_profiles']} → {bounded['invalid_profiles']} из {row['profiles']}. CRPS {depth['crps']:.6f} → {bounded['crps']:.6f}. Ошибка риска потери от 20% {risk:+.2%}."
-    yield "Поправка для обычного выхода сохраняет среднее и распределение положительных выплат. Вероятность списания в основном расчёте не меняется."

@@ -19,7 +19,7 @@ from . import partition
 COST = 16_967_256
 MISS = 388_735
 STRENGTH = 12
-PLAN = "e28c33990d491f0754943d0e69bfcb6d1a2d3282e49be16d4c77e6eacdc49e1d"
+PLAN = "0a648d25ace12c8bf39b19aa3b68d2acf09f00d37f59eff57eb59c6f59d9a63a"
 
 
 def band(value, amount):

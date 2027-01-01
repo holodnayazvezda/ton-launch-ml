@@ -1,16 +1,13 @@
-"""One external-address forecast per launch, independent of order size."""
-
 from __future__ import annotations
 
 import time
 
-from tonml.core import read, require
+from tonml.core import require
 
 from . import demand_model as m
 from . import distribution, payoff, second
 
-FIT = "97caeaa94a898b7c217102d56003dff64e8e3b1001249f81e6c2d3684d12537b"
-REPORT = "9a682436a3ff91a99cc4f4f22b9c1b90afc612f090a3f19b2874f4131fe2d4e8"
+FIT = "550df041a194bbdaf2574c9173411307394042fe590ab15eb1b43096037364bb"
 
 
 def params():
@@ -19,32 +16,6 @@ def params():
     spec = doc["arms"]["recent"]["flow"]["external"]
     require(spec["n"] == 847 and spec["hits"] == 144, "Training coverage")
     return spec, doc["time_ns"]
-
-
-def report():
-    doc = read(m.OUT / "report.json", REPORT)
-    require(
-        doc["fit"] == FIT
-        and doc["sample"] == "record"
-        and doc["metrics"]["flow_n"] == 606
-        and not doc["promotion"]
-        and not doc["execution_allowed"],
-        "Demand evidence",
-    )
-    return doc
-
-
-def describe_report(doc):
-    q = doc["metrics"]["scores"]
-    r = q["recent"]["flow"]["external"]
-    s = r["vs_constant"]
-    a, b = r["upper"], r["rest"]
-    yield "Спрос с +85 до +245 с · покупка адресом, отличным от адреса создателя."
-    yield f"Таких запусков {r['hits']}/{s['n']}. Ошибка Брайера · частота из обучения {s['reference']:.6f} · модель {s['model']:.6f}."
-    yield f"В группе от {r['train_q90']:.2%} по прогнозу спроса покупка была у {a['hits']}/{a['n']}, ниже границы у {b['hits']}/{b['n']}."
-    yield f"У первой группы симуляция входа на 1 TON в среднем дала {a['simulated_mean_ton']:+.2%}. Высокий спрос сам по себе не означает прибыль."
-    alt = q["all"]
-    yield f"Добавка старых примеров изменила ошибку спроса на {-alt['flow']['external']['vs_recent']['reduction_pct']:+.2f}% и общую ошибку по четырём суммам на {-alt['grid']['reduction_pct']:+.2f}%. Для показа оставлены декабрьские веса."
 
 
 def evaluate(bundle, flow, launch, tape):

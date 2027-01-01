@@ -1,9 +1,3 @@
-"""Pure-Python depth conditional payout curves with unchanged six masses and mean.
-
-Smaller shifts remove the same absolute probability from every available cell,
-up to that cell's mass. No change to a fixed refusal or a full write-off.
-"""
-
 from __future__ import annotations
 
 import gzip
@@ -22,9 +16,8 @@ from . import cash_curve, cash_data, partition, support_bound
 from .sources import HOME
 
 OUT = HOME / "anchor15"
-PIN = "174072a695f5f6004a536d3101295961e50b5936bf9e108ed23173751c92be64"
-DATA = "357ce138fea5ae395ac6f9d5212a331a57fa4381e66ad64c0cb0fdc46ae1daed"
-RESULT = "31613ba8e73f39b98c7dee9c2db7a1da3153f4cc6c5aab7b7b0566af3dbf4fef"
+PIN = "40857bab1704899383fdbc6c4b68582cf6fbdeffd5c03756c1c1d1a76d243ec5"
+DATA = "f59a3d358681aae8f30aacb757686e9205f29431ef506d471064f9e8bc3e0366"
 EDGES = (0, 1, 5, 10, 20, 40, 80)
 
 
@@ -223,7 +216,7 @@ class Table:
 
 
 def load():
-    raw = (OUT / "depth.json.gz").read_bytes()
+    raw = (HOME.parents[1] / "depth.json.gz").read_bytes()
     require(sha256(raw).hexdigest() == DATA, "Changed depth archive")
     evidence = json.loads(gzip.decompress(raw))
     plan = read(OUT / "fit.json", PIN)
@@ -267,12 +260,3 @@ def attach(bundle, row, prefix):
         if item:
             law = [row["profiles"][k]["events"][e] for e in release.core.EVENTS]
             item["depth"] = tables[k].summary(state[4], b, law, item)
-
-
-def report():
-    r = read(OUT / "report.json", RESULT)
-    require(
-        r["model"] == PIN and not (r["promotion"] or r["execution_allowed"]),
-        "Depth report",
-    )
-    return r

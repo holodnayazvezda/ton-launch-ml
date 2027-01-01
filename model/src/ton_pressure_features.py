@@ -1,5 +1,3 @@
-"""Runtime-only stress features. Pure Python, no labels or network."""
-
 from __future__ import annotations
 
 import collections
@@ -91,24 +89,3 @@ def logit(p):
     require(type(p) in (float, int) and 0 <= p <= 1, "Not a probability")
     z = max(1e-14, min(1.0 - 1e-14, p))
     return math.log(z) - math.log1p(-z)
-
-
-def terms(base, tree, signed, possible, refused, severe):
-    b = logit(base)
-    return (
-        1.0,
-        clip(logit(tree) - b, 2.0),
-        clip(logit(signed) - b, 2.0),
-        clip((b - logit(0.02)) / 3),
-        clip((logit(possible) - b) / 3),
-        clip((logit(refused) - logit(0.10)) / 3),
-        clip((logit(severe) - logit(0.01)) / 3),
-    )
-
-
-def adjust(base, variables, coefs):
-    require(len(variables) == 23 and 0 < base < 1, "Unsupported residual")
-    z = clip(
-        math.fsum(a * b for a, b in zip(variables, coefs, strict=True)), math.log(3)
-    )
-    return 1 / (1 + math.exp(-logit(base) - z))

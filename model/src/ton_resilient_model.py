@@ -1,27 +1,18 @@
-"""Frozen R1 conditional confirmation at all integer +5..+10 delays. Local, read-only inference."""
-
 from __future__ import annotations
 
 import math
 import re
-import time
-from copy import deepcopy
 from hashlib import sha256
 from types import SimpleNamespace
 
-import ton_pattern_local as pattern_app
 import ton_verified_local as local
-from tonml.core import DATA, digest, encode, read, require
+from tonml.core import encode, require
 
-BASE = DATA / "ton_fleet/sequence/resilient_entry/portable"
 CUT = 1798416000
 PUBLISHED_CUT = 1798502400
-SCHEMA = "ton-resilient-local-v1"
-PLAN = "4914aa88705fb7d5a8b6b6bbd8108ad2503203ddf920648efc95473720dfb875"
 PUBLISHED = "90edd4389709cb74971e9261c5329a17417287fb06fdce0f67ff1643798e70fd"
 AMOUNTS = (100_000_000, 500_000_000, 1_000_000_000, 2_000_000_000)
 KEYS = tuple(map(str, AMOUNTS))
-MODES = ("published", "r1")
 SAFE = {
     "delivery_verified": False,
     "execution_allowed": False,
@@ -35,7 +26,6 @@ SAFE = {
     "source_authenticated": False,
     "timeliness_verified": False,
 }
-Reject = local.Reject
 
 
 def hashed(obj):
@@ -340,231 +330,3 @@ def prices(levels, payload, rows, first, heads):
             "p_resilient_up20": q,
         }
     return out, head["launches"]
-
-
-def runtime():
-    from tonml import lab_first15_probe as first
-
-    modules = (
-        local,
-        local.levels,
-        local.levels.pair,
-        first.probe.feed,
-        first.probe.feed.idx,
-        first,
-        pattern_app,
-        pattern_app.joint,
-        local.horizon,
-        local.risk,
-        local.panel.release,
-    )
-    return {
-        "module": digest(__file__),
-        "prefix": local.prefix.runtime_pins(),
-        "imports": {m.__name__: digest(m.__file__) for m in modules},
-    }
-
-
-def r1_state(w, stamp):
-    weights = {
-        k: w[k] for k in ("adaptive", "fixed", "adjustment", "tree", "sales", "coefs")
-    }
-    base = {"weights": weights, "id": hashed(weights), "issued_ns": stamp, "until": CUT}
-    request = {
-        "weights": w["request"],
-        "base": base,
-        "prefix": base["id"],
-        "id": hashed([base["id"], w["request"]]),
-        "issued_ns": stamp,
-        "until": CUT,
-    }
-    return {
-        "parent": request["id"],
-        "weights": w["levels"],
-        "base": request,
-        "id": hashed([request["id"], w["levels"]]),
-        "issued_ns": stamp,
-        "until": CUT,
-    }
-
-
-def published_state():
-    joint = pattern_app.joint.load(pattern_app.RELEASE)
-    h = joint["base"]
-    r = local.panel.release.load(local.RISK)
-    require(
-        joint["issued_ns"] == pattern_app.ISSUED_NS
-        and joint["id"] == pattern_app.RELEASE
-        and h["id"] == local.HORIZON == joint["parent"]
-        and r["id"] == local.RISK
-        and h["base"] == r["base"]
-        and r["parent"] == h["parent"] == h["base"]["id"] == PUBLISHED,
-        "Published lineage",
-    )
-    require(
-        h["base"]["until"] == h["base"]["base"]["until"] == CUT
-        and h["base"]["base"]["base"]["until"] == PUBLISHED_CUT,
-        "Published cut",
-    )
-    return h["base"], joint, r
-
-
-def pattern_result(levels, payload, source, joint, risk):
-    h = local.horizon.project(levels, joint["base"])
-    r = local._risk(levels, payload, risk)
-    require(
-        h["levels_sha256"] == r["levels_sha256"] == hashed(levels), "Levels ownership"
-    )
-    prior = {
-        "schema": "ton-verified-local-v1",
-        **source,
-        **local.horizon.SAFE,
-        "risk": r,
-        "horizon": h,
-    }
-    return pattern_app._combine(prior, joint)
-
-
-def _reader(mode, release, issued_ns, state, heads, retention, joint=None, risk=None):
-    from tonml import lab_first15_probe as first
-
-    feed = first.probe.feed
-    require(
-        mode in MODES
-        and (mode == "published")
-        == (state["id"] == PUBLISHED)
-        == (joint is not None)
-        == (risk is not None),
-        "Mode mismatch",
-    )
-
-    def calculate(factory_file, prefix_file, expected, pattern, both):
-        try:
-            local._need(
-                mode == "published" or (pattern is None and not both),
-                "Нельзя передавать Pattern в режиме R1",
-            )
-            pages = [
-                local._bytes(path, first.probe.MAX_BODY)
-                for path in (factory_file, prefix_file)
-            ]
-            pins = tuple(sha256(blob).hexdigest() for blob in pages)
-            local._need(
-                expected is None or tuple(expected) == pins,
-                "Контрольные суммы файлов не совпали",
-            )
-            factory_rows = local._page(pages[0], feed.idx, feed.FACTORY)
-            rows = local._page(pages[1], feed.idx)
-            pair = feed.factory_candidates(factory_rows).get(rows[0]["account"])
-            local._need(pair is not None, "Запуск отсутствует в Factory")
-            t0 = rows[0]["now"]
-            local._window(pair[0]["factory_tx"]["chain_utc"], t0, issued_ns)
-            levels, payload = local._levels(pair, rows, state, first)
-            profiles, n = prices(levels, payload, rows, first, heads)
-            source = {
-                "source": "local_files",
-                "files_sha256": {"factory": pins[0], "prefix": pins[1]},
-                "matched_expected_sha256": expected is not None,
-                **dict.fromkeys(pattern_app.CHECKS, False),
-            }
-            answer = {
-                "schema": SCHEMA,
-                "model": release,
-                "mode": mode,
-                "issued_ns": issued_ns,
-                "carrier_model": state["id"],
-                "retention_model": retention,
-                "prefix_until": state["base"]["base"]["until"],
-                "levels_until": state["until"],
-                "retention_until": CUT,
-                "levels_sha256": hashed(levels),
-                "donor_launches": n,
-                "profiles": profiles,
-                "conditional_payout": True,
-                "decision_s": 15,
-                "sell_decision_s": 75,
-                "price_cap_bps": 500,
-                "target_percent": 20,
-                "cost_nanoton": 6967256,
-                "certificate_required": True,
-                "delay_seconds": [5, 6, 7, 8, 9, 10],
-                **{
-                    k: levels[k]
-                    for k in (
-                        "t0",
-                        "token_sha256",
-                        "chain_sha256",
-                        "prefix_sha256",
-                        "clock_seconds",
-                    )
-                },
-                **source,
-                **SAFE,
-            }
-            if pattern is not None or both:
-                reference = pattern_result(levels, payload, source, joint, risk)
-                local._need(
-                    pattern is None or encode(pattern) == encode(reference),
-                    "Pattern не совпадает с пересчётом по исходным файлам",
-                )
-                if both:
-                    return {"pattern": reference, "resilient": deepcopy(answer)}
-            return answer
-        except Reject:
-            raise
-        except OSError:
-            raise Reject("Не удалось прочитать обычный локальный файл") from None
-        except Exception:  # noqa: BLE001
-            raise Reject(
-                "Не пройдена проверка формата, цепочки, сообщений или расчёта"
-            ) from None
-
-    def predict(factory_file, prefix_file, expected=None, *, pattern=None):
-        return calculate(factory_file, prefix_file, expected, pattern, False)
-
-    def bundle(factory_file, prefix_file, expected=None):
-        return calculate(factory_file, prefix_file, expected, None, True)
-
-    if mode == "published":
-        predict.bundle = bundle
-    return predict
-
-
-def load(*, mode, release, issued_ns):
-    require(type(mode) is str and mode in MODES, "Explicit mode required")
-    require(
-        type(release) is str and re.fullmatch("[a-f0-9]{64}", release), "Missing pin"
-    )
-    doc = read(BASE / "release.json", release)
-    require(
-        doc["schema"] == SCHEMA
-        and doc["plan"] == PLAN
-        and doc["runtime"] == runtime()
-        and doc["cut"] == CUT
-        and doc["published_cut"] == PUBLISHED_CUT
-        and doc["published"] == PUBLISHED
-        and doc["pattern"] == pattern_app.RELEASE
-        and doc["issued_ns"] == issued_ns
-        and pattern_app.ISSUED_NS < issued_ns <= time.time_ns(),
-        "Release mismatch",
-    )
-    heads = read(BASE / "retention.json", doc["retention"])
-    require(
-        heads["cut"] == CUT
-        and heads["latest"] < CUT
-        and heads["plan"] == PLAN
-        and heads["shared"]["launches"] == 157
-        and heads["shared"]["profiles"] == 573
-        and len(heads["without"]) == 55
-        and all(8 <= h["launches"] < 157 for h in heads["without"].values()),
-        "Head lineage",
-    )
-    joint = risk = None
-    if mode == "published":
-        state, joint, risk = published_state()
-    else:
-        state = r1_state(read(BASE / "r1.json", doc["r1"]), issued_ns)
-        require(state["id"] == doc["r1_carrier"], "R1 carrier")
-    return _reader(
-        mode, release, issued_ns, state, heads, doc["retention"], joint, risk
-    )

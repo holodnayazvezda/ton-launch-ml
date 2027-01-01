@@ -1,9 +1,4 @@
-"""One checked BOC per transaction body and pin, limited to a single transaction.
-
-The static deployment routines mirror ton_ml_indexed and ton_ml_latency.
-The accompanying test checks their syntax trees excluding reader injection.
-No dynamic code, handler changes, persistent cache or model state.
-"""
+"""Decode and validate a Uranus Factory deployment."""
 
 from __future__ import annotations
 
@@ -31,6 +26,7 @@ from ton_ml_indexed import (
     tx_key,
 )
 from ton_ml_latency import CHECK
+
 from ton_v3_plus import confirm as c
 
 

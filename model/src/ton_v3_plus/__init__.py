@@ -1,1 +1,1 @@
-"""Uranus research complement to the immutable TON V3 release."""
+"""Uranus V3+ inference."""

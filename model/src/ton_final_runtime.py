@@ -2,15 +2,13 @@
 
 from __future__ import annotations
 
-import math
-
 import ton_final_core as core
 import ton_final_issuer as issuer
-from tonml.core import digest, read, require
+from tonml.core import read, require
 
-DECISION = "1bf56cc94cc5d95a26facab9d0df02d438add3819639fcbdfe130f916326c4fe"
-MODEL = "b3fcfc4bd6bbb874f0dc46675accd353925ac27b6a23eaa6366057d07da64c46"
-SNAPSHOT = "2ff988737023e6236e8fc3442b336a6c5831202646adea89f93ba3ffac669756"
+DECISION = "dd65722c517842438357efcb7b6433b43511bc40be9caa25b0cf041ac9fa138b"
+MODEL = "514478b144bc22988a98dafb051f92154b323505ab8525ac168e33fb830a75d7"
+SNAPSHOT = "90ffa338519bce182eae629fa5443f0b189bb75ba7f5ebdcddb86875de141ba9"
 EXAMPLES = core.RUNTIME / "examples"
 Reject = core.Reject
 
@@ -46,46 +44,6 @@ def read_counts():
         "Некорректное состояние истории создателей",
     )
     return counts
-
-
-def _groups(rows):
-    require(len(rows) == 12, "Неполный пример")
-    return [rows[i : i + 3] for i in range(0, len(rows), 3)]
-
-
-def examples():
-    result = selection()
-    return read(
-        EXAMPLES / "observations.json", result["files"]["examples/observations.json"]
-    )
-
-
-def example_pairs():
-    rows = []
-    for n, doc in enumerate(examples(), 1):
-        pins = doc["files_sha256"]
-        rows.append(
-            (
-                EXAMPLES / f"{n:02}-factory.bin",
-                EXAMPLES / f"{n:02}-prefix.bin",
-                (pins["factory"], pins["prefix"]),
-            )
-        )
-    return _groups(rows)
-
-
-def _agree(a, b):
-    if type(b) is dict:
-        require(type(a) is dict and a.keys() == b.keys(), "Поля ответа изменились")
-        for k, x in b.items():
-            _agree(a[k], x)
-    elif type(b) is float:
-        require(
-            type(a) is float and math.isclose(a, b, rel_tol=1e-11, abs_tol=1e-14),
-            "Ошибка расчёта вероятности",
-        )
-    else:
-        require(type(a) is type(b) and a == b, "Не совпал контрольный ответ")
 
 
 class Predictor:
@@ -142,67 +100,3 @@ class Predictor:
 
     def one(self, factory, prefix, expected=None):
         return self([(factory, prefix, expected)])
-
-    def demo(self, *, raw=False):
-        if raw:
-            return [self(pair) for pair in example_pairs()]
-        return [
-            self._finish(
-                [core._score(self._model, v) for v in group], group, "archived_example"
-            )
-            for group in _groups(examples())
-        ]
-
-    def check(self, *, raw=False):
-        """Recompute all example forecasts against the earlier serving code and frozen controls."""
-        doc = selection()
-        for path, h in doc["files"].items():
-            p = core.RUNTIME / path
-            require(p.resolve() == p and digest(p) == h, "Изменены входы или параметры")
-        reference = read(
-            EXAMPLES / "reference.json", doc["files"]["examples/reference.json"]
-        )
-        answers = self.demo()
-        for score, expected in zip(answers, reference, strict=True):
-            _agree({k: score[k] for k in expected}, expected)
-        groups = _groups(examples())
-        for group in groups:
-            for view in group:
-                item = core._score(self._model, view)
-                require(
-                    item == core._score(self._model, view, heads_fn=core._heads),
-                    "Расчёты исходной и ускоренной версий различаются",
-                )
-        if raw:
-            loaded = core.adapter()
-            for observations, pairs in zip(groups, example_pairs(), strict=True):
-                for v, args in zip(observations, pairs, strict=True):
-                    decoded = core.parse_pair(loaded, *args)
-                    require(
-                        core._score(self._model, v)
-                        == core._score(self._model, decoded),
-                        "Не совпали архив и исходные страницы",
-                    )
-            for before, after in zip(answers, self.demo(raw=True), strict=True):
-                require(
-                    {**before, "source": "local_files"} == after,
-                    "Различие после проверки исходных страниц",
-                )
-        return {
-            "ok": True,
-            "model_sha256": MODEL,
-            "observations": 12,
-            "profiles_compared": 48,
-            "launches": len(answers),
-            "consistent": sum(r["status"] == "consistent" for r in answers),
-            "conflicts_suppressed": sum(
-                r["status"] == "conflict" and r["profiles"] is None for r in answers
-            ),
-            "raw_pages_replayed": raw,
-            "execution_allowed": False,
-            "network_requests": 0,
-        }
-
-
-def load(*, issuer_history=True):
-    return Predictor(issuer_history=issuer_history)

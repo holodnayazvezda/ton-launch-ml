@@ -1,11 +1,8 @@
-"""Ordinary-curve constraints on conditional proceeds. No promise of a fill or a payout."""
-
 from __future__ import annotations
 
-from research.ton_v3_plus_curve import hurdle
 from tonml.core import require
 
-from . import cash_curve
+from . import cash_curve, hurdle
 
 
 def snapshot(prefix):

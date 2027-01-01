@@ -1,23 +1,11 @@
-"""Model v2. Pure-Python first-minute features and inference. No future states or provider queries."""
-
 from __future__ import annotations
 
 import math
 from collections import defaultdict
 
 from .core import OBSERVE, TON, require
-from .features import DYNAMIC, FLOW, native_prefix
-from .inference import (
-    ROOT_FIELDS,
-    SCHEMA,
-    _address,
-    _amount,
-    _exact,
-    _validate_contract,
-    _verified_events,
-)
-from .mark_plan import ALERT, COST, STAKE
-from .score import predict_head
+from .features import DYNAMIC, native_prefix
+from .mark_plan import COST, STAKE
 
 FACTORY = "0:2691DE0F77FC60516E1BF4C2EBCA07F448E7D1D845156BF882B555869D807684"
 STATE = (
@@ -71,22 +59,6 @@ ECONOMIC = (
     "new_holders",
     "median_size_ton",
 )
-COMPACT = (
-    FLOW
-    + STATE
-    + (
-        "pressure",
-        "late_pressure",
-        "outsider_pressure",
-        "top_exit_risk",
-        "immediate_loss",
-        "possible_on_curve",
-        "last_15_return",
-        "off_peak",
-        "churn",
-        "buyer_retention",
-    )
-)
 FULL = DYNAMIC + STATE + ECONOMIC
 
 
@@ -132,7 +104,8 @@ def market_features(launch, events):
     require(
         all(e["age_seconds"] < OBSERVE for e in events)
         and all(
-            a["transaction_lt"] < b["transaction_lt"] and a["age_seconds"] <= b["age_seconds"]
+            a["transaction_lt"] < b["transaction_lt"]
+            and a["age_seconds"] <= b["age_seconds"]
             for a, b in zip(events, events[1:])
         ),
         "Invalid event order",
@@ -246,15 +219,19 @@ def market_features(launch, events):
         sell_through_first_group=early_sold / max(1, total),
         matched_in_minute=len(matched) / max(1, len(prior)),
         first_trade_delay=next(
-            (e["age_seconds"] for e in events if e["origin"] == "ordinary_trade"), OBSERVE
+            (e["age_seconds"] for e in events if e["origin"] == "ordinary_trade"),
+            OBSERVE,
         ),
-        largest_late_fraction=max(late.values(), default=0) / max(1, sum(late.values())),
+        largest_late_fraction=max(late.values(), default=0)
+        / max(1, sum(late.values())),
         reserve_momentum=prices[-1],
         post_initial_return=prices[-1] - initial_move,
         last_15_return=prices[-1] - r15,
         last_30_return=prices[-1] - r30,
         log_price_range=max(prices) - min(prices),
-        realized_volatility=math.sqrt(sum((a - b) ** 2 for a, b in zip(prices, prices[1:]))),
+        realized_volatility=math.sqrt(
+            sum((a - b) ** 2 for a, b in zip(prices, prices[1:]))
+        ),
         off_peak=peak - prices[-1],
         elapsed_since_peak=OBSERVE - max_time,
         last_10_buy=buy10 / TON,
@@ -264,7 +241,9 @@ def market_features(launch, events):
         requester_gone=int(requester in prior and inventory[requester] <= 0),
         negative_inventory=negative,
         margin_to_graduation=(p["raising_funds"] - raised) / TON,
-        large_others=sum(q >= 10 * TON and a != requester for a, q in purchases.items()),
+        large_others=sum(
+            q >= 10 * TON and a != requester for a, q in purchases.items()
+        ),
         buyer_retention=len(holders) / max(1, len(prior)),
         new_holders=sum(a not in early_owners for a in holders),
         median_size_ton=median,
@@ -272,53 +251,3 @@ def market_features(launch, events):
     require(tuple(extras) == ECONOMIC, "Market schema mismatch")
     x.update(extras)
     return x
-
-
-def market_inputs(payload):
-    _exact(payload, ROOT_FIELDS)
-    require(
-        payload["schema"] == SCHEMA
-        and payload["network"] == "ton-mainnet"
-        and payload["quote"] == "TON"
-        and _address(payload["factory"]) == FACTORY,
-        "Unexpected TON launchpad",
-    )
-    launch = _validate_contract(payload["launch"])
-    require(
-        _amount(payload["through_utc_exclusive"]) == launch["activation_utc"] + OBSERVE,
-        "Expected first minute only",
-    )
-    return market_features(launch, _verified_events(launch, payload["events"]))
-
-
-def raw_value(estimator, x):
-    values = [float(x[key]) for key in estimator["columns"]]
-    require(all(math.isfinite(v) for v in values), "Invalid value model input")
-    raw = estimator["intercept"]
-    for tree in estimator["trees"]:
-        i = 0
-        while len(tree[i]) > 1:
-            f, cut, left, right = tree[i]
-            i = left if values[f] <= cut else right
-        raw += tree[i][0]
-    return float(min(1.0, max(-(STAKE + COST) / STAKE, raw))) * STAKE / TON
-
-
-def market_scores(bundle, x):
-    support = predict_head(bundle["activity"], x)
-    p = predict_head(bundle["win"], x)
-    p = p * support if bundle["win"]["conditional"] else min(p, support)
-    # Loss and a positive mark are mutually exclusive.
-    loss = min(1.0 - p, predict_head(bundle["loss"], x))
-    value = raw_value(bundle["value"], x)
-    can = not bool(x["no_entry"] or x["graduated_60s"])
-    watch = can and p >= ALERT
-    return dict(
-        p_positive_mark=p,
-        p_activity=support,
-        p_loss20_or_unavailable=loss,
-        estimated_capped_net_ton=value,
-        watch=bool(watch),
-        high=bool(can and p >= bundle["q90"]),
-        value_gate=bool(watch and value > 0),
-    )

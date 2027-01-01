@@ -1,3 +1,1 @@
-"""Locked weights and head selection."""
-
-BUNDLE = "2e2b79a4585b45b4645583f8f3659ec0978a9da9904297b43259e54aa998d5b8"
+BUNDLE = "f1cfeb1518c53b4d290f6b40c4117d31687971443a3a4576a46b96834c9d8bc0"

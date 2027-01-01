@@ -2,11 +2,6 @@
 
 from __future__ import annotations
 
-import argparse
-import sys
-from pathlib import Path
-
-import ton_final as cli
 import ton_final_core as core
 import ton_final_math as fm
 import ton_final_runtime as rt
@@ -15,7 +10,7 @@ import ton_lite_risk as risk
 from tonml.core import DATA, digest, encode, read, require
 
 FOLDER = DATA / "ton_fleet/lite_20261230"
-TREE = "813ecfb4d396a3ad6048eb40c582a4c28cbb40b4fdff03830634a3e67c1831cb"
+TREE = "3364bfe1d7cb49808c5f15639b15f7307b5bf31c6472292462fa5ada6c93d330"
 Reject = rt.Reject
 
 
@@ -119,105 +114,3 @@ def load(*, experimental=False, issuer_history=True, preload=False):
     return Predictor(
         experimental=experimental, issuer_history=issuer_history, preload=preload
     )
-
-
-def human(row):
-    yield from cli.human(row)
-    if "experimental_loss20" in row:
-        yield "  Дополнительная оценка риска убытка ≥20% по суммам в TON"
-        values = row["experimental_loss20"]["by_nanoton"]
-        yield "  " + "   ".join(
-            f"{int(k) / 1e9:g} → {values[k]:.2%}"
-            for k in core.KEYS
-            if values[k] is not None
-        )
-
-
-def main(argv=None):
-    parser = argparse.ArgumentParser(
-        description="TON Lite • локальный расчёт без заявок", allow_abbrev=False
-    )
-    modes = parser.add_mutually_exclusive_group()
-    modes.add_argument("--demo", action="store_true", help="архивные примеры")
-    modes.add_argument(
-        "--demo-raw", action="store_true", help="разобрать исходные страницы"
-    )
-    modes.add_argument(
-        "--check-raw", action="store_true", help="проверить файлы и расчёты"
-    )
-    modes.add_argument(
-        "--files", action="append", nargs=2, type=Path, metavar=("FACTORY", "PREFIX")
-    )
-    modes.add_argument("--batch", type=Path, help="путь к заданиям JSONL")
-    modes.add_argument(
-        "--stdin", action="store_true", help="читать задания JSONL непрерывно"
-    )
-    parser.add_argument(
-        "--expect", action="append", nargs=2, metavar=("SHA_FACTORY", "SHA_PREFIX")
-    )
-    parser.add_argument("--json", action="store_true")
-    parser.add_argument(
-        "--risk",
-        action="store_true",
-        help="добавить экспериментальную оценку убытка ≥20%",
-    )
-    opts = parser.parse_args(argv)
-    if opts.expect and len(opts.expect) != len(opts.files or []):
-        parser.error("Нужна одна пара --expect на каждую пару --files")
-    try:
-        predict = load(
-            experimental=opts.risk, preload=bool(opts.stdin or opts.batch or opts.files)
-        )
-        if opts.check_raw:
-            cli.data_line(
-                {
-                    **predict.check(raw=True),
-                    "experimental_sha256": TREE if opts.risk else None,
-                }
-            )
-            return 0
-        if opts.batch or opts.stdin:
-            return cli._batch(opts, predict)
-        if opts.files:
-            pairs = [
-                (*pair, opts.expect[i] if opts.expect else None)
-                for i, pair in enumerate(opts.files)
-            ]
-            results = [predict(pairs)]
-        else:
-            results = predict.demo(raw=opts.demo_raw)
-        for result in results:
-            if opts.json:
-                cli.data_line(result)
-            else:
-                print(*human(result), sep="\n")
-        if not opts.json:
-            print(
-                "Расчёт по первым 15 секундам. Вероятности условны. Заявки отключены."
-            )
-        return 3 if opts.files and results[0]["status"] == "conflict" else 0
-    except (
-        Reject,
-        OSError,
-        KeyError,
-        ValueError,
-        RuntimeError,
-        ImportError,
-        ArithmeticError,
-        TypeError,
-        IndexError,
-    ) as exc:
-        reason = (
-            str(exc)
-            if isinstance(exc, Reject)
-            else "Проверьте версию модели и локальные файлы."
-        )
-        print("Ошибка.", reason, file=sys.stderr)
-        return 2
-
-
-if __name__ == "__main__":
-    try:
-        raise SystemExit(main())
-    except KeyboardInterrupt:
-        raise SystemExit(130) from None

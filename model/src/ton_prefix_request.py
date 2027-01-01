@@ -1,11 +1,8 @@
-"""Two local request fields augment TON Prefix. No stateful memory, service calls or orders."""
-
 from __future__ import annotations
 
 import math
-from hashlib import sha256
 
-from tonml.core import encode, require
+from tonml.core import require
 
 MODE = "ton-prefix-request-pair-v1"
 SAFE = {
@@ -35,51 +32,6 @@ def shift(prob, zero, fraction, weights):
     x = weights[0] * zero + weights[1] * fraction
     odds = math.exp(max(-math.log(3), min(math.log(3), x)))
     return prob * odds / (1 - prob + prob * odds)
-
-
-def counters(rows, t0, account, ids):
-    import ton_ml_indexed as idx
-
-    require(0 < len(rows) < 1000 and len(rows) == len(ids), "Request inventory")
-    ordered = idx.chain(rows, account)
-    require(
-        len(ordered) == len(rows)
-        and [[idx.number(r["lt"]), idx.hexhash(r["hash"])] for r in ordered] == ids,
-        "Unexpected chain order",
-    )
-    first = ordered[0]
-    require(
-        first["now"] == t0
-        and idx.number(first["prev_trans_lt"]) == 0
-        and idx.successful(first)
-        and idx.opcode(first["in_msg"]) == idx.INIT_MEME,
-        "Missing activation",
-    )
-    init = idx.request_details(first["in_msg"])
-    zero = init["query_id"] == 0
-    failed = set()
-    accepted = set()
-    for r in ordered:
-        require(
-            t0 <= r["now"] < t0 + 15
-            and r["account"] == account
-            and r["emulated"] is False
-            and r["finality"] == "finalized",
-            "Foreign, late or non-finalized transaction",
-        )
-        tx = idx.transaction(r, t0)
-        if tx["operation"] != "buy":
-            continue
-        actor = tx["sender"]
-        if idx.trade(r, tx) is not None:
-            require(type(actor) is str, "Missing executed buyer")
-            accepted.add(actor.upper())
-        elif tx["terms"] == "decoded":
-            require(
-                type(actor) is str and tx["request_owner"] == actor, "Missing buyer"
-            )
-            failed.add(actor.upper())
-    return zero, len(failed - accepted), len(failed)
 
 
 def response(base, chain, flags, model):
@@ -138,14 +90,3 @@ def response(base, chain, flags, model):
         "profiles": profiles,
         **SAFE,
     }
-
-
-def forecast(pair, rows, t0, model):
-    """Reconstruct the only allowed prefix from the exact finalized response."""
-    import ton_prefix
-    from tonml.lab_first15_probe import closed_prefix
-
-    payload, ids = closed_prefix(pair, rows, t0)
-    base = ton_prefix.forecast(payload, model["base"])
-    count = counters(rows, t0, payload["launch"]["account"], ids)
-    return response(base, sha256(encode(ids)).hexdigest(), count, model)

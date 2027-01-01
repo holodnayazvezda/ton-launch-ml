@@ -5,26 +5,67 @@ from __future__ import annotations
 import math
 from collections import Counter
 
+from ton_v2 import market as m
+from ton_v2 import orders, structure
 from tonml.core import TON, require
-from ton_v2 import market as m, structure, orders
 
 SIZE = m.SIZES[0]
 BASE = 168
 DECAY = (1, 4, 12)
 AGGREGATES = (
-    "net", "buy", "sell", "organic_net", "new_buy", "issuer_net",
-    "net_count", "external_count", "pressure", "excess", "upticks",
+    "net",
+    "buy",
+    "sell",
+    "organic_net",
+    "new_buy",
+    "issuer_net",
+    "net_count",
+    "external_count",
+    "pressure",
+    "excess",
+    "upticks",
 )
 FLOW = (
-    "reserve", "beta", "fee", "fraction_raised", "distance_to_target",
-    "primary_share", "unique_buyers", "external_wallets", "holder_hhi", "buy_hhi",
-    "top2_share", "top3_share", "new_wallet_share", "new_amount_share",
-    "outside_fills", "issuer_exit", "turnover", "toxic_exit", "reversals",
-    "peak_drawdown", "close_from_open", "squared_moves", "absolute_moves",
-    "first_gap", "last_gap", "same_second", "amount_entropy", "exit_share",
-    "liquidity_added", "largest_entry", "last_buy", "last_sale",
-    "positive_seconds", "negative_seconds", "max_batch", "active_seconds",
-    "ext_over_issuer", "holders_per_ton", "round_trips", "rare_ticket_share",
+    "reserve",
+    "beta",
+    "fee",
+    "fraction_raised",
+    "distance_to_target",
+    "primary_share",
+    "unique_buyers",
+    "external_wallets",
+    "holder_hhi",
+    "buy_hhi",
+    "top2_share",
+    "top3_share",
+    "new_wallet_share",
+    "new_amount_share",
+    "outside_fills",
+    "issuer_exit",
+    "turnover",
+    "toxic_exit",
+    "reversals",
+    "peak_drawdown",
+    "close_from_open",
+    "squared_moves",
+    "absolute_moves",
+    "first_gap",
+    "last_gap",
+    "same_second",
+    "amount_entropy",
+    "exit_share",
+    "liquidity_added",
+    "largest_entry",
+    "last_buy",
+    "last_sale",
+    "positive_seconds",
+    "negative_seconds",
+    "max_batch",
+    "active_seconds",
+    "ext_over_issuer",
+    "holders_per_ton",
+    "round_trips",
+    "rare_ticket_share",
     *(f"seconds_{h}_{k}" for h in DECAY for k in AGGREGATES),
     *(f"events_{h}_{k}" for h in (1, 3, 6) for k in AGGREGATES),
 )
@@ -57,7 +98,9 @@ def signed_flow(px, state):
         buy = row["side"] == "buy"
         sign = 1 if buy else -1
         amount = row["quote_nanoton"]
-        require(0 <= age < m.CLOSE and age >= last and amount >= 0, "Invalid flow clock")
+        require(
+            0 <= age < m.CLOSE and age >= last and amount >= 0, "Invalid flow clock"
+        )
         quote = sign * amount
         current = beta + row["raised_funds_nanoton"]
         require(current > 0 and previous > 0, "Nonpositive depth")
@@ -90,36 +133,72 @@ def signed_flow(px, state):
         net.append(pressure)
         seconds[age] += move
         order_moves.append(move)
-        levels.append((age, (
-            pressure, max(0.0, pressure), max(0.0, -pressure),
-            pressure * external, pressure * new, pressure * (not external),
-            sign, sign * external, move, pressure - move, int(move > 0),
-        )))
+        levels.append(
+            (
+                age,
+                (
+                    pressure,
+                    max(0.0, pressure),
+                    max(0.0, -pressure),
+                    pressure * external,
+                    pressure * new,
+                    pressure * (not external),
+                    sign,
+                    sign * external,
+                    move,
+                    pressure - move,
+                    int(move > 0),
+                ),
+            )
+        )
         peak = max(peak, current)
         previous, last = current, age
     require(previous == reserve and x > 0, "Inconsistent flow state")
-    shares = sorted((max(0, v) / max(supply, 1) for v in holdings.values()), reverse=True)
+    shares = sorted(
+        (max(0, v) / max(supply, 1) for v in holdings.values()), reverse=True
+    )
     ticket_n = max(1, tickets.total())
     wallets = len(buyers) - int(issuer in buyers)
     entries = [v / ticket_n for v in tickets.values()]
     values = [
-        reserve / TON, beta / TON, fee / 10000, (reserve-beta) / goal,
+        reserve / TON,
+        beta / TON,
+        fee / 10000,
+        (reserve - beta) / goal,
         (goal + beta - reserve) / reserve,
-        inside / max(1, buys), len(buyers), wallets,
+        inside / max(1, buys),
+        len(buyers),
+        wallets,
         math.fsum(u * u for u in shares),
         math.fsum((v / max(1, buys)) ** 2 for v in buyers.values()),
-        sum(shares[:2]), sum(shares[:3]), wallets / max(1, external_fills),
-        first_outside / max(1, outside), external_fills, sold / max(1, inside),
-        (buys+sells) / beta, sells / max(1, buys), changes / max(1, len(ticks)-1),
-        math.log(reserve / peak), math.log(reserve / beta),
-        math.fsum(v*v for v in order_moves), math.fsum(map(abs, order_moves)),
-        first, m.CLOSE-last, (len(ticks)-len(seconds)) / max(1, len(ticks)),
+        sum(shares[:2]),
+        sum(shares[:3]),
+        wallets / max(1, external_fills),
+        first_outside / max(1, outside),
+        external_fills,
+        sold / max(1, inside),
+        (buys + sells) / beta,
+        sells / max(1, buys),
+        changes / max(1, len(ticks) - 1),
+        math.log(reserve / peak),
+        math.log(reserve / beta),
+        math.fsum(v * v for v in order_moves),
+        math.fsum(map(abs, order_moves)),
+        first,
+        m.CLOSE - last,
+        (len(ticks) - len(seconds)) / max(1, len(ticks)),
         -math.fsum(u * math.log(u) for u in entries),
         sum(v <= 0 for k, v in holdings.items() if k in buyers) / max(1, len(buyers)),
-        math.fsum(net), biggest/reserve, m.CLOSE-last_buy, m.CLOSE-last_sell,
-        sum(v > 0 for v in seconds.values()), sum(v < 0 for v in seconds.values()),
-        max(seconds.values(), default=0), len(seconds),
-        outside/(inside + TON), wallets/(1 + outside/TON),
+        math.fsum(net),
+        biggest / reserve,
+        m.CLOSE - last_buy,
+        m.CLOSE - last_sell,
+        sum(v > 0 for v in seconds.values()),
+        sum(v < 0 for v in seconds.values()),
+        max(seconds.values(), default=0),
+        len(seconds),
+        outside / (inside + TON),
+        wallets / (1 + outside / TON),
         sum(v <= 0 for k, v in holdings.items() if k != issuer and k in buyers),
         sum(v == 1 for v in tickets.values()) / ticket_n,
     ]

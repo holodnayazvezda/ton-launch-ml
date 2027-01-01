@@ -1,5 +1,3 @@
-"""Transparent lower-return scenarios and mean-preserving projection for the CLI and API."""
-
 from __future__ import annotations
 
 import math
@@ -11,8 +9,7 @@ from tonml.core import read, require
 from . import cash_curve, support_bound
 from .sources import HOME
 
-REPORT = "bc0c10e8e45321b2a58475ca98c61b08effbdcfce327e605bbd90dac49f4b963"
-METHOD = "22d97bbe18a5c8def06a129c40da2048edc08d0460a0c62140856acd1a61404a"
+METHOD = "27ad0d66954b133adfbb28748608e3829f7dc37d6c876751b3d025903aaeaaa5"
 
 
 def precompute(bundle):
@@ -126,46 +123,3 @@ def attach(bundle, support, row, prefix):
             "used_in_policy": False,
             "conditional_on_ordinary_exit": True,
         }
-
-
-def describe(meta):
-    item = meta["by_nanoton"].get("1000000000")
-    case = item and item.get("curve_scenario")
-    if not case:
-        return
-    floor_bp = case["lower_nt"] // 100_000
-    yield f"При 1 TON · нижняя граница чистого результата {floor_bp / 100:+.2f}%, только если вход и полный выход состоялись на той же кривой."
-    if case["status"] == "ordinary":
-        part = case["sale_fraction"]
-        if part is None:
-            yield "При неизменной цене до входа даже при продаже всех ранее выпущенных жетонов в один приём убыток остаётся ниже 20%."
-        elif part == 0:
-            yield "При неизменной цене затраты уже дают потерю не менее 20%."
-        else:
-            supply = case["supply_units"]
-            trigger_bp = -(-10_000 * case["threshold_units"] // supply)
-            yield f"При неизменной цене до входа для потери 20% хватит одной продажи {trigger_bp / 100:.2f}% обращавшихся до входа жетонов."
-    yield "При закрытии кривой или неизвестной выплате возможна полная потеря. Сценарий не меняет основную таблицу."
-
-
-def report():
-    doc = read(HOME / "support/report.json", REPORT)
-    require(
-        doc["method"] == METHOD
-        and not doc["promotion"]
-        and not doc["execution_allowed"]
-        and doc["rolling"]["all"]["profiles"] == 30937
-        and doc["late"]["all"]["profiles"] == 2008,
-        "Support report",
-    )
-    return doc
-
-
-def overview(doc):
-    yield "Отдельный расчёт с условной границей выплаты · средняя доходность не меняется."
-    for k in ("rolling", "late"):
-        row = doc[k]["all"]
-        base = row["arms"]["base"]
-        q = row["arms"]["projected"]
-        yield f"{row['n']} запусков · CRPS {base['crps']:.6f} → {q['crps']:.6f} ({q['vs_crps']['change_pct']:+.2f}%), ошибка риска ≥20% {q['vs_risk_error']['change_pct']:+.2f}%."
-    yield "Улучшение распределения объясняется ограничениями кривой. Оценка риска в основной таблице оставлена прежней."

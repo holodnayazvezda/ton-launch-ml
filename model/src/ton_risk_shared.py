@@ -1,5 +1,3 @@
-"""Causal smoothing of missing historical resolution. Pure Python, no I/O."""
-
 from __future__ import annotations
 
 import math

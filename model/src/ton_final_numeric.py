@@ -1,9 +1,3 @@
-"""One evaluation of the market ensemble shared by all seven outcomes.
-
-Only internal numeric routines. Release dates and raw data are validated by
-ton_final_core. The historical audit deliberately does not fabricate issue dates.
-"""
-
 from __future__ import annotations
 
 from hashlib import sha256

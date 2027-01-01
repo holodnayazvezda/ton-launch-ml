@@ -19,7 +19,7 @@ from .pins import BUNDLE
 
 BASE = DATA / "ton_fleet/model_v2"
 BUNDLE_FILE = BASE / "runtime/bundle.json"
-MEMORY = BASE / "corpus/roles.json.gz"
+MEMORY = core.DATA / "roles.json.gz"
 Reject = rt.Reject
 
 
@@ -128,40 +128,3 @@ class Predictor(ton_lite.Predictor):
             "live_validated": False,
         }
         return row
-
-    def check(self, *, raw=False):
-        summary = super().check(raw=raw)
-        count = 0
-        for row in self.demo():
-            v2 = row["v2"]
-            if row["status"] == "conflict":
-                require(
-                    v2["by_nanoton"] is None and v2["policy"]["state"] == "abstain",
-                    "Conflict not suppressed",
-                )
-                continue
-            for key, item in v2["by_nanoton"].items():
-                require(
-                    item is not None
-                    and int(key) == item["stake_nanoton"]
-                    and abs(
-                        math.fsum(item["roi_components"].values())
-                        - item["expected_capped_roi"]
-                    )
-                    < 1e-12,
-                    "Amount mismatch",
-                )
-                count += 1
-        require(count == 12, "Unexpected demo coverage")
-        return dict(
-            summary,
-            v2_sha256=BUNDLE,
-            v2_issued_utc=self._bundle["issued_utc"],
-            v2_amounts_checked=count,
-            roles=self._bundle["actors"].copy(),
-        )
-
-
-def load(*, preload=False):
-    """Reusable checked read-only scoring instance."""
-    return Predictor(preload=preload)

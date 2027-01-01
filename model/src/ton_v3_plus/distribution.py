@@ -11,10 +11,10 @@ import math
 import struct
 import time
 
-from research.ton_v3_plus_horizon.signal import classify80
 from tonml.core import require
 
 from . import partition, second
+from .signal import classify80
 
 VIEW = "80/85/245-pre-entry-lower"
 FLOATS = struct.Struct("8f")

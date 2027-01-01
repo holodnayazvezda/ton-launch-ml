@@ -1,5 +1,3 @@
-"""Estimate positive net outcomes by integrating the frozen seven-event law."""
-
 from __future__ import annotations
 
 import math
@@ -27,7 +25,7 @@ def load():
     from .evidence import CASH, CASH_AUDIT
 
     doc = read(ROOT / "model.json", CASH)
-    report = read(ROOT / "audit.json", CASH_AUDIT)
+    report = read(ROOT / "cash_enabled.json", CASH_AUDIT)
     require(
         doc["parent"] == pins.BUNDLE
         and doc["protocol"] == PLAN

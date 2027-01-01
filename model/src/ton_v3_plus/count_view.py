@@ -1,15 +1,9 @@
-"""Count tails of the fitted arrival process. Finite polynomial recursion, stdlib only."""
-
 from __future__ import annotations
 
 import math
 
-from tonml.core import read, require
+from tonml.core import require
 
-from .sources import HOME
-
-REPORT = "627c9cecc6b264f1d707192852ad1b51953ac687f04889eeb12cc27f9f8fa3fa"
-MODEL = "8cbce2a3c9ef5d3aca630ea3c29fe7af7895d105b5d255c1b45d6c792ceb430b"
 LEVELS = (2, 3, 5, 10)
 N = 10
 _EMPTY = (0.0,) * N
@@ -93,31 +87,4 @@ def predict(compiled, events, at_least_one):
     # Keep one coherent process probability, separate from the direct and blended estimates.
     return tuple(
         min(at_least_one, math.fsum((*mass[k:], max(0.0, tail)))) for k in LEVELS
-    )
-
-
-def report():
-    doc = read(HOME / "counts/report.json", REPORT)
-    require(
-        doc["sample"] == "record"
-        and doc["fit"] == MODEL
-        and doc["metrics"]["valid"] == 606
-        and not doc["promotion"]
-        and not doc["execution_allowed"],
-        "Unexpected count validation",
-    )
-    return doc
-
-
-def describe(doc):
-    stats = doc["metrics"]["arms"]
-    yield "Число покупок с других адресов в интервале [85, 245) с. Повторные покупки учитываются."
-    yield "Порог        Факт      Оценка по потоку     Ошибка Брайера"
-    for level in LEVELS:
-        item = stats["process"]["levels"][str(level)]
-        yield f"  ≥{level:<2}       {item['hits']:>2}/606           {item['predicted']:>7.2%}              {item['brier']['model']:.6f}"
-    yield "Оценки могут завышать частоту. Для пяти и более покупок наблюдений особенно мало."
-    yield "Средняя ошибка по четырём порогам у согласованной регрессии, процесса и их смеси (отдельный эксперимент)"
-    yield " · ".join(
-        f"{stats[name]['average']['model']:.6f}" for name in ("base", "process", "half")
     )

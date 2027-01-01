@@ -1,14 +1,10 @@
-"""CPU-only, one-token six-way forecast over four size profiles. No order handling."""
-
 from __future__ import annotations
 
 import math
-from hashlib import sha256
 
 import ton_prefix as prefix
-import ton_prefix_levels as levels
 import ton_risk_shared as smooth
-from tonml.core import encode, require
+from tonml.core import require
 
 MODE = "ton-prefix-six-risk-v1"
 SAFE = {
@@ -96,43 +92,3 @@ def pack(profiles, references, totals):
             )
             columns[stake].update(raw=p, conditional=current, ordinary=ordinary)
     return columns
-
-
-def forecast(pair, rows, t0, model):
-    from tonml.lab_first15_probe import closed_prefix
-
-    require(
-        type(t0) is int and t0 * 10**9 >= model["issued_ns"], "Launch before risk pilot"
-    )
-    release = model["base"]
-    parent = levels.forecast(pair, rows, t0, release)
-    payload, ids = closed_prefix(pair, rows, t0)
-    require(
-        parent["levels"] == model["parent"]
-        and parent["t0"] == t0
-        and parent["prefix_sha256"] == sha256(encode(payload)).hexdigest()
-        and parent["chain_sha256"] == sha256(encode(ids)).hexdigest()
-        and parent["clock_seconds"] == [15, 20, 80]
-        and all(parent[k] is v for k, v in levels.SAFE.items()),
-        "Different parent",
-    )
-    _, launch, events = prefix.sf.closed(payload)
-    cells = prefix.quotes.project(launch, events)
-    market = prefix.markets(cells, release["base"]["base"]["weights"])
-    results = pack(
-        parent["profiles"], {s: r[0] for s, r in market.items()}, model["counts"]
-    )
-    return {
-        "schema": MODE,
-        "events": list(EVENTS),
-        "t0": t0,
-        "model": model["id"],
-        "token_sha256": parent["token_sha256"],
-        "chain_sha256": parent["chain_sha256"],
-        "prefix_sha256": parent["prefix_sha256"],
-        "levels_sha256": sha256(encode(parent)).hexdigest(),
-        "clock_seconds": [15, 20, 80],
-        "training_age_seconds": parent["training_age_seconds"],
-        "profiles": results,
-        **SAFE,
-    }

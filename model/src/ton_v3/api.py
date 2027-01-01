@@ -1,5 +1,3 @@
-"""Reusable offline entry point. Keep closed curves in the cohort without scoring."""
-
 from __future__ import annotations
 
 from ton_v2 import market, reader, release
@@ -128,12 +126,3 @@ class Predictor(runtime.Predictor):
                 "live_validated": False,
             }
         return record
-
-
-class Session(runtime.Session):
-    def __init__(self, *, profit=False):
-        self._model = Predictor(preload=True, profit=profit)
-
-
-def load(*, profit=False):
-    return Session(profit=profit)

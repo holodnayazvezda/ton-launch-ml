@@ -1,5 +1,3 @@
-"""Optional, isolated issuer evidence. Never modifies the seven released probabilities."""
-
 from __future__ import annotations
 
 import math
@@ -10,43 +8,12 @@ from tonml.core import require
 DAY = 86400
 HALF = 7 * DAY
 SPAN = 4 * HALF
-DELAY = 1025
 GRID = tuple(k * math.log(2.0) for k in (-5, -3, -1, 0, 1, 3, 5))
 LOG_PRIOR = tuple(math.log(n / 100) for n in (1, 4, 15, 60, 15, 4, 1))
-ZERO = (0.0,) * len(GRID)
 
 
 def identity(address):
     return sha256(address.upper().encode()).hexdigest()
-
-
-def evidence(cells):
-    """One launch contributes at most one full observation, regardless of sizes."""
-    usable = [c for c in cells if c is not None]
-    require(1 <= len(usable) <= 4, "No eligible price")
-    terms = []
-    for c in usable:
-        y, _, p = c[:3]
-        require(
-            y in range(7)
-            and len(p) == 7
-            and p[2] > 0
-            and p[3] > 0
-            and abs(1 - math.fsum(p)) < 1e-12,
-            "Invalid risk evidence",
-        )
-        if y not in (2, 3):
-            continue
-        rate = p[2] / (p[2] + p[3])
-        terms.append(
-            tuple(
-                (delta if y == 2 else 0.0) - math.log1p(rate * math.expm1(delta))
-                for delta in GRID
-            )
-        )
-    if not terms:
-        return ZERO
-    return tuple(math.fsum(t) / len(usable) for t in zip(*terms, strict=True))
 
 
 def shift(total):
@@ -86,12 +53,6 @@ def update(p, offset):
         "Risk mass",
     )
     return result
-
-
-def observation(row):
-    severe = sum(1 << j for j, v in enumerate(row.cells) if v and v[0] == 2)
-    active = sum(1 << j for j, v in enumerate(row.cells) if v)
-    return [row.t0 + DELAY, list(evidence(row.cells)), severe, active]
 
 
 def lookup(records, now):

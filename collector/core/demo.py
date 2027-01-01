@@ -13,11 +13,11 @@ from .transport import Response
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "configs/collector.example.toml"
-SAMPLE = ROOT.parent / "model/src/data/ton_fleet/model_v3_plus/example_dual"
+SAMPLE = ROOT / "example"
 
 
 def run(directory: Path, stop: Event, log=print):
-    require(SAMPLE.is_dir(), "Для demo нужны примеры из model/src/data. Скачайте проект целиком.")
+    require(SAMPLE.is_dir(), "Для demo нужны файлы из collector/example.")
     plan = replace(load(CONFIG), requests_per_second=100)
     output = directory / "demo.sqlite3"
     require(not directory.exists(), "Для примера нужен новый каталог.")

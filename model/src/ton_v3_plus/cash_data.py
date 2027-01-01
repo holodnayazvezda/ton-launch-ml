@@ -1,5 +1,3 @@
-"""Shared release verifier and scorer for ordinary net returns."""
-
 from __future__ import annotations
 
 import gzip
@@ -11,7 +9,7 @@ from tonml.core import digest, read, require
 from . import cash_curve as curve
 from . import cash_fit, partition, weights
 
-PIN = "234d35d5ca67b6f5ef0ea054bfe65624f25a4067966bcf27dce111f462ac6002"
+PIN = "bcbf92c8cdab7c79a7805252a6e826c175563f60472b159a349d7c1d016d3a62"
 OUT = cash_fit.OUT
 
 

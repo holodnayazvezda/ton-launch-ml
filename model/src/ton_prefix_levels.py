@@ -1,5 +1,3 @@
-"""First per-participant buy limit, an isolated addition to the Prefix request observer."""
-
 from __future__ import annotations
 
 import math
@@ -106,28 +104,3 @@ def response(pred, n, b, model):
         "profiles": profiles,
         **SAFE,
     }
-
-
-def forecast(factory_pair, rows, t0, model):
-    import ton_ml_indexed as idx
-    from tonml.lab_first15_probe import closed_prefix
-
-    # Independently compare the ordered prefix against the released parent.
-    payload, ids = closed_prefix(factory_pair, rows, t0)
-    launch = payload["launch"]
-    ordered = idx.chain(rows, launch["account"])
-    require(
-        len(ids) == len(ordered) == len(rows)
-        and [[idx.number(r["lt"]), idx.hexhash(r["hash"])] for r in ordered] == ids,
-        "Request order",
-    )
-    parent = pair.forecast(factory_pair, rows, t0, model["base"])
-    require(
-        parent["chain_sha256"] == sha256(encode(ids)).hexdigest()
-        and parent["prefix_sha256"] == sha256(encode(payload)).hexdigest(),
-        "Parent projection",
-    )
-    n, b = first_limits(
-        (idx.transaction(r, t0) for r in ordered), launch["request_sender"]
-    )
-    return response(parent, n, b, model)

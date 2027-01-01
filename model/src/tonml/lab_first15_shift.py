@@ -1,23 +1,21 @@
-"""A common, causal odds correction across stakes for fixed-exit probability profiles."""
-
 from __future__ import annotations
 
 import math
 
 from . import lab_joint_tilt as odds
-from .core import TON, require
+from .core import require
 
 api = odds.api
-PRIOR = (0.0, 0.5)
 BOUNDS = ((-math.log(2.0), math.log(2.0)), (0.0, 1.0))
-RIDGE = 16.0
 CLAMP = math.log(4.0)
 EPS = 1e-12
 
 
 def logit(probability):
     require(
-        type(probability) in (float, int) and math.isfinite(probability) and 0 <= probability <= 1,
+        type(probability) in (float, int)
+        and math.isfinite(probability)
+        and 0 <= probability <= 1,
         "Expected a finite probability",
     )
     clipped = min(1 - EPS, max(EPS, probability))
@@ -62,29 +60,3 @@ def transform(joint, offset):
     ]
     scale = math.fsum(weighted)
     return api.net.v.valid(tuple(v / scale for v in weighted))
-
-
-def predict(cells, model, experience, adaptive, coefficients):
-    """Reuse the same odds multiplier for all eligible amounts within one activation."""
-    require(set(cells) == set(api.KEYS), "All four amounts are required")
-    anchor = cells[str(TON)]
-    if anchor is None:
-        require(all(v is None for v in cells.values()), "Unavailable 1 TON anchor")
-        return {k: None for k in api.KEYS}
-    require(all(v is not None for v in cells.values()), "Partial price panel")
-    baseline = api.predict(anchor, TON, model)["network"]
-    delta = difference(adaptive, baseline, anchor["blocked"])
-    shift = adjustment(delta, coefficients)
-    result = {}
-    for z in api.KEYS:
-        cell = cells[z]
-        if cell["blocked"]:
-            result[z] = api.predict(cell, int(z), model, experience)
-            continue
-        require(cell["pricing"][0] == math.log(int(z) / TON), "Wrong amount order")
-        basis, joint = odds._pooled(cell, model)
-        adjusted = transform(joint, shift)
-        result[z] = odds._compatible(
-            cell, int(z), model, experience, basis, api.net.v.summarize(adjusted)
-        )
-    return result

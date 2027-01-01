@@ -1,3 +1,1 @@
-"""Immutable model identity for the 30 December 2026 MVP."""
-
-BUNDLE = "41c667fab5ade03301f5dd86077282668c0d0896ea6445f0d404d0b29c707bed"
+BUNDLE = "b30210ccdbc53b74830e57dc4dacd6aa4527da3e256572e866642c5732d505e3"

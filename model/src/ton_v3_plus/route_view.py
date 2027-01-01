@@ -1,5 +1,3 @@
-"""One explanatory probability path, kept separate from the six-event grid."""
-
 import time
 
 from tonml.core import digest, read, require
@@ -8,10 +6,8 @@ from . import arrivals_view, distribution, route_core, second, size_view
 from .sources import HOME
 
 OUT = HOME / "route80"
-PLAN = "e869f907a42bf23517d4f2c9fc39b3601f0d8d077d00a0deb345e2b32155cc86"
-PIN = "663ece26914fa09a658adcaef2aa0db5880d27d8a4e48e31b1f85118adab766e"
-REPORT = "b81a3416eaf20614b94f29ab7f13950c41b957be2e1a4a68d47e3f228a3e0de6"
-RESERVE = "515dba981e1e8861beb494aea6a1ca5304badb4560fc17868ebaacf5dbdc701a"
+PLAN = "b90a3bae6fe55c2d529c6bc0bc441f24c6568475d4f099fdcd04266c63b2b78c"
+PIN = "5378954c62a2f5c7509414d7fc92fdbcc2aabd5fb19d11a093ec7f7a57eaa3a4"
 
 
 def load():
@@ -101,36 +97,3 @@ class Session(arrivals_view.Session):
                 route=None,
             )
         return r
-
-
-def report():
-    load()
-    q = read(OUT / "report.json", REPORT)
-    v = read(HOME / "volume/report.json", RESERVE)
-    require(
-        q["model"] == PIN
-        and q["sample"] == "record"
-        and q["metrics"]["n"] == v["sufficient"]["valid"] == 606
-        and not (q["promotion"] or q["execution_allowed"] or v["execution_allowed"]),
-        "Route evidence",
-    )
-    return {**q, "sufficient_observed": v["sufficient"]["hits"]}
-
-
-def overview(q):
-    item = q["metrics"]["by_nanoton"]["1000000000"]
-    reference = item["arms"]["grid"]
-    model = item["arms"]["route"]
-    high = model["upper"]
-    yield f"При 1 TON порог чистого притока достигнут у {q['sufficient_observed']} из {item['n']}. Расчётный плюс получился у {item['positive']}."
-    yield f"Прогноз плюса через приток · Брайер {reference['brier']:.6f} → {model['brier']:.6f} ({model['change_pct']:+.2f}%). AP {reference['ap']:.3f} → {model['ap']:.3f}."
-    yield f"В группе от {high['cut']:.2%} было {high['positive']} плюсов из {high['n']}. В среднем за попытку {high['mean_net_ton']:+.4f} TON."
-    yield "При исключении десяти создателей преимущество исчезло. Оценка через приток показана отдельно и не меняет основную вероятность."
-
-
-def describe(route):
-    if not route:
-        return
-    yield f"Для 1 TON · достаточный приток {route['p_sufficient_1ton']:.2%}, оценка чистого плюса через приток {route['by_nanoton']['1000000000']:.2%}."
-    yield "Эта экспериментальная оценка не заменяет P(плюс) в таблице."
-    yield from size_view.describe(route.get("size_sensitivity"))

@@ -11,7 +11,7 @@ from tonml.core import ROOT, digest, read, require
 from . import combine, forest
 
 HOME = forest.ROOT / "runtime"
-FOREST_PIN = "619b55ef8db4ab0c7df0b285df72835c0ee6e631a64584c22357575ce29502c6"
+FOREST_PIN = "40953855bada57435e9108c75e26756b90efcda01edb7ab038e40fcb019c0d2c"
 
 
 def offer(profiles, old, pred, methods):
@@ -71,7 +71,7 @@ def load_config():
             "A verified module changed",
         )
     selection = read(forest.ROOT / "selection.json", forest.SELECTED)
-    report = read(forest.ROOT / "audit/development.json", config["audit"])
+    report = read(forest.ROOT / "enabled.json", config["audit"])
     require(
         config["enabled"]
         == report["enabled"]

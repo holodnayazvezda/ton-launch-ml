@@ -1,13 +1,13 @@
-"""Age-80, 1 TON, expiry 245. Independent research only, no action/position API."""
+"""The independent 80-second view of the same launch."""
 
 from __future__ import annotations
 
 import math
 import time
 
-from research.ton_v3_plus_horizon.signal import classify80
 from tonml.core import read, require
 
+from .signal import classify80
 from .sources import HOME, ident
 
 T = HOME / "second_entry"
@@ -189,25 +189,3 @@ class Session:
         if elapsed > LIMIT:
             row.update(reason="local_timeout", probabilities=None)
         return row
-
-
-def describe(rows):
-    yield "Второй прогноз · исследование · 1 TON · решение +80 с · вход +85 с · выход +245 с"
-    for r in rows:
-        prefix = r["token_sha256"][:12]
-        when = (
-            f" · {r['local_inference_ns'] / 1e6:.2f} мс"
-            if "local_inference_ns" in r
-            else ""
-        )
-        if r["reason"]:
-            yield f"{prefix} · нет оценки · {REASONS[r['reason']]}{when}"
-            continue
-        p = r["probabilities"]
-        seen = "есть" if r["group"] == "external_interest" else "нет"
-        yield f"{prefix} · покупки с других адресов {seen}{when}"
-        yield f"  Чистый плюс {p['positive']:.2%} · номинальные +20% {p['gain20']:.2%} · убыток от 20% при стрессе {p['loss20']:.2%}"
-        if not r["positive_loss_bound_ok"]:
-            yield "  Прогнозы противоречат друг другу."
-    yield "Неизвестная выплата учитывается как потеря всей суммы и затрат."
-    yield "Отдельный эксперимент. Эти вероятности не управляют покупками."

@@ -1,5 +1,3 @@
-"""Runtime math for the history-free +15 head. No scoring state carried across tokens."""
-
 from __future__ import annotations
 
 import math

@@ -1,5 +1,3 @@
-"""Stake-specific reserve sensitivity, isolated from the original +80 probabilities."""
-
 from __future__ import annotations
 
 from functools import lru_cache
@@ -10,8 +8,7 @@ from . import partition, size_math
 from .sources import HOME
 
 OUT = HOME / "size80"
-OPERATOR = "df5d8bd6efc597c52fe53255c48361ef069bc24ce4469f26376744e69ffd9afb"
-REPORT = "7ae9b8058e08f883a6c077ea3133bee5df8b7fc326c9512eb7bc65f708290fd0"
+OPERATOR = "5820c4466cadb30c17be7c8f9a82e48d65f0f68ec96f334d42182e338151765f"
 
 
 @lru_cache(maxsize=1)
@@ -62,43 +59,3 @@ def attach(parent, op, w, tape, grid, t):
         "used_in_policy": False,
         "execution_allowed": False,
     }
-
-
-def describe(q):
-    if not q:
-        return
-    yield "Отдельный сценарий с порогом для каждой суммы · прирост резерва учитывает и продажи."
-    yield "  TON    Нужно в резерв, TON    Шанс притока    Альтернативный шанс плюса"
-    skipped = False
-    for s in partition.SIZES:
-        r = q["by_nanoton"][str(s)]
-        if not r["supported"]:
-            yield f"{s / 1e9:5g} · порог недоступен"
-            continue
-        compatible = r["compatible_with_grid"]
-        skipped |= not compatible
-        plus = f"{r['p_positive']:.3%}" if compatible else "—"
-        yield f"{s / 1e9:5g}          {r['required_credit_nt'] / 1e9:11.5f}          {r['p_flow']:7.3%}             {plus:>8}"
-    if skipped:
-        yield "Прочерк скрывает отдельный шанс плюса, несовместимый с основной сеткой."
-    yield "Чистый приток в резерв меньше платежа покупателя из-за комиссии. Выбор суммы не выполняется."
-
-
-def report():
-    q = read(OUT / "report.json", REPORT)
-    require(
-        q["operator"] == OPERATOR
-        and q["metrics"]["n"] == 606
-        and not q["promotion"]
-        and not q["execution_allowed"],
-        "Size study",
-    )
-    return q
-
-
-def overview(q):
-    pair = q["metrics"]["pairs_1_2"]
-    stat = q["metrics"]["primary"]
-    yield f"При учёте размера порога средняя ошибка Брайера по ставкам {stat['before']:.6f} → {stat['after']:.6f} ({stat['after'] / stat['before'] - 1:+.2%})."
-    yield f"1 и 2 TON · прогнозы различаются у {pair['different_probability']} запусков, фактический знак различается у {pair['different_result']}."
-    yield "Преимущество исчезает без десяти самых благоприятных примеров. Оценки по размеру носят исследовательский характер."

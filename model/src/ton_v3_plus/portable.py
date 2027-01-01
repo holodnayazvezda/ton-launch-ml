@@ -9,7 +9,7 @@ from pathlib import Path
 from ton_v2 import consistency, journal, kernel, market, orders, release
 from ton_v3 import api as parent
 from ton_v3 import flow, forest, peers, pins, runtime
-from tonml.core import digest, read, require
+from tonml.core import DATA, digest, read, require
 
 from . import adjust, sources, visible
 from .sources import HOME
@@ -40,7 +40,7 @@ def configuration():
 
     cfg = read(RECEIPT, BUNDLE)
     plan = read(HOME / "candidate.json", cfg["candidate"])
-    audit = read(HOME / "audit.json", cfg["audit"])
+    audit = read(HOME / "enabled.json", cfg["audit"])
     require(
         cfg["parent"] == pins.BUNDLE
         and cfg["cutoff"] == kernel.CUTOFF
@@ -72,7 +72,7 @@ def configuration():
 
 
 def models(cfg):
-    raw = forest.load_gz(HOME / "context.json.gz", cfg["context"])
+    raw = forest.load_gz(DATA / "context.json.gz", cfg["context"])
     require(
         raw["through"] == cfg["cutoff"]
         and raw["cooldown"] == visible.COOL
@@ -85,7 +85,7 @@ def models(cfg):
     )
     trees = {}
     for name, p in cfg["trees"].items():
-        model = forest.load_gz(RUN / (name + ".json.gz"), p["sha"])
+        model = forest.load_gz(DATA / (name + ".json.gz"), p["sha"])
         require(
             len(model) == 96 and p["view"] not in ("base", "instant"), "Forest width"
         )

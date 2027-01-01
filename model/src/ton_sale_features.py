@@ -1,5 +1,3 @@
-"""Features for two publication times on each early TON buyer. Pure Python."""
-
 from __future__ import annotations
 
 import collections
@@ -8,12 +6,7 @@ import math
 from hashlib import sha256
 
 from tonml import earliness
-from tonml.core import DATA, TON, require
-
-BASE = DATA / "ton_fleet" / "sell"
-PLAN = "fbea3bcdfd76db7786a8cacf578bc2ea49b8279f320291ba1726171fefb3d5d9"
-HEADS = ("early", "remaining")
-WIDTH = {"early": 8, "remaining": 16}
+from tonml.core import TON, require
 
 
 @dataclasses.dataclass(frozen=True)
@@ -125,31 +118,7 @@ def features(launch, events):
     return result
 
 
-def memory(population, personal):
-    """Use a separate population prior for each eligibility rule."""
-    n = personal[0]
-    prior = [(x + 0.5) / (population[0] + 1) for x in population[1:]]
-    p = [(x + 8 * rate) / (n + 8) for x, rate in zip(personal[1:], prior, strict=True)]
-
-    def logit(x):
-        return math.log(x) - math.log1p(-x)
-
-    return math.log1p(n), logit(p[1]) - logit(prior[1]), float(n > 0), p[0], p[2]
-
-
 def probability(features, coef):
     v = math.fsum(x * b for x, b in zip(features, coef, strict=True))
     require(math.isfinite(v) and abs(v) < 700, "Invalid logistic input")
     return 1 / (1 + math.exp(-v))
-
-
-def predict(head, opening, owner, *, usable):
-    by_market = probability(opening, head["market"])
-    answer = {"market": by_market, "with_owner": None, "previous_pairs": None}
-    if usable:
-        counts = head["owners"].get(owner, (0, 0, 0, 0))
-        extended = (*opening, *memory(head["population"], counts))
-        answer.update(
-            with_owner=probability(extended, head["full"]), previous_pairs=counts[0]
-        )
-    return answer

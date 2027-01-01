@@ -15,7 +15,7 @@ from tonml.core import DATA, read, require
 from . import flow, peers
 
 ROOT = DATA / "ton_fleet/model_v3"
-SELECTED = "64a6c8b2dd06c9c5b3e15cc1c647d0e04d6fa77916663a735ac569bc8f2b0e88"
+SELECTED = "060095e2334de5239e2c34bb7f3225d38555535c17fb58a8c66e87690c164f7b"
 WIDTH = {
     "template_et": flow.BASE + peers.WIDTH,
     "peer_et": flow.BASE
@@ -46,7 +46,7 @@ def load(path, stamp):
     )
     data = {}
     for arm, width in WIDTH.items():
-        ensemble = load_gz(ROOT / "runtime" / (arm + ".json.gz"), info["trees"][arm])
+        ensemble = load_gz(DATA / (arm + ".json.gz"), info["trees"][arm])
         require(len(ensemble) == spec["arms"][arm]["count"], "Missing trees")
         for nodes, leaves in ensemble:
             require(len(nodes) + 1 == len(leaves), "Invalid tree")
@@ -65,7 +65,7 @@ def load(path, stamp):
                 "Corrupted leaf",
             )
         data[arm] = ensemble
-    state = load_gz(ROOT / "context/final.json.gz", info["peers"])
+    state = load_gz(DATA / "peers.json.gz", info["peers"])
     require(
         all(v[0] <= info["cutoff"] and len(v) == 12 for v in state.values()),
         "Peer state exceeds cutoff",

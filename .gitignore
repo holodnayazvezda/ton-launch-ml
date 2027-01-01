@@ -26,12 +26,7 @@ venv/
 *.zip
 *.tgz
 
-# Keep recordings outside the repository. Only the reference trace ships.
-/model/src/data/ton_ml_latency/.lock
-outcomes-*/
-check-demand-*/
-/model/src/data/ton_fleet/model_v3_plus/onair/*
-!/model/src/data/ton_fleet/model_v3_plus/onair/trial01/
+# Local recordings and machine-specific settings
 session-*/
 session_*/
 recordings/
