@@ -36,5 +36,3 @@ model/.venv/bin/python -m pip install -r model/requirements.txt
 4. [Первая секунда и лес ExtraTrees](model/docs/04-opening.pdf)
 5. [Прогноз на пятнадцатой секунде](model/docs/05-reference.pdf)
 6. [Выбор суммы, срока и распределение выплат](model/docs/06-exit.pdf)
-
-[Исходники LaTeX](model/docs/tex/) и [команда сборки](model/README.md#сборка-pdf).
