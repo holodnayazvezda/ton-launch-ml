@@ -12,17 +12,6 @@ EARLY = "ton-uranus-v3.1-early-v1"
 CLIPPED = "ton-uranus-v3.1-cut-v1"
 
 
-def key(age, timing):
-    require(
-        type(age) is int and age in AGES and timing in TIMINGS,
-        "Invalid forecast age or timing",
-    )
-    return "current_60" if age == 60 else f"{timing}_{age}"
-
-
-NAMES = tuple(dict.fromkeys(key(age, timing) for age in AGES for timing in TIMINGS))
-
-
 def _header(payload):
     wire._exact(payload, wire.ROOT_FIELDS)
     require(
@@ -92,8 +81,11 @@ def _validated(payload):
 
 
 def inputs(launch, events, age, timing):
-    """Internal, already validated real-time events. No state at or after age may be present."""
-    key(age, timing)
+    """Scale a closed prefix to the legacy 60-slot grid without shifting UTC times."""
+    require(
+        type(age) is int and age in AGES and timing in TIMINGS,
+        "Invalid forecast age or timing",
+    )
     require(
         all(
             type(e["age_seconds"]) is int
@@ -106,14 +98,13 @@ def inputs(launch, events, age, timing):
     visible = events
     if timing == "relative" and age < 60:
         visible = [{**e, "age_seconds": 60 * e["age_seconds"] // age} for e in events]
-    # The market feature extractor only sees the filtered observations. Calendar time stays intact.
-    x = market_features(launch, visible)
+    market = market_features(launch, visible)
     endpoint = events[-1] if events else {}
-    s = endpoint.get("circulating_supply_raw", 0)
-    r = endpoint.get("raised_funds_nanoton", 0)
-    available = not (x["graduated_60s"] or x["no_entry"])
+    supply = endpoint.get("circulating_supply_raw", 0)
+    raised = endpoint.get("raised_funds_nanoton", 0)
+    available = not (market["graduated_60s"] or market["no_entry"])
     can_buy = (
-        not x["graduated_60s"]
-        and scenario_curve._buy(launch["parameters"], s, r, TON)[2] is None
+        not market["graduated_60s"]
+        and scenario_curve._buy(launch["parameters"], supply, raised, TON)[2] is None
     )
-    return x, available, can_buy
+    return market, available, can_buy

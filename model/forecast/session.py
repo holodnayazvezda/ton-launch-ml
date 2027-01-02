@@ -14,7 +14,7 @@ from model.engine.late import calibration, eligibility, predictor
 
 from . import pages, response
 from .decision import DecisionModel
-from .types import CLOCKS, Age, Forecast
+from .types import CLOCKS, Age, Forecast, observation_age
 
 
 @dataclass(frozen=True, slots=True, eq=False, weakref_slot=True)
@@ -48,8 +48,6 @@ class Session:
         expected_token_sha256: str | None = None,
     ) -> Forecast:
         """Replay the two stages on a closed 15 s window or inspect one explicit age."""
-        if age is not None and (type(age) is not int or age not in CLOCKS):
-            raise ValueError("age must be 1, 15 or 80")
         request = pages.ForecastRequest(
             master, age, covered_until_utc_exclusive, expected_token_sha256
         )
@@ -87,9 +85,17 @@ class Session:
         result, _ = self._run(factory, request, expected_pages, pending=pending)
         return result
 
-    def _run(self, factory, request, pins, *, begin=False, pending=None):
+    def _run(
+        self,
+        factory: bytes,
+        request: pages.ForecastRequest,
+        pins: tuple[str, str] | None,
+        *,
+        begin: bool = False,
+        pending: Pending | None = None,
+    ) -> tuple[Forecast, Pending | None]:
         started = perf_counter_ns()
-        age = request.age or 15
+        age = observation_age(request.age)
         if not self._lock.acquire(blocking=False):
             return response.unavailable(age, "session_busy"), None
         try:

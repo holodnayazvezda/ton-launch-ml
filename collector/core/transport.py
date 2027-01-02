@@ -27,6 +27,10 @@ class Response:
     data: Page | None = None
     wait: float = 0
 
+    @property
+    def retryable(self) -> bool:
+        return self.status in (0, 408, 425, 429) or 500 <= self.status < 600
+
 
 def _secret(name: str) -> str:
     value = os.getenv(name, "").strip()

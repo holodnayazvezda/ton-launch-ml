@@ -18,17 +18,19 @@ OTHER, PROFIT, SEVERE, REFUSED = range(4)
 
 def partition(base, positive=None):
     """Project the reference marginals onto four disjoint financial outcomes."""
-    risk, miss, green = base[:, 1], base[:, 3], base[:, 4]
-    cash = np.where(green + risk > 1, (1 + green - risk) / 2, green)
-    bad = np.where(green + risk > 1, 1 - cash, risk)
-    miss = np.clip(miss, 0, 1 - cash - bad)
-    mass = np.column_stack((np.maximum(0, 1 - cash - bad - miss), cash, bad, miss))
+    risk, miss, win = base[:, 1], base[:, 3], base[:, 4]
+    overlap = win + risk > 1
+    profit = np.where(overlap, (1 + win - risk) / 2, win)
+    severe = np.where(overlap, 1 - profit, risk)
+    miss = np.clip(miss, 0, 1 - profit - severe)
+    other = np.maximum(0, 1 - profit - severe - miss)
+    mass = np.column_stack((other, profit, severe, miss))
     if positive is not None:
         # Keep proportions among the non-winning outcomes after calibration.
-        scale = (1 - positive) / np.maximum(1 - cash, np.finfo(float).eps)
+        scale = (1 - positive) / np.maximum(1 - profit, np.finfo(float).eps)
         mass *= scale[:, None]
         mass[:, PROFIT] = positive
-        mass[:, OTHER] += np.where(cash == 1, 1 - positive, 0.0)
+        mass[:, OTHER] += np.where(profit == 1, 1 - positive, 0.0)
     return mass
 
 

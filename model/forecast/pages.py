@@ -12,7 +12,7 @@ from model.engine.chain import page_contract, verification
 from model.engine.common.artifacts import encode
 from model.engine.pricing import execution
 
-from .types import Age
+from .types import Age, observation_age
 
 BASE_RELEASE_NS = max(page_contract.ISSUED_NS, scoring.resilient.ISSUED_NS)
 
@@ -29,6 +29,41 @@ class ForecastRequest:
         if not ok:
             self.failure_reason = code
             raise ValueError(code)
+
+    def verify_pages(
+        self, factory: bytes, expected: tuple[str, str] | None, limit: int
+    ) -> tuple[str, str]:
+        blobs = (factory, self.master_bytes)
+        self.require(type(self.cutoff_utc) is int, "invalid_cutoff")
+        self.require(
+            all(type(page) is bytes and 0 < len(page) <= limit for page in blobs),
+            "invalid_pages",
+        )
+        if expected is not None:
+            self.require(
+                type(expected) is tuple
+                and len(expected) == 2
+                and all(
+                    type(s) is str and re.fullmatch("[0-9a-f]{64}", s) for s in expected
+                ),
+                "invalid_page_pins",
+            )
+        page_hashes = (sha256(factory).hexdigest(), sha256(self.master_bytes).hexdigest())
+        self.require(
+            expected is None or expected == page_hashes, "page_checksum_mismatch"
+        )
+        return page_hashes
+
+    def verify_window(self, activation: int, creation: int, latest: int) -> None:
+        age = observation_age(self.age)
+        self.require(self.cutoff_utc == activation + age, "cutoff_mismatch")
+        self.require(self.cutoff_utc * 10**9 <= time.time_ns(), "invalid_cutoff")
+        self.require(latest < self.cutoff_utc, "late_transaction")
+        self.require(creation <= activation < creation + 60, "factory_window")
+        # A combined request checks the reference release only if it actually reaches +15.
+        if self.age in (15, 80):
+            release = BASE_RELEASE_NS if self.age == 15 else page_contract.ISSUED_NS
+            self.require(activation * 10**9 >= release, "before_base_release")
 
 
 def first_second(view):
@@ -58,28 +93,7 @@ class PageAdapter:
 
     def _read_pair(self, factory, request: ForecastRequest, expected, first):
         feed = first.probe.feed
-        blobs = (factory, request.master_bytes)
-        request.require(type(request.cutoff_utc) is int, "invalid_cutoff")
-        request.require(
-            all(
-                type(page) is bytes and 0 < len(page) <= first.probe.MAX_BODY
-                for page in blobs
-            ),
-            "invalid_pages",
-        )
-        if expected is not None:
-            request.require(
-                type(expected) is tuple
-                and len(expected) == 2
-                and all(
-                    type(s) is str and re.fullmatch("[0-9a-f]{64}", s) for s in expected
-                ),
-                "invalid_page_pins",
-            )
-        page_hashes = tuple(sha256(page).hexdigest() for page in blobs)
-        request.require(
-            expected is None or expected == page_hashes, "page_checksum_mismatch"
-        )
+        page_hashes = request.verify_pages(factory, expected, first.probe.MAX_BODY)
         factory_rows = verification._page(factory, feed.idx, feed.FACTORY)
         rows = verification._page(request.master_bytes, feed.idx)
         account, activation = rows[0]["account"], rows[0]["now"]
@@ -91,20 +105,11 @@ class PageAdapter:
                 and execution.token(account) == request.token,
                 "token_mismatch",
             )
-        age = 15 if request.age is None else request.age
-        request.require(request.cutoff_utc == activation + age, "cutoff_mismatch")
-        request.require(request.cutoff_utc * 10**9 <= time.time_ns(), "invalid_cutoff")
-        request.require(
-            rows[-1]["now"] < request.cutoff_utc
-            and factory_rows[-1]["now"] < request.cutoff_utc,
-            "late_transaction",
+        request.verify_window(
+            activation,
+            deployment[0]["factory_tx"]["chain_utc"],
+            max(rows[-1]["now"], factory_rows[-1]["now"]),
         )
-        creation = deployment[0]["factory_tx"]["chain_utc"]
-        request.require(creation <= activation < creation + 60, "factory_window")
-        # A combined request checks the reference release only if it actually reaches +15.
-        if request.age in (15, 80):
-            release = BASE_RELEASE_NS if request.age == 15 else page_contract.ISSUED_NS
-            request.require(activation * 10**9 >= release, "before_base_release")
         return (
             deployment,
             rows,

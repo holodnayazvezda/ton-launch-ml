@@ -14,6 +14,7 @@ import numpy as np
 
 from model.engine.common import manifest
 from model.engine.common.artifacts import arrays, require
+from model.engine.common.forest import terminal_nodes
 from model.engine.pricing.costs import COST
 
 from . import outcomes, risk, selection
@@ -24,6 +25,8 @@ SCHEMA = {"genesis": ("wallet", 467), "returns": ("compact", 356)}
 
 
 class Nodes:
+    """Store training members in contiguous ranges, one range per leaf."""
+
     def __init__(self, z, prefix, n):
         self.width = SCHEMA[prefix][1]
         self.count = n
@@ -79,14 +82,7 @@ class Nodes:
         self.flatten = np.arange(np.max(self.size) * len(self.root), dtype=np.int32)
 
     def weights(self, x):
-        x = np.asarray(x, dtype="f")
-        require(
-            x.shape == (self.width,) and np.isfinite(x).all(), "Expected finite inputs"
-        )
-        pos = self.root
-        for _ in range(self.depth):
-            go = x[self.feature[pos]] <= self.threshold[pos]
-            pos = np.where(go, self.left[pos], self.right[pos])
+        pos = terminal_nodes(self, x, "Expected finite inputs")
         count = self.size[pos]
         require(np.all(count > 0), "Unreachable leaf")
         # There is no Python loop over individual trees or neighbors.
@@ -164,18 +160,12 @@ class Predictor:
                 and self.states.max() < outcomes.CLASSES,
                 "Invalid cash outcomes",
             )
+            anchor = self.states[:, self.slot].T
             require(
-                np.array_equal(self.states[:, self.slot].T == 1, self.unknown)
-                and np.array_equal(
-                    self.states[:, self.slot].T >= 4, self.category == PROFIT
-                )
-                and np.array_equal(
-                    self.states[:, self.slot].T == 0, self.category == REFUSED
-                )
-                and np.array_equal(
-                    np.isin(self.states[:, self.slot].T, [1, 2]),
-                    self.category == SEVERE,
-                ),
+                np.array_equal(anchor == 1, self.unknown)
+                and np.array_equal(anchor >= 4, self.category == PROFIT)
+                and np.array_equal(anchor == 0, self.category == REFUSED)
+                and np.array_equal(np.isin(anchor, [1, 2]), self.category == SEVERE),
                 "Inconsistent outcome partition",
             )
             require(
@@ -233,8 +223,7 @@ class Predictor:
         require(np.isfinite(scores).all(), "Non-finite exit trajectory")
         return scores
 
-    def predict(self, features, base, eligible, activation, cash) -> Decision:
-        """Fix the stake before looking at any other exit horizon."""
+    def _validate_reference(self, activation, eligible, base, cash):
         require(activation >= self.asof, "Before the training cutoff")
         require(
             base.shape == (4, 6)
@@ -254,6 +243,10 @@ class Predictor:
             and np.all(base[eligible, 0] <= 1),
             "Invalid reference scores",
         )
+
+    def predict(self, features, base, eligible, activation, cash) -> Decision:
+        """Fix the stake before looking at any other exit horizon."""
+        self._validate_reference(activation, eligible, base, cash)
         weights = self.neighbors(features)
         subset = np.flatnonzero(weights)
         adverse = risk.correction(

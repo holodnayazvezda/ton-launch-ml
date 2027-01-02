@@ -1,12 +1,10 @@
+"""Optional diagnostic at age 80. The route estimate cannot change the trade policy."""
+
 import time
 
 from model.engine.common.artifacts import digest, read, require
 from model.engine.common.identifiers import HOME
-from model.engine.late import arrivals as arrivals_view
-from model.engine.late import buyer_mix as route_core
-from model.engine.late import distribution
-from model.engine.late import eligibility as second
-from model.engine.late import sensitivity as size_view
+from model.engine.late import arrivals, buyer_mix, distribution, eligibility, sensitivity
 
 OUT = HOME / "route80"
 PLAN = "07174cc967a8b94f76266ab43c1f8b14fe13f72a4e0edee8e5dba04a26f80569"
@@ -18,28 +16,28 @@ def load():
     operator = read(OUT / "operator.json", PIN)
     require(
         operator["plan"] == PLAN
-        and plan["process"] == arrivals_view.FIT
-        and operator["engine"] == digest(route_core.__file__)
-        and operator["recursion"] == digest(arrivals_view.__file__)
+        and plan["process"] == arrivals.FIT
+        and operator["engine"] == digest(buyer_mix.__file__)
+        and operator["recursion"] == digest(arrivals.__file__)
         and operator["forest"] == digest(distribution.__file__)
         and plan["time_ns"] <= operator["time_ns"] < plan["future"]["start"] * 10**9
         and not operator["promotion"]
         and not operator["execution_allowed"],
         "Route model",
     )
-    size_view.load(PIN)
+    sensitivity.load(PIN)
     return operator["op"], operator["time_ns"]
 
 
 def evaluate(bundle, flow, compiled, route, launch, tape):
-    row = arrivals_view.evaluate(bundle, flow, compiled, launch, tape)
+    row = arrivals.evaluate(bundle, flow, compiled, launch, tape)
     row["route"] = None
     if row["demand"] is None:
         return row
     operator, issued_ns = route
     activation_utc = launch["activation_utc"]
     owner = launch["request_sender"]
-    state = second.classify80(
+    state = eligibility.classify80(
         activation_utc,
         owner,
         launch["parameters"],
@@ -49,24 +47,23 @@ def evaluate(bundle, flow, compiled, route, launch, tape):
     require(
         state["status"] == "ok" and row["group"] == state["group"], "State mismatch"
     )
-    features = second.features(activation_utc, owner, tape, state)
-    # The above read of arrivals_view checks direction, order, identity and time.
+    features = eligibility.features(activation_utc, owner, tape, state)
+    # Event codes follow the fitted route model: external buy, creator buy, sale.
+    creator = owner.upper()
     events = [
         (
             event["event_utc"] - activation_utc,
-            2
-            if event["side"] == "sell"
-            else int(event["trader"].upper() == owner.upper()),
+            2 if event["side"] == "sell" else int(event["trader"].upper() == creator),
         )
         for event in tape
     ]
     weights = distribution.weights(bundle[0][0], features)
-    route_estimate = route_core.infer(operator, weights, events)
+    route_estimate = buyer_mix.infer(operator, weights, events)
     require(
         abs(route_estimate["external"] - row["demand"]["process_probability"]) < 1e-12,
         "Demand mismatch",
     )
-    route_estimate["size_sensitivity"] = size_view.attach(
+    route_estimate["size_sensitivity"] = sensitivity.attach(
         PIN, operator, weights, events, row["by_nanoton"], activation_utc
     )
     route_estimate.update(
@@ -81,7 +78,7 @@ def evaluate(bundle, flow, compiled, route, launch, tape):
     return row
 
 
-class Session(arrivals_view.Session):
+class Session(arrivals.Session):
     def __init__(self, bundle):
         super().__init__(bundle)
         self.route = load()
@@ -89,7 +86,9 @@ class Session(arrivals_view.Session):
     def one(self, factory, prefix, expected=None):
         start = time.perf_counter_ns()
         try:
-            launch, tape, files = second.ingest(self.adapter, factory, prefix, expected)
+            launch, tape, files = eligibility.ingest(
+                self.adapter, factory, prefix, expected
+            )
             forecast = evaluate(
                 self.bundle, self.flow, self.arrivals, self.route, launch, tape
             )
@@ -99,7 +98,7 @@ class Session(arrivals_view.Session):
         forecast.update(
             local_inference_ns=elapsed_ns,
             files_sha256=files,
-            over_budget=elapsed_ns > second.LIMIT,
+            over_budget=elapsed_ns > eligibility.LIMIT,
         )
         if forecast["over_budget"]:
             forecast.update(

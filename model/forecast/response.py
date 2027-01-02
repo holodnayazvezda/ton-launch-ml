@@ -70,7 +70,7 @@ def _early_profile(row, decision, index: int) -> Profile:
     )
 
 
-def _depth(depth):
+def _depth(depth) -> Depth | None:
     if depth is None:
         return None
     ordinary_exit = depth.get("ordinary_exit")
@@ -94,7 +94,7 @@ def _depth(depth):
     )
 
 
-def _scenario(scenario):
+def _scenario(scenario) -> CurveScenario | None:
     if scenario is None:
         return None
     return CurveScenario(
@@ -110,7 +110,7 @@ def _scenario(scenario):
     )
 
 
-def _size_sensitivity(route, stake_nanoton):
+def _size_sensitivity(route, stake_nanoton: int) -> SizeSensitivity | None:
     payload = (route or {}).get("size_sensitivity")
     if not payload:
         return None
@@ -127,7 +127,9 @@ def _size_sensitivity(route, stake_nanoton):
 
 
 def _late_profile(row, stake_nanoton: int) -> Profile:
-    probabilities = row["by_nanoton"][str(stake_nanoton)]
+    key = str(stake_nanoton)
+    route = row.get("route")
+    probabilities = row["by_nanoton"][key]
     buy_scenario = probabilities["single_buy_scenario"]
     single_buy = (
         None
@@ -139,15 +141,13 @@ def _late_profile(row, stake_nanoton: int) -> Profile:
             buy_scenario.get("payment_plus20_nt"),
         )
     )
-    payoff = row["payoff"][str(stake_nanoton)]
+    payoff = row["payoff"][key]
     return Profile(
         stake_nanoton,
         None,
         p_positive=probabilities["positive"],
-        size_sensitivity=_size_sensitivity(row.get("route"), stake_nanoton),
-        p_positive_via_reserve=row["route"]["by_nanoton"][str(stake_nanoton)]
-        if row.get("route")
-        else None,
+        size_sensitivity=_size_sensitivity(route, stake_nanoton),
+        p_positive_via_reserve=route["by_nanoton"][key] if route else None,
         p_loss20=probabilities["loss20"],
         p_miss=probabilities["miss"],
         p_writeoff=probabilities["unresolved"],
@@ -169,22 +169,22 @@ def _late_profile(row, stake_nanoton: int) -> Profile:
     )
 
 
+def _skip_reason(profiles: tuple[Profile, ...]) -> str:
+    available = [p for p in profiles if p.available]
+    if not available:
+        return "no_eligible_stake"
+    coherent = [p for p in available if p.policy_coherent]
+    if not coherent:
+        return "incoherent_reference"
+    if not any(p.policy_capped_roi > 0 for p in coherent):
+        return "nonpositive_estimate"
+    return "insufficient_win_score"
+
+
 def _policy(profiles, proposal, age, activation, cutoff):
-    state = "watch" if proposal is not None else "skip"
-    reason = None
-    if proposal is None:
-        candidates = [p for p in profiles if p.available and p.policy_coherent]
-        if not any(p.available for p in profiles):
-            reason = "no_eligible_stake"
-        elif not candidates:
-            reason = "incoherent_reference"
-        elif not any(p.policy_capped_roi > 0 for p in candidates):
-            reason = "nonpositive_estimate"
-        else:
-            reason = "insufficient_win_score"
     return dict(
-        policy_state=state,
-        policy_reason=reason,
+        policy_state="watch" if proposal else "skip",
+        policy_reason=None if proposal else _skip_reason(profiles),
         policy_source="opening" if age == 1 else "adaptive_exit",
         policy_stake_nanoton=proposal.stake_nanoton if proposal else None,
         policy_weights_precede_launch=activation > FROZEN_UTC,
@@ -229,10 +229,11 @@ def opening_forecast(launch, prediction, cutoff) -> Forecast:
                 roi,
                 ExitEstimates(win, gain, loss, miss, writeoff),
             )
+    profiles = tuple(profiles)
     activation = launch["activation_utc"]
     return Forecast(
         CLOCKS[1],
-        tuple(profiles),
+        profiles,
         None,
         token(launch["account"]),
         activation,

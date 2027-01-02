@@ -8,11 +8,11 @@ import time
 import zlib
 from hashlib import sha256
 
+from model.engine.baseline import levels, prefix, risk
 from model.engine.common.artifacts import encode
+from model.engine.features import sales
 
 RISK = "981e7dc30b13cc5cde34d73b394cf984797bb86e5745c9e1a3341762e42c46ef"
-from model.engine.baseline import levels, prefix, risk
-from model.engine.features import sales
 
 
 class Reject(ValueError):

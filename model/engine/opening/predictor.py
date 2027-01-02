@@ -8,6 +8,7 @@ import numpy as np
 
 from model.engine.common import manifest
 from model.engine.common.artifacts import arrays, require
+from model.engine.common.forest import terminal_nodes
 from model.engine.pricing.execution import SIZES, token
 
 from . import features
@@ -31,8 +32,11 @@ class Opening:
 def choice(score, eligible):
     """One offer. Same monetary ranking and deterministic ties as in the rolling simulation."""
     roi = score[:, 0]
-    ok = eligible & (roi > 0) & (score[:, 1] > 0.5)
-    return int(np.where(ok, np.rint(roi * SIZES), -np.inf).argmax()) if ok.any() else -1
+    allowed = eligible & (roi > 0) & (score[:, 1] > 0.5)
+    if not allowed.any():
+        return -1
+    expected_nanoton = np.rint(roi * SIZES)
+    return int(np.where(allowed, expected_nanoton, -np.inf).argmax())
 
 
 def history_cutoff(t):
@@ -87,6 +91,10 @@ class Predictor:
                 "creator",
             ):
                 setattr(self, key, t[key])
+        self._validate_trees()
+        self._index_issuers()
+
+    def _validate_trees(self):
         require(
             0 < self.latest <= self.asof
             and 0 < self.depth <= 32
@@ -129,6 +137,8 @@ class Predictor:
             and (self.q[:, :, 5] <= self.q[:, :, 2] + 1e-12).all(),
             "Invalid launch probabilities",
         )
+
+    def _index_issuers(self):
         self.owners = {k: i for i, k in enumerate(self.creator.astype("U64").tolist())}
         require(
             len(self.owners) == len(self.creator)
@@ -150,31 +160,20 @@ class Predictor:
         )
 
     def history(self, issuer, t0):
-        m = self.owners.get(issuer)
-        if m is None:
+        """Keep only matured launches known both at fit time and at the decision."""
+        issuer_index = self.owners.get(issuer)
+        if issuer_index is None:
             return summary(0, 0, np.zeros(6), t0)
-        a, b = self.offset[m : m + 2]
-        t = min(self.asof, history_cutoff(t0)) - SETTLEMENT_SECONDS
-        n = int(np.searchsorted(self.last[a:b], t, side="right"))
-        return (
-            summary(n, int(self.last[a + n - 1]), self.cumulative[a + n - 1], t0)
-            if n
-            else summary(0, 0, np.zeros(6), t0)
-        )
+        start, stop = self.offset[issuer_index : issuer_index + 2]
+        cutoff = min(self.asof, history_cutoff(t0)) - SETTLEMENT_SECONDS
+        count = int(np.searchsorted(self.last[start:stop], cutoff, side="right"))
+        if not count:
+            return summary(0, 0, np.zeros(6), t0)
+        latest = start + count - 1
+        return summary(count, int(self.last[latest]), self.cumulative[latest], t0)
 
     def forest(self, x):
-        x = np.asarray(x, dtype="f")
-        require(
-            x.shape == (self.width,) and np.isfinite(x).all(),
-            "Malformed activation features",
-        )
-        node = self.root
-        for _ in range(self.depth):
-            node = np.where(
-                x[self.feature[node]] <= self.threshold[node],
-                self.left[node],
-                self.right[node],
-            )
+        node = terminal_nodes(self, x, "Malformed activation features")
         leaves = self.leaf[node]
         require((leaves >= 0).all(), "Unreachable activation leaf")
         return self.q[leaves].mean(axis=0)

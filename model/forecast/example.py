@@ -12,15 +12,14 @@ from model.engine.late import arrivals, calibration, demand, predictor
 
 from .decision import DecisionModel
 from .response import late_forecast
-from .types import CLOCKS, Age, Forecast
+from .types import Age, Forecast, observation_age
 
 EXAMPLE_PATH = Path(__file__).resolve().parents[1] / "example.json"
 
 
 def forecast_example(age: Age | None = None) -> Forecast:
     """The example contains inputs only. No weights or stored predictions in the JSON."""
-    if age is not None and (type(age) is not int or age not in CLOCKS):
-        raise ValueError("age must be 1, 15 or 80")
+    observation_age(age)
     raw = EXAMPLE_PATH.read_bytes()
     require(
         sha256(raw).hexdigest() == manifest.EXAMPLE, "The bundled example was modified"

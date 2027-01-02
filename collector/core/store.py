@@ -55,6 +55,20 @@ def lock(path: Path):
         yield
 
 
+@contextmanager
+def writer(path: Path, plan: Plan, shard: int, source: str):
+    """Check identity before touching an existing archive."""
+    with lock(path), closing(sqlite3.connect(path)) as con:
+        con.execute("PRAGMA trusted_schema=OFF")
+        if con.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone():
+            require(
+                identity(con, plan)[:2] == (shard, source),
+                "Другая часть или режим архива.",
+            )
+        init(con, plan, shard, source)
+        yield con
+
+
 def init(con, plan: Plan, shard: int, source: str):
     con.execute("PRAGMA trusted_schema=OFF")
     con.execute("PRAGMA journal_mode=DELETE")
@@ -228,13 +242,18 @@ class ArchivedPage:
     raw: bytes = field(repr=False)
 
 
+def _account(con, plan: Plan, account: str) -> tuple[Job, str]:
+    shard, source, _ = identity(con, plan)
+    jobs = plan.part(shard) if shard else plan.jobs
+    job = next((j for j in jobs if j.account == account), None)
+    require(job is not None, "В этой части нет адреса.")
+    return job, source
+
+
 def read_page(plan: Plan, path: Path, account: str) -> ArchivedPage:
     """Read exactly one terminal page. Do not silently truncate longer windows."""
     with reader(path) as con:
-        shard, source, _ = identity(con, plan)
-        jobs = plan.part(shard) if shard else plan.jobs
-        job = next((j for j in jobs if j.account == account), None)
-        require(job is not None, "В этой части нет адреса.")
+        job, source = _account(con, plan, account)
         rows = con.execute(
             "SELECT pos,count,sha256,payload FROM pages WHERE account=? ORDER BY pos LIMIT 2",
             (account,),
@@ -260,10 +279,7 @@ def read_page(plan: Plan, path: Path, account: str) -> ArchivedPage:
 def scan_account(plan: Plan, path: Path, account: str, consume) -> tuple[Job, str]:
     """Visit one complete account in order. Never materialize its entire history."""
     with reader(path) as con:
-        shard, source, _ = identity(con, plan)
-        jobs = plan.part(shard) if shard else plan.jobs
-        job = next((j for j in jobs if j.account == account), None)
-        require(job is not None, "В этой части нет адреса.")
+        job, source = _account(con, plan, account)
         work = Work(job)
         for record in con.execute(
             "SELECT pos,count,sha256,payload FROM pages WHERE account=? ORDER BY pos",

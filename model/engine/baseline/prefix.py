@@ -105,53 +105,58 @@ def markets(cells, w):
     return estimates
 
 
-def forecast(payload, model):
+def _stake_profile(stake, cell, estimates, stress, weights, index):
+    profile = {
+        "status": "unavailable",
+        "stake_nanoton": int(stake),
+        "transfer": None,
+        "market": None,
+        "p_confirmed_up20": None,
+        "min_out_raw": None,
+        "quoted_out_raw": None,
+    }
+    if cell is None:
+        return profile
+    profile.update(
+        quoted_out_raw=str(cell["quoted_out"]), min_out_raw=str(cell["min_out"])
+    )
+    if cell["blocked"]:
+        profile.update(status="blocked", transfer=0.0, market=0.0, p_confirmed_up20=0.0)
+        return profile
+
+    reference, market = estimates[stake]
+    terms = (*numeric.terms(reference, market), *stress[index])
+    profile.update(
+        status="ok",
+        transfer=reference["network"],
+        market=market,
+        p_confirmed_up20=numeric.update(market, terms, weights["coefs"]),
+    )
+    return profile
+
+
+def forecast_with_references(payload, model):
+    """Reuse the same market estimates for both the prefix and risk heads."""
     prefix, launch, events = sales.closed(payload)
     t0 = launch["activation_utc"]
     require(t0 * 10**9 >= model["issued_ns"], "Launch predates model publication")
-    w = model["weights"]
+    weights = model["weights"]
     cells = quotes.project(launch, events)
-    estimates = markets(cells, w)
-    stress = numeric.stress(launch, events, w["sales"]) if estimates else None
-    answers = {}
-    for j, z in enumerate(STAKES):
-        cell = cells[z]
-        ans = {
-            "status": "unavailable",
-            "stake_nanoton": int(z),
-            "transfer": None,
-            "market": None,
-            "p_confirmed_up20": None,
-            "min_out_raw": None,
-            "quoted_out_raw": None,
-        }
-        if cell is not None:
-            ans.update(
-                quoted_out_raw=str(cell["quoted_out"]), min_out_raw=str(cell["min_out"])
-            )
-            if cell["blocked"]:
-                ans.update(
-                    status="blocked", transfer=0.0, market=0.0, p_confirmed_up20=0.0
-                )
-            else:
-                ref, base = estimates[z]
-                v = (*numeric.terms(ref, base), *stress[j])
-                prob = numeric.update(base, v, w["coefs"])
-                ans.update(
-                    status="ok",
-                    transfer=ref["network"],
-                    market=base,
-                    p_confirmed_up20=prob,
-                )
-        answers[z] = ans
-    return {
+    estimates = markets(cells, weights)
+    stress = numeric.stress(launch, events, weights["sales"]) if estimates else None
+    profiles = {
+        stake: _stake_profile(stake, cells[stake], estimates, stress, weights, index)
+        for index, stake in enumerate(STAKES)
+    }
+    references = {stake: detail for stake, (detail, _) in estimates.items()}
+    response = {
         "schema": "ton-prefix-response-v1",
         "model": model["id"],
         "token_sha256": sales.tag(launch["account"]),
         "t0": t0,
         "prefix_sha256": sha256(encode(prefix)).hexdigest(),
         "clock_seconds": [15, 20, 80],
-        "profiles": answers,
+        "profiles": profiles,
         "training_until": model["until"],
         "training_age_seconds": t0 - model["until"],
         "conditional_payout": True,
@@ -160,3 +165,9 @@ def forecast(payload, model):
         "delivery_verified": False,
         "shadow_only": True,
     }
+    return response, references
+
+
+def forecast(payload, model):
+    response, _ = forecast_with_references(payload, model)
+    return response

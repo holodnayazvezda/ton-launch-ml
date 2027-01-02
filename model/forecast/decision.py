@@ -19,7 +19,7 @@ from .types import CLOCKS, Forecast
 
 
 class DecisionModel:
-    """Use one frozen pair of models. The second stage only follows an explicit skip."""
+    """Run either an explicit stage or both in sequence, stopping on the first offer."""
 
     def __init__(self):
         self.opening = Opening()

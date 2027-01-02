@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 sys.dont_write_bytecode = True
 
 from collector.core import demo, store, transport, worker
-from collector.core.plan import DEFAULT_CONFIG, ArchiveError, address, load, utc
+from collector.core.plan import DEFAULT_CONFIG, ArchiveError, Plan, address, load, utc
 
 
 def parse_args(argv):
@@ -87,55 +87,62 @@ def log(message):
     print(message, file=sys.stderr, flush=True)
 
 
+def _summary(plan: Plan) -> dict:
+    return dict(
+        plan=plan.fingerprint,
+        jobs=len(plan.jobs),
+        start_utc=utc(min(job.start for job in plan.jobs)),
+        end_utc_exclusive=utc(max(job.end for job in plan.jobs)),
+        shards={
+            shard_id: len(plan.part(shard_id))
+            for shard_id in range(1, plan.shards + 1)
+        },
+        threads=plan.threads,
+        requests_per_second=plan.requests_per_second,
+        limit_mib=plan.limit_mib,
+        network_requests=0,
+    )
+
+
+def _start(plan: Plan, args: argparse.Namespace) -> int:
+    stop = threading.Event()
+    plan.part(args.shard)
+    path = args.directory / f"part-{args.shard:03}.sqlite3"
+    with transport.clients(plan.threads, args.multi_key) as clients:
+        # Install after hidden input. Ctrl+C stops new jobs and drains the writer.
+        for sig in (signal.SIGINT, signal.SIGTERM):
+            signal.signal(sig, lambda *_: stop.set())
+        return worker.run(plan, args.shard, path, clients, stop, log=log)
+
+
+def _discover(args: argparse.Namespace) -> dict:
+    from collector.core.discover import roster
+
+    try:
+        count = roster(args.config, args.db, args.output, args.seconds)
+    except ImportError as exc:
+        raise ArchiveError(
+            "Для discover нужны model/engine и пакеты из collector/requirements.txt."
+        ) from exc
+    return {"deployments": count, "network_requests": 0}
+
+
 def main(argv):
     args = parse_args(argv)
-    stop = threading.Event()
     if args.action == "demo":
-        report = demo.run(args.directory, stop, log)
+        report = demo.run(args.directory, threading.Event(), log)
     elif args.action == "discover":
-        # Only this command uses the canonical decoder from the model.
-        from collector.core.discover import roster
-
-        try:
-            count = roster(args.config, args.db, args.output, args.seconds)
-        except ImportError as exc:
-            raise ArchiveError(
-                "Для discover нужны model/engine и пакеты из collector/requirements.txt."
-            ) from exc
-        report = {"deployments": count, "network_requests": 0}
+        report = _discover(args)
     else:
         plan = load(args.config)
         if args.action == "plan":
-            report = dict(
-                plan=plan.fingerprint,
-                jobs=len(plan.jobs),
-                start_utc=utc(min(job.start for job in plan.jobs)),
-                end_utc_exclusive=utc(max(job.end for job in plan.jobs)),
-                shards={
-                    shard_id: len(plan.part(shard_id))
-                    for shard_id in range(1, plan.shards + 1)
-                },
-                threads=plan.threads,
-                requests_per_second=plan.requests_per_second,
-                limit_mib=plan.limit_mib,
-                network_requests=0,
-            )
+            report = _summary(plan)
         elif args.action == "start":
-            plan.part(args.shard)
-            path = args.directory / f"part-{args.shard:03}.sqlite3"
-            with transport.clients(plan.threads, args.multi_key) as clients:
-                # Install after hidden input. Ctrl+C stops new jobs and drains the writer.
-                for sig in (signal.SIGINT, signal.SIGTERM):
-                    signal.signal(sig, lambda *_: stop.set())
-                return worker.run(plan, args.shard, path, clients, stop, log=log)
+            return _start(plan, args)
         elif args.action == "merge":
-            report = store.merge(
-                plan, args.parts, args.output, partial=args.allow_partial
-            )
+            report = store.merge(plan, args.parts, args.output, partial=args.allow_partial)
         elif args.action == "export":
-            report = store.export_page(
-                plan, args.db, address(args.account), args.output
-            )
+            report = store.export_page(plan, args.db, address(args.account), args.output)
         else:
             report = store.inspect(args.db, plan, check=args.action == "check")
     print(json.dumps(report, ensure_ascii=False, indent=2))

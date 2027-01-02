@@ -6,7 +6,7 @@ from model.engine.common.artifacts import require
 
 
 def _decode(pair, rows, first):
-    """Combine closed_prefix, Request.counters and Levels' order validation.
+    """Decode the first 15 seconds and count buyers with failed requests.
 
     Both pages have passed _page, which orders the chain, verifies predecessor
     links, finality, account, uniqueness and every message envelope.
@@ -53,9 +53,14 @@ def _decode(pair, rows, first):
         records.append(record)
         ids.append(first._identity(tx))
     payload = first.make_prefix(launch, events, feed.FACTORY)
-    payload.update(schema=first.probe.earliness.CLIPPED, through_utc_exclusive=t0 + 15)
+    payload.update(schema=first.probe.earliness.CLIPPED, through_utc_exclusive=t0 + first.AGE)
     _, _, age = first.probe.earliness._validated(payload)
     require(age == first.AGE == 15, "Observation age")
     flags = (records[0]["query_id"] == 0, len(failed - accepted), len(failed))
-    q = {"jetton": master, "t0": t0, "prefix": payload, "ordered_transactions": ids}
-    return q, records, flags
+    observation = {
+        "jetton": master,
+        "t0": t0,
+        "prefix": payload,
+        "ordered_transactions": ids,
+    }
+    return observation, records, flags

@@ -9,14 +9,14 @@ from model.engine.common.artifacts import require
 from model.engine.pricing.execution import token
 
 from .session import Session
-from .types import CLOCKS, Age, Forecast
+from .types import Age, Forecast, observation_age
 
 
 def _window(master_plan, master_db, account, factory_plan, factory_db, age):
     """Check page continuity to the end, but keep only the visible rows and the deployment."""
     from collector.core.store import scan_account
     from model.engine.chain.factory import FACTORY
-    from model.engine.chain.feed import MAX_BODY
+    from model.engine.chain.activation import MAX_BODY
     from model.engine.chain.transactions import LIMIT
 
     activation = None
@@ -81,13 +81,12 @@ def forecast_archive(
 
     if factory_config and not factory_db:
         raise ValueError("A separate Factory plan requires a Factory database.")
-    if age is not None and (type(age) is not int or age not in CLOCKS):
-        raise ValueError("age must be 1, 15 or 80")
+    window = observation_age(age)
     master_plan = load(config or DEFAULT_CONFIG)
     factory_plan = load(factory_config) if factory_config else master_plan
     address_raw = address(account)
     factory, master, end = _window(
-        master_plan, db, address_raw, factory_plan, factory_db or db, age or 15
+        master_plan, db, address_raw, factory_plan, factory_db or db, window
     )
     engine = session if session is not None else Session()
     return engine.forecast(

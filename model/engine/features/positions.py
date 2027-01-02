@@ -6,7 +6,7 @@ from model.engine.pricing import scenarios as scenario_curve
 
 
 def state(prefix):
-    """Call only after validation by market_inputs (see forecast)."""
+    """Use the last verified event. Field names retain the fitted 60-slot schema."""
     last = prefix["events"][-1] if prefix["events"] else {}
     return {
         "parameters": prefix["launch"]["parameters"],
@@ -31,7 +31,7 @@ def units(p, reserves, credit):
 
 
 def context(s, size, caps):
-    """Exact minimum quantity per cap, compared to marginal price just before 60."""
+    """Compare each price cap with the marginal price at the observed boundary."""
     p = s["parameters"]
     x, y = p["alpha"] - s["s60"], p["beta"] + s["r60"]
     offered = scenario_curve.eligible(s, size)

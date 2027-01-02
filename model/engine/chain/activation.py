@@ -18,13 +18,13 @@ def factory_candidates(rows):
             CHECK(len(outbound) == 1, "unresolved Factory request")
             msg = outbound[0]
             launch = idx.deployment(tx, msg)
-            a = launch["account"]
+            account = launch["account"]
             CHECK(
-                a == idx.fixed_prefix_address(idx.b64(msg["init_state"]["hash"]))
-                and a not in found,
+                account == idx.fixed_prefix_address(idx.b64(msg["init_state"]["hash"]))
+                and account not in found,
                 "invalid or duplicate deployment",
             )
-            found[a] = (launch, msg)
+            found[account] = (launch, msg)
         else:
             CHECK(not outbound, "unexpected InitMeme")
     return found

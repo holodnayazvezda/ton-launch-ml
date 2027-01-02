@@ -9,6 +9,15 @@ Age = Literal[1, 15, 80]
 CLOCKS = {1: (1, 6, 66), 15: (15, 20, 80), 80: (80, 85, 245)}
 
 
+def observation_age(age: Age | None) -> Age:
+    """Combined replay needs 15 seconds. Reject bool and float dictionary aliases."""
+    if age is None:
+        return 15
+    if type(age) is not int or age not in CLOCKS:
+        raise ValueError("age must be 1, 15 or 80")
+    return age
+
+
 @dataclass(frozen=True, slots=True)
 class CurveScenario:
     """Conditional ordinary sales, given admission. Quantiles include write-offs."""

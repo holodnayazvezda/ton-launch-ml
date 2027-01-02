@@ -1,14 +1,9 @@
+"""Attach payout estimates to the +15 s reference forecast."""
+
 from __future__ import annotations
 
-import gc
-
 from model.engine.baseline import payouts as release
-from model.engine.baseline import timing as journal
-from model.engine.early import constraints as support_view
-from model.engine.early import depth as anchor_view
-from model.engine.early import ensemble as portable
-from model.engine.early import exit_scenarios as bounded_view
-from model.engine.early import payouts as cash_data
+from model.engine.early import constraints, depth, ensemble, exit_scenarios, payouts
 
 
 def extend(bundle, row, target):
@@ -16,24 +11,29 @@ def extend(bundle, row, target):
     if not panel["by_nanoton"]:
         return None
     data = {}
-    for k, item in panel["by_nanoton"].items():
+    for stake, item in panel["by_nanoton"].items():
         if item is None:
-            data[k] = None
+            data[stake] = None
         else:
-            p = [row["profiles"][k]["events"][e] for e in release.core.EVENTS]
-            data[k] = [p, item["p_stressed_loss20"], item["p_stressed_positive"]]
-    return cash_data.predict(
+            events = row["profiles"][stake]["events"]
+            probabilities = [events[name] for name in release.core.EVENTS]
+            data[stake] = [
+                probabilities,
+                item["p_stressed_loss20"],
+                item["p_stressed_positive"],
+            ]
+    return payouts.predict(
         bundle, row["t0"], panel["diagnostics"]["fee_bps"], data, target
     )
 
 
-class Predictor(portable.Predictor):
+class Predictor(ensemble.Predictor):
     def __init__(self, *, preload=True, target=2000):
         super().__init__(preload=preload)
-        self.payout = cash_data.load()
-        self.support = support_view.precompute(self.payout)
-        self.depth = anchor_view.load()
-        self.bounded_ns = bounded_view.load()
+        self.payout = payouts.load()
+        self.support = constraints.precompute(self.payout)
+        self.depth = depth.load()
+        self.bounded_ns = exit_scenarios.load()
         self.target = target
 
     def score_view(self, view):
@@ -54,24 +54,12 @@ class Predictor(portable.Predictor):
         row = super()._finish(rows, views, source)
         row["cash15"] = extend(self.payout, row, self.target)
         if row["cash15"]:
-            support_view.attach(self.payout, self.support, row, views[0]["prefix"])
-            anchor_view.attach(self.depth, row, views[0]["prefix"])
-            bounded_view.attach(self.depth, self.bounded_ns, row)
+            constraints.attach(self.payout, self.support, row, views[0]["prefix"])
+            depth.attach(self.depth, row, views[0]["prefix"])
+            exit_scenarios.attach(self.depth, self.bounded_ns, row)
         return row
 
     def _closed(self, record):
         item = super()._closed(record)
         item["cash15"] = None
         return item
-
-
-class Session(portable.Session):
-    def __init__(self, target=2000):
-        self._model = Predictor(target=target)
-        gc.collect()
-
-    def __call__(self, readings):
-        row = portable.timeout(journal.timed(self._model, readings))
-        if row["over_budget"]:
-            row["cash15"] = None
-        return row

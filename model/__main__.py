@@ -17,7 +17,7 @@ sys.dont_write_bytecode = True
 
 
 def read_page(path: Path) -> bytes:
-    from model.engine.chain.feed import MAX_BODY
+    from model.engine.chain.activation import MAX_BODY
 
     if (
         path.is_symlink()
@@ -52,7 +52,7 @@ def predict(args: argparse.Namespace):
     )
 
 
-def percent(x):
+def percent(x: float | None) -> str:
     if x is None:
         return "—"
     if 0 < x < 0.0001:
@@ -62,7 +62,7 @@ def percent(x):
     return f"{x:.2%}"
 
 
-def display_stage(result):
+def display_stage(result) -> None:
     observed, entry, reference = result.clock
     print(
         f"\nНаблюдение +{observed} с · вход +{entry} с · расчёт для выхода +{reference} с"
@@ -110,7 +110,7 @@ def display_stage(result):
         )
 
 
-def display(result):
+def display(result) -> None:
     print("TON V3+ · Uranus 3.1 · MVP · симуляция без отправки ордеров")
     if result.opening:
         display_stage(result.opening)
@@ -119,7 +119,7 @@ def display(result):
         print("Архивный пример · веса зафиксированы позднее запуска.")
 
 
-def main():
+def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="TON V3+ · без аргументов запускается двухэтапный пример",
         allow_abbrev=False,
@@ -150,6 +150,11 @@ def main():
         parser.error("Настройки архива требуют --db")
     if args.factory_config and not args.factory_db:
         parser.error("--factory-config требует --factory-db")
+    return args
+
+
+def main() -> int:
+    args = parse_args()
     result = predict(args)
     if args.json:
         print(
